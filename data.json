@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-11-27T12:10:35-06:00",
-  "updatedAtLabel": "Fri Nov 27, 12:10 PM CT",
-  "nearMiss": 10,
-  "slate": "Fri Nov 27 2026 — Black Friday NFL (only game: DEN @ PIT 2:00 PM CT, Prime Video, Acrisure Stadium)",
-  "sport": "NFL",
-  "defaultSport": "NFL",
+  "updatedAt": "2026-11-28T11:39:09-06:00",
+  "updatedAtLabel": "Sat Nov 28, 11:39 AM CT",
+  "nearMiss": 20,
+  "slate": "Sat Nov 28 2026 — CFB Rivalry Saturday (FBS)",
+  "sport": "CFB",
+  "defaultSport": "CFB",
   "status": "published",
-  "summary": "Black Friday NFL, Fri Nov 27: only game is Broncos (8-2) at Steelers (6-4), 2:00 PM CT on Prime Video. FanDuel: DEN −4.5 (−112) / PIT +4.5 (−108), ML DEN −240 / PIT +198, total 36.5 (implied DEN 20.5 / PIT 16.0). Total opened 40.5–41.5 and was sanded on rain and ~15 mph wind gusting ~28 at Acrisure; spread opened around PIT +1 / DEN −2.5 and moved to DEN −4.5 after Aaron Rodgers was benched and later released. Mason Rudolph starts; J.K. Dobbins is suspended (Jonah Coleman lead back). Board: 0 CLEARED, 15 GAUGE, 10 Near-Miss. Research only — no bets placed.",
+  "summary": "CFB Rivalry Saturday (FBS), Nov 28: 53 games. 0 CLEARED. Kalshi has no CFB player props. Top flag: Dilin Jones (LSU) under 22.5 rec yds −112 FanDuel vs Pinnacle 19.5 — 56% Pin-cal fair, +6% EV, the only card clearing every price gate (unsourced; form MC disagrees 35%). Sourced GAUGE: Cole Tabb o69.5 rush (Brucie), LaNorris Sellers o209.5 pass (THE PROP MARKET), Jayden Maiava o1.5 pass TDs (To The Window), plus LIVE Kenny Darby o rec yds (@G5Jake) and Bryce Underwood o pass yds. 2 board cards are LIVE/STARTED. QB flags: UCLA (Dieffenbach GTD), GT (Mendoza GTD/Knowles), Clemson (Pearman), Oregon (Raiola), Duke (Walker out).",
   "clearedCount": 0,
-  "gaugeCount": 15,
+  "gaugeCount": 5,
   "sports": [
+    {
+      "id": "CFB",
+      "label": "NCAA Football · Rivalry Saturday · props",
+      "nav": "NCAA Football",
+      "short": "CFB"
+    },
     {
       "id": "NFL",
       "label": "Football (NFL) · SNF MIN vs SF · props",
@@ -45,8 +51,8 @@
     "cleared": "4-5-0",
     "gauge": "30-27-0",
     "nearMiss": "207-190-3",
-    "checkedAt": "3:50 PM CT",
-    "checkedAtIso": "2026-11-27T15:50:26-06:00",
+    "checkedAt": "11:39 AM CT",
+    "checkedAtIso": "2026-11-28T11:39:17-06:00",
     "label": "Graded record (ESPN finals): CLEARED 4-5-0 · GAUGE 30-27-0 · Near misses 207-190-3 (separate) · n=66"
   },
   "todaysGauge": {
@@ -243,7 +249,7 @@
       },
       "pending": 9,
       "ungraded": 55,
-      "updatedAt": "2026-11-27T15:50:26-06:00"
+      "updatedAt": "2026-11-28T11:39:17-06:00"
     },
     "recent": [
       {
@@ -614,6 +620,7 @@
   "playerProps": {
     "enabled": true,
     "order": [
+      "CFB",
       "NFL"
     ],
     "groups": {
@@ -2303,13 +2310,2037 @@
           "formMcPct": 48.0,
           "formDivergence": "FORM vs PIN DIVERGENCE: form MC 48.0% vs pin-cal 38.5% (+9.5pp)"
         }
+      ],
+      "CFB": [
+        {
+          "rank": 1,
+          "tier": "GAUGE",
+          "gameState": "LIVE/STARTED",
+          "live": true,
+          "liveInfo": "LIVE LOU 0-14 UK End of 1st; FD in-play 62.5 -115/-115 (fanduelapi, 5-min delayed)",
+          "startCT": "2026-11-28T11:00:00-06:00",
+          "timeCT": "11:00 AM CT",
+          "player": "Kenny Darby",
+          "team": "UK",
+          "prop": "over 54.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 54.5,
+          "odds": "pregame n/a",
+          "liveLine": 62.5,
+          "liveOdds": "-115/-115",
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 64.4,
+          "formDivergence": null,
+          "flags": [],
+          "game": "LOU @ UK · 11:00 AM CT · ESPN2",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [
+            "@G5Jake"
+          ],
+          "xOutside": [],
+          "combined": 1,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no pregame Pinnacle two-way captured"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "pregame FD price not captured (only open line) — pregame line only, check live price"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no observed price"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no pregame Pinnacle two-way captured",
+            "B1 price edge vs sharp fair: pregame FD price not captured (only open line) — pregame line only, check live price",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no observed price",
+            "combined sources 1 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Sources: @G5Jake (X slip 8:53 AM CT (pre-kick): Over 50.5 Kenny Darby rec yds -124, 1.2u (Scout OCR)); no Pinnacle two-way on public feeds; FD pregame open 54.5 (pregame price not captured); FD in-play 62.5 -115/-115 via fanduelapi 5-min-delayed snapshot; L5 [35, 71, 69, 25, 110] (ESPN game log); LOU allows 243 pass yds/g (116th), 7.0 Y/A; form/matchup MC 64.4%; Kalshi: no CFB player-prop market; LIVE LOU 0-14 UK End of 1st; FD in-play 62.5 -115/-115 (fanduelapi, 5-min delayed)",
+          "sources": [
+            {
+              "player": "Kenny Darby",
+              "market": "receiving_yards",
+              "side": "over",
+              "line": 50.5,
+              "kind": "x",
+              "channel": "@G5Jake",
+              "video": "https://x.com/G5Jake/status/2126691032461189615",
+              "note": "X slip 8:53 AM CT (pre-kick): Over 50.5 Kenny Darby rec yds -124, 1.2u (Scout OCR)"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Cole Tabb",
+          "team": "CIN",
+          "prop": "over 69.5 rushing yards",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 69.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "50.0%",
+          "pinFair": 0.5,
+          "evPct": -6.1,
+          "formMcPct": 68.8,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 68.8% vs pin-cal 50.0% (+18.8pp) — confirmation",
+          "flags": [],
+          "game": "CIN @ BYU · 2:30 PM CT · Fox",
+          "yt": 1,
+          "ytWho": [
+            "Brucie"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "combined": 1,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -6.1%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-3.3pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -6.1%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -3.3pp vs FD BE 53.3%",
+            "combined sources 1 < 3 floor",
+            "YT 1 < 2"
+          ],
+          "mcMedian": 69.49618674782872,
+          "mcP25": 39.27259698122216,
+          "mcP75": 99.7377443536868,
+          "pinLine": 69.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Sources: Brucie (First play: Cole Tabb over rushing yards; over in 8 of last 10; backup RB Gi'Bran Payne out (firm single)); Pin 69.5 nv-over 50.0%; FD 69.5 -114 (open 66.5); L5 [173, 131, 60, 165, 120] (ESPN game log); BYU allows 105 rush yds/g (17th), 3.4 YPC; script: +17.5 dog → abandon run; total 56.5→53.5; form/matchup MC 68.8%; FD EV -6.1%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 68.8% vs pin-cal 50.0% (+18.8pp) — confirmation",
+          "sources": [
+            {
+              "player": "Cole Tabb",
+              "market": "rushing_yards",
+              "side": "over",
+              "line": 69.5,
+              "kind": "yt",
+              "channel": "Brucie",
+              "video": "aOfhuhMmTEU",
+              "note": "First play: Cole Tabb over rushing yards; over in 8 of last 10; backup RB Gi'Bran Payne out (firm single)"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:00:00-06:00",
+          "timeCT": "2:00 PM CT",
+          "player": "LaNorris Sellers",
+          "team": "SC",
+          "prop": "over 209.5 passing yards",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 209.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "50.0%",
+          "pinFair": 0.5,
+          "evPct": -6.1,
+          "formMcPct": 42.7,
+          "formDivergence": null,
+          "flags": [],
+          "game": "SC @ CLEM · 2:00 PM CT · ESPN2",
+          "yt": 1,
+          "ytWho": [
+            "THE PROP MARKET"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "combined": 1,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -6.1%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-3.3pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -6.1%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -3.3pp vs FD BE 53.3%",
+            "combined sources 1 < 3 floor",
+            "YT 1 < 2"
+          ],
+          "mcMedian": 209.18721105935916,
+          "mcP25": 151.99497954590655,
+          "mcP75": 266.77163927759113,
+          "pinLine": 209.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Sources: THE PROP MARKET (Give me the over 209.5 passing yards (firm single)); Pin 209.5 nv-over 50.0%; FD 209.5 -114; L5 [279, 210, 301, 251, 87] (ESPN game log); CLEM allows 200 pass yds/g (38th), 6.4 Y/A; total 53.5→42.5; form/matchup MC 42.7%; FD EV -6.1%; Kalshi: no CFB player-prop market",
+          "sources": [
+            {
+              "player": "LaNorris Sellers",
+              "market": "passing_yards",
+              "side": "over",
+              "line": 209.5,
+              "kind": "yt",
+              "channel": "THE PROP MARKET",
+              "video": "AMdRL0ofszA",
+              "note": "Give me the over 209.5 passing yards (firm single)"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Jayden Maiava",
+          "team": "USC",
+          "prop": "over 1.5 passing TDs",
+          "stat": "passing_tds",
+          "side": "over",
+          "line": 1.5,
+          "odds": "+102",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 43.3,
+          "formDivergence": null,
+          "flags": [],
+          "game": "USC @ UCLA · 2:30 PM CT · CBS",
+          "yt": 1,
+          "ytWho": [
+            "To The Window Sports Betting"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "combined": 1,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no Pinnacle two-way on public feeds"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "no sharp fair → cannot certify EV"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no sharp fair"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "+102"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no Pinnacle two-way on public feeds",
+            "B1 price edge vs sharp fair: no sharp fair → cannot certify EV",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no sharp fair",
+            "combined sources 1 < 3 floor",
+            "YT 1 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Sources: To The Window Sports Betting (Jayden Maiava over 1.5 passing touchdowns (firm single)); no Pinnacle two-way on public feeds; FD 1.5 +102; L5 [3, 1, 1, 1, 2] (ESPN game log); total 55.5→45.5; form/matchup MC 43.3%; Kalshi: no CFB player-prop market",
+          "sources": [
+            {
+              "player": "Jayden Maiava",
+              "market": "passing_tds",
+              "side": "over",
+              "line": 1.5,
+              "kind": "yt",
+              "channel": "To The Window Sports Betting",
+              "video": "14aJJ3ziPnc",
+              "note": "Jayden Maiava over 1.5 passing touchdowns (firm single)"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "tier": "GAUGE",
+          "gameState": "LIVE/STARTED",
+          "live": true,
+          "liveInfo": "LIVE MICH 0-7 OSU 5:17 - 1st; FD in-play 124.5 -115/-115 (fanduelapi, 5-min delayed)",
+          "startCT": "2026-11-28T11:00:00-06:00",
+          "timeCT": "11:00 AM CT",
+          "player": "Bryce Underwood",
+          "team": "MICH",
+          "prop": "over 139.5 passing yards",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 139.5,
+          "odds": "pregame n/a",
+          "liveLine": 124.5,
+          "liveOdds": "-115/-115",
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 29.9,
+          "formDivergence": null,
+          "flags": [
+            "thin sample (1 games) — form MC unreliable"
+          ],
+          "game": "MICH @ OSU · 11:00 AM CT · Fox",
+          "yt": 1,
+          "ytWho": [
+            "THE PROP MARKET"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "combined": 1,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no pregame Pinnacle two-way captured"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "pregame FD price not captured (only open line) — pregame line only, check live price"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no observed price"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no pregame Pinnacle two-way captured",
+            "B1 price edge vs sharp fair: pregame FD price not captured (only open line) — pregame line only, check live price",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no observed price",
+            "combined sources 1 < 3 floor",
+            "YT 1 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Sources: THE PROP MARKET (Give me the over 126.5 passing yards (pregame, game now LIVE)); no Pinnacle two-way on public feeds; FD pregame open 139.5 (pregame price not captured); FD in-play 124.5 -115/-115 via fanduelapi 5-min-delayed snapshot; L1 [127] (FanDuel graded box scores); OSU allows 194 pass yds/g (Tied-29th), 6.0 Y/A; total 46.5→37.5; form/matchup MC 29.9%; Kalshi: no CFB player-prop market; thin sample (1 games) — form MC unreliable; LIVE MICH 0-7 OSU 5:17 - 1st; FD in-play 124.5 -115/-115 (fanduelapi, 5-min delayed)",
+          "sources": [
+            {
+              "player": "Bryce Underwood",
+              "market": "passing_yards",
+              "side": "over",
+              "line": 126.5,
+              "kind": "yt",
+              "channel": "THE PROP MARKET",
+              "video": "AMdRL0ofszA",
+              "note": "Give me the over 126.5 passing yards (pregame, game now LIVE)"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T11:45:00-06:00",
+          "timeCT": "11:45 AM CT",
+          "player": "Dilin Jones",
+          "team": "LSU",
+          "prop": "under 22.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 22.5,
+          "odds": "-112",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "56.1%",
+          "pinFair": 0.5605798463941953,
+          "evPct": 6.1,
+          "formMcPct": 34.7,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 34.7% vs pin-cal 56.1% (-21.3pp) — TRAP flag",
+          "flags": [],
+          "game": "LSU @ ARK · 11:45 AM CT · SEC Network",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pin-cal 50k MC (Pin 19.5 vs FD 22.5)"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +6.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+3.2pp vs FD BE 52.8%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-112"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 5,
+          "failCount": 0,
+          "booksAlign": true,
+          "blockers": [
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 19.508835652069024,
+          "mcP25": 6.2369454748908435,
+          "mcP75": 32.718296818765644,
+          "pinLine": 19.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 19.5 nv-over 50.0% (Pin-cal to FD line); FD 22.5 -112 (open 19.5); L5 [58, 27, 36, 9, 13] (ESPN game log); ARK allows 223 pass yds/g (83rd), 7.7 Y/A; total 47.5→50.5; form/matchup MC 34.7%; FD EV +6.1%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 34.7% vs pin-cal 56.1% (-21.3pp) — TRAP flag",
+          "sources": []
+        },
+        {
+          "rank": 7,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:00:00-06:00",
+          "timeCT": "2:00 PM CT",
+          "player": "Mazeo Bennett Jr.",
+          "team": "SC",
+          "prop": "over 49.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 49.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "55.4%",
+          "pinFair": 0.5537465291670154,
+          "evPct": 3.9,
+          "formMcPct": 66.4,
+          "formDivergence": null,
+          "flags": [],
+          "game": "SC @ CLEM · 2:00 PM CT · ESPN2",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pin-cal 50k MC (Pin 50.5 vs FD 49.5)"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +3.9%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+2.1pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 4,
+          "failCount": 1,
+          "booksAlign": false,
+          "blockers": [
+            "MinEdge ≥ 2.5pp vs break-even (H1): +2.1pp vs FD BE 53.3%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 53.55328496317843,
+          "mcP25": 34.27486411447313,
+          "mcP75": 72.68033910686896,
+          "pinLine": 50.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 50.5 nv-over 54.0% (Pin-cal to FD line); FD 49.5 -114 (open 50.5); L5 [35, 88, 107, 66, 61] (ESPN game log); CLEM allows 200 pass yds/g (38th), 6.4 Y/A; total 53.5→42.5; form/matchup MC 66.4%; FD EV +3.9%; Kalshi: no CFB player-prop market",
+          "sources": []
+        },
+        {
+          "rank": 8,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T11:45:00-06:00",
+          "timeCT": "11:45 AM CT",
+          "player": "Jackson Harris",
+          "team": "LSU",
+          "prop": "over 58.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 58.5,
+          "odds": "-112",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "54.0%",
+          "pinFair": 0.5399040981537924,
+          "evPct": 2.2,
+          "formMcPct": 74.6,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 74.6% vs pin-cal 54.0% (+20.6pp) — confirmation",
+          "flags": [],
+          "game": "LSU @ ARK · 11:45 AM CT · SEC Network",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +2.2%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+1.2pp vs FD BE 52.8%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-112"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 4,
+          "failCount": 1,
+          "booksAlign": false,
+          "blockers": [
+            "MinEdge ≥ 2.5pp vs break-even (H1): +1.2pp vs FD BE 52.8%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 64.23329084370295,
+          "mcP25": 26.519334170084647,
+          "mcP75": 102.43234203354308,
+          "pinLine": 58.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 58.5 nv-over 54.0%; FD 58.5 -112; L5 [85, 178, 166, 64, 7] (ESPN game log); ARK allows 223 pass yds/g (83rd), 7.7 Y/A; total 47.5→50.5; form/matchup MC 74.6%; FD EV +2.2%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 74.6% vs pin-cal 54.0% (+20.6pp) — confirmation",
+          "sources": []
+        },
+        {
+          "rank": 9,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:00:00-06:00",
+          "timeCT": "2:00 PM CT",
+          "player": "Jabree Coleman",
+          "team": "SC",
+          "prop": "over 49.5 rushing yards",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 49.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "54.0%",
+          "pinFair": 0.5399040981537924,
+          "evPct": 1.4,
+          "formMcPct": 29.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 29.9% vs pin-cal 54.0% (-24.1pp) — TRAP flag",
+          "flags": [],
+          "game": "SC @ CLEM · 2:00 PM CT · ESPN2",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +1.4%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+0.7pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 4,
+          "failCount": 1,
+          "booksAlign": false,
+          "blockers": [
+            "MinEdge ≥ 2.5pp vs break-even (H1): +0.7pp vs FD BE 53.3%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 52.19891173597375,
+          "mcP25": 33.554049609971536,
+          "mcP75": 71.10971509107952,
+          "pinLine": 49.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 49.5 nv-over 54.0%; FD 49.5 -114 (open 50.5); L5 [10, 62, 25, 74, 44] (ESPN game log); CLEM allows 133 rush yds/g (47th), 3.8 YPC; total 53.5→42.5; form/matchup MC 29.9%; FD EV +1.4%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 29.9% vs pin-cal 54.0% (-24.1pp) — TRAP flag",
+          "sources": []
+        },
+        {
+          "rank": 10,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Justice Haynes",
+          "team": "GT",
+          "prop": "under 37.5 rushing yards",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 37.5,
+          "odds": "-112",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "53.5%",
+          "pinFair": 0.5349826374026437,
+          "evPct": 1.3,
+          "formMcPct": 40.2,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 40.2% vs pin-cal 53.5% (-13.3pp) — TRAP flag",
+          "flags": [
+            "QB FLAG: GT QB Adamson out; Mendoza GTD else 3rd-string Knowles (first start) — GT passing-game form unreliable"
+          ],
+          "game": "GT @ UGA · 2:30 PM CT · ABC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pin-cal 50k MC (Pin 39.5 vs FD 37.5)"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +1.3%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+0.7pp vs FD BE 52.8%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-112"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 4,
+          "failCount": 1,
+          "booksAlign": false,
+          "blockers": [
+            "MinEdge ≥ 2.5pp vs break-even (H1): +0.7pp vs FD BE 52.8%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 34.68906334842268,
+          "mcP25": 12.679124992034026,
+          "mcP75": 56.99250397777526,
+          "pinLine": 39.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 39.5 nv-over 44.1% (Pin-cal to FD line); FD 37.5 -112 (open 38.5); L5 [53, 33, 87, 116, 55] (ESPN game log); UGA allows 90 rush yds/g (9th), 2.9 YPC; script: +36.5 dog → abandon run; form/matchup MC 40.2%; FD EV +1.3%; Kalshi: no CFB player-prop market; QB FLAG: GT QB Adamson out; Mendoza GTD else 3rd-string Knowles (first start) — GT passing-game form unreliable; FORM vs PIN DIVERGENCE: form MC 40.2% vs pin-cal 53.5% (-13.3pp) — TRAP flag",
+          "sources": []
+        },
+        {
+          "rank": 11,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T11:45:00-06:00",
+          "timeCT": "11:45 AM CT",
+          "player": "Sam Leavitt",
+          "team": "LSU",
+          "prop": "over 252.5 passing yards",
+          "stat": "passing_yards",
+          "side": "over",
+          "line": 252.5,
+          "odds": "-112",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "53.2%",
+          "pinFair": 0.5322580645161289,
+          "evPct": 0.7,
+          "formMcPct": 81.8,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 81.8% vs pin-cal 53.2% (+28.6pp) — confirmation",
+          "flags": [],
+          "game": "LSU @ ARK · 11:45 AM CT · SEC Network",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +0.7%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+0.4pp vs FD BE 52.8%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-112"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 4,
+          "failCount": 1,
+          "booksAlign": false,
+          "blockers": [
+            "MinEdge ≥ 2.5pp vs break-even (H1): +0.4pp vs FD BE 52.8%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 259.1003107657175,
+          "mcP25": 206.85473353471178,
+          "mcP75": 310.82794377473743,
+          "pinLine": 252.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 252.5 nv-over 53.2%; FD 252.5 -112 (open 253.5); L5 [289, 388, 380, 244, 222] (ESPN game log); ARK allows 223 pass yds/g (83rd), 7.7 Y/A; total 47.5→50.5; form/matchup MC 81.8%; FD EV +0.7%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 81.8% vs pin-cal 53.2% (+28.6pp) — confirmation",
+          "sources": []
+        },
+        {
+          "rank": 12,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:00:00-06:00",
+          "timeCT": "2:00 PM CT",
+          "player": "LaNorris Sellers",
+          "team": "SC",
+          "prop": "over 38.5 rushing yards",
+          "stat": "rushing_yards",
+          "side": "over",
+          "line": 38.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "53.0%",
+          "pinFair": 0.5302041802585478,
+          "evPct": -0.5,
+          "formMcPct": 56.3,
+          "formDivergence": null,
+          "flags": [],
+          "game": "SC @ CLEM · 2:00 PM CT · ESPN2",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -0.5%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-0.3pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -0.5%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -0.3pp vs FD BE 53.3%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 41.87539673375723,
+          "mcP25": 15.493755259444116,
+          "mcP75": 67.92105066176802,
+          "pinLine": 38.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 38.5 nv-over 53.0%; FD 38.5 -114 (open 34.5); L5 [20, 96, 96, 34, 24] (ESPN game log); CLEM allows 133 rush yds/g (47th), 3.8 YPC; total 53.5→42.5; form/matchup MC 56.3%; FD EV -0.5%; Kalshi: no CFB player-prop market",
+          "sources": []
+        },
+        {
+          "rank": 13,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "London Humphreys",
+          "team": "UGA",
+          "prop": "under 17.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 17.5,
+          "odds": "-118",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "53.8%",
+          "pinFair": 0.5380530268443814,
+          "evPct": -0.6,
+          "formMcPct": 37.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 37.9% vs pin-cal 53.8% (-15.9pp) — TRAP flag",
+          "flags": [],
+          "game": "GT @ UGA · 2:30 PM CT · ABC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pin-cal 50k MC (Pin 18.5 vs FD 17.5)"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -0.6%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-0.3pp vs FD BE 54.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-118"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -0.6%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -0.3pp vs FD BE 54.1%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 16.173684684158232,
+          "mcP25": 6.4235692296058495,
+          "mcP75": 25.9989838478104,
+          "pinLine": 18.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 18.5 nv-over 43.5% (Pin-cal to FD line); FD 17.5 -118 (open 18.5); L5 [19, 43, 35, 16, 9] (ESPN game log); GT allows 205 pass yds/g (49th), 7.7 Y/A; script: -36.5 fav → starters may sit late; form/matchup MC 37.9%; FD EV -0.6%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 37.9% vs pin-cal 53.8% (-15.9pp) — TRAP flag",
+          "sources": []
+        },
+        {
+          "rank": 14,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "LJ Martin",
+          "team": "BYU",
+          "prop": "under 11.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 11.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.7%",
+          "pinFair": 0.5273190869354054,
+          "evPct": -1.0,
+          "formMcPct": 81.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 81.9% vs pin-cal 52.7% (+29.2pp) — confirmation",
+          "flags": [],
+          "game": "CIN @ BYU · 2:30 PM CT · Fox",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -1.0%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-0.5pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -1.0%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -0.5pp vs FD BE 53.3%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 10.581413762014826,
+          "mcP25": 2.852793012171961,
+          "mcP75": 18.409478825009334,
+          "pinLine": 11.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 11.5 nv-over 47.3%; FD 11.5 -114; L5 [9, 0, 5, 0, 2] (ESPN game log); CIN allows 278 pass yds/g (136th), 8.5 Y/A; total 56.5→53.5; form/matchup MC 81.9%; FD EV -1.0%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 81.9% vs pin-cal 52.7% (+29.2pp) — confirmation",
+          "sources": []
+        },
+        {
+          "rank": 15,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Isiah Canion",
+          "team": "UGA",
+          "prop": "over 41.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 41.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.1%",
+          "pinFair": 0.521186440677966,
+          "evPct": -2.2,
+          "formMcPct": 35.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 35.9% vs pin-cal 52.1% (-16.2pp) — TRAP flag",
+          "flags": [
+            "thin sample (4 games) — form MC unreliable"
+          ],
+          "game": "GT @ UGA · 2:30 PM CT · ABC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -2.2%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-1.2pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -2.2%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -1.2pp vs FD BE 53.3%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 42.84837883158977,
+          "mcP25": 25.165851839863862,
+          "mcP75": 60.56267316897201,
+          "pinLine": 41.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 41.5 nv-over 52.1%; FD 41.5 -114 (open 43.5); L4 [22, 6, 63, 52] (ESPN game log); GT allows 205 pass yds/g (49th), 7.7 Y/A; script: -36.5 fav → starters may sit late; form/matchup MC 35.9%; FD EV -2.2%; Kalshi: no CFB player-prop market; thin sample (4 games) — form MC unreliable; FORM vs PIN DIVERGENCE: form MC 35.9% vs pin-cal 52.1% (-16.2pp) — TRAP flag",
+          "sources": []
+        },
+        {
+          "rank": 16,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Nate Sheppard",
+          "team": "DUKE",
+          "prop": "under 32.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 32.5,
+          "odds": "-118",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.9%",
+          "pinFair": 0.529193730355051,
+          "evPct": -2.2,
+          "formMcPct": 52.3,
+          "formDivergence": null,
+          "flags": [
+            "QB FLAG: Duke QB Terry Walker III out; starter unconfirmed"
+          ],
+          "game": "DUKE @ WAKE · 2:30 PM CT · ESPN",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pin-cal 50k MC (Pin 29.5 vs FD 32.5)"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -2.2%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-1.2pp vs FD BE 54.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-118"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -2.2%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -1.2pp vs FD BE 54.1%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 30.444033125997628,
+          "mcP25": 7.184515893343747,
+          "mcP75": 52.98353396157893,
+          "pinLine": 29.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 29.5 nv-over 50.6% (Pin-cal to FD line); FD 32.5 -118 (open 22.5); L5 [11, 32, 4, 93, 3] (ESPN game log); WAKE allows 212 pass yds/g (61st), 5.9 Y/A; script: +14.5 dog → pass volume; total 52.5→55.5; form/matchup MC 52.3%; FD EV -2.2%; Kalshi: no CFB player-prop market; QB FLAG: Duke QB Terry Walker III out; starter unconfirmed",
+          "sources": []
+        },
+        {
+          "rank": 17,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Mark Bowman",
+          "team": "USC",
+          "prop": "under 31.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "under",
+          "line": 31.5,
+          "odds": "-112",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "51.2%",
+          "pinFair": 0.5115343698009316,
+          "evPct": -3.2,
+          "formMcPct": 26.8,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 26.8% vs pin-cal 51.2% (-24.4pp) — TRAP flag",
+          "flags": [],
+          "game": "USC @ UCLA · 2:30 PM CT · CBS",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pin-cal 50k MC (Pin 30.5 vs FD 31.5)"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -3.2%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-1.7pp vs FD BE 52.8%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-112"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -3.2%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -1.7pp vs FD BE 52.8%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 30.8424961271512,
+          "mcP25": 15.546857041469899,
+          "mcP75": 45.92993396802763,
+          "pinLine": 30.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 30.5 nv-over 50.6% (Pin-cal to FD line); FD 31.5 -112 (open 29.5); L5 [83, 32, 44, 79, 47] (ESPN game log); UCLA allows 172 pass yds/g (10th), 5.7 Y/A; total 55.5→45.5; form/matchup MC 26.8%; FD EV -3.2%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 26.8% vs pin-cal 51.2% (-24.4pp) — TRAP flag",
+          "sources": []
+        },
+        {
+          "rank": 18,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T11:45:00-06:00",
+          "timeCT": "11:45 AM CT",
+          "player": "Trey'Dez Green",
+          "team": "LSU",
+          "prop": "over 57.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 57.5,
+          "odds": "-112",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "50.4%",
+          "pinFair": 0.5040451438048621,
+          "evPct": -4.6,
+          "formMcPct": 65.3,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 65.3% vs pin-cal 50.4% (+14.9pp) — confirmation",
+          "flags": [],
+          "game": "LSU @ ARK · 11:45 AM CT · SEC Network",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -4.6%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-2.4pp vs FD BE 52.8%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-112"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -4.6%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -2.4pp vs FD BE 52.8%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 57.9012644055067,
+          "mcP25": 36.35742507607177,
+          "mcP75": 79.2444824793452,
+          "pinLine": 57.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 57.5 nv-over 50.4%; FD 57.5 -112 (open 58.5); L5 [60, 50, 85, 49, 72] (ESPN game log); ARK allows 223 pass yds/g (83rd), 7.7 Y/A; total 47.5→50.5; form/matchup MC 65.3%; FD EV -4.6%; Kalshi: no CFB player-prop market; FORM vs PIN DIVERGENCE: form MC 65.3% vs pin-cal 50.4% (+14.9pp) — confirmation",
+          "sources": []
+        },
+        {
+          "rank": 19,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Gunner Stockton",
+          "team": "UGA",
+          "prop": "under 245.5 passing yards",
+          "stat": "passing_yards",
+          "side": "under",
+          "line": 245.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "GetOdds FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "50.8%",
+          "pinFair": 0.5080942166821806,
+          "evPct": -4.6,
+          "formMcPct": 55.1,
+          "formDivergence": null,
+          "flags": [
+            "thin sample (2 games) — form MC unreliable"
+          ],
+          "game": "GT @ UGA · 2:30 PM CT · ABC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "Pinnacle no-vig at same line"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -4.6%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-2.5pp vs FD BE 53.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair: FD EV -4.6%",
+            "MinEdge ≥ 2.5pp vs break-even (H1): -2.5pp vs FD BE 53.3%",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": 243.5219675419101,
+          "mcP25": 186.72014733019924,
+          "mcP75": 300.1327782018244,
+          "pinLine": 245.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "Pin 245.5 nv-over 49.2%; FD 245.5 -114 (open 255.5); L2 [252, 281] (FanDuel graded box scores); GT allows 205 pass yds/g (49th), 7.7 Y/A; script: -36.5 fav → starters may sit late; form/matchup MC 55.1%; FD EV -4.6%; Kalshi: no CFB player-prop market; thin sample (2 games) — form MC unreliable",
+          "sources": []
+        },
+        {
+          "rank": 20,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T18:30:00-06:00",
+          "timeCT": "6:30 PM CT",
+          "player": "Evan Stewart",
+          "team": "ORE",
+          "prop": "over 32.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 32.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 93.7,
+          "formDivergence": null,
+          "flags": [
+            "QB FLAG: Oregon QB Dante Moore opted out; Dylan Raiola expected (unconfirmed)"
+          ],
+          "game": "WASH @ ORE · 6:30 PM CT · NBC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no Pinnacle two-way on public feeds"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "no sharp fair → cannot certify EV"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no sharp fair"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no Pinnacle two-way on public feeds",
+            "B1 price edge vs sharp fair: no sharp fair → cannot certify EV",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no sharp fair",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "no Pinnacle two-way on public feeds; FD 32.5 -114 (open 39.5); L5 [56, 74, 71, 47, 38] (ESPN game log); WASH allows 219 pass yds/g (72nd), 7.1 Y/A; total 54.5→51.5; form/matchup MC 93.7%; Kalshi: no CFB player-prop market; QB FLAG: Oregon QB Dante Moore opted out; Dylan Raiola expected (unconfirmed)",
+          "sources": []
+        },
+        {
+          "rank": 21,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Chase Sowell",
+          "team": "PSU",
+          "prop": "over 73.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 73.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 89.5,
+          "formDivergence": null,
+          "flags": [],
+          "game": "PSU @ MD · 2:30 PM CT · FS1",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no Pinnacle two-way on public feeds"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "no sharp fair → cannot certify EV"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no sharp fair"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no Pinnacle two-way on public feeds",
+            "B1 price edge vs sharp fair: no sharp fair → cannot certify EV",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no sharp fair",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "no Pinnacle two-way on public feeds; FD 73.5 -114; L5 [68, 95, 151, 125, 123] (ESPN game log); MD allows 216 pass yds/g (64th), 7.3 Y/A; form/matchup MC 89.5%; Kalshi: no CFB player-prop market",
+          "sources": []
+        },
+        {
+          "rank": 22,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Isaiah Mizell",
+          "team": "ARIZ",
+          "prop": "over 89.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 89.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 86.9,
+          "formDivergence": null,
+          "flags": [],
+          "game": "ASU @ ARIZ · 8:00 PM CT · Fox",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no Pinnacle two-way on public feeds"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "no sharp fair → cannot certify EV"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no sharp fair"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no Pinnacle two-way on public feeds",
+            "B1 price edge vs sharp fair: no sharp fair → cannot certify EV",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no sharp fair",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "no Pinnacle two-way on public feeds; FD 89.5 -114; L5 [134, 182, 78, 115, 122] (ESPN game log); ASU allows 230 pass yds/g (93rd), 6.7 Y/A; form/matchup MC 86.9%; Kalshi: no CFB player-prop market",
+          "sources": []
+        },
+        {
+          "rank": 23,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T21:00:00-06:00",
+          "timeCT": "9:00 PM CT",
+          "player": "Jesse Legree",
+          "team": "ORST",
+          "prop": "over 6.5 receptions",
+          "stat": "receptions",
+          "side": "over",
+          "line": 6.5,
+          "odds": "+114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 79.3,
+          "formDivergence": null,
+          "flags": [],
+          "game": "ORST @ FRES · 9:00 PM CT · CW",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no Pinnacle two-way on public feeds"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "no sharp fair → cannot certify EV"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no sharp fair"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "+114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no Pinnacle two-way on public feeds",
+            "B1 price edge vs sharp fair: no sharp fair → cannot certify EV",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no sharp fair",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "no Pinnacle two-way on public feeds; FD 6.5 +114; L5 [8, 7, 8, 12, 5] (ESPN game log); FRES allows 249 pass yds/g (121st), 7.8 Y/A; total 56.5→59.5; form/matchup MC 79.3%; Kalshi: no CFB player-prop market",
+          "sources": []
+        },
+        {
+          "rank": 24,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T18:30:00-06:00",
+          "timeCT": "6:30 PM CT",
+          "player": "Chris Lawson",
+          "team": "WASH",
+          "prop": "over 60.5 receiving yards",
+          "stat": "receiving_yards",
+          "side": "over",
+          "line": 60.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 85.8,
+          "formDivergence": null,
+          "flags": [],
+          "game": "WASH @ ORE · 6:30 PM CT · NBC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no Pinnacle two-way on public feeds"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "no sharp fair → cannot certify EV"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no sharp fair"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no Pinnacle two-way on public feeds",
+            "B1 price edge vs sharp fair: no sharp fair → cannot certify EV",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no sharp fair",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "no Pinnacle two-way on public feeds; FD 60.5 -114 (open 56.5); L5 [103, 155, 89, 124, 59] (ESPN game log); ORE allows 201 pass yds/g (40th), 6.5 Y/A; total 54.5→51.5; form/matchup MC 85.8%; Kalshi: no CFB player-prop market",
+          "sources": []
+        },
+        {
+          "rank": 25,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "live": false,
+          "liveInfo": null,
+          "startCT": "2026-11-28T14:30:00-06:00",
+          "timeCT": "2:30 PM CT",
+          "player": "Waymond Jordan",
+          "team": "USC",
+          "prop": "under 52.5 rushing yards",
+          "stat": "rushing_yards",
+          "side": "under",
+          "line": 52.5,
+          "odds": "-114",
+          "liveLine": null,
+          "liveOdds": null,
+          "book": "FanDuel",
+          "fdSource": "fanduelapi.com page (5-min delayed)",
+          "fairLabel": "no sharp fair",
+          "fair": "n/a",
+          "pinFair": null,
+          "evPct": null,
+          "formMcPct": 85.0,
+          "formDivergence": null,
+          "flags": [],
+          "game": "USC @ UCLA · 2:30 PM CT · CBS",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "combined": 0,
+          "rules": [
+            {
+              "result": "fail",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "no Pinnacle two-way on public feeds"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "no sharp fair → cannot certify EV"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "no sharp fair"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-114"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "CFB player prop — softer market; sharp fair still required"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 3,
+          "booksAlign": false,
+          "blockers": [
+            "B2/B6 sharp fair (Pinnacle / 3+ books): no Pinnacle two-way on public feeds",
+            "B1 price edge vs sharp fair: no sharp fair → cannot certify EV",
+            "MinEdge ≥ 2.5pp vs break-even (H1): no sharp fair",
+            "combined sources 0 < 3 floor",
+            "YT 0 < 2"
+          ],
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiNote": "Kalshi lists no CFB player-prop markets (team rushing/receiving-yard ladders only)",
+          "rationale": "no Pinnacle two-way on public feeds; FD 52.5 -114 (open 54.5); L5 [36, 22, 48, 51, 70] (ESPN game log); UCLA allows 88 rush yds/g (6th), 2.7 YPC; total 55.5→45.5; form/matchup MC 85.0%; Kalshi: no CFB player-prop market",
+          "sources": []
+        }
       ]
     },
-    "updatedAtLabel": "Fri Nov 27, 12:10 PM CT",
-    "engine": "v2-books + Kalshi fee + 50k Pin-cal MC + form/matchup flag (2026-11-27 Black Friday)",
-    "note": "Black Friday NFL — only game is DEN @ PIT at 2:00 PM CT. Kalshi is the standing primary frame (cents, quadratic fee 0.07*p*(1-p), order-book limits, strike ladders); FanDuel is the sportsbook price; Pinnacle two-way no-vig is the sharp fair. Gates: B1 EV>0 (after Kalshi fee and vs FanDuel), B2/B6 Pin no-vig or 50k Pin-cal when the number differs, MinEdge/H1 ≥ +2.5pp, R16 no worse than −200. CLEARED needs YT≥2 AND combined (YT + unique X send-it) ≥3 AND booksAlign. 50,000-trial Monte Carlo: Pin-calibrated official fair plus a form/matchup-adjusted distribution (flags divergences). Official 53-man inactives typically post ~12:30 PM CT — recheck before kickoff. Tyler Badie and Cole Holcomb were still questionable at research time.",
+    "updatedAtLabel": "Sat Nov 28, 11:39 AM CT",
+    "engine": "v2-books + 50k Pin-cal MC + form/matchup MC (2026-11-28 CFB Rivalry Saturday)",
+    "note": "CFB Rivalry Saturday — FanDuel is the price; Pinnacle two-way no-vig is the sharp fair; Kalshi lists no CFB player props. All 10 referenced books gate every card: B1 EV>0 vs sharp fair at FanDuel's price; B2/B6 Pinnacle two-way no-vig (50k Pin-calibrated when FD line differs; projection sites never used as fair); MinEdge/H1 ≥ +2.5pp over FD break-even; R16 no worse than −200. CLEARED = YT≥2 AND combined (YT + unique X send-it) ≥3 AND booksAlign. 50,000-trial Monte Carlo: Pin-calibrated official fair + form/matchup MC (last-5 ESPN game logs × opponent yards-allowed factor × spread script × total move), divergences flagged as traps/confirmations. LIVE cards use pregame sources and pregame lines; in-play FD numbers shown where observed, otherwise 'pregame line only, check live price'.",
     "noEdgeNote": "0 CLEARED if no card beat both the source floors and the 10-book price gates at the observed FanDuel / Kalshi prices.",
-    "emptyText": "No NFL player-prop board yet."
+    "emptyText": {
+      "CFB": "No CFB player-prop board yet.",
+      "NFL": "No NFL player-prop board yet."
+    }
   },
   "siteName": "Bearish Bulls Picks",
   "propsNote": "Black Friday NFL — only game is DEN @ PIT at 2:00 PM CT. Kalshi is the standing primary frame (cents, quadratic fee 0.07*p*(1-p), order-book limits, strike ladders); FanDuel is the sportsbook price; Pinnacle two-way no-vig is the sharp fair. Gates: B1 EV>0 (after Kalshi fee and vs FanDuel), B2/B6 Pin no-vig or 50k Pin-cal when the number differs, MinEdge/H1 ≥ +2.5pp, R16 no worse than −200. CLEARED needs YT≥2 AND combined (YT + unique X send-it) ≥3 AND booksAlign. 50,000-trial Monte Carlo: Pin-calibrated official fair plus a form/matchup-adjusted distribution (flags divergences). Official 53-man inactives typically post ~12:30 PM CT — recheck before kickoff. Tyler Badie and Cole Holcomb were still questionable at research time.",
@@ -2318,11 +4349,158 @@
     "NFL"
   ],
   "monteCarlo": {
-    "title": "Black Friday DEN @ PIT — 50,000-trial Gaussian copula parlays",
-    "sub": "Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. No live FanDuel SGP or Kalshi combo ticket was observed, so only fair hit % and fair multipliers are shown — no invented payouts.",
+    "title": "CFB Rivalry Saturday — 50,000-trial Gaussian copula SGPs (plus Fri NFL below)",
+    "sub": "Same-player ρ=0.55, QB–WR ρ=0.40, RB-vs-script ρ=±0.20, cross-team ρ=−0.15. Pin-calibrated marginals. No live FanDuel SGP or Kalshi combo ticket observed — compare your live multiplier to the fair payout; no invented payouts.",
     "blocks": [
       {
-        "title": "Warren o18.5 receiving yards + Warren o2.5 receptions",
+        "title": "CFB SC @ CLEM: LaNorris Sellers over 38.5 rushing yards (-114) + LaNorris Sellers over 209.5 passing yards (-114)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "35.9%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "26.5%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "2.78x"
+          },
+          {
+            "label": "Corr note",
+            "value": "same player ρ=0.55"
+          }
+        ]
+      },
+      {
+        "title": "CFB LSU @ ARK: Sam Leavitt over 252.5 passing yards (-112) + Trey'Dez Green over 57.5 receiving yards (-112)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "33.8%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "26.8%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "2.96x"
+          },
+          {
+            "label": "Corr note",
+            "value": "QB–WR same team ρ=0.4"
+          }
+        ]
+      },
+      {
+        "title": "CFB LSU @ ARK: Jackson Harris over 58.5 receiving yards (-112) + Sam Leavitt over 252.5 passing yards (-112)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "35.4%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "28.7%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "2.83x"
+          },
+          {
+            "label": "Corr note",
+            "value": "QB–WR same team ρ=0.4"
+          }
+        ]
+      },
+      {
+        "title": "CFB GT @ UGA: London Humphreys under 17.5 receiving yards (-118) + Gunner Stockton under 245.5 passing yards (-114)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "33.9%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "27.3%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "2.95x"
+          },
+          {
+            "label": "Corr note",
+            "value": "QB–WR same team ρ=0.4"
+          }
+        ]
+      },
+      {
+        "title": "CFB SC @ CLEM: Mazeo Bennett Jr. over 49.5 receiving yards (-114) + LaNorris Sellers over 209.5 passing yards (-114)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "33.9%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "27.7%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "2.95x"
+          },
+          {
+            "label": "Corr note",
+            "value": "QB–WR same team ρ=0.4"
+          }
+        ]
+      },
+      {
+        "title": "CFB GT @ UGA: Justice Haynes under 37.5 rushing yards (-112) + Isiah Canion over 41.5 receiving yards (-114)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "30.0%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "27.9%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "3.34x"
+          },
+          {
+            "label": "Corr note",
+            "value": "cross-team ρ=0.15"
+          }
+        ]
+      },
+      {
+        "title": "CFB SC @ CLEM: LaNorris Sellers over 38.5 rushing yards (-114) + LaNorris Sellers over 209.5 passing yards (-114) + Mazeo Bennett Jr. over 49.5 receiving yards (-114)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "24.2%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "14.7%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "4.12x"
+          },
+          {
+            "label": "Corr note",
+            "value": "3-leg ρ=0.55/0.1/0.4"
+          }
+        ]
+      },
+      {
+        "title": "NFL Fri DEN@PIT: Warren o18.5 receiving yards + Warren o2.5 receptions",
         "cells": [
           {
             "label": "MC hit (corr)",
@@ -2343,7 +4521,7 @@
         ]
       },
       {
-        "title": "Warren o18.5 receiving yards + Freiermuth o20.5 receiving yards",
+        "title": "NFL Fri DEN@PIT: Warren o18.5 receiving yards + Freiermuth o20.5 receiving yards",
         "cells": [
           {
             "label": "MC hit (corr)",
@@ -2364,7 +4542,7 @@
         ]
       },
       {
-        "title": "Bryant o23.5 receiving yards + Mims o9.5 receiving yards",
+        "title": "NFL Fri DEN@PIT: Bryant o23.5 receiving yards + Mims o9.5 receiving yards",
         "cells": [
           {
             "label": "MC hit (corr)",
@@ -2385,7 +4563,7 @@
         ]
       },
       {
-        "title": "Rudolph u171.5 passing yards + Warren o2.5 receptions",
+        "title": "NFL Fri DEN@PIT: Rudolph u171.5 passing yards + Warren o2.5 receptions",
         "cells": [
           {
             "label": "MC hit (corr)",
@@ -2406,7 +4584,7 @@
         ]
       },
       {
-        "title": "Warren o18.5 receiving yards + Warren o2.5 receptions + Freiermuth o20.5 receiving yards",
+        "title": "NFL Fri DEN@PIT: Warren o18.5 receiving yards + Warren o2.5 receptions + Freiermuth o20.5 receiving yards",
         "cells": [
           {
             "label": "MC hit (corr)",
@@ -5958,7 +8136,7 @@
   ],
   "schema_version": "3.0.0",
   "engine_version": "1.2.0",
-  "heroMode": "NFL",
+  "heroMode": "CFB",
   "normalizationNote": "UI-only v3 migration from Screener audits; original research/prices preserved beside normalized rows. Aggregate fair claims remain indicative until per-book evidence is supplied.",
   "pass_meta": {
     "NBA": {
@@ -184670,5 +186848,873 @@
     "PHIDAL": "PHI: Jalen Hurts IR (blood clots) — Joe Milton III starts (1-1 as starter; last week 19-16 vs PIT). LB Zack Baun IR. CB Jonathan Jones OUT, LB Arnold Ebiketie OUT. CB Quinyon Mitchell upgraded, expected to play. FOX listed Saquon Barkley questionable (last game 8 rush yds on 2 att). DAL OUT: TE Jake Ferguson (knee/ankle), WR Jonathan Mingo, S P.J. Locke (concussion), G Tyler Booker. CB DaRon Bland IR.",
     "KCBUF": "KC OUT: RB Kenneth Walker III (groin) — Emmett Johnson is the lead back (105 and 101 rush last two on 23/22 att). OT Jaylon Moore (ankle), DT Omarr Norman-Lott. TE Noah Gray questionable. BUF: no one listed Out on the latest Thursday ESPN/CLEATZ report. Q: TE Dalton Kincaid (thumb/ankle), CB Christian Benford (groin), DT T.J. Sanders, LB Dorian Williams, G O'Cyrus Torrence. Joshua Palmer IR. D.J. Moore is now a Bill."
   },
-  "nflBoardPath": "nfl-20261127-board.json"
+  "nflBoardPath": "nfl-20261127-board.json",
+  "cfbSummary": "CFB Rivalry Saturday (FBS), Nov 28: 53 games. 0 CLEARED. Kalshi has no CFB player props. Top flag: Dilin Jones (LSU) under 22.5 rec yds −112 FanDuel vs Pinnacle 19.5 — 56% Pin-cal fair, +6% EV, the only card clearing every price gate (unsourced; form MC disagrees 35%). Sourced GAUGE: Cole Tabb o69.5 rush (Brucie), LaNorris Sellers o209.5 pass (THE PROP MARKET), Jayden Maiava o1.5 pass TDs (To The Window), plus LIVE Kenny Darby o rec yds (@G5Jake) and Bryce Underwood o pass yds. 2 board cards are LIVE/STARTED. QB flags: UCLA (Dieffenbach GTD), GT (Mendoza GTD/Knowles), Clemson (Pearman), Oregon (Raiola), Duke (Walker out).",
+  "cfbBoardPath": "cfb-20261128-board.json",
+  "cfbGames": [
+    {
+      "ct": "11:00",
+      "matchup": "ND @ SYR",
+      "tv": "ABC",
+      "status": "9:23 - 1st",
+      "score": "0-7",
+      "line": null,
+      "spreadHomeOpen": "+21",
+      "spreadHomeNow": "+24.5",
+      "totalOpen": "o54.5",
+      "totalNow": "o53.5",
+      "mlAway": "-2400",
+      "mlHome": "+1200",
+      "weather": " 43°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "BC @ MIA",
+      "tv": "ESPN",
+      "status": "7:52 - 1st",
+      "score": "3-0",
+      "line": null,
+      "spreadHomeOpen": "-26.5",
+      "spreadHomeNow": "-24.5",
+      "totalOpen": "o53.5",
+      "totalNow": "o55.5",
+      "mlAway": "+1200",
+      "mlHome": "-2400",
+      "weather": " 73°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "LOU @ UK",
+      "tv": "ESPN2",
+      "status": "7:29 - 1st",
+      "score": "0-7",
+      "line": null,
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "+3",
+      "totalOpen": "o54.5",
+      "totalNow": "o53.5",
+      "mlAway": "-155",
+      "mlHome": "+130",
+      "weather": " 49°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "NCSU @ UNC",
+      "tv": "ACC Network",
+      "status": "6:41 - 1st",
+      "score": "0-7",
+      "line": null,
+      "spreadHomeOpen": "+1.5",
+      "spreadHomeNow": "-6",
+      "totalOpen": "o55.5",
+      "totalNow": "o52.5",
+      "mlAway": "+185",
+      "mlHome": "-225",
+      "weather": " 61°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "CONN @ WYO",
+      "tv": "FS1",
+      "status": "6:05 - 1st",
+      "score": "0-3",
+      "line": null,
+      "spreadHomeOpen": "+2.5",
+      "spreadHomeNow": "+3.5",
+      "totalOpen": "o49.5",
+      "totalNow": "o44.5",
+      "mlAway": "-170",
+      "mlHome": "+142",
+      "weather": " 38°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "NAVY @ CLT",
+      "tv": "ESPN+",
+      "status": "6:00 - 1st",
+      "score": "0-0",
+      "line": null,
+      "spreadHomeOpen": "+16.5",
+      "spreadHomeNow": "+16.5",
+      "totalOpen": "o53.5",
+      "totalNow": "o51.5",
+      "mlAway": "-850",
+      "mlHome": "+575",
+      "weather": " 61°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "CMU @ BALL",
+      "tv": "CBSSN",
+      "status": "7:22 - 1st",
+      "score": "0-0",
+      "line": null,
+      "spreadHomeOpen": "+6.5",
+      "spreadHomeNow": "+3.5",
+      "totalOpen": "o46.5",
+      "totalNow": "o48.5",
+      "mlAway": "-166",
+      "mlHome": "+140",
+      "weather": " 43°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "LT @ GASO",
+      "tv": "ESPNU",
+      "status": "9:08 - 1st",
+      "score": "0-0",
+      "line": null,
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "-1.5",
+      "totalOpen": "o50.5",
+      "totalNow": "o52.5",
+      "mlAway": "-105",
+      "mlHome": "-115",
+      "weather": " 54°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:00",
+      "matchup": "MICH @ OSU",
+      "tv": "Fox",
+      "status": "11:32 - 1st",
+      "score": "0-7",
+      "line": null,
+      "spreadHomeOpen": "-14",
+      "spreadHomeNow": "-10",
+      "totalOpen": "o46.5",
+      "totalNow": "o37.5",
+      "mlAway": "+340",
+      "mlHome": "-440",
+      "weather": " 42°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:30",
+      "matchup": "ILL @ NU",
+      "tv": "BTN",
+      "status": "11/28 - 12:30 PM EST",
+      "score": "0-0",
+      "line": "NU -5.5",
+      "spreadHomeOpen": "+3.5",
+      "spreadHomeNow": "-5.5",
+      "totalOpen": "o52.5",
+      "totalNow": "o47.5",
+      "mlAway": "+164",
+      "mlHome": "-198",
+      "weather": " 46°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "11:45",
+      "matchup": "LSU @ ARK",
+      "tv": "SEC Network",
+      "status": "11/28 - 12:45 PM EST",
+      "score": "0-0",
+      "line": "LSU -14.5",
+      "spreadHomeOpen": "+13.5",
+      "spreadHomeNow": "+14.5",
+      "totalOpen": "o47.5",
+      "totalNow": "o50.5",
+      "mlAway": "-675",
+      "mlHome": "+490",
+      "weather": " 60°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "12:00",
+      "matchup": "FAU @ ECU",
+      "tv": "ESPN+",
+      "status": "11/28 - 1:00 PM EST",
+      "score": "0-0",
+      "line": "ECU -2.5",
+      "spreadHomeOpen": "-2.5",
+      "spreadHomeNow": "-2.5",
+      "totalOpen": "o55.5",
+      "totalNow": "o58.5",
+      "mlAway": "+124",
+      "mlHome": "-148",
+      "weather": " 60°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "12:00",
+      "matchup": "KENN @ WKU",
+      "tv": "ESPN+",
+      "status": "11/28 - 1:00 PM EST",
+      "score": "0-0",
+      "line": "KENN -3.5",
+      "spreadHomeOpen": "+1.5",
+      "spreadHomeNow": "+3.5",
+      "totalOpen": "o53.5",
+      "totalNow": "o54.5",
+      "mlAway": "-170",
+      "mlHome": "+142",
+      "weather": " 54°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "12:00",
+      "matchup": "MRSH @ ULM",
+      "tv": "ESPN+",
+      "status": "11/28 - 1:00 PM EST",
+      "score": "0-0",
+      "line": "MRSH -7",
+      "spreadHomeOpen": "+4",
+      "spreadHomeNow": "+7",
+      "totalOpen": "o49.5",
+      "totalNow": "o51.5",
+      "mlAway": "-278",
+      "mlHome": "+225",
+      "weather": " 68°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "12:00",
+      "matchup": "USM @ ODU",
+      "tv": "ESPN+",
+      "status": "11/28 - 1:00 PM EST",
+      "score": "0-0",
+      "line": "ODU -4.5",
+      "spreadHomeOpen": "-4.5",
+      "spreadHomeNow": "-4.5",
+      "totalOpen": "o50.5",
+      "totalNow": "o48.5",
+      "mlAway": "+170",
+      "mlHome": "-205",
+      "weather": " 58°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "UCF @ COLO",
+      "tv": "TNT",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "COLO -2.5",
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "-2.5",
+      "totalOpen": "o50.5",
+      "totalNow": "o45.5",
+      "mlAway": "+110",
+      "mlHome": "-130",
+      "weather": " 55°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "KSU @ ISU",
+      "tv": "ESPN+",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "ISU -5.5",
+      "spreadHomeOpen": "-5.5",
+      "spreadHomeNow": "-5.5",
+      "totalOpen": "o54.5",
+      "totalNow": "o51.5",
+      "mlAway": "+190",
+      "mlHome": "-230",
+      "weather": " 51°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "ARMY @ RICE",
+      "tv": "ESPN+",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "ARMY -4.5",
+      "spreadHomeOpen": "+7.5",
+      "spreadHomeNow": "+4.5",
+      "totalOpen": "o50.5",
+      "totalNow": "o45.5",
+      "mlAway": "-192",
+      "mlHome": "+160",
+      "weather": " 72°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "CCU @ JMU",
+      "tv": "ESPN+",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "JMU -17.5",
+      "spreadHomeOpen": "-13.5",
+      "spreadHomeNow": "-17.5",
+      "totalOpen": "o55.5",
+      "totalNow": "o54.5",
+      "mlAway": "+650",
+      "mlHome": "-1000",
+      "weather": " 56°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "UL @ GAST",
+      "tv": "ESPN+",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "UL -4.5",
+      "spreadHomeOpen": "+3",
+      "spreadHomeNow": "+4.5",
+      "totalOpen": "o56.5",
+      "totalNow": "o54.5",
+      "mlAway": "-198",
+      "mlHome": "+164",
+      "weather": " 57°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "LIB @ MOST",
+      "tv": "ESPN+",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "LIB -18.5",
+      "spreadHomeOpen": "+14.5",
+      "spreadHomeNow": "+18.5",
+      "totalOpen": "o51.5",
+      "totalNow": "o53.5",
+      "mlAway": "-1000",
+      "mlHome": "+650",
+      "weather": " 56°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "SHSU @ FIU",
+      "tv": "ESPN+",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "FIU -11.5",
+      "spreadHomeOpen": "-10.5",
+      "spreadHomeNow": "-11.5",
+      "totalOpen": "o39.5",
+      "totalNow": "o41.5",
+      "mlAway": "+360",
+      "mlHome": "-470",
+      "weather": " 72°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "13:00",
+      "matchup": "NMSU @ MTSU",
+      "tv": "ESPN+",
+      "status": "11/28 - 2:00 PM EST",
+      "score": "0-0",
+      "line": "MTSU -3",
+      "spreadHomeOpen": "-3.5",
+      "spreadHomeNow": "-3",
+      "totalOpen": "o52.5",
+      "totalNow": "o51.5",
+      "mlAway": "+130",
+      "mlHome": "-155",
+      "weather": " 58°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:00",
+      "matchup": "SC @ CLEM",
+      "tv": "ESPN2",
+      "status": "11/28 - 3:00 PM EST",
+      "score": "0-0",
+      "line": "SC -7",
+      "spreadHomeOpen": "-3",
+      "spreadHomeNow": "+7",
+      "totalOpen": "o53.5",
+      "totalNow": "o42.5",
+      "mlAway": "-270",
+      "mlHome": "+220",
+      "weather": " 62°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:00",
+      "matchup": "UVA @ VT",
+      "tv": "CW",
+      "status": "11/28 - 3:00 PM EST",
+      "score": "0-0",
+      "line": "VT -2.5",
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "-2.5",
+      "totalOpen": "o53.5",
+      "totalNow": "o50.5",
+      "mlAway": "+120",
+      "mlHome": "-142",
+      "weather": " 53°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:00",
+      "matchup": "TROY @ ARST",
+      "tv": "ESPN+",
+      "status": "11/28 - 3:00 PM EST",
+      "score": "0-0",
+      "line": "ARST -3.5",
+      "spreadHomeOpen": "-3.5",
+      "spreadHomeNow": "-3.5",
+      "totalOpen": "o46.5",
+      "totalNow": "o47.5",
+      "mlAway": "+154",
+      "mlHome": "-185",
+      "weather": " 61°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "GT @ UGA",
+      "tv": "ABC",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "UGA -36.5",
+      "spreadHomeOpen": "-35.5",
+      "spreadHomeNow": "-36.5",
+      "totalOpen": "o55.5",
+      "totalNow": "o55.5",
+      "mlAway": "+2200",
+      "mlHome": "-8000",
+      "weather": " 62°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "DUKE @ WAKE",
+      "tv": "ESPN",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "WAKE -14.5",
+      "spreadHomeOpen": "-10.5",
+      "spreadHomeNow": "-14.5",
+      "totalOpen": "o52.5",
+      "totalNow": "o55.5",
+      "mlAway": "+490",
+      "mlHome": "-675",
+      "weather": " 62°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "USC @ UCLA",
+      "tv": "CBS",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "USC -4.5",
+      "spreadHomeOpen": "+11.5",
+      "spreadHomeNow": "+4.5",
+      "totalOpen": "o55.5",
+      "totalNow": "o45.5",
+      "mlAway": "-198",
+      "mlHome": "+164",
+      "weather": " 71°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "CIN @ BYU",
+      "tv": "Fox",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "BYU -17.5",
+      "spreadHomeOpen": "-12.5",
+      "spreadHomeNow": "-17.5",
+      "totalOpen": "o56.5",
+      "totalNow": "o53.5",
+      "mlAway": "+600",
+      "mlHome": "-900",
+      "weather": " 47°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "SMU @ STAN",
+      "tv": "ACC Network",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "SMU -7",
+      "spreadHomeOpen": "+10",
+      "spreadHomeNow": "+7",
+      "totalOpen": "o60.5",
+      "totalNow": "o60.5",
+      "mlAway": "-298",
+      "mlHome": "+240",
+      "weather": " 64°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "PSU @ MD",
+      "tv": "FS1",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "PSU -7.5",
+      "spreadHomeOpen": "+7.5",
+      "spreadHomeNow": "+7.5",
+      "totalOpen": "o49.5",
+      "totalNow": "o47.5",
+      "mlAway": "-298",
+      "mlHome": "+240",
+      "weather": " 57°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "TULN @ USF",
+      "tv": "ESPN+",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "USF -7",
+      "spreadHomeOpen": "-8.5",
+      "spreadHomeNow": "-7",
+      "totalOpen": "o45.5",
+      "totalNow": "o44.5",
+      "mlAway": "+225",
+      "mlHome": "-278",
+      "weather": " 71°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "UTEP @ NIU",
+      "tv": "MW+",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "NIU -5.5",
+      "spreadHomeOpen": "-4.5",
+      "spreadHomeNow": "-5.5",
+      "totalOpen": "o49.5",
+      "totalNow": "o51.5",
+      "mlAway": "+180",
+      "mlHome": "-218",
+      "weather": " 51°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "MASS @ BGSU",
+      "tv": "ESPN+",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "BGSU -3.5",
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "-3.5",
+      "totalOpen": "o43.5",
+      "totalNow": "o41.5",
+      "mlAway": "+136",
+      "mlHome": "-162",
+      "weather": " 45°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "14:30",
+      "matchup": "JXST @ DEL",
+      "tv": "CBSSN",
+      "status": "11/28 - 3:30 PM EST",
+      "score": "0-0",
+      "line": "DEL -3",
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "-3",
+      "totalOpen": "o57.5",
+      "totalNow": "o58.5",
+      "mlAway": "+124",
+      "mlHome": "-148",
+      "weather": " 55°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "15:00",
+      "matchup": "UAB @ UNT",
+      "tv": "ESPNU",
+      "status": "11/28 - 4:00 PM EST",
+      "score": "0-0",
+      "line": "UNT -2.5",
+      "spreadHomeOpen": "-4.5",
+      "spreadHomeNow": "-2.5",
+      "totalOpen": "o48.5",
+      "totalNow": "o44.5",
+      "mlAway": "+114",
+      "mlHome": "-135",
+      "weather": " 69°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "15:15",
+      "matchup": "OU @ MIZ",
+      "tv": "SEC Network",
+      "status": "11/28 - 4:15 PM EST",
+      "score": "0-0",
+      "line": "MIZ -1.5",
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "-1.5",
+      "totalOpen": "o42.5",
+      "totalNow": "o41.5",
+      "mlAway": "-102",
+      "mlHome": "-118",
+      "weather": " 53°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "15:15",
+      "matchup": "MSU @ RUTG",
+      "tv": "BTN",
+      "status": "11/28 - 4:15 PM EST",
+      "score": "0-0",
+      "line": "MSU -2.5",
+      "spreadHomeOpen": "+3.5",
+      "spreadHomeNow": "+2.5",
+      "totalOpen": "o48.5",
+      "totalNow": "o45.5",
+      "mlAway": "-135",
+      "mlHome": "+114",
+      "weather": " 50°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "17:00",
+      "matchup": "BOIS @ CSU",
+      "tv": "USA Net",
+      "status": "11/28 - 6:00 PM EST",
+      "score": "0-0",
+      "line": "BOIS -21",
+      "spreadHomeOpen": "+21",
+      "spreadHomeNow": "+21",
+      "totalOpen": "o75.5",
+      "totalNow": "o76.5",
+      "mlAway": "-1800",
+      "mlHome": "+1000",
+      "weather": " 37°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "17:15",
+      "matchup": "KU @ OKST",
+      "tv": "ESPN2",
+      "status": "11/28 - 6:15 PM EST",
+      "score": "0-0",
+      "line": "OKST -5.5",
+      "spreadHomeOpen": "-6.5",
+      "spreadHomeNow": "-5.5",
+      "totalOpen": "o67.5",
+      "totalNow": "o65.5",
+      "mlAway": "+185",
+      "mlHome": "-225",
+      "weather": " 61°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "17:30",
+      "matchup": "SDSU @ WSU",
+      "tv": "CW",
+      "status": "11/28 - 6:30 PM EST",
+      "score": "0-0",
+      "line": "WSU -3",
+      "spreadHomeOpen": "+3",
+      "spreadHomeNow": "-3",
+      "totalOpen": "o46.5",
+      "totalNow": "o46.5",
+      "mlAway": "+130",
+      "mlHome": "-155",
+      "weather": " 43°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "18:00",
+      "matchup": "TENN @ VAN",
+      "tv": "ESPN",
+      "status": "11/28 - 7:00 PM EST",
+      "score": "0-0",
+      "line": "TENN -13.5",
+      "spreadHomeOpen": "+3",
+      "spreadHomeNow": "+13.5",
+      "totalOpen": "o57.5",
+      "totalNow": "o42.5",
+      "mlAway": "-550",
+      "mlHome": "+410",
+      "weather": " 51°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "18:00",
+      "matchup": "PUR @ IU",
+      "tv": "FS1",
+      "status": "11/28 - 7:00 PM EST",
+      "score": "0-0",
+      "line": "IU -23.5",
+      "spreadHomeOpen": "-22.5",
+      "spreadHomeNow": "-23.5",
+      "totalOpen": "o52.5",
+      "totalNow": "o52.5",
+      "mlAway": "+1200",
+      "mlHome": "-2400",
+      "weather": " 44°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "18:30",
+      "matchup": "AUB @ ALA",
+      "tv": "ABC",
+      "status": "11/28 - 7:30 PM EST",
+      "score": "0-0",
+      "line": "ALA -14",
+      "spreadHomeOpen": "-10",
+      "spreadHomeNow": "-14",
+      "totalOpen": "o52.5",
+      "totalNow": "o51.5",
+      "mlAway": "+455",
+      "mlHome": "-625",
+      "weather": " 56°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "18:30",
+      "matchup": "WASH @ ORE",
+      "tv": "NBC",
+      "status": "11/28 - 7:30 PM EST",
+      "score": "0-0",
+      "line": "ORE -13.5",
+      "spreadHomeOpen": "-15.5",
+      "spreadHomeNow": "-13.5",
+      "totalOpen": "o54.5",
+      "totalNow": "o51.5",
+      "mlAway": "+425",
+      "mlHome": "-575",
+      "weather": " 49°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "18:30",
+      "matchup": "PITT @ CAL",
+      "tv": "ACC Network",
+      "status": "11/28 - 7:30 PM EST",
+      "score": "0-0",
+      "line": "PITT -9.5",
+      "spreadHomeOpen": "-7.5",
+      "spreadHomeNow": "+9.5",
+      "totalOpen": "o47.5",
+      "totalNow": "o47.5",
+      "mlAway": "-355",
+      "mlHome": "+280",
+      "weather": " 59°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "20:00",
+      "matchup": "ASU @ ARIZ",
+      "tv": "Fox",
+      "status": "11/28 - 9:00 PM EST",
+      "score": "0-0",
+      "line": "ARIZ -9.5",
+      "spreadHomeOpen": "-4.5",
+      "spreadHomeNow": "-9.5",
+      "totalOpen": "o52.5",
+      "totalNow": "o53.5",
+      "mlAway": "+250",
+      "mlHome": "-310",
+      "weather": " 63°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "20:00",
+      "matchup": "NEV @ UNLV",
+      "tv": "CBSSN",
+      "status": "11/28 - 9:00 PM EST",
+      "score": "0-0",
+      "line": "UNLV -4.5",
+      "spreadHomeOpen": "-4.5",
+      "spreadHomeNow": "-4.5",
+      "totalOpen": "o45.5",
+      "totalNow": "o44.5",
+      "mlAway": "+170",
+      "mlHome": "-205",
+      "weather": " 64°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "20:30",
+      "matchup": "BAY @ HOU",
+      "tv": "ESPN2",
+      "status": "11/28 - 9:30 PM EST",
+      "score": "0-0",
+      "line": "HOU -3.5",
+      "spreadHomeOpen": "-4.5",
+      "spreadHomeNow": "-3.5",
+      "totalOpen": "o54.5",
+      "totalNow": "o56.5",
+      "mlAway": "+136",
+      "mlHome": "-162",
+      "weather": " 67°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "20:30",
+      "matchup": "TXST @ USU",
+      "tv": "USA Net",
+      "status": "11/28 - 9:30 PM EST",
+      "score": "0-0",
+      "line": "TXST -7.5",
+      "spreadHomeOpen": "+7.5",
+      "spreadHomeNow": "+7.5",
+      "totalOpen": "o53.5",
+      "totalNow": "o53.5",
+      "mlAway": "-290",
+      "mlHome": "+235",
+      "weather": " 38°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "21:00",
+      "matchup": "ORST @ FRES",
+      "tv": "CW",
+      "status": "11/28 - 10:00 PM EST",
+      "score": "0-0",
+      "line": "FRES -2.5",
+      "spreadHomeOpen": "-1.5",
+      "spreadHomeNow": "-2.5",
+      "totalOpen": "o56.5",
+      "totalNow": "o59.5",
+      "mlAway": "+110",
+      "mlHome": "-130",
+      "weather": " 53°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    },
+    {
+      "ct": "22:00",
+      "matchup": "SAC @ HAW",
+      "tv": "MW+",
+      "status": "11/28 - 11:00 PM EST",
+      "score": "0-0",
+      "line": "HAW -13.5",
+      "spreadHomeOpen": "-14.5",
+      "spreadHomeNow": "-13.5",
+      "totalOpen": "o44.5",
+      "totalNow": "o39.5",
+      "mlAway": "+425",
+      "mlHome": "-575",
+      "weather": " 74°F",
+      "lineSource": "DraftKings via ESPN (FanDuel game lines not on public feeds)"
+    }
+  ],
+  "cfbNotes": {
+    "summary": "CFB Rivalry Saturday (FBS), Nov 28: 53 games. 0 CLEARED. Kalshi has no CFB player props. Top flag: Dilin Jones (LSU) under 22.5 rec yds −112 FanDuel vs Pinnacle 19.5 — 56% Pin-cal fair, +6% EV, the only card clearing every price gate (unsourced; form MC disagrees 35%). Sourced GAUGE: Cole Tabb o69.5 rush (Brucie), LaNorris Sellers o209.5 pass (THE PROP MARKET), Jayden Maiava o1.5 pass TDs (To The Window), plus LIVE Kenny Darby o rec yds (@G5Jake) and Bryce Underwood o pass yds. 2 board cards are LIVE/STARTED. QB flags: UCLA (Dieffenbach GTD), GT (Mendoza GTD/Knowles), Clemson (Pearman), Oregon (Raiola), Duke (Walker out).",
+    "propsNote": "CFB Rivalry Saturday — FanDuel is the price; Pinnacle two-way no-vig is the sharp fair; Kalshi lists no CFB player props. All 10 referenced books gate every card: B1 EV>0 vs sharp fair at FanDuel's price; B2/B6 Pinnacle two-way no-vig (50k Pin-calibrated when FD line differs; projection sites never used as fair); MinEdge/H1 ≥ +2.5pp over FD break-even; R16 no worse than −200. CLEARED = YT≥2 AND combined (YT + unique X send-it) ≥3 AND booksAlign. 50,000-trial Monte Carlo: Pin-calibrated official fair + form/matchup MC (last-5 ESPN game logs × opponent yards-allowed factor × spread script × total move), divergences flagged as traps/confirmations. LIVE cards use pregame sources and pregame lines; in-play FD numbers shown where observed, otherwise 'pregame line only, check live price'.",
+    "youtubeNote": "YouTube (free yt-dlp + /workspace/bin/yt-asr.sh base.en with slate names; TubeAlfred not used — nearly out of credits): 61 searches incl. the required \"bets prop bets for college football today\" and \"bets prop bets for NCAAF today\", game-specific \"Team A vs Team B player props\" and \"college football player props rivalry week 2026\", plus today-only (last-24h filtered) variants; 720 unique videos scanned, 235 CFB videos uploaded Nov 27–28, 47 unique-speaker videos transcribed. Counted firm singles: Brucie (Cole Tabb o rush yds), THE PROP MARKET (LaNorris Sellers o209.5 pass yds; Bryce Underwood o126.5 pass yds — pregame, game now live), To The Window (Jayden Maiava o1.5 pass TDs). Not counted: Noah's Picks & Props (DFS pick'em app lines — Cole Tabb 66.5 rush, KJ Jackson 206.5 pass+rush, Katin Houser o1.5 rush but Houser is OUT); Brucie KJ Jackson o204 pass+rush (no FanDuel pass+rush market on public feeds); PrizePicks/Underdog videos; Tony's Picks Arch Manning (Friday game). CFB YouTube on rivalry Saturday is overwhelmingly sides/totals — that is why prop source counts are thin (most cappers posted spreads, not props).",
+    "xNote": "X send-it list 1867962331566612965 (built-in search_posts_all, read-only) plus Sports Scout's full OCR pass (Fri 8 PM–Sat 11:33 AM CT: 532 posts, 101 posters, 300 slip images). 0 unstarted CFB player-prop singles. Counted (pre-kick, game now LIVE): @G5Jake Kenny Darby (LOU) over 50.5 rec yds −124, posted 8:53 AM CT. Excluded: @Covers McCuin o29.5 (projection graphic), Ajay Allen ATD (parlay leg), Dimers ladders (no named players), 18 game-line singles (context only). Source-accuracy weights: /workspace/bet-board/history scorecard stops ~Oct 29 and has almost no CFB prop data (LFTGCFB 1-0) — weighting treated as NEUTRAL.",
+    "oddsNote": "FanDuel + Pinnacle two-way player props from the public GetOdds NCAAF board (Data: getoddsapi.com; 75 of 645 rows public, snapshot 11:22 AM CT; 8 games: LSU@ARK, UVA@VT, SC@CLEM, GT@UGA, DUKE@WAKE, USC@UCLA, CIN@BYU, SMU@STAN). Additional FanDuel lines (no Pinnacle) for 260+ players from fanduelapi.com public pages (5-min delayed; open→current moves; for started games these are in-play numbers). Game lines: DraftKings open/current via ESPN (FanDuel game lines not on public feeds; Odds API key not in env). No prices invented.",
+    "kalshiNote": "Kalshi: NO college-football player-prop markets exist (checked full Sports series list). Only team-level ladders (KXNCAAFTEAMRSHYDS / TEAMRECYDS / TEAMTOTAL) — books are thin and wide (e.g. Auburn 200+ rec yds 52–55¢, SC 150+ rush yds 50–54¢, Duke 150+ rush 42–44¢, Wake 200+ rush 33–38¢); most rungs show 0 volume. If used, post YES limits at the bid; never cross 10–70¢-wide spreads.",
+    "booksNote": "All 10 referenced books gate every card: B1 EV>0 vs sharp fair at FanDuel's price; B2/B6 Pinnacle two-way no-vig (50k Pin-calibrated when FD line differs; projection sites never used as fair); MinEdge/H1 ≥ +2.5pp over FD break-even; R16 no worse than −200. CLEARED = YT≥2 AND combined (YT + unique X send-it) ≥3 AND booksAlign.",
+    "counts": {
+      "nsearch": 61,
+      "scanned": 720,
+      "eligible": 235,
+      "transcribed": 47
+    },
+    "sourceWeights": "neutral (no CFB prop history)"
+  }
 }
