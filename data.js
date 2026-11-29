@@ -1,20 +1,20 @@
 /* Auto-generated companion to data.json for file:// fallback.
    Publishers must update BOTH data.json and this file together. */
 window.BET_BOARD_DATA = {
-  "updatedAt": "2026-11-29T12:10:16.032843-06:00",
-  "updatedAtLabel": "Sun Nov 29, 12:10 PM CT",
-  "nearMiss": 0,
-  "slate": "Sun Nov 29 2026 — NFL Week 12 (Sunday props)",
+  "updatedAt": "2026-11-29T14:51:18.732080-06:00",
+  "updatedAtLabel": "Sun Nov 29, 2:51 PM CT",
+  "nearMiss": 20,
+  "slate": "Sun Nov 29 2026 — NFL Week 12 afternoon (NE@LAC, WAS@ARI, SEA@SF)",
   "sport": "NFL",
   "defaultSport": "NFL",
   "status": "published",
-  "summary": "NFL Week 12 Sunday, Nov 29: 10 games (six 12:00 CT now LIVE; 3:05 / 3:25 and SNF still pregame). 0 CLEARED. Closest on sources: Trey McBride over 6.5 receptions (2 YouTube + 1 X send-it = source floor met) but there is no FanDuel/Pinnacle two-way on the public GetOdds board (75 of 546 rows), so the book gates fail. Best priced GAUGE flags include Christian McCaffrey over 28.5 receiving yards (−113 FD, 50.9% Pin fair, form MC 66%) for SEA @ SF at 3:25 PM CT. Strongest unsourced +EV residual: Isaiah Williams under 11.5 receiving yards (+4.5% EV vs FanDuel; Pin 9.5) — just shy of the +2.5pp MinEdge gate (+2.36pp). Research only; no bets placed.",
+  "summary": "Afternoon-only Top 25 for the 3:05/3:25 PM CT window (NE@LAC, WAS@ARI, SEA@SF). 0 CLEARED · 5 GAUGE · 20 Near-Miss. No bet is a lock — the board is ranked by highest pin-cal (or penalized form) hit among bets with an acceptable price, then confirmations. 12:00 PM CT games are off this board (FINAL/LIVE). SNF not included. GetOdds snapshot 2:20 PM CT (75 rows shown). FanDuel API pages stamped 3:11 PM ET. Kalshi after-fee EV uses fee 0.07·p·(1-p) at the ask. Research only; no bets placed. Published Sun Nov 29, 2:50 PM CT.",
   "clearedCount": 0,
-  "gaugeCount": 25,
+  "gaugeCount": 5,
   "sports": [
     {
       "id": "NFL",
-      "label": "Football (NFL) · Week 12 Sunday · props",
+      "label": "Football (NFL) · Week 12 afternoon · props",
       "nav": "NFL",
       "short": "NFL"
     },
@@ -53,8 +53,8 @@ window.BET_BOARD_DATA = {
     "cleared": "4-5-0",
     "gauge": "30-27-0",
     "nearMiss": "207-190-3",
-    "checkedAt": "12:10 PM CT",
-    "checkedAtIso": "2026-11-29T12:10:45-06:00",
+    "checkedAt": "2:51 PM CT",
+    "checkedAtIso": "2026-11-29T14:51:27-06:00",
     "label": "Graded record (ESPN finals): CLEARED 4-5-0 · GAUGE 30-27-0 · Near misses 207-190-3 (separate) · n=66"
   },
   "todaysGauge": {
@@ -251,7 +251,7 @@ window.BET_BOARD_DATA = {
       },
       "pending": 9,
       "ungraded": 55,
-      "updatedAt": "2026-11-29T12:10:45-06:00"
+      "updatedAt": "2026-11-29T14:51:27-06:00"
     },
     "recent": [
       {
@@ -607,17 +607,17 @@ window.BET_BOARD_DATA = {
     ],
     "note": "Flat 1u per card at the published price. Small sample; not predictive. Near misses tracked separately and excluded from totals."
   },
-  "xNote": "X send-it list 1867962331566612965 via built-in search_posts_all (read-only), current-day pregame singles, slip images OCR’d (Shough o22.5 rush confirmed from the bet graphic). 13 firm NFL player-prop singles counted. Settled Friday slips, parlays, projection graphics, and game-line-only posts were excluded. Keyword pagination only reached back to about 10:43 AM CT, so some earlier Saturday-night slips may be missing.",
-  "oddsApiNote": "FanDuel player-prop and Pinnacle two-way prices from the public GetOdds board https://getoddsapi.com/player-props-today/data/nfl.json (updated 2026-11-29T17:29:48.711Z ≈ 11:29 AM CT; capped 75 of 546 rows; attribution: Data: getoddsapi.com). FanDuel game lines from Rotowire. ESPN DraftKings open vs close used as game-script context only. The Odds API key was not in the environment; no prices were invented. Kalshi cents, bid/ask, and displayed depth come from the on-disk public markets snapshot; after-fee EV uses fee 0.07*p*(1-p) at the ask when an exact equivalent rung exists. No FanDuel alt-ladder prices were on the public board, so none were invented.",
-  "youtubeNote": "YouTube (free yt-dlp + /workspace/bin/yt-asr.sh; TubeAlfred not used): 34 searches, including the exact query \"bets prop bets for NFL today\", returned 425 unique video IDs. 20 unique-speaker videos were transcribed for this first Sunday board. Firm same-day player-prop singles only (parlay fillers, PrizePicks-only legs, and game lines excluded).",
+  "xNote": "Send-it list 1867962331566612965. Morning counted singles carried: a1fantasy23 McBride o6.5 rec, BretonPicks QJ 13+ rec yds. New PM single: Josh_Insights (1:29 PM CT) Tommy DeVito under 20.5 rushing yards (Rithmm proj 17.6). LordPenguin 4 PM hit-rate graphic and Covers Mack Hollins model sheet were not counted as firm slips.",
+  "oddsApiNote": "FanDuel is Atlas's book. GetOdds public board updated 2026-11-29T20:20:06.932Z (2:20 PM CT), 75 of 230 rows shown, 68 afternoon. McBride receptions/yards and a few other mains taken from fanduelapi public player pages (stamp 3:11 PM ET). Pinnacle two-way no-vig from GetOdds where present. Kalshi 1,187 afternoon markets snapshot. No Odds API key.",
+  "youtubeNote": "Morning transcripts carried forward (Straight Fire, Cash Out, LayTheHouseRM, 2eZ, and others). PM search (this week filter) for \"bets prop bets for NFL today\" plus game-specific Seahawks/49ers, Commanders/Cardinals, and Patriots/Chargers queries: 86 unique IDs. New same-day firm singles were not added from titles alone; TubeAlfred was not used. Free yt-dlp search only. Source weights neutral (scorecard stale).",
   "provisional": {
     "show": false
   },
   "tierSpec": "CLEARED / Highest likelihood / Near miss (SCHEMA v3.0.0)",
   "tierCounts": {
     "CLEARED": 0,
-    "GAUGE": 25,
-    "Near-Miss": 0
+    "GAUGE": 5,
+    "Near-Miss": 20
   },
   "playerProps": {
     "enabled": true,
@@ -630,43 +630,46 @@ window.BET_BOARD_DATA = {
         {
           "rank": 1,
           "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Bijan Robinson",
-          "prop": "under 3.5 receptions",
-          "odds": "-174",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Trey McBride",
+          "prop": "over 6.5 receptions",
+          "odds": "-158",
           "book": "FanDuel",
-          "fairLabel": "Pin-cal 50k MC",
-          "fair": "54.9%",
-          "evPct": -13.6,
-          "game": "ATL @ MIN · 12:00 PM CT · a1fantasy23; L5 [2.0, 5.0, 0.0, 6.0, 4.0]; Pin 2.5 nv 61.5%; FD 3.5 -174; form MC 56.8% vs pin-cal 54.9%; FD EV -13.6%; matchup pass D MIN 170.6 ypg (rk 2) x0.91",
-          "yt": 0,
-          "ytWho": [],
+          "fairLabel": "form MC only",
+          "fair": "n/a",
+          "evPct": null,
+          "game": "WAS @ ARI · 3:25 PM CT · 2eZ Sports Betting, Cash Out Sports Picks, a1fantasy23; L5 [10.0, 7.0, 7.0, 5.0, 9.0]; FD 6.5 -158; form MC 64.1% (no Pin fair); Safest: YES 6+ @ 69¢ ask · sim hit 80.9% · after-fee EV +14.7% · bid-ask 68–69¢ · form (no Pin two-way — not a sharp fair); matchup pass D WAS 248.4 ypg (rk 31) x1.05; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5)",
+          "yt": 2,
+          "ytWho": [
+            "2eZ Sports Betting",
+            "Cash Out Sports Picks"
+          ],
           "xList": [
             "a1fantasy23"
           ],
           "xOutside": [],
           "rules": [
             {
-              "result": "pass",
+              "result": "fail",
               "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "mc_calibrated_to_pinnacle nv 61.5% at 2.5"
+              "reason": "no Pinnacle two-way no-vig on the public GetOdds board"
             },
             {
               "result": "fail",
               "rule": "B1 price edge vs sharp fair",
-              "reason": "FD EV -13.57% (no exact Kalshi rung applied as FD price)"
+              "reason": "no FanDuel price and/or no Pin fair"
             },
             {
               "result": "fail",
               "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "-8.62pp vs FD BE 63.5%"
+              "reason": "no fair/price"
             },
             {
               "result": "pass",
               "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "-174"
+              "reason": "-158"
             },
             {
               "result": "pass",
@@ -674,34 +677,260 @@ window.BET_BOARD_DATA = {
               "reason": "player prop, not NFL side"
             }
           ],
-          "passCount": 3,
-          "failCount": 2,
-          "combined": 1,
-          "rationale": "a1fantasy23; L5 [2.0, 5.0, 0.0, 6.0, 4.0]; Pin 2.5 nv 61.5%; FD 3.5 -174; form MC 56.8% vs pin-cal 54.9%; FD EV -13.6%; matchup pass D MIN 170.6 ypg (rk 2) x0.91",
+          "passCount": 2,
+          "failCount": 3,
+          "combined": 3,
+          "rationale": "2eZ Sports Betting, Cash Out Sports Picks, a1fantasy23; L5 [10.0, 7.0, 7.0, 5.0, 9.0]; FD 6.5 -158; form MC 64.1% (no Pin fair); Safest: YES 6+ @ 69¢ ask · sim hit 80.9% · after-fee EV +14.7% · bid-ask 68–69¢ · form (no Pin two-way — not a sharp fair); matchup pass D WAS 248.4 ypg (rk 31) x1.05; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5)",
           "booksAlign": false,
           "blockers": [
-            "B1: FD EV -13.57% (no exact Kalshi rung applied as FD price)",
-            "MinEdge: -8.62pp vs FD BE 63.5%",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
+            "B2/B6: no Pinnacle two-way no-vig on the public GetOdds board",
+            "B1: no FanDuel price and/or no Pin fair",
+            "MinEdge: no fair/price"
           ],
-          "mcMedian": 3.218049494105426,
-          "mcP25": 1.5614646376044947,
-          "mcP75": 4.830117299570501,
-          "pinLine": 2.5,
-          "kalshiCents": 62,
-          "kalshiEvPct": -13.8,
-          "kalshiTicker": "KXNFLREC-26NOV29ATLMIN-ATLBROBINSON7-4",
-          "kalshiNote": "exact NO 4+ Bijan Robinson: 4+ receptions bid-ask 61–62¢ depth bid 17030 / ask 1050; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask; after-fee EV at the ask -13.8% (fee 0.07·p·(1-p); EV% of stake)",
-          "formMcPct": 56.8,
+          "mcMedian": null,
+          "mcP25": null,
+          "mcP75": null,
+          "pinLine": null,
+          "kalshiCents": 59,
+          "kalshiEvPct": 5.6,
+          "kalshiTicker": "KXNFLREC-26NOV29WASARI-ARITMCBRIDE85-7",
+          "kalshiNote": "exact YES 7+ Trey McBride: 7+ receptions; bid-ask 57–59¢ depth bid 9967 / ask 19078; after-fee EV at the ask +5.6% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 64.1,
           "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "ATL",
-          "flags": []
+          "live": false,
+          "liveInfo": null,
+          "team": "ARI",
+          "flags": [
+            "QB_DOWN"
+          ],
+          "safestRung": "YES 6+ @ 69¢ ask · sim hit 80.9% · after-fee EV +14.7% · bid-ask 68–69¢ · form (no Pin two-way — not a sharp fair)",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: no Pin-fair >50% on this side"
         },
         {
           "rank": 2,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Jayden Daniels",
+          "prop": "under 235.5 passing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "56.7%",
+          "evPct": 7.0,
+          "game": "WAS @ ARI · 3:25 PM CT · L5 [300.0, 217.0, 274.0, 249.0, 289.0]; Pin 227.5 nv 52.8%; FD 235.5 -113; form MC 15.2% vs pin-cal 56.7%; FD EV +7.0%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 257.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D ARI 226.4 ypg (rk 21) x1.01; FORM vs PIN DIVERGENCE: form MC 15.2% vs pin-cal 56.7% (-41.5pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 52.8% at 227.5"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +6.96%"
+            },
+            {
+              "result": "pass",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+3.69pp vs FD BE 53.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-113"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 5,
+          "failCount": 0,
+          "combined": 0,
+          "rationale": "L5 [300.0, 217.0, 274.0, 249.0, 289.0]; Pin 227.5 nv 52.8%; FD 235.5 -113; form MC 15.2% vs pin-cal 56.7%; FD EV +7.0%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 257.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D ARI 226.4 ypg (rk 21) x1.01; FORM vs PIN DIVERGENCE: form MC 15.2% vs pin-cal 56.7% (-41.5pp)",
+          "booksAlign": true,
+          "blockers": [
+            "unsourced"
+          ],
+          "mcMedian": 229.68540179027008,
+          "mcP25": 207.36235261501324,
+          "mcP75": 252.35017450399505,
+          "pinLine": 227.5,
+          "kalshiCents": 54,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLPASSYDS-26NOV29WASARI-WASJDANIELS5-225",
+          "kalshiNote": "nearest Kalshi Jayden Daniels: 225+ passing yards (strike 225+) vs FD 235.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 15.2,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 15.2% vs pin-cal 56.7% (-41.5pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "WAS",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 257.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: form 15.2% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 3,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Harrison Wallace III",
+          "prop": "over 25.5 receiving yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "53.8%",
+          "evPct": 1.4,
+          "game": "WAS @ ARI · 3:25 PM CT · L5 [0.0, 9.0, 57.0]; Pin 25.5 nv 53.8%; FD 25.5 -113; form MC 43.8% vs pin-cal 53.8%; FD EV +1.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 2.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; Only 3 usable 2026 games in the form window.; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 53.8% at 25.5"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +1.41%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+0.75pp vs FD BE 53.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-113"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 4,
+          "failCount": 1,
+          "combined": 0,
+          "rationale": "L5 [0.0, 9.0, 57.0]; Pin 25.5 nv 53.8%; FD 25.5 -113; form MC 43.8% vs pin-cal 53.8%; FD EV +1.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 2.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; Only 3 usable 2026 games in the form window.; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5)",
+          "booksAlign": false,
+          "blockers": [
+            "MinEdge: +0.75pp vs FD BE 53.1%",
+            "unsourced"
+          ],
+          "mcMedian": 28.380337952444805,
+          "mcP25": 7.5401062079086385,
+          "mcP75": 49.104166206439224,
+          "pinLine": 25.5,
+          "kalshiCents": 54,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLRECYDS-26NOV29WASARI-ARIHWALLACE30-25",
+          "kalshiNote": "nearest Kalshi Harrison Wallace III: 25+ receiving yards (strike 25+) vs FD 25.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 43.8,
+          "formDivergence": null,
+          "live": false,
+          "liveInfo": null,
+          "team": "ARI",
+          "flags": [
+            "THIN_SAMPLE",
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 2.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: thin-sample backup/fill-in form is not allowed to confirm"
+        },
+        {
+          "rank": 4,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:05:00-06:00",
+          "timeCT": "3:05 PM CT",
+          "player": "Rhamondre Stevenson",
+          "prop": "over 2.5 receptions",
+          "odds": "+112",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "47.5%",
+          "evPct": 0.7,
+          "game": "NE @ LAC · 3:05 PM CT · L5 [0.0, 5.0, 3.0, 3.0, 1.0]; Pin 2.5 nv 47.5%; FD 2.5 +112; form MC 44.8% vs pin-cal 47.5%; FD EV +0.7%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.7. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D LAC 227.7 ypg (rk 23) x1.02; QB-down x0.92 (DeVito starts for Maye — mild haircut to Patriots pass-catcher form vs L5)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 47.5% at 2.5"
+            },
+            {
+              "result": "pass",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV +0.70%"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "+0.33pp vs FD BE 47.2%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "112"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 4,
+          "failCount": 1,
+          "combined": 0,
+          "rationale": "L5 [0.0, 5.0, 3.0, 3.0, 1.0]; Pin 2.5 nv 47.5%; FD 2.5 +112; form MC 44.8% vs pin-cal 47.5%; FD EV +0.7%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.7. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D LAC 227.7 ypg (rk 23) x1.02; QB-down x0.92 (DeVito starts for Maye — mild haircut to Patriots pass-catcher form vs L5)",
+          "booksAlign": false,
+          "blockers": [
+            "MinEdge: +0.33pp vs FD BE 47.2%",
+            "unsourced"
+          ],
+          "mcMedian": 2.398965670301587,
+          "mcP25": 1.0483440401185402,
+          "mcP75": 3.701064235784416,
+          "pinLine": 2.5,
+          "kalshiCents": 46,
+          "kalshiEvPct": -0.5,
+          "kalshiTicker": "KXNFLREC-26NOV29NELAC-NERSTEVENSON38-3",
+          "kalshiNote": "exact YES 3+ Rhamondre Stevenson: 3+ receptions; bid-ask 45–46¢ depth bid 1440 / ask 421; after-fee EV at the ask -0.5% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 44.8,
+          "formDivergence": null,
+          "live": false,
+          "liveInfo": null,
+          "team": "NE",
+          "flags": [
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.7. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 47.5% ≤ 50%; form 44.8% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 5,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-11-29T15:25:00-06:00",
@@ -713,7 +942,7 @@ window.BET_BOARD_DATA = {
           "fairLabel": "Pin-cal 50k MC",
           "fair": "50.9%",
           "evPct": -4.1,
-          "game": "SEA @ SF · 3:25 PM CT · Straight Fire Picks; L5 [53.0, 61.0, 19.0, 161.0, 13.0]; Pin 28.5 nv 50.9%; FD 28.5 -113; form MC 66.0% vs pin-cal 50.9%; FD EV -4.1%; matchup pass D SEA 149.4 ypg (rk 1) x0.86; FORM vs PIN DIVERGENCE: form MC 66.0% vs pin-cal 50.9% (+15.1pp)",
+          "game": "SEA @ SF · 3:25 PM CT · Straight Fire Picks; L5 [53.0, 61.0, 19.0, 161.0, 13.0]; Pin 28.5 nv 50.9%; FD 28.5 -113; form MC 62.8% vs pin-cal 50.9%; FD EV -4.1%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over -20.2. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 62.8% vs pin-cal 50.9% (+11.9pp)",
           "yt": 1,
           "ytWho": [
             "Straight Fire Picks"
@@ -750,7 +979,7 @@ window.BET_BOARD_DATA = {
           "passCount": 3,
           "failCount": 2,
           "combined": 1,
-          "rationale": "Straight Fire Picks; L5 [53.0, 61.0, 19.0, 161.0, 13.0]; Pin 28.5 nv 50.9%; FD 28.5 -113; form MC 66.0% vs pin-cal 50.9%; FD EV -4.1%; matchup pass D SEA 149.4 ypg (rk 1) x0.86; FORM vs PIN DIVERGENCE: form MC 66.0% vs pin-cal 50.9% (+15.1pp)",
+          "rationale": "Straight Fire Picks; L5 [53.0, 61.0, 19.0, 161.0, 13.0]; Pin 28.5 nv 50.9%; FD 28.5 -113; form MC 62.8% vs pin-cal 50.9%; FD EV -4.1%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over -20.2. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 62.8% vs pin-cal 50.9% (+11.9pp)",
           "booksAlign": false,
           "blockers": [
             "B1: FD EV -4.06% (no exact Kalshi rung applied as FD price)",
@@ -758,1105 +987,64 @@ window.BET_BOARD_DATA = {
             "combined sources 1 < 3 floor",
             "YT 1 < 2 floor"
           ],
-          "mcMedian": 30.04168021680058,
-          "mcP25": -10.218897047903763,
-          "mcP75": 70.04584262724029,
+          "mcMedian": 30.01204041037186,
+          "mcP25": -9.806833219774001,
+          "mcP75": 69.79652097232699,
           "pinLine": 28.5,
-          "kalshiCents": 49,
+          "kalshiCents": 50,
           "kalshiEvPct": null,
           "kalshiTicker": "KXNFLRECYDS-26NOV29SEASF-SFCMCCAFFREY23-30",
-          "kalshiNote": "nearest Kalshi Christian McCaffrey: 30+ receiving yards (strike 30+) vs FD/source 28.5 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 48–50¢, bid depth 3039",
-          "formMcPct": 66.0,
-          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 66.0% vs pin-cal 50.9% (+15.1pp)",
+          "kalshiNote": "nearest Kalshi Christian McCaffrey: 30+ receiving yards (strike 30+) vs FD 28.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 62.8,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 62.8% vs pin-cal 50.9% (+11.9pp)",
           "live": false,
           "liveInfo": null,
           "team": "SF",
           "flags": [
-            "FORM_PIN_DIVERGENCE"
-          ]
-        },
-        {
-          "rank": 3,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Anthony Richardson",
-          "prop": "over 39.5 rushing yards",
-          "odds": "-113",
-          "book": "FanDuel",
-          "fairLabel": "Pin-cal 50k MC",
-          "fair": "50.4%",
-          "evPct": -5.0,
-          "game": "NYG @ IND · 12:00 PM CT · yinzbets; L5 [0.0, 4.0, 2.0]; Pin 39.5 nv 50.4%; FD 39.5 -113; form MC 0.0% vs pin-cal 50.4%; FD EV -5.0%; matchup rush D NYG 117.1 ypg (rk 18) x1.02; Thin 2026 sample: only mop-up/spot snaps (pass yds 0/8/0). First real start in some time — form MC unreliable.; FORM vs PIN DIVERGENCE: form MC 0.0% vs pin-cal 50.4% (-50.4pp)",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "yinzbets"
+            "FORM_PIN_DIVERGENCE",
+            "QB_DOWN"
           ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "pass",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "mc_calibrated_to_pinnacle nv 50.4% at 39.5"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "FD EV -5.00% (no exact Kalshi rung applied as FD price)"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "-2.65pp vs FD BE 53.1%"
-            },
-            {
-              "result": "pass",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "-113"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 3,
-          "failCount": 2,
-          "combined": 1,
-          "rationale": "yinzbets; L5 [0.0, 4.0, 2.0]; Pin 39.5 nv 50.4%; FD 39.5 -113; form MC 0.0% vs pin-cal 50.4%; FD EV -5.0%; matchup rush D NYG 117.1 ypg (rk 18) x1.02; Thin 2026 sample: only mop-up/spot snaps (pass yds 0/8/0). First real start in some time — form MC unreliable.; FORM vs PIN DIVERGENCE: form MC 0.0% vs pin-cal 50.4% (-50.4pp)",
-          "booksAlign": false,
-          "blockers": [
-            "B1: FD EV -5.00% (no exact Kalshi rung applied as FD price)",
-            "MinEdge: -2.65pp vs FD BE 53.1%",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": 39.55949060455622,
-          "mcP25": 31.964810793010276,
-          "mcP75": 47.21691525577327,
-          "pinLine": 39.5,
-          "kalshiCents": 51,
-          "kalshiEvPct": -4.5,
-          "kalshiTicker": "KXNFLRSHYDS-26NOV29NYGIND-INDARICHARDSON5-40",
-          "kalshiNote": "exact YES 40+ Anthony Richardson Sr.: 40+ rushing yards bid-ask 50–51¢ depth bid 4627 / ask 1577; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask; after-fee EV at the ask -4.5% (fee 0.07·p·(1-p); EV% of stake)",
-          "formMcPct": 0.0,
-          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 0.0% vs pin-cal 50.4% (-50.4pp)",
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "IND",
-          "flags": [
-            "THIN_SAMPLE",
-            "FORM_PIN_DIVERGENCE"
-          ]
-        },
-        {
-          "rank": 4,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Tai Felton",
-          "prop": "over 21.5 receiving yards",
-          "odds": "-113",
-          "book": "FanDuel",
-          "fairLabel": "Pin-cal 50k MC",
-          "fair": "49.0%",
-          "evPct": -7.6,
-          "game": "ATL @ MIN · 12:00 PM CT · brianvsthebooks; L5 [0.0, 0.0, 0.0, 33.0, 42.0]; Pin 22.5 nv 47.1%; FD 21.5 -113; form MC 43.0% vs pin-cal 49.0%; FD EV -7.6%; role bump x1.15 (Addison inactive; expanded WR role last 2 weeks already in form — mild extra bump); matchup pass D ATL 239.1 ypg (rk 28) x1.04",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "brianvsthebooks"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "pass",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "mc_calibrated_to_pinnacle nv 47.1% at 22.5"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "FD EV -7.61% (no exact Kalshi rung applied as FD price)"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "-4.03pp vs FD BE 53.1%"
-            },
-            {
-              "result": "pass",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "-113"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 3,
-          "failCount": 2,
-          "combined": 1,
-          "rationale": "brianvsthebooks; L5 [0.0, 0.0, 0.0, 33.0, 42.0]; Pin 22.5 nv 47.1%; FD 21.5 -113; form MC 43.0% vs pin-cal 49.0%; FD EV -7.6%; role bump x1.15 (Addison inactive; expanded WR role last 2 weeks already in form — mild extra bump); matchup pass D ATL 239.1 ypg (rk 28) x1.04",
-          "booksAlign": false,
-          "blockers": [
-            "B1: FD EV -7.61% (no exact Kalshi rung applied as FD price)",
-            "MinEdge: -4.03pp vs FD BE 53.1%",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": 20.957593483040185,
-          "mcP25": 6.99499392994599,
-          "mcP75": 34.98620188245054,
-          "pinLine": 22.5,
-          "kalshiCents": 55,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRECYDS-26NOV29ATLMIN-MINTFELTON13-20",
-          "kalshiNote": "nearest Kalshi Tai Felton: 20+ receiving yards (strike 20+) vs FD/source 21.5 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 54–55¢, bid depth 1163",
-          "formMcPct": 43.0,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "MIN",
-          "flags": [
-            "ROLE_BUMP"
-          ]
-        },
-        {
-          "rank": 5,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Breece Hall",
-          "prop": "under 2.5 receptions",
-          "odds": "-108",
-          "book": "FanDuel",
-          "fairLabel": "Pin-cal 50k MC",
-          "fair": "45.3%",
-          "evPct": -12.8,
-          "game": "NYJ @ MIA · 12:00 PM CT · 2eZ Sports Betting; L5 [5.0, 3.0, 3.0, 4.0, 3.0]; Pin 2.5 nv 54.7%; FD 2.5 -108; form MC 11.9% vs pin-cal 45.3%; FD EV -12.8%; matchup pass D MIA 212.9 ypg (rk 9) x0.99; FORM vs PIN DIVERGENCE: form MC 11.9% vs pin-cal 45.3% (-33.4pp)",
-          "yt": 1,
-          "ytWho": [
-            "2eZ Sports Betting"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "pass",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "mc_calibrated_to_pinnacle nv 54.7% at 2.5"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "FD EV -12.76% (no exact Kalshi rung applied as FD price)"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "-6.62pp vs FD BE 51.9%"
-            },
-            {
-              "result": "pass",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "-108"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 3,
-          "failCount": 2,
-          "combined": 1,
-          "rationale": "2eZ Sports Betting; L5 [5.0, 3.0, 3.0, 4.0, 3.0]; Pin 2.5 nv 54.7%; FD 2.5 -108; form MC 11.9% vs pin-cal 45.3%; FD EV -12.8%; matchup pass D MIA 212.9 ypg (rk 9) x0.99; FORM vs PIN DIVERGENCE: form MC 11.9% vs pin-cal 45.3% (-33.4pp)",
-          "booksAlign": false,
-          "blockers": [
-            "B1: FD EV -12.76% (no exact Kalshi rung applied as FD price)",
-            "MinEdge: -6.62pp vs FD BE 51.9%",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": 2.612680789126986,
-          "mcP25": 2.0083748589773682,
-          "mcP75": 3.20995369518125,
-          "pinLine": 2.5,
-          "kalshiCents": 48,
-          "kalshiEvPct": -8.9,
-          "kalshiTicker": "KXNFLREC-26NOV29NYJMIA-NYJBHALL20-3",
-          "kalshiNote": "exact NO 3+ Breece Hall: 3+ receptions bid-ask 47–48¢ depth bid 74 / ask 2252; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask; after-fee EV at the ask -8.9% (fee 0.07·p·(1-p); EV% of stake)",
-          "formMcPct": 11.9,
-          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 11.9% vs pin-cal 45.3% (-33.4pp)",
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "NYJ",
-          "flags": [
-            "FORM_PIN_DIVERGENCE"
-          ]
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over -20.2. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 50.9% ≤ 50%"
         },
         {
           "rank": 6,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Chase Brown",
-          "prop": "over 70.5 rush+rec yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NO @ CIN · 12:00 PM CT · Straight Fire Picks; L5 [58.0, 101.0, 75.0, 83.0, 36.0]; source line only — no FD main on public GetOdds board; form MC 50.3% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "Straight Fire Picks"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "Straight Fire Picks; L5 [58.0, 101.0, 75.0, 83.0, 36.0]; source line only — no FD main on public GetOdds board; form MC 50.3% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 56,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRRYDS-26NOV29NOCIN-CINCBROWN30-70",
-          "kalshiNote": "nearest Kalshi Chase Brown: 70+ rushing and receiving yards combined (strike 70+) vs FD/source 70.5 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 55–57¢, bid depth 3009",
-          "formMcPct": 50.3,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "CIN",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 7,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Mark Andrews",
-          "prop": "over receiving yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "no Pin fair",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "BAL @ HOU · 12:00 PM CT · Straight Fire Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "Straight Fire Picks"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "Straight Fire Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": null,
-          "kalshiEvPct": null,
-          "kalshiTicker": null,
-          "kalshiNote": "no Kalshi market matched",
-          "formMcPct": null,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "BAL",
-          "flags": [
-            "NO_FD_PUBLIC"
-          ]
-        },
-        {
-          "rank": 8,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Jacoby Brissett",
-          "prop": "over pass attempts",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "no Pin fair",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "BAL @ HOU · 12:00 PM CT · Cash Out Sports Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "Cash Out Sports Picks"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "Cash Out Sports Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": null,
-          "kalshiEvPct": null,
-          "kalshiTicker": null,
-          "kalshiNote": "no Kalshi market matched",
-          "formMcPct": null,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "BAL",
-          "flags": [
-            "NO_FD_PUBLIC"
-          ]
-        },
-        {
-          "rank": 9,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Ollie Gordon II",
-          "prop": "under receiving yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "no Pin fair",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NYJ @ MIA · 12:00 PM CT · Cash Out Sports Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "Cash Out Sports Picks"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "Cash Out Sports Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": null,
-          "kalshiEvPct": null,
-          "kalshiTicker": null,
-          "kalshiNote": "no Kalshi market matched",
-          "formMcPct": null,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "MIA",
-          "flags": [
-            "NO_FD_PUBLIC"
-          ]
-        },
-        {
-          "rank": 10,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-11-29T15:25:00-06:00",
-          "timeCT": "3:25 PM CT",
-          "player": "Trey McBride",
-          "prop": "over 6.5 receptions",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "WAS @ ARI · 3:25 PM CT · 2eZ Sports Betting, Cash Out Sports Picks, a1fantasy23; L5 [10.0, 7.0, 7.0, 5.0, 9.0]; source line only — no FD main on public GetOdds board; form MC 71.2% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 2,
-          "ytWho": [
-            "2eZ Sports Betting",
-            "Cash Out Sports Picks"
-          ],
-          "xList": [
-            "a1fantasy23"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 3,
-          "rationale": "2eZ Sports Betting, Cash Out Sports Picks, a1fantasy23; L5 [10.0, 7.0, 7.0, 5.0, 9.0]; source line only — no FD main on public GetOdds board; form MC 71.2% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 59,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLREC-26NOV29WASARI-ARITMCBRIDE85-7",
-          "kalshiNote": "exact YES 7+ Trey McBride: 7+ receptions bid-ask 58–59¢ depth bid 238 / ask 2715; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 71.2,
-          "formDivergence": null,
-          "live": false,
-          "liveInfo": null,
-          "team": "ARI",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 11,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-11-29T15:25:00-06:00",
-          "timeCT": "3:25 PM CT",
-          "player": "Christian McCaffrey",
-          "prop": "under 4.5 receptions",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "SEA @ SF · 3:25 PM CT · Cash Out Sports Picks; L5 [9.0, 6.0, 2.0, 4.0, 2.0]; source line only — no FD main on public GetOdds board; form MC 48.6% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "Cash Out Sports Picks"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "Cash Out Sports Picks; L5 [9.0, 6.0, 2.0, 4.0, 2.0]; source line only — no FD main on public GetOdds board; form MC 48.6% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 57,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLREC-26NOV29SEASF-SFCMCCAFFREY23-5",
-          "kalshiNote": "exact NO 5+ Christian McCaffrey: 5+ receptions bid-ask 56–57¢ depth bid 3220 / ask 343; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 48.6,
-          "formDivergence": null,
-          "live": false,
-          "liveInfo": null,
-          "team": "SF",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 12,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-11-29T19:20:00-06:00",
-          "timeCT": "7:20 PM CT",
-          "player": "Jerry Jeudy",
-          "prop": "under receptions",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "no Pin fair",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "LV @ CLE · 7:20 PM CT · Cash Out Sports Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "Cash Out Sports Picks"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "Cash Out Sports Picks; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": null,
-          "kalshiEvPct": null,
-          "kalshiTicker": null,
-          "kalshiNote": "no Kalshi market matched",
-          "formMcPct": null,
-          "formDivergence": null,
-          "live": false,
-          "liveInfo": null,
-          "team": "CLE",
-          "flags": [
-            "NO_FD_PUBLIC"
-          ]
-        },
-        {
-          "rank": 13,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-11-29T15:05:00-06:00",
           "timeCT": "3:05 PM CT",
           "player": "Tommy DeVito",
-          "prop": "under 21.5 rushing yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NE @ LAC · 3:05 PM CT · LayTheHouseRM; L5 [2.0, 0.0, 0.0, 19.0]; source line only — no FD main on public GetOdds board; form MC 92.7% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
+          "prop": "under 20.5 rushing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "50.6%",
+          "evPct": -4.6,
+          "game": "NE @ LAC · 3:05 PM CT · LayTheHouseRM, Josh_Insights; L5 [2.0, 0.0, 0.0, 19.0]; Pin 20.5 nv 49.4%; FD 20.5 -113; form MC 91.3% vs pin-cal 50.6%; FD EV -4.6%; Safest: NO 40+ @ 84¢ ask · sim hit 95.6% · after-fee EV +12.5% · bid-ask 83–84¢ · pin-cal; matchup rush D LAC 115.7 ypg (rk 16) x1.01; Thin starter sample: only one real 2026 start (81 pass yds vs DET). Backup-QB start vs Uiagalelei.; FORM vs PIN DIVERGENCE: form MC 91.3% vs pin-cal 50.6% (+40.7pp)",
           "yt": 1,
           "ytWho": [
             "LayTheHouseRM"
           ],
-          "xList": [],
+          "xList": [
+            "Josh_Insights"
+          ],
           "xOutside": [],
           "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
             {
               "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "LayTheHouseRM; L5 [2.0, 0.0, 0.0, 19.0]; source line only — no FD main on public GetOdds board; form MC 92.7% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 49,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRSHYDS-26NOV29NELAC-NETDEVITO16-20",
-          "kalshiNote": "nearest Kalshi Tommy DeVito: 20+ rushing yards (strike 20+) vs FD/source 21.5 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 48–50¢, bid depth 1130",
-          "formMcPct": 92.7,
-          "formDivergence": null,
-          "live": false,
-          "liveInfo": null,
-          "team": "NE",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 14,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Bijan Robinson",
-          "prop": "anytime TD",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "no Pin fair",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "ATL @ MIN · 12:00 PM CT · The Midnight Hour Bets; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "The Midnight Hour Bets"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
               "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
+              "reason": "mc_calibrated_to_pinnacle nv 49.4% at 20.5"
             },
             {
               "result": "fail",
               "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
+              "reason": "FD EV -4.62% (no exact Kalshi rung applied as FD price)"
             },
             {
               "result": "fail",
               "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "The Midnight Hour Bets; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 49,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLTD-26NOV29ATLMIN-ATLBROBINSON7-1",
-          "kalshiNote": "exact YES 1+ Bijan Robinson: 1+ touchdowns bid-ask 48–49¢ depth bid 38931 / ask 96851; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": null,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "ATL",
-          "flags": [
-            "NO_FD_PUBLIC"
-          ]
-        },
-        {
-          "rank": 15,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "C.J. Stroud",
-          "prop": "under 1.5 passing TDs",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "BAL @ HOU · 12:00 PM CT · Split Labs; L5 [3.0, 2.0, 5.0, 3.0, 3.0]; source line only — no FD main on public GetOdds board; form MC 6.1% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "Split Labs"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "Split Labs; L5 [3.0, 2.0, 5.0, 3.0, 3.0]; source line only — no FD main on public GetOdds board; form MC 6.1% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 37,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLPASSTDS-26NOV29BALHOU-HOUCSTROUD7-2",
-          "kalshiNote": "exact NO 2+ C.J. Stroud: 2+ passing touchdowns bid-ask 36–37¢ depth bid 2077 / ask 2650; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 6.1,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "HOU",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 16,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Kirk Cousins",
-          "prop": "under 249.5 passing yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "ATL @ MIN · 12:00 PM CT · THE PROP MARKET; L5 [295.0, 247.0, 216.0, 207.0, 235.0]; source line only — no FD main on public GetOdds board; form MC 60.8% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 1,
-          "ytWho": [
-            "THE PROP MARKET"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "THE PROP MARKET; L5 [295.0, 247.0, 216.0, 207.0, 235.0]; source line only — no FD main on public GetOdds board; form MC 60.8% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 1 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 51,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLPASSYDS-26NOV29ATLMIN-MINKCOUSINS8-250",
-          "kalshiNote": "exact NO 250+ Kirk Cousins: 250+ passing yards bid-ask 50–51¢ depth bid 7574 / ask 1246; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 60.8,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "MIN",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 17,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Chris Rodriguez Jr.",
-          "prop": "under 86.5 rush+rec yards",
-          "odds": "-113",
-          "book": "FanDuel",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "TEN @ JAX · 12:00 PM CT · THE PROP MARKET; L5 [55.0, 58.0, 32.0, 5.0, 41.0]; FD 86.5 -113; form MC 94.7% (no Pin fair); role bump x1.3 (Tuten inactive; lead-back usage bump); matchup rush D TEN 127.1 ypg (rk 25) x1.05",
-          "yt": 1,
-          "ytWho": [
-            "THE PROP MARKET"
-          ],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way no-vig on the public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FanDuel price and/or no Pin fair"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no fair/price"
+              "reason": "-2.45pp vs FD BE 53.1%"
             },
             {
               "result": "pass",
@@ -1869,498 +1057,52 @@ window.BET_BOARD_DATA = {
               "reason": "player prop, not NFL side"
             }
           ],
-          "passCount": 2,
-          "failCount": 3,
-          "combined": 1,
-          "rationale": "THE PROP MARKET; L5 [55.0, 58.0, 32.0, 5.0, 41.0]; FD 86.5 -113; form MC 94.7% (no Pin fair); role bump x1.3 (Tuten inactive; lead-back usage bump); matchup rush D TEN 127.1 ypg (rk 25) x1.05",
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 2,
+          "rationale": "LayTheHouseRM, Josh_Insights; L5 [2.0, 0.0, 0.0, 19.0]; Pin 20.5 nv 49.4%; FD 20.5 -113; form MC 91.3% vs pin-cal 50.6%; FD EV -4.6%; Safest: NO 40+ @ 84¢ ask · sim hit 95.6% · after-fee EV +12.5% · bid-ask 83–84¢ · pin-cal; matchup rush D LAC 115.7 ypg (rk 16) x1.01; Thin starter sample: only one real 2026 start (81 pass yds vs DET). Backup-QB start vs Uiagalelei.; FORM vs PIN DIVERGENCE: form MC 91.3% vs pin-cal 50.6% (+40.7pp)",
           "booksAlign": false,
           "blockers": [
-            "B2/B6: no Pinnacle two-way no-vig on the public GetOdds board",
-            "B1: no FanDuel price and/or no Pin fair",
-            "MinEdge: no fair/price",
-            "combined sources 1 < 3 floor",
+            "B1: FD EV -4.62% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -2.45pp vs FD BE 53.1%",
+            "combined sources 2 < 3 floor",
             "YT 1 < 2 floor"
           ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 49,
+          "mcMedian": 20.331683742626446,
+          "mcP25": 12.687459851359005,
+          "mcP75": 27.964335040173765,
+          "pinLine": 20.5,
+          "kalshiCents": 48,
           "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRRYDS-26NOV29TENJAC-JACCRODRIGUEZ24-90",
-          "kalshiNote": "nearest Kalshi Chris Rodriguez Jr.: 90+ rushing and receiving yards combined (strike 90+) vs FD/source 86.5 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 48–50¢, bid depth 5",
-          "formMcPct": 94.7,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "JAX",
+          "kalshiTicker": "KXNFLRSHYDS-26NOV29NELAC-NETDEVITO16-20",
+          "kalshiNote": "nearest Kalshi Tommy DeVito: 20+ rushing yards (strike 20+) vs FD 20.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 91.3,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 91.3% vs pin-cal 50.6% (+40.7pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "NE",
           "flags": [
-            "ROLE_BUMP"
-          ]
+            "THIN_SAMPLE",
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "NO 40+ @ 84¢ ask · sim hit 95.6% · after-fee EV +12.5% · bid-ask 83–84¢ · pin-cal",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: thin-sample backup/fill-in form is not allowed to confirm"
         },
         {
-          "rank": 18,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Tai Felton",
-          "prop": "under 2.5 receptions",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "ATL @ MIN · 12:00 PM CT · PropBomb; L5 [0.0, 0.0, 0.0, 3.0, 6.0]; source line only — no FD main on public GetOdds board; form MC 60.3% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "PropBomb"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "PropBomb; L5 [0.0, 0.0, 0.0, 3.0, 6.0]; source line only — no FD main on public GetOdds board; form MC 60.3% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 57,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLREC-26NOV29ATLMIN-MINTFELTON13-3",
-          "kalshiNote": "exact NO 3+ Tai Felton: 3+ receptions bid-ask 56–57¢ depth bid 3638 / ask 2114; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 60.3,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "MIN",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 19,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Justin Jefferson",
-          "prop": "over 7+ receptions",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "ATL @ MIN · 12:00 PM CT · __LordPenguin; L5 [4.0, 5.0, 3.0, 9.0, 7.0]; source line only — no FD main on public GetOdds board; form MC 28.2% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "__LordPenguin"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "__LordPenguin; L5 [4.0, 5.0, 3.0, 9.0, 7.0]; source line only — no FD main on public GetOdds board; form MC 28.2% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 55,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLREC-26NOV29ATLMIN-MINJJEFFERSON18-7",
-          "kalshiNote": "exact YES 7+ Justin Jefferson: 7+ receptions bid-ask 54–55¢ depth bid 311 / ask 2388; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 28.2,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "MIN",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 20,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Cam Skattebo",
-          "prop": "over 89.5 rush+rec yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NYG @ IND · 12:00 PM CT · __LordPenguin; L5 [71.0, 0, 121.0, 122.0, 48.0]; source line only — no FD main on public GetOdds board; form MC 36.9% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "__LordPenguin"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "__LordPenguin; L5 [71.0, 0, 121.0, 122.0, 48.0]; source line only — no FD main on public GetOdds board; form MC 36.9% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 49,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRRYDS-26NOV29NYGIND-NYGCSKATTEBO44-100",
-          "kalshiNote": "nearest Kalshi Cam Skattebo: 100+ rushing and receiving yards combined (strike 100+) vs FD/source 89.5 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 48–50¢, bid depth 236",
-          "formMcPct": 36.9,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "NYG",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 21,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Braelon Allen",
-          "prop": "over 9.5 rush attempts",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NYJ @ MIA · 12:00 PM CT · a1fantasy23; L5 [17.0, 21.0, 8.0, 8.0, 16.0]; source line only — no FD main on public GetOdds board; form MC 77.7% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "a1fantasy23"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "a1fantasy23; L5 [17.0, 21.0, 8.0, 8.0, 16.0]; source line only — no FD main on public GetOdds board; form MC 77.7% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 60,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRSHATT-26NOV29NYJMIA-NYJBALLEN0-10",
-          "kalshiNote": "exact YES 10+ Braelon Allen: 10+ rushing attempts bid-ask 59–60¢ depth bid 1785 / ask 1908; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 77.7,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "NYJ",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 22,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Tyler Shough",
-          "prop": "over 22.5 rushing yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NO @ CIN · 12:00 PM CT · parlay_bae; L5 [32.0, 7.0, 51.0, 25.0, 34.0]; source line only — no FD main on public GetOdds board; form MC 67.9% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "parlay_bae"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "parlay_bae; L5 [32.0, 7.0, 51.0, 25.0, 34.0]; source line only — no FD main on public GetOdds board; form MC 67.9% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 46,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRSHYDS-26NOV29NOCIN-NOTSHOUGH6-25",
-          "kalshiNote": "nearest Kalshi Tyler Shough: 25+ rushing yards (strike 25+) vs FD/source 22.5 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 46–47¢, bid depth 179",
-          "formMcPct": 67.9,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "NO",
-          "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
-        },
-        {
-          "rank": 23,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "Anthony Richardson",
-          "prop": "anytime TD",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "no Pin fair",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NYG @ IND · 12:00 PM CT · ActionNetworkHQ; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [
-            "ActionNetworkHQ"
-          ],
-          "xOutside": [],
-          "rules": [
-            {
-              "result": "fail",
-              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
-            },
-            {
-              "result": "fail",
-              "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
-            },
-            {
-              "result": "fail",
-              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
-            },
-            {
-              "result": "fail",
-              "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
-            },
-            {
-              "result": "pass",
-              "rule": "LOGIC weak-market / prop (H5 info)",
-              "reason": "player prop, not NFL side"
-            }
-          ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "ActionNetworkHQ; No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
-          "booksAlign": false,
-          "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
-          ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 27,
-          "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLTD-26NOV29NYGIND-INDARICHARDSON5-1",
-          "kalshiNote": "exact YES 1+ Anthony Richardson Sr.: 1+ touchdowns bid-ask 26–27¢ depth bid 24501 / ask 89677; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": null,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "IND",
-          "flags": [
-            "NO_FD_PUBLIC"
-          ]
-        },
-        {
-          "rank": 24,
+          "rank": 7,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-11-29T15:05:00-06:00",
           "timeCT": "3:05 PM CT",
           "player": "Quentin Johnston",
-          "prop": "over 13+ receiving yards",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "NE @ LAC · 3:05 PM CT · BretonPicks; L5 [57.0, 37.0, 58.0, 6.0, 9.0]; source line only — no FD main on public GetOdds board; form MC 79.2% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
+          "prop": "over 17.5 receiving yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "50.2%",
+          "evPct": -5.4,
+          "game": "NE @ LAC · 3:05 PM CT · BretonPicks; L5 [57.0, 37.0, 58.0, 6.0, 9.0]; Pin 17.5 nv 50.2%; FD 17.5 -113; form MC 70.3% vs pin-cal 50.2%; FD EV -5.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over -3.5. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D NE 239.0 ypg (rk 27) x1.04; QB-down x0.9 (Uiagalelei first career start for Herbert (concussion / ruled out) — haircut LAC pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 70.3% vs pin-cal 50.2% (+20.1pp)",
           "yt": 0,
           "ytWho": [],
           "xList": [
@@ -2369,24 +1111,24 @@ window.BET_BOARD_DATA = {
           "xOutside": [],
           "rules": [
             {
-              "result": "fail",
+              "result": "pass",
               "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
+              "reason": "mc_calibrated_to_pinnacle nv 50.2% at 17.5"
             },
             {
               "result": "fail",
               "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
+              "reason": "FD EV -5.38% (no exact Kalshi rung applied as FD price)"
             },
             {
               "result": "fail",
               "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
+              "reason": "-2.85pp vs FD BE 53.1%"
             },
             {
-              "result": "fail",
+              "result": "pass",
               "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
+              "reason": "-113"
             },
             {
               "result": "pass",
@@ -2394,74 +1136,678 @@ window.BET_BOARD_DATA = {
               "reason": "player prop, not NFL side"
             }
           ],
-          "passCount": 1,
-          "failCount": 4,
+          "passCount": 3,
+          "failCount": 2,
           "combined": 1,
-          "rationale": "BretonPicks; L5 [57.0, 37.0, 58.0, 6.0, 9.0]; source line only — no FD main on public GetOdds board; form MC 79.2% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
+          "rationale": "BretonPicks; L5 [57.0, 37.0, 58.0, 6.0, 9.0]; Pin 17.5 nv 50.2%; FD 17.5 -113; form MC 70.3% vs pin-cal 50.2%; FD EV -5.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over -3.5. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D NE 239.0 ypg (rk 27) x1.04; QB-down x0.9 (Uiagalelei first career start for Herbert (concussion / ruled out) — haircut LAC pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 70.3% vs pin-cal 50.2% (+20.1pp)",
           "booksAlign": false,
           "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
+            "B1: FD EV -5.38% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -2.85pp vs FD BE 53.1%",
             "combined sources 1 < 3 floor",
             "YT 0 < 2 floor"
           ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 54,
+          "mcMedian": 17.605223923815622,
+          "mcP25": 0.7038113804364974,
+          "mcP75": 34.5400676414404,
+          "pinLine": 17.5,
+          "kalshiCents": 46,
           "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLRECYDS-26NOV29NELAC-LACQJOHNSTON1-15",
-          "kalshiNote": "nearest Kalshi Quentin Johnston: 15+ receiving yards (strike 15+) vs FD/source 13.0 — not an equivalent rung; do not use this mid as the FD price; YES bid-ask 51–56¢, bid depth 25",
-          "formMcPct": 79.2,
+          "kalshiTicker": "KXNFLRECYDS-26NOV29NELAC-LACQJOHNSTON1-20",
+          "kalshiNote": "nearest Kalshi Quentin Johnston: 20+ receiving yards (strike 20+) vs FD 17.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 70.3,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 70.3% vs pin-cal 50.2% (+20.1pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "LAC",
+          "flags": [
+            "FORM_PIN_DIVERGENCE",
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over -3.5. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 50.2% ≤ 50%"
+        },
+        {
+          "rank": 8,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Christian McCaffrey",
+          "prop": "under 3.5 receptions",
+          "odds": "+116",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "41.3%",
+          "evPct": -10.8,
+          "game": "SEA @ SF · 3:25 PM CT · Cash Out Sports Picks; L5 [9.0, 6.0, 2.0, 4.0, 2.0]; Pin 3.5 nv 58.7%; FD 3.5 +116; form MC 49.0% vs pin-cal 41.3%; FD EV -10.8%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 6.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5)",
+          "yt": 1,
+          "ytWho": [
+            "Cash Out Sports Picks"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 58.7% at 3.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -10.79% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-5.00pp vs FD BE 46.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "116"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 1,
+          "rationale": "Cash Out Sports Picks; L5 [9.0, 6.0, 2.0, 4.0, 2.0]; Pin 3.5 nv 58.7%; FD 3.5 +116; form MC 49.0% vs pin-cal 41.3%; FD EV -10.8%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 6.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -10.79% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -5.00pp vs FD BE 46.3%",
+            "combined sources 1 < 3 floor",
+            "YT 1 < 2 floor"
+          ],
+          "mcMedian": 4.108998534358214,
+          "mcP25": 2.1107546641081494,
+          "mcP75": 6.10248031171915,
+          "pinLine": 3.5,
+          "kalshiCents": 42,
+          "kalshiEvPct": -5.5,
+          "kalshiTicker": "KXNFLREC-26NOV29SEASF-SFCMCCAFFREY23-4",
+          "kalshiNote": "exact NO 4+ Christian McCaffrey: 4+ receptions; bid-ask 40–42¢ depth bid 0 / ask 0; after-fee EV at the ask -5.5% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 49.0,
+          "formDivergence": null,
+          "live": false,
+          "liveInfo": null,
+          "team": "SF",
+          "flags": [
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 6.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 41.3% ≤ 50%; form 49.0% ≤ 50%"
+        },
+        {
+          "rank": 9,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Mike Evans",
+          "prop": "under 4.5 receptions",
+          "odds": "-174",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "62.4%",
+          "evPct": -1.7,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [3.0, 5.0, 7.0, 3.0, 6.0]; Pin 4.5 nv 37.6%; FD 4.5 -174; form MC 66.8% vs pin-cal 62.4%; FD EV -1.7%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 5.4. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 37.6% at 4.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -1.74% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-1.10pp vs FD BE 63.5%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-174"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [3.0, 5.0, 7.0, 3.0, 6.0]; Pin 4.5 nv 37.6%; FD 4.5 -174; form MC 66.8% vs pin-cal 62.4%; FD EV -1.7%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 5.4. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -1.74% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -1.10pp vs FD BE 63.5%",
+            "unsourced"
+          ],
+          "mcMedian": 3.9251818589584273,
+          "mcP25": 2.7007528627997894,
+          "mcP75": 5.136571974968597,
+          "pinLine": 4.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "no Kalshi player rung in the on-disk markets snapshot for this name/stat",
+          "formMcPct": 66.8,
+          "formDivergence": null,
+          "live": false,
+          "liveInfo": null,
+          "team": "SF",
+          "flags": [
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 5.4. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 62.4% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 10,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Simi Fehoko",
+          "prop": "over 1.5 receptions",
+          "odds": "-166",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "56.6%",
+          "evPct": -9.3,
+          "game": "WAS @ ARI · 3:25 PM CT · L5 [0.0, 1.0, 0.0, 1.0, 1.0]; Pin 1.5 nv 56.6%; FD 1.5 -166; form MC 12.7% vs pin-cal 56.6%; FD EV -9.3%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.0. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 12.7% vs pin-cal 56.6% (-43.9pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 56.6% at 1.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -9.30% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-5.81pp vs FD BE 62.4%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-166"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [0.0, 1.0, 0.0, 1.0, 1.0]; Pin 1.5 nv 56.6%; FD 1.5 -166; form MC 12.7% vs pin-cal 56.6%; FD EV -9.3%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.0. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 12.7% vs pin-cal 56.6% (-43.9pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -9.30% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -5.81pp vs FD BE 62.4%",
+            "unsourced"
+          ],
+          "mcMedian": 1.6326257388305896,
+          "mcP25": 1.087555788732676,
+          "mcP75": 2.1773946362233847,
+          "pinLine": 1.5,
+          "kalshiCents": 57,
+          "kalshiEvPct": -3.6,
+          "kalshiTicker": "KXNFLREC-26NOV29WASARI-ARISFEHOKO80-2",
+          "kalshiNote": "exact YES 2+ Simi Fehoko: 2+ receptions; bid-ask 56–57¢ depth bid 3252 / ask 516; after-fee EV at the ask -3.6% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 12.7,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 12.7% vs pin-cal 56.6% (-43.9pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "ARI",
+          "flags": [
+            "FORM_PIN_DIVERGENCE",
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.0. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 56.6% ≤ 50%; form 12.7% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 11,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Antonio Williams",
+          "prop": "over 3.5 receptions",
+          "odds": "-172",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "56.4%",
+          "evPct": -10.8,
+          "game": "WAS @ ARI · 3:25 PM CT · L5 [3.0, 5.0, 3.0, 2.0, 9.0]; Pin 3.5 nv 56.4%; FD 3.5 -172; form MC 63.5% vs pin-cal 56.4%; FD EV -10.8%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D ARI 226.4 ypg (rk 21) x1.01",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 56.4% at 3.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -10.81% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-6.84pp vs FD BE 63.2%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-172"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [3.0, 5.0, 3.0, 2.0, 9.0]; Pin 3.5 nv 56.4%; FD 3.5 -172; form MC 63.5% vs pin-cal 56.4%; FD EV -10.8%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D ARI 226.4 ypg (rk 21) x1.01",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -10.81% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -6.84pp vs FD BE 63.2%",
+            "unsourced"
+          ],
+          "mcMedian": 3.945729474713416,
+          "mcP25": 2.0722755354748186,
+          "mcP75": 5.818454727163816,
+          "pinLine": 3.5,
+          "kalshiCents": 57,
+          "kalshiEvPct": -3.9,
+          "kalshiTicker": "KXNFLREC-26NOV29WASARI-WASAWILLIAMS14-4",
+          "kalshiNote": "exact YES 4+ Antonio Williams: 4+ receptions; bid-ask 56–57¢ depth bid 1168 / ask 400; after-fee EV at the ask -3.9% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 63.5,
+          "formDivergence": null,
+          "live": false,
+          "liveInfo": null,
+          "team": "WAS",
+          "flags": [],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 56.4% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 12,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Jaxon Smith-Njigba",
+          "prop": "under 7.5 receptions",
+          "odds": "-140",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "55.6%",
+          "evPct": -4.7,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [12.0, 9.0, 6.0, 7.0, 8.0]; Pin 7.5 nv 44.4%; FD 7.5 -140; form MC 32.3% vs pin-cal 55.6%; FD EV -4.7%; Safest: NO 10+ @ 80¢ ask · sim hit 84.4% · after-fee EV +4.0% · bid-ask 78–80¢ · pin-cal; matchup pass D SF 228.6 ypg (rk 24) x1.02; FORM vs PIN DIVERGENCE: form MC 32.3% vs pin-cal 55.6% (-23.3pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 44.4% at 7.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -4.69% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-2.73pp vs FD BE 58.3%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-140"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [12.0, 9.0, 6.0, 7.0, 8.0]; Pin 7.5 nv 44.4%; FD 7.5 -140; form MC 32.3% vs pin-cal 55.6%; FD EV -4.7%; Safest: NO 10+ @ 80¢ ask · sim hit 84.4% · after-fee EV +4.0% · bid-ask 78–80¢ · pin-cal; matchup pass D SF 228.6 ypg (rk 24) x1.02; FORM vs PIN DIVERGENCE: form MC 32.3% vs pin-cal 55.6% (-23.3pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -4.69% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -2.73pp vs FD BE 58.3%",
+            "unsourced"
+          ],
+          "mcMedian": 7.180451885489907,
+          "mcP25": 5.610959170612773,
+          "mcP75": 8.715312084646943,
+          "pinLine": 7.5,
+          "kalshiCents": 57,
+          "kalshiEvPct": -5.3,
+          "kalshiTicker": "KXNFLREC-26NOV29SEASF-SEAJSMITHNJIGBA11-8",
+          "kalshiNote": "exact NO 8+ Jaxon Smith-Njigba: 8+ receptions; bid-ask 56–57¢ depth bid 0 / ask 0; after-fee EV at the ask -5.3% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 32.3,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 32.3% vs pin-cal 55.6% (-23.3pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "SEA",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "NO 10+ @ 80¢ ask · sim hit 84.4% · after-fee EV +4.0% · bid-ask 78–80¢ · pin-cal",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 55.6% ≤ 50%; form 32.3% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 13,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Sam Darnold",
+          "prop": "under 5.5 rushing yards",
+          "odds": "-120",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "53.8%",
+          "evPct": -1.4,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [6.0, 5.0, 19.0, 17.0, 20.0]; Pin 5.5 nv 46.2%; FD 5.5 -120; form MC 28.9% vs pin-cal 53.8%; FD EV -1.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 13.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup rush D SF 81.2 ypg (rk 1) x0.88; FORM vs PIN DIVERGENCE: form MC 28.9% vs pin-cal 53.8% (-24.9pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 46.2% at 5.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -1.37% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-0.75pp vs FD BE 54.5%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-120"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [6.0, 5.0, 19.0, 17.0, 20.0]; Pin 5.5 nv 46.2%; FD 5.5 -120; form MC 28.9% vs pin-cal 53.8%; FD EV -1.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 13.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup rush D SF 81.2 ypg (rk 1) x0.88; FORM vs PIN DIVERGENCE: form MC 28.9% vs pin-cal 53.8% (-24.9pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -1.37% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -0.75pp vs FD BE 54.5%",
+            "unsourced"
+          ],
+          "mcMedian": 4.384236991211673,
+          "mcP25": -3.253336127701613,
+          "mcP75": 11.930945397426841,
+          "pinLine": 5.5,
+          "kalshiCents": 32,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLRSHYDS-26NOV29SEASF-SEASDARNOLD14-10",
+          "kalshiNote": "nearest Kalshi Sam Darnold: 10+ rushing yards (strike 10+) vs FD 5.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 28.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 28.9% vs pin-cal 53.8% (-24.9pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "SEA",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 13.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 53.8% ≤ 50%; form 28.9% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 14,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Jadarian Price",
+          "prop": "over 25.5 rushing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.9%",
+          "evPct": -0.4,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [15.0, 0.0, 29.0, 24.0, 36.0]; Pin 26.5 nv 50.0%; FD 25.5 -113; form MC 30.5% vs pin-cal 52.9%; FD EV -0.4%; Safest: YES 15+ @ 74¢ ask · sim hit 80.6% · after-fee EV +6.9% · bid-ask 73–74¢ · pin-cal; matchup rush D SF 81.2 ypg (rk 1) x0.88; FORM vs PIN DIVERGENCE: form MC 30.5% vs pin-cal 52.9% (-22.4pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 50.0% at 26.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -0.35% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-0.19pp vs FD BE 53.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-113"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [15.0, 0.0, 29.0, 24.0, 36.0]; Pin 26.5 nv 50.0%; FD 25.5 -113; form MC 30.5% vs pin-cal 52.9%; FD EV -0.4%; Safest: YES 15+ @ 74¢ ask · sim hit 80.6% · after-fee EV +6.9% · bid-ask 73–74¢ · pin-cal; matchup rush D SF 81.2 ypg (rk 1) x0.88; FORM vs PIN DIVERGENCE: form MC 30.5% vs pin-cal 52.9% (-22.4pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -0.35% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -0.19pp vs FD BE 53.1%",
+            "unsourced"
+          ],
+          "mcMedian": 26.382235872466797,
+          "mcP25": 17.120665293768226,
+          "mcP75": 35.837978330413385,
+          "pinLine": 26.5,
+          "kalshiCents": 52,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLRSHYDS-26NOV29SEASF-SEAJPRICE8-25",
+          "kalshiNote": "nearest Kalshi Jadarian Price: 25+ rushing yards (strike 25+) vs FD 25.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 30.5,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 30.5% vs pin-cal 52.9% (-22.4pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "SEA",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "YES 15+ @ 74¢ ask · sim hit 80.6% · after-fee EV +6.9% · bid-ask 73–74¢ · pin-cal",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 52.9% ≤ 50%; form 30.5% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 15,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:05:00-06:00",
+          "timeCT": "3:05 PM CT",
+          "player": "Quentin Johnston",
+          "prop": "over 1.5 receptions",
+          "odds": "-122",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.7%",
+          "evPct": -4.1,
+          "game": "NE @ LAC · 3:05 PM CT · L5 [1.0, 4.0, 1.0, 1.0, 1.0]; Pin 1.5 nv 52.7%; FD 1.5 -122; form MC 50.0% vs pin-cal 52.7%; FD EV -4.1%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.5. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D NE 239.0 ypg (rk 27) x1.04; QB-down x0.9 (Uiagalelei first career start for Herbert (concussion / ruled out) — haircut LAC pass-catcher form vs L5)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 52.7% at 1.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -4.10% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-2.25pp vs FD BE 55.0%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-122"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [1.0, 4.0, 1.0, 1.0, 1.0]; Pin 1.5 nv 52.7%; FD 1.5 -122; form MC 50.0% vs pin-cal 52.7%; FD EV -4.1%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.5. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D NE 239.0 ypg (rk 27) x1.04; QB-down x0.9 (Uiagalelei first career start for Herbert (concussion / ruled out) — haircut LAC pass-catcher form vs L5)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -4.10% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -2.25pp vs FD BE 55.0%",
+            "unsourced"
+          ],
+          "mcMedian": 1.5806246251022529,
+          "mcP25": 0.6802670694997662,
+          "mcP75": 2.4892889095237365,
+          "pinLine": 1.5,
+          "kalshiCents": 52,
+          "kalshiEvPct": -1.9,
+          "kalshiTicker": "KXNFLREC-26NOV29NELAC-LACQJOHNSTON1-2",
+          "kalshiNote": "exact YES 2+ Quentin Johnston: 2+ receptions; bid-ask 51–52¢ depth bid 1004 / ask 3404; after-fee EV at the ask -1.9% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 50.0,
           "formDivergence": null,
           "live": false,
           "liveInfo": null,
           "team": "LAC",
           "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.5. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 52.7% ≤ 50%; form 50.0% ≤ 50%; unsourced"
         },
         {
-          "rank": 25,
-          "tier": "GAUGE",
-          "gameState": "live",
-          "startCT": "2026-11-29T12:00:00-06:00",
-          "timeCT": "12:00 PM CT",
-          "player": "C.J. Stroud",
-          "prop": "under 33.5 pass attempts",
-          "odds": "n/a",
-          "book": "no FD public line",
-          "fairLabel": "form MC only",
-          "fair": "n/a",
-          "evPct": null,
-          "game": "BAL @ HOU · 12:00 PM CT · CallingOurShot; L5 [34.0, 28.0, 35.0, 38.0, 27.0]; source line only — no FD main on public GetOdds board; form MC 58.9% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
+          "rank": 16,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Antonio Williams",
+          "prop": "over 43.5 receiving yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.5%",
+          "evPct": -1.0,
+          "game": "WAS @ ARI · 3:25 PM CT · L5 [50.0, 54.0, 25.0, 42.0, 122.0]; Pin 43.5 nv 52.5%; FD 43.5 -113; form MC 66.9% vs pin-cal 52.5%; FD EV -1.0%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 14.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D ARI 226.4 ypg (rk 21) x1.01; FORM vs PIN DIVERGENCE: form MC 66.9% vs pin-cal 52.5% (+14.4pp)",
           "yt": 0,
           "ytWho": [],
-          "xList": [
-            "CallingOurShot"
-          ],
+          "xList": [],
           "xOutside": [],
           "rules": [
             {
-              "result": "fail",
+              "result": "pass",
               "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
-              "reason": "no Pinnacle two-way on public board"
+              "reason": "mc_calibrated_to_pinnacle nv 52.5% at 43.5"
             },
             {
               "result": "fail",
               "rule": "B1 price edge vs sharp fair",
-              "reason": "no FD price on public GetOdds board"
+              "reason": "FD EV -1.04% (no exact Kalshi rung applied as FD price)"
             },
             {
               "result": "fail",
               "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
-              "reason": "no FD price"
+              "reason": "-0.55pp vs FD BE 53.1%"
             },
             {
-              "result": "fail",
+              "result": "pass",
               "rule": "R16/CBSB juice cap (~-200)",
-              "reason": "no FD juice"
+              "reason": "-113"
             },
             {
               "result": "pass",
@@ -2469,33 +1815,715 @@ window.BET_BOARD_DATA = {
               "reason": "player prop, not NFL side"
             }
           ],
-          "passCount": 1,
-          "failCount": 4,
-          "combined": 1,
-          "rationale": "CallingOurShot; L5 [34.0, 28.0, 35.0, 38.0, 27.0]; source line only — no FD main on public GetOdds board; form MC 58.9% (no Pin fair); No FanDuel and/or Pinnacle two-way on the public GetOdds board (75 of 546 rows shown).",
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [50.0, 54.0, 25.0, 42.0, 122.0]; Pin 43.5 nv 52.5%; FD 43.5 -113; form MC 66.9% vs pin-cal 52.5%; FD EV -1.0%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 14.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D ARI 226.4 ypg (rk 21) x1.01; FORM vs PIN DIVERGENCE: form MC 66.9% vs pin-cal 52.5% (+14.4pp)",
           "booksAlign": false,
           "blockers": [
-            "No FD/Pin two-way on public GetOdds board (capped 75/546)",
-            "combined sources 1 < 3 floor",
-            "YT 0 < 2 floor"
+            "B1: FD EV -1.04% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -0.55pp vs FD BE 53.1%",
+            "unsourced"
           ],
-          "mcMedian": null,
-          "mcP25": null,
-          "mcP75": null,
-          "pinLine": null,
-          "kalshiCents": 57,
+          "mcMedian": 45.505371547037555,
+          "mcP25": 20.18379808643397,
+          "mcP75": 70.60136555235695,
+          "pinLine": 43.5,
+          "kalshiCents": 58,
           "kalshiEvPct": null,
-          "kalshiTicker": "KXNFLPASSATT-26NOV29BALHOU-HOUCSTROUD7-34",
-          "kalshiNote": "exact NO 34+ C.J. Stroud: 34+ passing attempts bid-ask 56–57¢ depth bid 1901 / ask 1435; tight book (≤2¢); prefer a limit at bid/mid over crossing the ask",
-          "formMcPct": 58.9,
-          "formDivergence": null,
-          "live": true,
-          "liveInfo": "in-play: use pregame sources/lines; recheck the live FanDuel price — no live FD prop was observed on the public board",
-          "team": "HOU",
+          "kalshiTicker": "KXNFLRECYDS-26NOV29WASARI-WASAWILLIAMS14-40",
+          "kalshiNote": "nearest Kalshi Antonio Williams: 40+ receiving yards (strike 40+) vs FD 43.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 66.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 66.9% vs pin-cal 52.5% (+14.4pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "WAS",
           "flags": [
-            "NO_FD_PUBLIC",
-            "SOURCE_LINE_NOT_FD"
-          ]
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 14.6. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 52.5% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 17,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:05:00-06:00",
+          "timeCT": "3:05 PM CT",
+          "player": "Hunter Henry",
+          "prop": "over 2.5 receptions",
+          "odds": "-128",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.5%",
+          "evPct": -6.5,
+          "game": "NE @ LAC · 3:05 PM CT · L5 [4.0, 7.0, 3.0, 3.0, 2.0]; Pin 2.5 nv 52.5%; FD 2.5 -128; form MC 71.0% vs pin-cal 52.5%; FD EV -6.5%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.0. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D LAC 227.7 ypg (rk 23) x1.02; QB-down x0.92 (DeVito starts for Maye — mild haircut to Patriots pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 71.0% vs pin-cal 52.5% (+18.5pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 52.5% at 2.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -6.48% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-3.64pp vs FD BE 56.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-128"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [4.0, 7.0, 3.0, 3.0, 2.0]; Pin 2.5 nv 52.5%; FD 2.5 -128; form MC 71.0% vs pin-cal 52.5%; FD EV -6.5%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.0. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D LAC 227.7 ypg (rk 23) x1.02; QB-down x0.92 (DeVito starts for Maye — mild haircut to Patriots pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 71.0% vs pin-cal 52.5% (+18.5pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -6.48% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -3.64pp vs FD BE 56.1%",
+            "unsourced"
+          ],
+          "mcMedian": 2.6080842619588807,
+          "mcP25": 1.3210696461034255,
+          "mcP75": 3.9198488539615193,
+          "pinLine": 2.5,
+          "kalshiCents": 53,
+          "kalshiEvPct": -4.1,
+          "kalshiTicker": "KXNFLREC-26NOV29NELAC-NEHHENRY85-3",
+          "kalshiNote": "exact YES 3+ Hunter Henry: 3+ receptions; bid-ask 51–53¢ depth bid 1287 / ask 3769; after-fee EV at the ask -4.1% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 71.0,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 71.0% vs pin-cal 52.5% (+18.5pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "NE",
+          "flags": [
+            "FORM_PIN_DIVERGENCE",
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.0. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 52.5% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 18,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Mac Jones",
+          "prop": "under 6.5 rushing yards",
+          "odds": "-125",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.4%",
+          "evPct": -5.7,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [0.0, -2.0, 0.0, -3.0, -1.0]; Pin 6.5 nv 47.6%; FD 6.5 -125; form MC 74.9% vs pin-cal 52.4%; FD EV -5.7%; Safest: NO 20+ @ 85¢ ask · sim hit 88.8% · after-fee EV +3.4% · bid-ask 84–85¢ · pin-cal; matchup rush D SEA 86.7 ypg (rk 4) x0.90; 2026 snaps are mop-up only (5, 0, 0, 0, -1 rush / almost no pass attempts). First start in place of Purdy — form MC unreliable.; FORM vs PIN DIVERGENCE: form MC 74.9% vs pin-cal 52.4% (+22.5pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 47.6% at 6.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -5.68% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-3.16pp vs FD BE 55.6%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-125"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [0.0, -2.0, 0.0, -3.0, -1.0]; Pin 6.5 nv 47.6%; FD 6.5 -125; form MC 74.9% vs pin-cal 52.4%; FD EV -5.7%; Safest: NO 20+ @ 85¢ ask · sim hit 88.8% · after-fee EV +3.4% · bid-ask 84–85¢ · pin-cal; matchup rush D SEA 86.7 ypg (rk 4) x0.90; 2026 snaps are mop-up only (5, 0, 0, 0, -1 rush / almost no pass attempts). First start in place of Purdy — form MC unreliable.; FORM vs PIN DIVERGENCE: form MC 74.9% vs pin-cal 52.4% (+22.5pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -5.68% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -3.16pp vs FD BE 55.6%",
+            "unsourced"
+          ],
+          "mcMedian": 5.743756363824588,
+          "mcP25": -1.7034518467642061,
+          "mcP75": 13.236716897444042,
+          "pinLine": 6.5,
+          "kalshiCents": 38,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLRSHYDS-26NOV29SEASF-SFMJONES10-10",
+          "kalshiNote": "nearest Kalshi Mac Jones: 10+ rushing yards (strike 10+) vs FD 6.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 74.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 74.9% vs pin-cal 52.4% (+22.5pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "SF",
+          "flags": [
+            "THIN_SAMPLE",
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "NO 20+ @ 85¢ ask · sim hit 88.8% · after-fee EV +3.4% · bid-ask 84–85¢ · pin-cal",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: thin-sample backup/fill-in form is not allowed to confirm"
+        },
+        {
+          "rank": 19,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Kaelon Black",
+          "prop": "over 22.5 rushing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.3%",
+          "evPct": -1.4,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [34.0, 63.0, 70.0, 53.0, 8.0]; Pin 22.5 nv 52.3%; FD 22.5 -113; form MC 77.3% vs pin-cal 52.3%; FD EV -1.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 2.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup rush D SEA 86.7 ypg (rk 4) x0.90; FORM vs PIN DIVERGENCE: form MC 77.3% vs pin-cal 52.3% (+25.0pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 52.3% at 22.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -1.42% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-0.75pp vs FD BE 53.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-113"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [34.0, 63.0, 70.0, 53.0, 8.0]; Pin 22.5 nv 52.3%; FD 22.5 -113; form MC 77.3% vs pin-cal 52.3%; FD EV -1.4%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 2.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup rush D SEA 86.7 ypg (rk 4) x0.90; FORM vs PIN DIVERGENCE: form MC 77.3% vs pin-cal 52.3% (+25.0pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -1.42% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -0.75pp vs FD BE 53.1%",
+            "unsourced"
+          ],
+          "mcMedian": 23.889134189690466,
+          "mcP25": 6.999960173923112,
+          "mcP75": 40.75107416370165,
+          "pinLine": 22.5,
+          "kalshiCents": 46,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLRSHYDS-26NOV29SEASF-SFKBLACK26-25",
+          "kalshiNote": "nearest Kalshi Kaelon Black: 25+ rushing yards (strike 25+) vs FD 22.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 77.3,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 77.3% vs pin-cal 52.3% (+25.0pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "SF",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 2.9. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 52.3% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 20,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Deebo Samuel",
+          "prop": "over 2.5 receptions",
+          "odds": "-125",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.3%",
+          "evPct": -5.9,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [0.0, 5.0, 2.0, 3.0, 3.0]; Pin 2.5 nv 52.3%; FD 2.5 -125; form MC 39.5% vs pin-cal 52.3%; FD EV -5.9%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 39.5% vs pin-cal 52.3% (-12.9pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 52.3% at 2.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -5.86% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-3.26pp vs FD BE 55.6%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-125"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [0.0, 5.0, 2.0, 3.0, 3.0]; Pin 2.5 nv 52.3%; FD 2.5 -125; form MC 39.5% vs pin-cal 52.3%; FD EV -5.9%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SEA 149.4 ypg (rk 1) x0.86; QB-down x0.9 (Mac Jones starts for Purdy (ankle, inactive) — haircut 49ers pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 39.5% vs pin-cal 52.3% (-12.9pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -5.86% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -3.26pp vs FD BE 55.6%",
+            "unsourced"
+          ],
+          "mcMedian": 2.6042497388859784,
+          "mcP25": 1.3911172704094508,
+          "mcP75": 3.8333405276598302,
+          "pinLine": 2.5,
+          "kalshiCents": 51,
+          "kalshiEvPct": -0.9,
+          "kalshiTicker": "KXNFLREC-26NOV29SEASF-SFDSAMUEL19-3",
+          "kalshiNote": "exact YES 3+ Deebo Samuel Sr.: 3+ receptions; bid-ask 50–51¢ depth bid 268 / ask 17642; after-fee EV at the ask -0.9% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 39.5,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 39.5% vs pin-cal 52.3% (-12.9pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "SF",
+          "flags": [
+            "QB_DOWN",
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 1.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 52.3% ≤ 50%; form 39.5% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 21,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Harrison Wallace III",
+          "prop": "under 2.5 receptions",
+          "odds": "-130",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.3%",
+          "evPct": -7.5,
+          "game": "WAS @ ARI · 3:25 PM CT · L5 [0.0, 1.0, 4.0]; Pin 2.5 nv 47.7%; FD 2.5 -130; form MC 67.1% vs pin-cal 52.3%; FD EV -7.5%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 4.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; Only 3 usable 2026 games in the form window.; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 67.1% vs pin-cal 52.3% (+14.8pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 47.7% at 2.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -7.47% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-4.22pp vs FD BE 56.5%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-130"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [0.0, 1.0, 4.0]; Pin 2.5 nv 47.7%; FD 2.5 -130; form MC 67.1% vs pin-cal 52.3%; FD EV -7.5%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 4.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; Only 3 usable 2026 games in the form window.; QB-down x0.9 (Josh Johnson emergency start for Beck (back, inactive) — haircut Cardinals pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 67.1% vs pin-cal 52.3% (+14.8pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -7.47% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -4.22pp vs FD BE 56.5%",
+            "unsourced"
+          ],
+          "mcMedian": 2.399563367690144,
+          "mcP25": 0.998818975452694,
+          "mcP75": 3.783717387990272,
+          "pinLine": 2.5,
+          "kalshiCents": 50,
+          "kalshiEvPct": 1.1,
+          "kalshiTicker": "KXNFLREC-26NOV29WASARI-ARIHWALLACE30-3",
+          "kalshiNote": "exact NO 3+ Harrison Wallace III: 3+ receptions; bid-ask 49–50¢ depth bid 0 / ask 0; after-fee EV at the ask +1.1% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 67.1,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 67.1% vs pin-cal 52.3% (+14.8pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "ARI",
+          "flags": [
+            "THIN_SAMPLE",
+            "FORM_PIN_DIVERGENCE",
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ under 4.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: thin-sample backup/fill-in form is not allowed to confirm"
+        },
+        {
+          "rank": 22,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Josh Johnson",
+          "prop": "over 176.5 passing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.1%",
+          "evPct": -1.8,
+          "game": "WAS @ ARI · 3:25 PM CT · L5 [155.0]; Pin 176.5 nv 52.1%; FD 176.5 -113; form MC 40.3% vs pin-cal 52.1%; FD EV -1.8%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 133.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; Emergency start for Carson Beck (back). Veteran fill-in — thin recent starter sample.; FORM vs PIN DIVERGENCE: form MC 40.3% vs pin-cal 52.1% (-11.8pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 52.1% at 176.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -1.79% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-0.95pp vs FD BE 53.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-113"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [155.0]; Pin 176.5 nv 52.1%; FD 176.5 -113; form MC 40.3% vs pin-cal 52.1%; FD EV -1.8%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 133.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D WAS 248.4 ypg (rk 31) x1.05; Emergency start for Carson Beck (back). Veteran fill-in — thin recent starter sample.; FORM vs PIN DIVERGENCE: form MC 40.3% vs pin-cal 52.1% (-11.8pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -1.79% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -0.95pp vs FD BE 53.1%",
+            "unsourced"
+          ],
+          "mcMedian": 179.5756229901227,
+          "mcP25": 142.43045524953916,
+          "mcP75": 216.3802386990369,
+          "pinLine": 176.5,
+          "kalshiCents": 36,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLPASSYDS-26NOV29WASARI-ARIJJOHNSON11-200",
+          "kalshiNote": "nearest Kalshi Josh Johnson: 200+ passing yards (strike 200+) vs FD 176.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 40.3,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 40.3% vs pin-cal 52.1% (-11.8pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "ARI",
+          "flags": [
+            "THIN_SAMPLE",
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 133.1. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: thin-sample backup/fill-in form is not allowed to confirm"
+        },
+        {
+          "rank": 23,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:05:00-06:00",
+          "timeCT": "3:05 PM CT",
+          "player": "Demario Douglas",
+          "prop": "over 2.5 receptions",
+          "odds": "-122",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "52.1%",
+          "evPct": -5.2,
+          "game": "NE @ LAC · 3:05 PM CT · L5 [7.0, 3.0, 3.0, 5.0, 1.0]; Pin 2.5 nv 52.1%; FD 2.5 -122; form MC 67.9% vs pin-cal 52.1%; FD EV -5.2%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.7. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D LAC 227.7 ypg (rk 23) x1.02; QB-down x0.92 (DeVito starts for Maye — mild haircut to Patriots pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 67.9% vs pin-cal 52.1% (+15.8pp)",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 52.1% at 2.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -5.20% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-2.85pp vs FD BE 55.0%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-122"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [7.0, 3.0, 3.0, 5.0, 1.0]; Pin 2.5 nv 52.1%; FD 2.5 -122; form MC 67.9% vs pin-cal 52.1%; FD EV -5.2%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.7. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D LAC 227.7 ypg (rk 23) x1.02; QB-down x0.92 (DeVito starts for Maye — mild haircut to Patriots pass-catcher form vs L5); FORM vs PIN DIVERGENCE: form MC 67.9% vs pin-cal 52.1% (+15.8pp)",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -5.20% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -2.85pp vs FD BE 55.0%",
+            "unsourced"
+          ],
+          "mcMedian": 2.633118231638681,
+          "mcP25": 1.1082800201744796,
+          "mcP75": 4.158433865552461,
+          "pinLine": 2.5,
+          "kalshiCents": 54,
+          "kalshiEvPct": -6.5,
+          "kalshiTicker": "KXNFLREC-26NOV29NELAC-NEDDOUGLAS3-3",
+          "kalshiNote": "exact YES 3+ DeMario Douglas: 3+ receptions; bid-ask 53–54¢ depth bid 540 / ask 9416; after-fee EV at the ask -6.5% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 67.9,
+          "formDivergence": "FORM vs PIN DIVERGENCE: form MC 67.9% vs pin-cal 52.1% (+15.8pp)",
+          "live": false,
+          "liveInfo": null,
+          "team": "NE",
+          "flags": [
+            "FORM_PIN_DIVERGENCE",
+            "QB_DOWN"
+          ],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 0.7. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 52.1% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 24,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "AJ Barner",
+          "prop": "over 18.5 receiving yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "51.9%",
+          "evPct": -2.2,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [16.0, 42.0, 23.0, 7.0, 19.0]; Pin 20.5 nv 45.7%; FD 18.5 -113; form MC 60.4% vs pin-cal 51.9%; FD EV -2.2%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 8.2. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SF 228.6 ypg (rk 24) x1.02",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 45.7% at 20.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -2.25% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-1.19pp vs FD BE 53.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-113"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [16.0, 42.0, 23.0, 7.0, 19.0]; Pin 20.5 nv 45.7%; FD 18.5 -113; form MC 60.4% vs pin-cal 51.9%; FD EV -2.2%; Safest: no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 8.2. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.; matchup pass D SF 228.6 ypg (rk 24) x1.02",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -2.25% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -1.19pp vs FD BE 53.1%",
+            "unsourced"
+          ],
+          "mcMedian": 19.08261089212572,
+          "mcP25": 10.305352685989208,
+          "mcP75": 27.861487209418506,
+          "pinLine": 20.5,
+          "kalshiCents": 50,
+          "kalshiEvPct": null,
+          "kalshiTicker": "KXNFLRECYDS-26NOV29SEASF-SEAABARNER88-20",
+          "kalshiNote": "nearest Kalshi AJ Barner: 20+ receiving yards (strike 20+) vs FD 18.5 — not an equivalent rung; do not use this mid as the FD price",
+          "formMcPct": 60.4,
+          "formDivergence": null,
+          "live": false,
+          "liveInfo": null,
+          "team": "SEA",
+          "flags": [],
+          "safestRung": "no observed Kalshi/FD alt at 80%+ that still clears after-fee BE (pin-cal). Model 80% rung ≈ over 8.2. Require at least -400 (to also clear +2.5pp, -344). Never invented a price.",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 51.9% ≤ 50%; unsourced"
+        },
+        {
+          "rank": 25,
+          "tier": "Near-Miss",
+          "gameState": "pre",
+          "startCT": "2026-11-29T15:25:00-06:00",
+          "timeCT": "3:25 PM CT",
+          "player": "Sam Darnold",
+          "prop": "under 224.5 passing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal 50k MC",
+          "fair": "51.7%",
+          "evPct": -2.5,
+          "game": "SEA @ SF · 3:25 PM CT · L5 [168.0, 195.0, 278.0, 257.0, 188.0]; Pin 224.5 nv 48.3%; FD 224.5 -113; form MC 58.6% vs pin-cal 51.7%; FD EV -2.5%; Safest: NO 275+ @ 78¢ ask · sim hit 86.3% · after-fee EV +9.0% · bid-ask 77–78¢ · pin-cal; matchup pass D SF 228.6 ypg (rk 24) x1.02; weather breezy x0.97",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "result": "pass",
+              "rule": "B2/B6 sharp fair (Pinnacle / 3+ books)",
+              "reason": "mc_calibrated_to_pinnacle nv 48.3% at 224.5"
+            },
+            {
+              "result": "fail",
+              "rule": "B1 price edge vs sharp fair",
+              "reason": "FD EV -2.55% (no exact Kalshi rung applied as FD price)"
+            },
+            {
+              "result": "fail",
+              "rule": "MinEdge ≥ 2.5pp vs break-even (H1)",
+              "reason": "-1.35pp vs FD BE 53.1%"
+            },
+            {
+              "result": "pass",
+              "rule": "R16/CBSB juice cap (~-200)",
+              "reason": "-113"
+            },
+            {
+              "result": "pass",
+              "rule": "LOGIC weak-market / prop (H5 info)",
+              "reason": "player prop, not NFL side"
+            }
+          ],
+          "passCount": 3,
+          "failCount": 2,
+          "combined": 0,
+          "rationale": "L5 [168.0, 195.0, 278.0, 257.0, 188.0]; Pin 224.5 nv 48.3%; FD 224.5 -113; form MC 58.6% vs pin-cal 51.7%; FD EV -2.5%; Safest: NO 275+ @ 78¢ ask · sim hit 86.3% · after-fee EV +9.0% · bid-ask 77–78¢ · pin-cal; matchup pass D SF 228.6 ypg (rk 24) x1.02; weather breezy x0.97",
+          "booksAlign": false,
+          "blockers": [
+            "B1: FD EV -2.55% (no exact Kalshi rung applied as FD price)",
+            "MinEdge: -1.35pp vs FD BE 53.1%",
+            "unsourced"
+          ],
+          "mcMedian": 222.9764966819272,
+          "mcP25": 190.77000826185272,
+          "mcP75": 254.6084795280584,
+          "pinLine": 224.5,
+          "kalshiCents": 53,
+          "kalshiEvPct": -5.6,
+          "kalshiTicker": "KXNFLPASSYDS-26NOV29SEASF-SEASDARNOLD14-225",
+          "kalshiNote": "exact NO 225+ Sam Darnold: 225+ passing yards; bid-ask 52–53¢ depth bid 0 / ask 0; after-fee EV at the ask -5.6% (fee 0.07·p·(1-p); EV% of stake)",
+          "formMcPct": 58.6,
+          "formDivergence": null,
+          "live": false,
+          "liveInfo": null,
+          "team": "SEA",
+          "flags": [
+            "WEATHER"
+          ],
+          "safestRung": "NO 275+ @ 78¢ ask · sim hit 86.3% · after-fee EV +9.0% · bid-ask 77–78¢ · pin-cal",
+          "tripleConfirm": false,
+          "tripleNote": "no triple confirm: pin-cal 51.7% ≤ 50%; unsourced"
         }
       ],
       "CFB": [
@@ -4520,9 +4548,9 @@ window.BET_BOARD_DATA = {
         }
       ]
     },
-    "updatedAtLabel": "Sun Nov 29, 12:10 PM CT",
-    "engine": "v2-books + 50k Pin-cal MC + form/matchup MC (2026-11-29 NFL Week 12 Sunday)",
-    "note": "Sunday Week 12 NFL — FanDuel price, Pinnacle no-vig fair, Kalshi after-fee EV. 12:00 CT games are LIVE (pregame sources/lines; no live FD prop was observed on the public board). Research only; no bets placed.",
+    "updatedAtLabel": "Sun Nov 29, 2:51 PM CT",
+    "engine": "Pin-cal 50k MC + form/matchup 50k MC + Kalshi after-fee + safest 80% rungs + 10-book gates (BOOKS-RULES-v2)",
+    "note": "Sunday Week 12 NFL afternoon only — NE@LAC 3:05 PM CT, WAS@ARI and SEA@SF 3:25 PM CT. The 12:00 PM CT window is off this board (FINAL/LIVE). SNF not included. FanDuel price, Pinnacle no-vig fair, Kalshi after-fee EV, safest 80%+ rungs. No bet is a lock. Research only; no bets placed.",
     "noEdgeNote": "0 CLEARED if no card beat both the source floors and the 10-book price gates at the observed FanDuel / Kalshi prices.",
     "emptyText": {
       "CFB": "No CFB player-prop board yet.",
@@ -4530,32 +4558,68 @@ window.BET_BOARD_DATA = {
     }
   },
   "siteName": "Bearish Bulls Picks",
-  "propsNote": "NFL Week 12 Sunday, Nov 29: 10 games (six 12:00 CT now LIVE; 3:05 / 3:25 and SNF still pregame). 0 CLEARED. Closest on sources: Trey McBride over 6.5 receptions (2 YouTube + 1 X send-it = source floor met) but there is no FanDuel/Pinnacle two-way on the public GetOdds board (75 of 546 rows), so the book gates fail. Best priced GAUGE flags include Christian McCaffrey over 28.5 receiving yards (−113 FD, 50.9% Pin fair, form MC 66%) for SEA @ SF at 3:25 PM CT. Strongest unsourced +EV residual: Isaiah Williams under 11.5 receiving yards (+4.5% EV vs FanDuel; Pin 9.5) — just shy of the +2.5pp MinEdge gate (+2.36pp). Research only; no bets placed.",
+  "propsNote": "Afternoon-only Top 25 for the 3:05/3:25 PM CT window (NE@LAC, WAS@ARI, SEA@SF). 0 CLEARED · 5 GAUGE · 20 Near-Miss. No bet is a lock — the board is ranked by highest pin-cal (or penalized form) hit among bets with an acceptable price, then confirmations. 12:00 PM CT games are off this board (FINAL/LIVE). SNF not included. GetOdds snapshot 2:20 PM CT (75 rows shown). FanDuel API pages stamped 3:11 PM ET. Kalshi after-fee EV uses fee 0.07·p·(1-p) at the ask. Research only; no bets placed. Published Sun Nov 29, 2:50 PM CT.",
   "defaultSub": "NFL",
   "subTabs": [
     "NFL"
   ],
   "monteCarlo": {
-    "title": "Sunday NFL Week 12 — 50,000-trial Gaussian copula SGPs",
-    "sub": "Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. Pin-calibrated marginals. No live FanDuel SGP or Kalshi combo ticket observed — compare your live multiplier to the fair payout; no invented payouts. CFB Rivalry Saturday parlays remain on the CFB tab.",
+    "title": "Sunday NFL afternoon — 50,000-trial Gaussian copula SGPs",
+    "sub": "Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. Pin-cal or observed safest-rung marginals. No live FanDuel SGP or Kalshi combo ticket observed — compare your live multiplier to the fair payout; no invented payouts. CFB Rivalry Saturday parlays remain on the CFB tab. 12:00 CT parlays are retired from this tab.",
     "blocks": [
       {
-        "title": "ATL @ MIN · 12:00 PM CT: under 3.5 receptions (Bijan Robinson) + over 21.5 receiving yards (Tai Felton)",
+        "title": "WAS @ ARI · 3:25 PM CT: Trey McBride over 6.5 receptions + Jayden Daniels under 235.5 passing yards",
         "cells": [
           {
             "label": "MC hit (corr)",
-            "value": "28.0%"
+            "value": "42.4%"
           },
           {
             "label": "MC hit (indep)",
-            "value": "26.9%"
+            "value": "36.4%"
           },
           {
             "label": "Fair payout",
-            "value": "3.57x"
+            "value": "2.36x"
           }
         ],
-        "note": "No live FanDuel SGP payout was observed on a public feed — take only if the FanDuel multiplier exceeds this fair odds figure."
+        "note": "50k Gaussian copula. Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. No live FanDuel SGP multiplier was observed — compare your ticket to this fair payout; no invented book price."
+      },
+      {
+        "title": "SEA @ SF · 3:25 PM CT · SAFER (safest rungs): Mac Jones NO 20+ (safest @ 85¢) + Sam Darnold NO 275+ (safest @ 78¢)",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "77.1%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "76.6%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "1.3x"
+          }
+        ],
+        "note": "High-hit-rate safer SGP built from observed Kalshi rungs with 80%+ simulated hit that still clear after-fee break-even. 50k copula. No invented book SGP price — compare your live multiplier to the fair payout."
+      },
+      {
+        "title": "WAS @ ARI · 3:25 PM CT: Jayden Daniels under 235.5 passing yards + Harrison Wallace III over 25.5 receiving yards",
+        "cells": [
+          {
+            "label": "MC hit (corr)",
+            "value": "37.1%"
+          },
+          {
+            "label": "MC hit (indep)",
+            "value": "30.5%"
+          },
+          {
+            "label": "Fair payout",
+            "value": "2.7x"
+          }
+        ],
+        "note": "50k Gaussian copula. Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. No live FanDuel SGP multiplier was observed — compare your ticket to this fair payout; no invented book price."
       }
     ]
   },
@@ -186801,7 +186865,7 @@ window.BET_BOARD_DATA = {
     "PHIDAL": "PHI: Jalen Hurts IR (blood clots) — Joe Milton III starts (1-1 as starter; last week 19-16 vs PIT). LB Zack Baun IR. CB Jonathan Jones OUT, LB Arnold Ebiketie OUT. CB Quinyon Mitchell upgraded, expected to play. FOX listed Saquon Barkley questionable (last game 8 rush yds on 2 att). DAL OUT: TE Jake Ferguson (knee/ankle), WR Jonathan Mingo, S P.J. Locke (concussion), G Tyler Booker. CB DaRon Bland IR.",
     "KCBUF": "KC OUT: RB Kenneth Walker III (groin) — Emmett Johnson is the lead back (105 and 101 rush last two on 23/22 att). OT Jaylon Moore (ankle), DT Omarr Norman-Lott. TE Noah Gray questionable. BUF: no one listed Out on the latest Thursday ESPN/CLEATZ report. Q: TE Dalton Kincaid (thumb/ankle), CB Christian Benford (groin), DT T.J. Sanders, LB Dorian Williams, G O'Cyrus Torrence. Joshua Palmer IR. D.J. Moore is now a Bill."
   },
-  "nflBoardPath": "nfl-20261129-board.json",
+  "nflBoardPath": "nfl-20261129-pm-board.json",
   "cfbSummary": "CFB Rivalry Saturday (FBS), Nov 28: 53 games. 0 CLEARED. Kalshi has no CFB player props. Top flag: Dilin Jones (LSU) under 22.5 rec yds −112 FanDuel vs Pinnacle 19.5 — 56% Pin-cal fair, +6% EV, the only card clearing every price gate (unsourced; form MC disagrees 35%). Sourced GAUGE: Cole Tabb o69.5 rush (Brucie), LaNorris Sellers o209.5 pass (THE PROP MARKET), Jayden Maiava o1.5 pass TDs (To The Window), plus LIVE Kenny Darby o rec yds (@G5Jake) and Bryce Underwood o pass yds. 2 board cards are LIVE/STARTED. QB flags: UCLA (Dieffenbach GTD), GT (Mendoza GTD/Knowles), Clemson (Pearman), Oregon (Raiola), Duke (Walker out).",
   "cfbBoardPath": "cfb-20261128-board.json",
   "cfbGames": [
