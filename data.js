@@ -53,8 +53,8 @@ window.BET_BOARD_DATA = {
     "cleared": "4-5-0",
     "gauge": "30-27-0",
     "nearMiss": "207-190-3",
-    "checkedAt": "2:20 PM CT",
-    "checkedAtIso": "2026-11-30T14:20:02-06:00",
+    "checkedAt": "3:32 PM CT",
+    "checkedAtIso": "2026-11-30T15:32:37-06:00",
     "label": "Graded record (ESPN finals): CLEARED 4-5-0 · GAUGE 30-27-0 · Near misses 207-190-3 (separate) · n=66"
   },
   "todaysGauge": {
@@ -251,7 +251,7 @@ window.BET_BOARD_DATA = {
       },
       "pending": 9,
       "ungraded": 55,
-      "updatedAt": "2026-11-30T14:20:02-06:00"
+      "updatedAt": "2026-11-30T15:32:37-06:00"
     },
     "recent": [
       {
