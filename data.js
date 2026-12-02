@@ -1,14 +1,14 @@
 /* Auto-generated companion to data.json for file:// fallback.
    Publishers must update BOTH data.json and this file together. */
 window.BET_BOARD_DATA = {
-  "updatedAt": "2026-12-02T14:34:47.096992-06:00",
-  "updatedAtLabel": "Wed Dec 2, 2:34 PM CT",
+  "updatedAt": "2026-12-02T15:15:05.456779-06:00",
+  "updatedAtLabel": "Wed Dec 2, 3:15 PM CT",
   "nearMiss": 0,
   "slate": "Wed Dec 2 2026 — NBA (11 games, 6:00–9:30 PM CT)",
   "sport": "NBA",
   "defaultSport": "NBA",
   "status": "published",
-  "summary": "NBA Wed Dec 2 Top 25 player props (11 games). 0 CLEARED · 25 GAUGE · 0 Near-Miss. There is no lock: nothing cleared the books gates (EV > 0 vs Pinnacle fair, YT ≥3 + X ≥2 + combined ≥5); most-backed prop had 3 sources. Ranked by Pinnacle de-vigged hit chance, EV as tiebreak. Games already tipped are marked LIVE with the pre-game tier. FanDuel price, 50,000-trial Monte Carlo, Kalshi after-fee EV. Research only; no bets placed. Published Wed Dec 2, 10:19 AM CT. | SAFEST RUNGS added Wed Dec 2, 2:34 PM CT: prices for this section re-pulled 2:24 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); the NBA Top 25 above keeps its 10:16 AM CT prices. Rungs are the easier alt lines where the conservative fair hit chance is ≥80% (FanDuel juice capped at −1000). High hit rate at heavy juice is still −EV vs Pinnacle no-vig. 0 CLEARED — every row is GAUGE. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
+  "summary": "NBA Wed Dec 2 Top 25 player props (11 games). 0 CLEARED · 25 GAUGE · 0 Near-Miss. There is no lock: nothing cleared the books gates (EV > 0 vs Pinnacle fair, YT ≥3 + X ≥2 + combined ≥5); most-backed prop had 3 sources. Ranked by Pinnacle de-vigged hit chance, EV as tiebreak. Games already tipped are marked LIVE with the pre-game tier. FanDuel price, 50,000-trial Monte Carlo, Kalshi after-fee EV. Research only; no bets placed. Published Wed Dec 2, 10:19 AM CT. | PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
   "clearedCount": 0,
   "gaugeCount": 25,
   "sports": [
@@ -630,6 +630,7 @@ window.BET_BOARD_DATA = {
     "order": [
       "NBA",
       "NBA Safest rungs",
+      "NBA Best-value props",
       "NFL",
       "CFB"
     ],
@@ -7406,328 +7407,38 @@ window.BET_BOARD_DATA = {
           "gameState": "pre",
           "startCT": "2026-12-02T19:00:00-06:00",
           "timeCT": "7:00 PM CT",
-          "player": "San Antonio Spurs",
-          "prop": "moneyline vs Toronto Raptors",
-          "odds": "-900",
-          "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "85.7%",
-          "evPct": -4.74,
-          "game": "MONEYLINE · TOR @ SA",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "rule": "Source floors (YT ≥3, X ≥2, combined ≥5)",
-              "result": "fail",
-              "reason": "game-pick sources not tallied this pass — 0 counted"
-            },
-            {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
-              "result": "fail",
-              "reason": "FD EV -4.7%"
-            },
-            {
-              "rule": "R16 FD price no worse than −200",
-              "result": "fail",
-              "reason": "FD -900"
-            },
-            {
-              "rule": "Projection",
-              "result": "info",
-              "reason": "San Antonio Spurs margin +14.9 (10th–90th -2.4 to +32.1)"
-            },
-            {
-              "rule": "50k Monte Carlo",
-              "result": "info",
-              "reason": "win 86.7% (model draw) / 85.7% (conservative fair) · expected profit -4.7 per $100 at the FD price · worst losing streak 6 in 50k bets (median 2, p95 3 per 100 bets)"
-            },
-            {
-              "rule": "Kalshi equivalent",
-              "result": "info",
-              "reason": "YES San Antonio Spurs to win · ask 88¢ (bid 86¢, +1.0¢ fee, size 107328) · after-fee EV -3.7%"
-            },
-            {
-              "rule": "Fair method",
-              "result": "info",
-              "reason": "Pinnacle no-vig (exact) ∧ FD de-vig"
-            }
-          ],
-          "passCount": 0,
-          "failCount": 3,
-          "combined": 0.0,
-          "edgeLabel": null
-        },
-        {
-          "rank": 2,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-12-02T18:30:00-06:00",
-          "timeCT": "6:30 PM CT",
-          "player": "Boston Celtics",
-          "prop": "moneyline vs Charlotte Hornets",
-          "odds": "-590",
-          "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "81.9%",
-          "evPct": -4.19,
-          "game": "MONEYLINE · CHA @ BOS",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "rule": "Source floors (YT ≥3, X ≥2, combined ≥5)",
-              "result": "fail",
-              "reason": "game-pick sources not tallied this pass — 0 counted"
-            },
-            {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
-              "result": "fail",
-              "reason": "FD EV -4.2%"
-            },
-            {
-              "rule": "R16 FD price no worse than −200",
-              "result": "fail",
-              "reason": "FD -590"
-            },
-            {
-              "rule": "Projection",
-              "result": "info",
-              "reason": "Boston Celtics margin +12.3 (10th–90th -4.0 to +28.7)"
-            },
-            {
-              "rule": "50k Monte Carlo",
-              "result": "info",
-              "reason": "win 83.4% (model draw) / 81.8% (conservative fair) · expected profit -4.3 per $100 at the FD price · worst losing streak 6 in 50k bets (median 2, p95 4 per 100 bets)"
-            },
-            {
-              "rule": "Kalshi equivalent",
-              "result": "info",
-              "reason": "YES Boston Celtics to win · ask 84¢ (bid 83¢, +1.0¢ fee, size 365767) · after-fee EV -3.6%"
-            },
-            {
-              "rule": "Fair method",
-              "result": "info",
-              "reason": "Pinnacle no-vig (exact) ∧ FD de-vig"
-            }
-          ],
-          "passCount": 0,
-          "failCount": 3,
-          "combined": 0.0,
-          "edgeLabel": null
-        },
-        {
-          "rank": 3,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-12-02T19:00:00-06:00",
-          "timeCT": "7:00 PM CT",
-          "player": "Oklahoma City Thunder",
-          "prop": "moneyline vs Brooklyn Nets",
-          "odds": "-560",
-          "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "81.4%",
-          "evPct": -4.11,
-          "game": "MONEYLINE · BKN @ OKC",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "rule": "Source floors (YT ≥3, X ≥2, combined ≥5)",
-              "result": "fail",
-              "reason": "game-pick sources not tallied this pass — 0 counted"
-            },
-            {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
-              "result": "fail",
-              "reason": "FD EV -4.1%"
-            },
-            {
-              "rule": "R16 FD price no worse than −200",
-              "result": "fail",
-              "reason": "FD -560"
-            },
-            {
-              "rule": "Projection",
-              "result": "info",
-              "reason": "Oklahoma City Thunder margin +12.0 (10th–90th -4.6 to +28.6)"
-            },
-            {
-              "rule": "50k Monte Carlo",
-              "result": "info",
-              "reason": "win 82.6% (model draw) / 81.2% (conservative fair) · expected profit -4.3 per $100 at the FD price · worst losing streak 7 in 50k bets (median 2, p95 4 per 100 bets)"
-            },
-            {
-              "rule": "Kalshi equivalent",
-              "result": "info",
-              "reason": "YES Oklahoma City Thunder to win · ask 83¢ (bid 82¢, +1.0¢ fee, size 391209) · after-fee EV -3.1%"
-            },
-            {
-              "rule": "Fair method",
-              "result": "info",
-              "reason": "Pinnacle no-vig (exact) ∧ FD de-vig"
-            }
-          ],
-          "passCount": 0,
-          "failCount": 3,
-          "combined": 0.0,
-          "edgeLabel": null
-        },
-        {
-          "rank": 4,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-12-02T19:00:00-06:00",
-          "timeCT": "7:00 PM CT",
-          "player": "Atlanta Hawks",
-          "prop": "spread +10.5 vs Indiana Pacers (alt line)",
-          "odds": "-950",
-          "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "85.3%",
-          "evPct": -5.75,
-          "game": "SPREAD · IND @ ATL",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "rule": "Source floors (YT ≥3, X ≥2, combined ≥5)",
-              "result": "fail",
-              "reason": "game-pick sources not tallied this pass — 0 counted"
-            },
-            {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
-              "result": "fail",
-              "reason": "FD EV -5.8%"
-            },
-            {
-              "rule": "R16 FD price no worse than −200",
-              "result": "fail",
-              "reason": "FD -950"
-            },
-            {
-              "rule": "Projection",
-              "result": "info",
-              "reason": "Atlanta Hawks margin +6.0 (10th–90th -9.2 to +21.1)"
-            },
-            {
-              "rule": "50k Monte Carlo",
-              "result": "info",
-              "reason": "win 92.0% (model draw) / 85.3% (conservative fair) · expected profit -5.7 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
-            },
-            {
-              "rule": "Kalshi equivalent",
-              "result": "info",
-              "reason": "none at this exact strike"
-            },
-            {
-              "rule": "Fair method",
-              "result": "info",
-              "reason": "Pinnacle fit ∧ FD pair de-vig"
-            }
-          ],
-          "passCount": 0,
-          "failCount": 3,
-          "combined": 0.0,
-          "edgeLabel": null
-        },
-        {
-          "rank": 5,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-12-02T19:00:00-06:00",
-          "timeCT": "7:00 PM CT",
-          "player": "Milwaukee Bucks",
-          "prop": "spread +23.5 vs New York Knicks (alt line)",
-          "odds": "-950",
-          "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "85.3%",
-          "evPct": -5.75,
-          "game": "SPREAD · NY @ MIL",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "rule": "Source floors (YT ≥3, X ≥2, combined ≥5)",
-              "result": "fail",
-              "reason": "game-pick sources not tallied this pass — 0 counted"
-            },
-            {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
-              "result": "fail",
-              "reason": "FD EV -5.8%"
-            },
-            {
-              "rule": "R16 FD price no worse than −200",
-              "result": "fail",
-              "reason": "FD -950"
-            },
-            {
-              "rule": "Projection",
-              "result": "info",
-              "reason": "Milwaukee Bucks margin -7.5 (10th–90th -23.0 to +8.1)"
-            },
-            {
-              "rule": "50k Monte Carlo",
-              "result": "info",
-              "reason": "win 90.7% (model draw) / 85.0% (conservative fair) · expected profit -6.0 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
-            },
-            {
-              "rule": "Kalshi equivalent",
-              "result": "info",
-              "reason": "none at this exact strike"
-            },
-            {
-              "rule": "Fair method",
-              "result": "info",
-              "reason": "Pinnacle fit ∧ FD pair de-vig"
-            }
-          ],
-          "passCount": 0,
-          "failCount": 3,
-          "combined": 0.0,
-          "edgeLabel": null
-        },
-        {
-          "rank": 6,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-12-02T18:00:00-06:00",
-          "timeCT": "6:00 PM CT",
-          "player": "Memphis Grizzlies",
-          "prop": "spread +19.5 vs Detroit Pistons (alt line)",
+          "player": "Ivica Zubac",
+          "prop": "over 15.5 pts+reb (16+) — safest rung",
           "odds": "-1000",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "85.7%",
-          "evPct": -5.72,
-          "game": "SPREAD · MEM @ DET",
+          "fairLabel": "conservative fair · model 92.0%",
+          "fair": "85.8%",
+          "evPct": -5.66,
+          "game": "PROP · IND @ ATL",
           "yt": 0,
           "ytWho": [],
           "xList": [],
           "xOutside": [],
           "rules": [
             {
-              "rule": "Source floors (YT ≥3, X ≥2, combined ≥5)",
+              "rule": "Source floor YT ≥ 3",
               "result": "fail",
-              "reason": "game-pick sources not tallied this pass — 0 counted"
+              "reason": "YT 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "Source floor X ≥ 2",
               "result": "fail",
-              "reason": "FD EV -5.7%"
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.66%"
             },
             {
               "rule": "R16 FD price no worse than −200",
@@ -7735,44 +7446,64 @@ window.BET_BOARD_DATA = {
               "reason": "FD -1000"
             },
             {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 15.5 (16+) (board line 24.5, FD -106)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 29 (season 25.4), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: yes; teammates out: Tyrese Haliburton (Out, 30 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 80% of last 10 (range 7–32)"
+            },
+            {
               "rule": "Projection",
               "result": "info",
-              "reason": "Memphis Grizzlies margin -3.8 (10th–90th -19.2 to +11.6)"
+              "reason": "25.1 (10th–90th percentile 16–35)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 90.3% (model draw) / 85.7% (conservative fair) · expected profit -5.8 per $100 at the FD price · worst losing streak 7 in 50k bets (median 2, p95 3 per 100 bets)"
+              "reason": "win 92.3% (model draw) / 85.6% (conservative fair) · expected profit -5.88 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
-              "reason": "none at this exact strike"
+              "reason": "none — Kalshi has no combo-stat series"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "Pinnacle fit ∧ FD pair de-vig"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 92.0% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
-          "failCount": 3,
+          "failCount": 5,
           "combined": 0.0,
           "edgeLabel": null
         },
         {
-          "rank": 7,
+          "rank": 2,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-12-02T18:00:00-06:00",
           "timeCT": "6:00 PM CT",
           "player": "Ty Jerome",
-          "prop": "over 14.5 pts+reb (15+) — easier rung (board line 22.5)",
-          "odds": "-900",
+          "prop": "over 14.5 pts+reb (15+) — safest rung",
+          "odds": "-1000",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "84.9%",
-          "evPct": -5.7,
+          "fairLabel": "conservative fair · model 91.6%",
+          "fair": "85.8%",
+          "evPct": -5.6,
           "game": "PROP · MEM @ DET",
           "yt": 0,
           "ytWho": [],
@@ -7795,19 +7526,19 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -5.7%"
+              "reason": "EV -5.60%"
             },
             {
               "rule": "R16 FD price no worse than −200",
               "result": "fail",
-              "reason": "FD -900"
+              "reason": "FD -1000"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 22.5 (FD -125) → easier rung Ty Jerome over 14.5 pts+reb (15+) over 14.5 (15+) at FD -900"
+              "reason": "alt rung over 14.5 (15+) (board line 22.5, FD -122)"
             },
             {
               "rule": "Minutes / role check",
@@ -7817,7 +7548,7 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 90% of last 10 (range 14–33)"
+              "reason": "hit this side/line 90% of last 10 (range 14–33)"
             },
             {
               "rule": "Projection",
@@ -7827,22 +7558,22 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 91.8% (model draw) / 84.9% (conservative fair) · expected profit -5.6 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+              "reason": "win 91.7% (model draw) / 85.7% (conservative fair) · expected profit -5.78 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
               "reason": "none — Kalshi has no combo-stat series"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.8%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.6% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -7851,108 +7582,18 @@ window.BET_BOARD_DATA = {
           "edgeLabel": null
         },
         {
-          "rank": 8,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "startCT": "2026-12-02T18:30:00-06:00",
-          "timeCT": "6:30 PM CT",
-          "player": "Naz Reid",
-          "prop": "over 14.5 pts+reb (15+) — easier rung (board line 22.5)",
-          "odds": "-1000",
-          "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "84.9%",
-          "evPct": -6.64,
-          "game": "PROP · CHA @ BOS",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [
-            {
-              "rule": "Source floor YT ≥ 3",
-              "result": "fail",
-              "reason": "YT 0"
-            },
-            {
-              "rule": "Source floor X ≥ 2",
-              "result": "fail",
-              "reason": "X 0"
-            },
-            {
-              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
-              "result": "fail",
-              "reason": "combined 0"
-            },
-            {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
-              "result": "fail",
-              "reason": "FD EV -6.6%"
-            },
-            {
-              "rule": "R16 FD price no worse than −200",
-              "result": "fail",
-              "reason": "FD -1000"
-            },
-            {
-              "rule": "Board line vs rung",
-              "result": "info",
-              "reason": "board line 22.5 (FD -128) → easier rung Naz Reid over 14.5 pts+reb (15+) over 14.5 (15+) at FD -1000"
-            },
-            {
-              "rule": "Minutes / role check",
-              "result": "info",
-              "reason": "min L5 35.8 (season 31.9), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Dennis Schroder (Out, 30 mpg)"
-            },
-            {
-              "rule": "Last 10 games",
-              "result": "info",
-              "reason": "cleared this rung 100% of last 10 (range 20–38)"
-            },
-            {
-              "rule": "Projection",
-              "result": "info",
-              "reason": "23.7 (10th–90th percentile 15–33)"
-            },
-            {
-              "rule": "Sources",
-              "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
-            },
-            {
-              "rule": "50k Monte Carlo",
-              "result": "info",
-              "reason": "win 91.7% (model draw) / 84.8% (conservative fair) · expected profit -6.8 per $100 at the FD price · worst losing streak 6 in 50k bets (median 2, p95 3 per 100 bets)"
-            },
-            {
-              "rule": "Kalshi equivalent",
-              "result": "info",
-              "reason": "none — Kalshi has no combo-stat series"
-            },
-            {
-              "rule": "Fair method",
-              "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.7%"
-            }
-          ],
-          "passCount": 0,
-          "failCount": 5,
-          "combined": 0.0,
-          "edgeLabel": null
-        },
-        {
-          "rank": 9,
+          "rank": 3,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-12-02T19:00:00-06:00",
           "timeCT": "7:00 PM CT",
           "player": "P.J. Washington",
-          "prop": "over 9.5 pts+reb (10+) — easier rung (board line 16.5)",
+          "prop": "over 9.5 pts+reb (10+) — safest rung",
           "odds": "-800",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "83.1%",
-          "evPct": -6.5,
+          "fairLabel": "conservative fair · model 91.3%",
+          "fair": "83.8%",
+          "evPct": -5.75,
           "game": "PROP · ORL @ DAL",
           "yt": 0,
           "ytWho": [],
@@ -7975,9 +7616,9 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -6.5%"
+              "reason": "EV -5.75%"
             },
             {
               "rule": "R16 FD price no worse than −200",
@@ -7985,9 +7626,9 @@ window.BET_BOARD_DATA = {
               "reason": "FD -800"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 16.5 (FD -112) → easier rung P.J. Washington over 9.5 pts+reb (10+) over 9.5 (10+) at FD -800"
+              "reason": "alt rung over 9.5 (10+) (board line 16.5, FD -111)"
             },
             {
               "rule": "Minutes / role check",
@@ -7997,7 +7638,7 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 100% of last 10 (range 11–32)"
+              "reason": "hit this side/line 100% of last 10 (range 11–32)"
             },
             {
               "rule": "Projection",
@@ -8007,22 +7648,22 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 91.5% (model draw) / 83.0% (conservative fair) · expected profit -6.7 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 4 per 100 bets)"
+              "reason": "win 91.2% (model draw) / 83.9% (conservative fair) · expected profit -5.58 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 4 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
               "reason": "none — Kalshi has no combo-stat series"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.3%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.3% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -8031,18 +7672,18 @@ window.BET_BOARD_DATA = {
           "edgeLabel": null
         },
         {
-          "rank": 10,
+          "rank": 4,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-12-02T19:00:00-06:00",
           "timeCT": "7:00 PM CT",
           "player": "Danny Wolf",
-          "prop": "over 6.5 pts+reb (7+) — easier rung (board line 12.5)",
+          "prop": "over 6.5 pts+reb (7+) — safest rung",
           "odds": "-1000",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "84.9%",
-          "evPct": -6.64,
+          "fairLabel": "conservative fair · model 91.3%",
+          "fair": "85.7%",
+          "evPct": -5.71,
           "game": "PROP · BKN @ OKC",
           "yt": 0,
           "ytWho": [],
@@ -8065,9 +7706,9 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -6.6%"
+              "reason": "EV -5.71%"
             },
             {
               "rule": "R16 FD price no worse than −200",
@@ -8075,9 +7716,9 @@ window.BET_BOARD_DATA = {
               "reason": "FD -1000"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 12.5 (FD -104) → easier rung Danny Wolf over 6.5 pts+reb (7+) over 6.5 (7+) at FD -1000"
+              "reason": "alt rung over 6.5 (7+) (board line 12.5, FD -102)"
             },
             {
               "rule": "Minutes / role check",
@@ -8087,7 +7728,7 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 70% of last 10 (range 5–25)"
+              "reason": "hit this side/line 70% of last 10 (range 5–25)"
             },
             {
               "rule": "Projection",
@@ -8097,22 +7738,22 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 91.3% (model draw) / 84.7% (conservative fair) · expected profit -6.8 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+              "reason": "win 91.3% (model draw) / 85.4% (conservative fair) · expected profit -6.03 per $100 at the quoted price · worst losing streak 6 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
               "reason": "none — Kalshi has no combo-stat series"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.3%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.3% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -8121,19 +7762,19 @@ window.BET_BOARD_DATA = {
           "edgeLabel": null
         },
         {
-          "rank": 11,
+          "rank": 5,
           "tier": "GAUGE",
           "gameState": "pre",
-          "startCT": "2026-12-02T19:00:00-06:00",
-          "timeCT": "7:00 PM CT",
-          "player": "Kel'el Ware",
-          "prop": "over 5.5 rebounds (6+) — easier rung (board line 9.5)",
-          "odds": "-1000",
+          "startCT": "2026-12-02T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Tyrese Maxey",
+          "prop": "over 21.5 pts+reb (22+) — safest rung",
+          "odds": "-850",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "84.9%",
-          "evPct": -6.64,
-          "game": "PROP · NY @ MIL",
+          "fairLabel": "conservative fair · model 91.3%",
+          "fair": "84.3%",
+          "evPct": -5.75,
+          "game": "PROP · DEN @ PHI",
           "yt": 0,
           "ytWho": [],
           "xList": [],
@@ -8155,54 +7796,54 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -6.6%"
+              "reason": "EV -5.75%"
             },
             {
               "rule": "R16 FD price no worse than −200",
               "result": "fail",
-              "reason": "FD -1000"
+              "reason": "FD -850"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 9.5 (FD -128) → easier rung Kel'el Ware over 5.5 rebounds (6+) over 5.5 (6+) at FD -1000"
+              "reason": "alt rung over 21.5 (22+) (board line 31.5, FD -111)"
             },
             {
               "rule": "Minutes / role check",
               "result": "info",
-              "reason": "min L5 25 (season 20.2), starts L5 1/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Myles Turner (Out, 25 mpg)"
+              "reason": "min L5 33 (season 35.4), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: yes; teammates out: Jaylen Brown (Out, 31 mpg), Joel Embiid (Out, 31 mpg), LeBron James (Doubtful, 32 mpg)"
             },
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 70% of last 10 (range 3–14)"
+              "reason": "hit this side/line 70% of last 10 (range 15–34)"
             },
             {
               "rule": "Projection",
               "result": "info",
-              "reason": "10.0 (10th–90th percentile 6–15)"
+              "reason": "32.1 (10th–90th percentile 22–43)"
             },
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 90.6% (model draw) / 84.9% (conservative fair) · expected profit -6.6 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+              "reason": "win 91.3% (model draw) / 84.2% (conservative fair) · expected profit -5.84 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
-              "reason": "YES 6+ (89¢ ask (+0.7¢ fee)) · ask 89¢ (bid 88¢, +0.7¢ fee, size 20, THIN → use a limit) · after-fee EV -5.4%"
+              "reason": "none — Kalshi has no combo-stat series"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.6%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.3% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -8211,18 +7852,108 @@ window.BET_BOARD_DATA = {
           "edgeLabel": null
         },
         {
-          "rank": 12,
+          "rank": 6,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-12-02T19:00:00-06:00",
           "timeCT": "7:00 PM CT",
-          "player": "Allen Graves",
-          "prop": "over 4.5 points (5+) — easier rung (board line 10.5)",
-          "odds": "-900",
+          "player": "Kyrie Irving",
+          "prop": "over 16.5 pts+reb (17+) — safest rung",
+          "odds": "-1000",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "84.6%",
-          "evPct": -6.02,
+          "fairLabel": "conservative fair · model 91.0%",
+          "fair": "85.7%",
+          "evPct": -5.71,
+          "game": "PROP · ORL @ DAL",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.71%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -1000"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 16.5 (17+) (board line 25.5, FD -108)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 30.8 (season 30.8), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Caleb Martin (Doubtful, 24 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 70% of last 10 (range 13–40)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "25.9 (10th–90th percentile 17–36)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 91.0% (model draw) / 85.7% (conservative fair) · expected profit -5.76 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none — Kalshi has no combo-stat series"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 91.0% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 7,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Victor Wembanyama",
+          "prop": "over 29.5 pts+reb (30+) — safest rung",
+          "odds": "-1000",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 90.8%",
+          "fair": "85.7%",
+          "evPct": -5.71,
           "game": "PROP · TOR @ SA",
           "yt": 0,
           "ytWho": [],
@@ -8245,9 +7976,99 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -6.0%"
+              "reason": "EV -5.71%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -1000"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 29.5 (30+) (board line 40.5, FD -118)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 33.2 (season 30.8), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Stephon Castle (Out, 33 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 24–68)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "41.4 (10th–90th percentile 30–54)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 91.0% (model draw) / 85.8% (conservative fair) · expected profit -5.61 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none — Kalshi has no combo-stat series"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.8% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 8,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Allen Graves",
+          "prop": "over 4.5 points (5+) — safest rung",
+          "odds": "-900",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 90.4%",
+          "fair": "85.3%",
+          "evPct": -5.23,
+          "game": "PROP · TOR @ SA",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.23%"
             },
             {
               "rule": "R16 FD price no worse than −200",
@@ -8255,9 +8076,9 @@ window.BET_BOARD_DATA = {
               "reason": "FD -900"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 10.5 (FD -106) → easier rung Allen Graves over 4.5 points (5+) over 4.5 (5+) at FD -900"
+              "reason": "alt rung over 4.5 (5+) (board line 10.5, FD -104)"
             },
             {
               "rule": "Minutes / role check",
@@ -8267,32 +8088,32 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 70% of last 10 (range 0–20)"
+              "reason": "hit this side/line 70% of last 10 (range 0–20)"
             },
             {
               "rule": "Projection",
               "result": "info",
-              "reason": "10.8 (10th–90th percentile 5–18)"
+              "reason": "10.7 (10th–90th percentile 5–18)"
             },
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 90.5% (model draw) / 84.5% (conservative fair) · expected profit -6.1 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 4 per 100 bets)"
+              "reason": "win 90.6% (model draw) / 85.2% (conservative fair) · expected profit -5.37 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
-              "reason": "YES 5+ (87¢ ask (+0.8¢ fee)) · ask 87¢ (bid 85¢, +0.8¢ fee, size 68, THIN → use a limit) · after-fee EV -3.7%"
+              "reason": "YES 5+ · ask 86¢ / bid 85¢ (+0.9¢ fee, ask size 239) · after-fee EV at ask -1.9% · LIMIT BUY ≤ 84¢ → EV +0.3% if filled (resting order; may not fill)"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.5%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.4% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -8301,16 +8122,16 @@ window.BET_BOARD_DATA = {
           "edgeLabel": null
         },
         {
-          "rank": 13,
+          "rank": 9,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-12-02T18:00:00-06:00",
           "timeCT": "6:00 PM CT",
           "player": "Kris Murray",
-          "prop": "over 2.5 points (3+) — easier rung (board line 6.5)",
+          "prop": "over 2.5 points (3+) — safest rung",
           "odds": "-1000",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
+          "fairLabel": "conservative fair · model 90.3%",
           "fair": "85.7%",
           "evPct": -5.78,
           "game": "PROP · MEM @ DET",
@@ -8335,9 +8156,9 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -5.8%"
+              "reason": "EV -5.78%"
             },
             {
               "rule": "R16 FD price no worse than −200",
@@ -8345,9 +8166,9 @@ window.BET_BOARD_DATA = {
               "reason": "FD -1000"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 6.5 (FD -128) → easier rung Kris Murray over 2.5 points (3+) over 2.5 (3+) at FD -1000"
+              "reason": "alt rung over 2.5 (3+) (board line 6.5, FD -128)"
             },
             {
               "rule": "Minutes / role check",
@@ -8357,7 +8178,7 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 80% of last 10 (range 0–15)"
+              "reason": "hit this side/line 80% of last 10 (range 0–15)"
             },
             {
               "rule": "Projection",
@@ -8367,22 +8188,22 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 90.6% (model draw) / 85.7% (conservative fair) · expected profit -5.7 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+              "reason": "win 90.2% (model draw) / 85.7% (conservative fair) · expected profit -5.77 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
               "reason": "none at this exact strike"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.3%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.3% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -8391,18 +8212,18 @@ window.BET_BOARD_DATA = {
           "edgeLabel": null
         },
         {
-          "rank": 14,
+          "rank": 10,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-12-02T18:30:00-06:00",
           "timeCT": "6:30 PM CT",
           "player": "Grayson Allen",
-          "prop": "over 5.5 points (6+) — easier rung (board line 11.5)",
+          "prop": "over 5.5 points (6+) — safest rung",
           "odds": "-900",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "84.1%",
-          "evPct": -6.51,
+          "fairLabel": "conservative fair · model 90.1%",
+          "fair": "84.9%",
+          "evPct": -5.67,
           "game": "PROP · CHA @ BOS",
           "yt": 0,
           "ytWho": [],
@@ -8425,9 +8246,9 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -6.5%"
+              "reason": "EV -5.67%"
             },
             {
               "rule": "R16 FD price no worse than −200",
@@ -8435,9 +8256,9 @@ window.BET_BOARD_DATA = {
               "reason": "FD -900"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 11.5 (FD -112) → easier rung Grayson Allen over 5.5 points (6+) over 5.5 (6+) at FD -900"
+              "reason": "alt rung over 5.5 (6+) (board line 11.5, FD -106)"
             },
             {
               "rule": "Minutes / role check",
@@ -8447,7 +8268,7 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 80% of last 10 (range 0–27)"
+              "reason": "hit this side/line 80% of last 10 (range 0–27)"
             },
             {
               "rule": "Projection",
@@ -8457,22 +8278,22 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 90.1% (model draw) / 84.1% (conservative fair) · expected profit -6.5 per $100 at the FD price · worst losing streak 6 in 50k bets (median 2, p95 4 per 100 bets)"
+              "reason": "win 90.2% (model draw) / 84.7% (conservative fair) · expected profit -5.91 per $100 at the quoted price · worst losing streak 7 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
               "reason": "none at this exact strike"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.1%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 90.1% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -8481,18 +8302,198 @@ window.BET_BOARD_DATA = {
           "edgeLabel": null
         },
         {
-          "rank": 15,
+          "rank": 11,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T18:30:00-06:00",
+          "timeCT": "6:30 PM CT",
+          "player": "Coby White",
+          "prop": "over 9.5 points (10+) — safest rung",
+          "odds": "-900",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 89.7%",
+          "fair": "84.8%",
+          "evPct": -5.74,
+          "game": "PROP · CHA @ BOS",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.74%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -900"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 9.5 (10+) (board line 16.5, FD -115)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 28.2 (season 23.1), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Dennis Schroder (Out, 30 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 7–37)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "17.5 (10th–90th percentile 9–27)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 89.8% (model draw) / 84.8% (conservative fair) · expected profit -5.83 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "YES 10+ · ask 86¢ / bid 85¢ (+0.9¢ fee, ask size 1530) · after-fee EV at ask -2.4% · LIMIT BUY ≤ 83¢ → EV +1.0% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 89.7% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 12,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Kyle Kuzma",
+          "prop": "over 6.5 points (7+) — safest rung",
+          "odds": "-1000",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 89.3%",
+          "fair": "85.0%",
+          "evPct": -6.51,
+          "game": "PROP · NY @ MIL",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -6.51%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -1000"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 6.5 (7+) (board line 12.5, FD -112)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 30.4 (season 27.9), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Myles Turner (Out, 25 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 5–26)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "13.3 (10th–90th percentile 6–21)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 89.2% (model draw) / 85.1% (conservative fair) · expected profit -6.40 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 89.3% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 13,
           "tier": "GAUGE",
           "gameState": "pre",
           "startCT": "2026-12-02T19:00:00-06:00",
           "timeCT": "7:00 PM CT",
           "player": "Zaccharie Risacher",
-          "prop": "over 3.5 points (4+) — easier rung (board line 8.5)",
+          "prop": "over 3.5 points (4+) — safest rung",
           "odds": "-1000",
           "book": "FanDuel",
-          "fairLabel": "conservative fair",
-          "fair": "85.0%",
-          "evPct": -6.46,
+          "fairLabel": "conservative fair · model 89.0%",
+          "fair": "85.7%",
+          "evPct": -5.78,
           "game": "PROP · ORL @ DAL",
           "yt": 0,
           "ytWho": [],
@@ -8515,9 +8516,9 @@ window.BET_BOARD_DATA = {
               "reason": "combined 0"
             },
             {
-              "rule": "EV > 0 vs Pinnacle no-vig fair",
+              "rule": "EV > 0 vs sharp fair",
               "result": "fail",
-              "reason": "FD EV -6.5%"
+              "reason": "EV -5.78%"
             },
             {
               "rule": "R16 FD price no worse than −200",
@@ -8525,9 +8526,9 @@ window.BET_BOARD_DATA = {
               "reason": "FD -1000"
             },
             {
-              "rule": "Board line vs rung",
+              "rule": "Rung",
               "result": "info",
-              "reason": "board line 8.5 (FD +100) → easier rung Zaccharie Risacher over 3.5 points (4+) over 3.5 (4+) at FD -1000"
+              "reason": "alt rung over 3.5 (4+) (board line 8.5, FD +100)"
             },
             {
               "rule": "Minutes / role check",
@@ -8537,7 +8538,7 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Last 10 games",
               "result": "info",
-              "reason": "cleared this rung 80% of last 10 (range 3–22)"
+              "reason": "hit this side/line 80% of last 10 (range 3–22)"
             },
             {
               "rule": "Projection",
@@ -8547,22 +8548,654 @@ window.BET_BOARD_DATA = {
             {
               "rule": "Sources",
               "result": "info",
-              "reason": "YT 0 · X 0 · web 0 (none backing this prop)"
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
             },
             {
               "rule": "50k Monte Carlo",
               "result": "info",
-              "reason": "win 89.1% (model draw) / 85.0% (conservative fair) · expected profit -6.5 per $100 at the FD price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+              "reason": "win 89.0% (model draw) / 85.6% (conservative fair) · expected profit -5.80 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
             },
             {
-              "rule": "Kalshi equivalent",
+              "rule": "Kalshi equivalent / order book",
               "result": "info",
               "reason": "none at this exact strike"
             },
             {
               "rule": "Fair method",
               "result": "info",
-              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 89.0%"
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 89.0% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 14,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Jared McCain",
+          "prop": "over 7.5 points (8+) — safest rung",
+          "odds": "-850",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 88.9%",
+          "fair": "84.5%",
+          "evPct": -5.58,
+          "game": "PROP · BKN @ OKC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.58%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -850"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 7.5 (8+) (board line 14.5, FD +104)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 29.8 (season 28.0), starts L5 2/5, projected starter: no; injury: not on report / healthy; B2B: no; teammates out: Chet Holmgren (Out, 30 mpg), Jalen Williams (Out, 32 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 100% of last 10 (range 9–23)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "14.5 (10th–90th percentile 7–23)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 88.9% (model draw) / 84.6% (conservative fair) · expected profit -5.49 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 88.9% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 15,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Nickeil Alexander-Walker",
+          "prop": "over 12.5 points (13+) — safest rung",
+          "odds": "-1000",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 88.9%",
+          "fair": "85.8%",
+          "evPct": -5.66,
+          "game": "PROP · IND @ ATL",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.66%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -1000"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 12.5 (13+) (board line 20.5, FD -106)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 30 (season 31.4), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: yes; teammates out: CJ McCollum (Out, 26 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 100% of last 10 (range 16–27)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "21.1 (10th–90th percentile 12–31)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 88.6% (model draw) / 85.9% (conservative fair) · expected profit -5.49 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 88.9% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 16,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Tyler Herro",
+          "prop": "over 12.5 points (13+) — safest rung",
+          "odds": "-1000",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 88.9%",
+          "fair": "85.0%",
+          "evPct": -6.51,
+          "game": "PROP · NY @ MIL",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -6.51%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -1000"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 12.5 (13+) (board line 20.5, FD -112)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 36.2 (season 31.6), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Myles Turner (Out, 25 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 80% of last 10 (range 5–50)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "21.1 (10th–90th percentile 12–31)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 88.6% (model draw) / 84.8% (conservative fair) · expected profit -6.77 per $100 at the quoted price · worst losing streak 6 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 88.9% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 17,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Michael Porter Jr.",
+          "prop": "over 11.5 points (12+) — safest rung",
+          "odds": "-1000",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 88.5%",
+          "fair": "85.7%",
+          "evPct": -5.78,
+          "game": "PROP · BKN @ OKC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0.75"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.78%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -1000"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 11.5 (12+) (board line 18.5, FD -128)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 34.2 (season 33.2), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Nolan Traore (Out, 24 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 80% of last 10 (range 5–25)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "19.7 (10th–90th percentile 11–29)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 1 (TheLines)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 88.5% (model draw) / 85.8% (conservative fair) · expected profit -5.59 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 88.5% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.75,
+          "edgeLabel": null
+        },
+        {
+          "rank": 18,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Domantas Sabonis",
+          "prop": "over 7.5 rebounds (8+) — safest rung",
+          "odds": "-670",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 88.2%",
+          "fair": "81.3%",
+          "evPct": -6.51,
+          "game": "PROP · SAC @ PHX",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [
+            "BigBoiBets92"
+          ],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 1"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 1"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -6.51%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -670"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 7.5 (8+) (board line 11.5, FD -112)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 29.2 (season 32.4), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Zach LaVine (Out, 32 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 80% of last 10 (range 2–19)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "12.0 (10th–90th percentile 7–17)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 1 · web 0 (@BigBoiBets92)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 88.1% (model draw) / 81.2% (conservative fair) · expected profit -6.67 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 4 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "YES 8+ · ask 85¢ / bid 84¢ (+0.9¢ fee, ask size 21, THIN) · after-fee EV at ask -5.3% · LIMIT BUY ≤ 79¢ → EV +0.4% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 88.2% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 1.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 19,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Bennett Stirtz",
+          "prop": "over 3.5 points (4+) — safest rung",
+          "odds": "-580",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 87.8%",
+          "fair": "80.4%",
+          "evPct": -5.78,
+          "game": "PROP · BKN @ OKC",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.78%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -580"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 3.5 (4+) (board line 7.5, FD -128)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 23.8 (season 19.7), starts L5 3/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Chet Holmgren (Out, 30 mpg), Jalen Williams (Out, 32 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 0–21)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "8.6 (10th–90th percentile 3–15)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 87.6% (model draw) / 80.6% (conservative fair) · expected profit -5.56 per $100 at the quoted price · worst losing streak 6 in 50k bets (median 2, p95 4 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 87.8% (primary: FanDuel alt)"
+            }
+          ],
+          "passCount": 0,
+          "failCount": 5,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 20,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Franz Wagner",
+          "prop": "over 15.5 points (16+) — safest rung",
+          "odds": "-1000",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair · model 87.8%",
+          "fair": "85.7%",
+          "evPct": -5.75,
+          "game": "PROP · ORL @ DAL",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -5.75%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "fail",
+              "reason": "FD -1000"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 15.5 (16+) (board line 23.5, FD -113)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 34.6 (season 36.2), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Paolo Banchero (Out, 34 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 100% of last 10 (range 16–38)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "24.4 (10th–90th percentile 15–35)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 88.0% (model draw) / 85.6% (conservative fair) · expected profit -5.88 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair); Pinnacle-calibrated model 87.8% (primary: FanDuel alt)"
             }
           ],
           "passCount": 0,
@@ -8570,11 +9203,917 @@ window.BET_BOARD_DATA = {
           "combined": 0.0,
           "edgeLabel": null
         }
+      ],
+      "NBA Best-value props": [
+        {
+          "rank": 1,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Jeremiah Fears",
+          "prop": "under 7.5 assists — best value",
+          "odds": "Kalshi NO 78¢",
+          "book": "Kalshi",
+          "fairLabel": "conservative fair",
+          "fair": "79.1%",
+          "evPct": -0.23,
+          "game": "PROP · LAL @ NO",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs Kalshi-implied fair (no Pinnacle line at this strike)",
+              "result": "fail",
+              "reason": "EV -0.23%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "n/a (Kalshi-priced)"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "Kalshi strike (board line 5.5, FD -146)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 35.2 (season 31.2), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Herbert Jones (Out, 28 mpg), Dejounte Murray (Out, 31 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 80% of last 10 (range 4–11)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "5.5 (10th–90th percentile 2–9)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 79.0% (model draw) / 78.8% (conservative fair) · expected profit -0.61 per $100 at the quoted price · worst losing streak 8 in 50k bets (median 3, p95 4 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "NO 8+ · ask 78¢ / bid 77¢ (+1.3¢ fee, ask size 10, THIN) · after-fee EV at ask -0.2% · LIMIT BUY ≤ 77¢ → EV +0.2% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Kalshi scan fair (primary: Kalshi)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 2,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Keegan Murray",
+          "prop": "under 7.5 rebounds — best value",
+          "odds": "Kalshi NO 83¢",
+          "book": "Kalshi",
+          "fairLabel": "conservative fair",
+          "fair": "83.6%",
+          "evPct": -0.48,
+          "game": "PROP · SAC @ PHX",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs Kalshi-implied fair (no Pinnacle line at this strike)",
+              "result": "fail",
+              "reason": "EV -0.48%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "n/a (Kalshi-priced)"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "Kalshi strike (board line 4.5, FD +104)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 34.6 (season 31.2), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Zach LaVine (Out, 32 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 1–12)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "5.0 (10th–90th percentile 2–8)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 83.9% (model draw) / 83.4% (conservative fair) · expected profit -0.77 per $100 at the quoted price · worst losing streak 5 in 50k bets (median 2, p95 4 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "NO 8+ · ask 83¢ / bid 82¢ (+1.0¢ fee, ask size 17, THIN) · after-fee EV at ask -0.5% · LIMIT BUY ≤ 81¢ → EV +0.7% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Kalshi scan fair (primary: Kalshi)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 3,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Domantas Sabonis",
+          "prop": "over 24.5 pts+reb (25+) — best value",
+          "odds": "-128",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair",
+          "fair": "55.8%",
+          "evPct": -0.61,
+          "game": "PROP · SAC @ PHX",
+          "yt": 1,
+          "ytWho": [
+            "SKYWALKER SPORTS"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 1"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -0.61%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "FD -128"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 24.5 (board line) (board line 24.5, FD -128)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 29.2 (season 32.4), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Zach LaVine (Out, 32 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 60% of last 10 (range 2–37)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "26.1 (10th–90th percentile 17–36)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 1 · X 0 · web 0 (SKYWALKER SPORTS)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 55.8% (model draw) / 55.5% (conservative fair) · expected profit -1.11 per $100 at the quoted price · worst losing streak 11 in 50k bets (median 5, p95 8 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none — Kalshi has no combo-stat series"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Pin-cal from Pinnacle component lines (points+rebounds) (primary: FanDuel main)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 1.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 4,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Kelly Oubre Jr",
+          "prop": "over 12.5 points (13+) — best value",
+          "odds": "-130",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair",
+          "fair": "56.1%",
+          "evPct": -0.74,
+          "game": "PROP · IND @ ATL",
+          "yt": 1,
+          "ytWho": [
+            "RiskMode"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 1.75"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -0.74%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "FD -130"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "alt rung over 12.5 (board line) (board line 12.5, FD -130)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 28 (season 25.3), starts L5 4/5, projected starter: yes; injury: not on report / healthy; B2B: yes; teammates out: Tyrese Haliburton (Out, 30 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 8–20)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "14.1 (10th–90th percentile 7–22)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 1 · X 0 · web 1 (RiskMode, Basketball Sphere)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 56.5% (model draw) / 56.4% (conservative fair) · expected profit -0.30 per $100 at the quoted price · worst losing streak 12 in 50k bets (median 5, p95 8 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Pinnacle no-vig (exact line) (primary: FanDuel main)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 1.75,
+          "edgeLabel": null
+        },
+        {
+          "rank": 5,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Zion Williamson",
+          "prop": "under 9.5 rebounds — best value",
+          "odds": "Kalshi NO 89¢",
+          "book": "Kalshi",
+          "fairLabel": "conservative fair",
+          "fair": "88.9%",
+          "evPct": -0.87,
+          "game": "PROP · LAL @ NO",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs Kalshi-implied fair (no Pinnacle line at this strike)",
+              "result": "fail",
+              "reason": "EV -0.87%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "n/a (Kalshi-priced)"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "Kalshi strike (board line 5.5, FD +100)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 35.6 (season 33.1), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Herbert Jones (Out, 28 mpg), Dejounte Murray (Out, 31 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 4–12)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "5.9 (10th–90th percentile 3–10)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 89.6% (model draw) / 89.1% (conservative fair) · expected profit -0.70 per $100 at the quoted price · worst losing streak 4 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "NO 10+ · ask 89¢ / bid 88¢ (+0.7¢ fee, ask size 10, THIN) · after-fee EV at ask -0.9% · LIMIT BUY ≤ 87¢ → EV +1.0% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Kalshi scan fair (primary: Kalshi)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 6,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Jaylen Wells",
+          "prop": "under 3.5 made threes — best value",
+          "odds": "Kalshi NO 89¢",
+          "book": "Kalshi",
+          "fairLabel": "conservative fair",
+          "fair": "88.9%",
+          "evPct": -0.88,
+          "game": "PROP · MEM @ DET",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs Kalshi-implied fair (no Pinnacle line at this strike)",
+              "result": "fail",
+              "reason": "EV -0.88%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "n/a (Kalshi-priced)"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "Kalshi strike (board line 1.5, FD -115)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 25.2 (season 26.4), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: yes; teammates out: Cameron Boozer (Out, 31 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 0–4)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "1.7 (10th–90th percentile 0–4)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 88.8% (model draw) / 88.8% (conservative fair) · expected profit -0.96 per $100 at the quoted price · worst losing streak 4 in 50k bets (median 2, p95 3 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "NO 4+ · ask 89¢ / bid 88¢ (+0.7¢ fee, ask size 10, THIN) · after-fee EV at ask -0.9% · LIMIT BUY ≤ 87¢ → EV +1.0% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Kalshi scan fair (primary: Kalshi)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 7,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Allen Graves",
+          "prop": "under 16.5 pts+reb — best value",
+          "odds": "-125",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair",
+          "fair": "55.0%",
+          "evPct": -0.92,
+          "game": "PROP · TOR @ SA",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -0.92%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "FD -125"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "FanDuel main line"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 29.8 (season 18.6), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: yes; teammates out: RJ Barrett (Out, 35 mpg), Kawhi Leonard (Out, 26 mpg), Collin Murray-Boyles (Out, 26 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 60% of last 10 (range 2–30)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "16.3 (10th–90th percentile 9–24)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 55.4% (model draw) / 55.4% (conservative fair) · expected profit -0.37 per $100 at the quoted price · worst losing streak 15 in 50k bets (median 5, p95 8 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none — Kalshi has no combo-stat series"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Pin-cal from Pinnacle component lines (points+rebounds) (primary: FanDuel main)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 8,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Victor Wembanyama",
+          "prop": "under 34.5 points — best value",
+          "odds": "Kalshi NO 72¢",
+          "book": "Kalshi",
+          "fairLabel": "conservative fair",
+          "fair": "72.7%",
+          "evPct": -1.07,
+          "game": "PROP · TOR @ SA",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs Kalshi-implied fair (no Pinnacle line at this strike)",
+              "result": "fail",
+              "reason": "EV -1.07%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "n/a (Kalshi-priced)"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "Kalshi strike (board line 29.5, FD -125)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 33.2 (season 30.8), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Stephon Castle (Out, 33 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 60% of last 10 (range 12–50)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "29.7 (10th–90th percentile 19–41)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 72.9% (model draw) / 72.6% (conservative fair) · expected profit -1.28 per $100 at the quoted price · worst losing streak 9 in 50k bets (median 3, p95 5 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "NO 35+ · ask 72¢ / bid 71¢ (+1.5¢ fee, ask size 15, THIN) · after-fee EV at ask -1.1% · LIMIT BUY ≤ 70¢ → EV +1.0% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Kalshi scan fair (primary: Kalshi)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 9,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Wendell Carter Jr.",
+          "prop": "under 8.5 rebounds — best value",
+          "odds": "-140",
+          "book": "FanDuel",
+          "fairLabel": "conservative fair",
+          "fair": "57.7%",
+          "evPct": -1.11,
+          "game": "PROP · ORL @ DAL",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs sharp fair",
+              "result": "fail",
+              "reason": "EV -1.11%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "FD -140"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "FanDuel main line"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 32.8 (season 32.4), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no; teammates out: Paolo Banchero (Out, 34 mpg)"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 70% of last 10 (range 3–13)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "8.1 (10th–90th percentile 4–12)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 57.5% (model draw) / 57.5% (conservative fair) · expected profit -1.41 per $100 at the quoted price · worst losing streak 13 in 50k bets (median 5, p95 8 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "none at this exact strike"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Pinnacle no-vig (exact line) (primary: FanDuel main)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        },
+        {
+          "rank": 10,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-02T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Luka Doncic",
+          "prop": "under 39.5 points — best value",
+          "odds": "Kalshi NO 75¢",
+          "book": "Kalshi",
+          "fairLabel": "conservative fair",
+          "fair": "75.5%",
+          "evPct": -1.23,
+          "game": "PROP · LAL @ NO",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "Source floor YT ≥ 3",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined ≥ 5 (YT + X + 0.75×web)",
+              "result": "fail",
+              "reason": "combined 0"
+            },
+            {
+              "rule": "EV > 0 vs Kalshi-implied fair (no Pinnacle line at this strike)",
+              "result": "fail",
+              "reason": "EV -1.23%"
+            },
+            {
+              "rule": "R16 FD price no worse than −200",
+              "result": "pass",
+              "reason": "n/a (Kalshi-priced)"
+            },
+            {
+              "rule": "Rung",
+              "result": "info",
+              "reason": "Kalshi strike (board line 33.5, FD -130)"
+            },
+            {
+              "rule": "Minutes / role check",
+              "result": "info",
+              "reason": "min L5 36.2 (season 36.3), starts L5 5/5, projected starter: yes; injury: not on report / healthy; B2B: no"
+            },
+            {
+              "rule": "Last 10 games",
+              "result": "info",
+              "reason": "hit this side/line 90% of last 10 (range 25–43)"
+            },
+            {
+              "rule": "Projection",
+              "result": "info",
+              "reason": "33.5 (10th–90th percentile 22–46)"
+            },
+            {
+              "rule": "Sources",
+              "result": "info",
+              "reason": "YT 0 · X 0 · web 0 (none backing this prop in the existing scrape)"
+            },
+            {
+              "rule": "50k Monte Carlo",
+              "result": "info",
+              "reason": "win 75.4% (model draw) / 75.4% (conservative fair) · expected profit -1.26 per $100 at the quoted price · worst losing streak 7 in 50k bets (median 3, p95 5 per 100 bets)"
+            },
+            {
+              "rule": "Kalshi equivalent / order book",
+              "result": "info",
+              "reason": "NO 40+ · ask 75¢ / bid 74¢ (+1.4¢ fee, ask size 20, THIN) · after-fee EV at ask -1.2% · LIMIT BUY ≤ 73¢ → EV +0.6% if filled (resting order; may not fill)"
+            },
+            {
+              "rule": "Fair method",
+              "result": "info",
+              "reason": "Kalshi scan fair (primary: Kalshi)"
+            }
+          ],
+          "passCount": 1,
+          "failCount": 4,
+          "combined": 0.0,
+          "edgeLabel": null
+        }
       ]
     },
-    "updatedAtLabel": "Wed Dec 2, 2:34 PM CT",
+    "updatedAtLabel": "Wed Dec 2, 3:15 PM CT",
     "engine": "Pin-cal 50k MC + form/matchup 50k MC + Kalshi after-fee + safest 80% rungs + 10-book gates (BOOKS-RULES-v2)",
-    "note": "NBA Wednesday Dec 2 — 11 games. FanDuel price, Pinnacle no-vig fair (exact line or Pin-cal), 50,000-trial MC, form MC, Kalshi after-fee EV and safest 80%+ rungs. Top 25 ranked by de-vigged hit chance among props with at least one firm capper single; book-only filler is labelled. NFL MNF and CFB tabs are unchanged. No bet is a lock. Research only; no bets placed. | SAFEST RUNGS added Wed Dec 2, 2:34 PM CT: prices for this section re-pulled 2:24 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); the NBA Top 25 above keeps its 10:16 AM CT prices. Rungs are the easier alt lines where the conservative fair hit chance is ≥80% (FanDuel juice capped at −1000). High hit rate at heavy juice is still −EV vs Pinnacle no-vig. 0 CLEARED — every row is GAUGE. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
+    "note": "NBA Wednesday Dec 2 — 11 games. FanDuel price, Pinnacle no-vig fair (exact line or Pin-cal), 50,000-trial MC, form MC, Kalshi after-fee EV and safest 80%+ rungs. Top 25 ranked by de-vigged hit chance among props with at least one firm capper single; book-only filler is labelled. NFL MNF and CFB tabs are unchanged. No bet is a lock. Research only; no bets placed. | PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
     "noEdgeNote": "0 CLEARED if no card beat both the source floors and the 10-book price gates at the observed FanDuel / Kalshi prices.",
     "emptyText": {
       "CFB": "No CFB player-prop board yet.",
@@ -8582,7 +10121,7 @@ window.BET_BOARD_DATA = {
     }
   },
   "siteName": "Bearish Bulls Picks",
-  "propsNote": "NBA Wed Dec 2 Top 25 player props (11 games). 0 CLEARED · 25 GAUGE · 0 Near-Miss. There is no lock: nothing cleared the books gates (EV > 0 vs Pinnacle fair, YT ≥3 + X ≥2 + combined ≥5); most-backed prop had 3 sources. Ranked by Pinnacle de-vigged hit chance, EV as tiebreak. Games already tipped are marked LIVE with the pre-game tier. FanDuel price, 50,000-trial Monte Carlo, Kalshi after-fee EV. Research only; no bets placed. Published Wed Dec 2, 10:19 AM CT. | SAFEST RUNGS added Wed Dec 2, 2:34 PM CT: prices for this section re-pulled 2:24 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); the NBA Top 25 above keeps its 10:16 AM CT prices. Rungs are the easier alt lines where the conservative fair hit chance is ≥80% (FanDuel juice capped at −1000). High hit rate at heavy juice is still −EV vs Pinnacle no-vig. 0 CLEARED — every row is GAUGE. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
+  "propsNote": "NBA Wed Dec 2 Top 25 player props (11 games). 0 CLEARED · 25 GAUGE · 0 Near-Miss. There is no lock: nothing cleared the books gates (EV > 0 vs Pinnacle fair, YT ≥3 + X ≥2 + combined ≥5); most-backed prop had 3 sources. Ranked by Pinnacle de-vigged hit chance, EV as tiebreak. Games already tipped are marked LIVE with the pre-game tier. FanDuel price, 50,000-trial Monte Carlo, Kalshi after-fee EV. Research only; no bets placed. Published Wed Dec 2, 10:19 AM CT. | PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
   "defaultSub": {
     "NBA": "props"
   },
@@ -8676,78 +10215,82 @@ window.BET_BOARD_DATA = {
         "note": "Includes Kalshi rungs, which cannot be parlayed on Kalshi: the figure is the chance that every position wins if bought separately. 50k Gaussian copula: same player ρ=0.50, teammates ρ=−0.10, opponents in one game ρ=+0.08, different games ρ=0; compared with ρ=0."
       },
       {
-        "title": "NBA Safest rungs · Parlay A · 3 props, cross-game (highest Pinnacle-calibrated fair): Ty Jerome over 14.5 pts+reb (15+) (FD -900, fair 84.9%) + Naz Reid over 14.5 pts+reb (15+) (FD -1000, fair 84.9%) + P.J. Washington over 9.5 pts+reb (10+) (FD -800, fair 83.1%)",
+        "title": "NBA Safest rungs · Parlay A · safest rungs, 3 legs cross-game: Ivica Zubac over 15.5 pts+reb (16+) (FD -1000, fair 85.8%) + Ty Jerome over 14.5 pts+reb (15+) (FD -1000, fair 85.8%) + P.J. Washington over 9.5 pts+reb (10+) (FD -800, fair 83.8%)",
         "cells": [
           {
             "label": "MC hit (corr)",
-            "value": "60.2%"
+            "value": "61.7%"
           },
           {
             "label": "MC hit (indep)",
-            "value": "59.8%"
+            "value": "61.6%"
           },
           {
             "label": "Fair payout",
-            "value": "1.66x"
+            "value": "1.62x"
           },
           {
-            "label": "Exp. profit / $100 at FD parlay",
-            "value": "-17.2"
+            "label": "Exp. profit / $100 at FD product",
+            "value": "-16.0"
           },
           {
             "label": "Worst losing streak (100 parlays)",
             "value": "median 4 · p95 7"
           }
         ],
-        "note": "Cross-game, so FanDuel prices the parlay at the product of the singles. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Each leg is heavy juice, so the parlay is −EV even though it hits often."
+        "note": "Cross-game, so FanDuel prices it at the product of the singles. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Every leg is heavy juice: high hit rate, still −EV."
       },
       {
-        "title": "NBA Safest rungs · Parlay B · top moneyline + 1 prop, cross-game: San Antonio Spurs moneyline (FD -900, fair 85.7%) + Ty Jerome over 14.5 pts+reb (15+) (FD -900, fair 84.9%)",
+        "title": "NBA Safest rungs · Parlay B · best-value legs, 3 legs cross-game (FanDuel-priced): Domantas Sabonis over 24.5 pts+reb (25+) (FD -128, fair 55.8%) + Kelly Oubre Jr over 12.5 points (13+) (FD -130, fair 56.1%) + Allen Graves under 16.5 pts+reb (FD -125, fair 55.0%)",
         "cells": [
           {
             "label": "MC hit (corr)",
-            "value": "72.7%"
+            "value": "17.5%"
           },
           {
             "label": "MC hit (indep)",
-            "value": "72.5%"
+            "value": "17.3%"
           },
           {
             "label": "Fair payout",
-            "value": "1.38x"
+            "value": "5.73x"
           },
           {
-            "label": "Exp. profit / $100 at FD parlay",
-            "value": "-10.3"
+            "label": "Exp. profit / $100 at FD product",
+            "value": "-0.9"
           },
           {
             "label": "Worst losing streak (100 parlays)",
-            "value": "median 3 · p95 5"
+            "value": "median 16 · p95 29"
           }
         ],
-        "note": "Moneyline favourite plus the best prop from a different game. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. "
+        "note": "Built from the best-value list (legs closest to break-even/+EV at FanDuel). Cross-game, priced at the FanDuel product. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. "
       },
       {
-        "title": "NBA Safest rungs · Parlay C · same-game pair (correlation check): Kris Murray over 2.5 points (3+) (FD -1000, fair 85.7%) + Daniss Jenkins over 8.5 points (9+) (FD -900, fair 84.9%)",
+        "title": "NBA Safest rungs · Parlay C · same-game pair (correlation check): Kyrie Irving over 16.5 pts+reb (17+) (FD -1000, fair 85.7%) + Franz Wagner over 15.5 points (16+) (FD -1000, fair 85.7%)",
         "cells": [
           {
             "label": "MC hit (corr)",
-            "value": "73.4%"
+            "value": "73.6%"
           },
           {
             "label": "MC hit (indep)",
-            "value": "72.5%"
+            "value": "73.7%"
           },
           {
             "label": "Fair payout",
             "value": "1.36x"
           },
           {
+            "label": "Exp. profit / $100 (straight-product reference)",
+            "value": "-10.9"
+          },
+          {
             "label": "Worst losing streak (100 parlays)",
             "value": "median 3 · p95 5"
           }
         ],
-        "note": "Same game: FanDuel same-game-parlay pricing is not public, so only the fair payout and the joint probability are shown (no EV). 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Teammates are modelled slightly negative (shared possessions); opponents slightly positive (pace/garbage-time). Straight-bet product shown for reference only; a real SGP price will be lower."
+        "note": "Same game: FanDuel same-game-parlay pricing is not public, so only the joint hit chance and fair payout are shown (EV not computed); the straight-bet product is for reference only. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Opponents are modelled slightly positive (pace / garbage time)."
       }
     ]
   },
@@ -18260,645 +19803,38 @@ window.BET_BOARD_DATA = {
       "row_id": "nba-2026-12-02-torsa:Dylan Harper:points_assists:over:22.5"
     },
     {
-      "game_id": "nba-2026-12-02-torsa",
-      "game": "TOR@SA",
-      "away": "tor",
-      "home": "sa",
-      "start_time": "2026-12-02T19:00:00-06:00",
-      "line": 0.0,
-      "sport": "NBA",
-      "status": "scheduled",
-      "market_type": "prop",
-      "market": "Safest rung · moneyline",
-      "subject_type": "team",
-      "player": "San Antonio Spurs",
-      "team": "sas",
-      "side": "win",
-      "selection": "San Antonio Spurs moneyline — safest rung",
-      "lane": "likely",
-      "lane_at_publish": "likely",
-      "blockers": [
-        {
-          "code": "GATE",
-          "gate": "sources",
-          "human": "sources: game-pick videos/X not tallied this pass (0 counted)"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "EV -4.7% ≤ 0 vs Pinnacle fair"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "R16: FD -900 beyond -200"
-        }
-      ],
-      "price": {
-        "fair_hit_pct": 85.7,
-        "fair_odds": -601,
-        "fair_source": "pinnacle",
-        "fair_method": "Pinnacle no-vig (exact) ∧ FD de-vig",
-        "price_group": "sharp",
-        "best_price": {
-          "american": -900,
-          "decimal": 1.1111
-        },
-        "best_book": "FanDuel",
-        "ev_pct": -4.74,
-        "breakeven_pct": 90.0,
-        "edge_pp": -4.26,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
-        "orderbook": {
-          "ask": 88,
-          "bid": 86,
-          "depth_at_ask": 107328.37,
-          "thin": false,
-          "limit_for_plus1c": null
-        },
-        "pinnacle_line": null,
-        "projection": 14.9,
-        "proj_range_25_75": null,
-        "proj_range_10_90": [
-          -2.4,
-          32.1
-        ],
-        "form_mc_pct": null,
-        "alts": [
-          {
-            "line": 0.0,
-            "label": "YES San Antonio Spurs to win · ask 88¢ (bid 86¢, +1.0¢ fee, size 107328) · after-fee EV -3.7%",
-            "fair_hit_pct": 85.7,
-            "ev_pct": -3.67,
-            "note": "Kalshi equivalent"
-          }
-        ]
-      },
-      "evidence": {
-        "counted": [],
-        "counts": {
-          "yt": 0,
-          "x": 0,
-          "web": 0,
-          "combined_weighted": 0.0,
-          "combined_raw": 0
-        }
-      },
-      "role": {
-        "last_games": 0,
-        "last": null,
-        "min_l5": null,
-        "min_season": null,
-        "starts_l5": null,
-        "team_outs": [],
-        "opp_outs": [],
-        "b2b": false
-      },
-      "monte_carlo": {
-        "trials": 50000,
-        "win_pct": 86.7,
-        "form_win_pct": 85.7,
-        "exp_profit_per100": -4.74,
-        "streak_med": 2,
-        "streak_p95": 3
-      },
-      "engine": {
-        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
-        "tier": "GAUGE",
-        "books_align_v2": false,
-        "triple_confirm": false
-      },
-      "live": {
-        "flag": false,
-        "detail": null,
-        "score": null,
-        "stat_so_far": null
-      },
-      "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -4.7% vs Pinnacle fair. Research only."
-      ],
-      "sort": {
-        "hit_pct": 85.7,
-        "ev_pct": -4.74,
-        "combined_sources": 0.0,
-        "start_time": "2026-12-02T19:00:00-06:00",
-        "price_group": "sharp",
-        "rank": 101
-      },
-      "row_id": "nba-2026-12-02-torsa:San Antonio Spurs moneyline:moneyline:safest"
-    },
-    {
-      "game_id": "nba-2026-12-02-chabos",
-      "game": "CHA@BOS",
-      "away": "cha",
-      "home": "bos",
-      "start_time": "2026-12-02T18:30:00-06:00",
-      "line": 0.0,
-      "sport": "NBA",
-      "status": "scheduled",
-      "market_type": "prop",
-      "market": "Safest rung · moneyline",
-      "subject_type": "team",
-      "player": "Boston Celtics",
-      "team": "bos",
-      "side": "win",
-      "selection": "Boston Celtics moneyline — safest rung",
-      "lane": "likely",
-      "lane_at_publish": "likely",
-      "blockers": [
-        {
-          "code": "GATE",
-          "gate": "sources",
-          "human": "sources: game-pick videos/X not tallied this pass (0 counted)"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "EV -4.2% ≤ 0 vs Pinnacle fair"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "R16: FD -590 beyond -200"
-        }
-      ],
-      "price": {
-        "fair_hit_pct": 81.9,
-        "fair_odds": -453,
-        "fair_source": "pinnacle",
-        "fair_method": "Pinnacle no-vig (exact) ∧ FD de-vig",
-        "price_group": "sharp",
-        "best_price": {
-          "american": -590,
-          "decimal": 1.1695
-        },
-        "best_book": "FanDuel",
-        "ev_pct": -4.19,
-        "breakeven_pct": 85.5,
-        "edge_pp": -3.59,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
-        "orderbook": {
-          "ask": 84,
-          "bid": 83,
-          "depth_at_ask": 365767.13,
-          "thin": false,
-          "limit_for_plus1c": null
-        },
-        "pinnacle_line": null,
-        "projection": 12.3,
-        "proj_range_25_75": null,
-        "proj_range_10_90": [
-          -4.0,
-          28.7
-        ],
-        "form_mc_pct": null,
-        "alts": [
-          {
-            "line": 0.0,
-            "label": "YES Boston Celtics to win · ask 84¢ (bid 83¢, +1.0¢ fee, size 365767) · after-fee EV -3.6%",
-            "fair_hit_pct": 81.9,
-            "ev_pct": -3.62,
-            "note": "Kalshi equivalent"
-          }
-        ]
-      },
-      "evidence": {
-        "counted": [],
-        "counts": {
-          "yt": 0,
-          "x": 0,
-          "web": 0,
-          "combined_weighted": 0.0,
-          "combined_raw": 0
-        }
-      },
-      "role": {
-        "last_games": 0,
-        "last": null,
-        "min_l5": null,
-        "min_season": null,
-        "starts_l5": null,
-        "team_outs": [],
-        "opp_outs": [],
-        "b2b": false
-      },
-      "monte_carlo": {
-        "trials": 50000,
-        "win_pct": 83.4,
-        "form_win_pct": 81.8,
-        "exp_profit_per100": -4.28,
-        "streak_med": 2,
-        "streak_p95": 4
-      },
-      "engine": {
-        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
-        "tier": "GAUGE",
-        "books_align_v2": false,
-        "triple_confirm": false
-      },
-      "live": {
-        "flag": false,
-        "detail": null,
-        "score": null,
-        "stat_so_far": null
-      },
-      "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -4.2% vs Pinnacle fair. Research only."
-      ],
-      "sort": {
-        "hit_pct": 81.9,
-        "ev_pct": -4.19,
-        "combined_sources": 0.0,
-        "start_time": "2026-12-02T18:30:00-06:00",
-        "price_group": "sharp",
-        "rank": 102
-      },
-      "row_id": "nba-2026-12-02-chabos:Boston Celtics moneyline:moneyline:safest"
-    },
-    {
-      "game_id": "nba-2026-12-02-bknokc",
-      "game": "BKN@OKC",
-      "away": "bkn",
-      "home": "okc",
-      "start_time": "2026-12-02T19:00:00-06:00",
-      "line": 0.0,
-      "sport": "NBA",
-      "status": "scheduled",
-      "market_type": "prop",
-      "market": "Safest rung · moneyline",
-      "subject_type": "team",
-      "player": "Oklahoma City Thunder",
-      "team": "okc",
-      "side": "win",
-      "selection": "Oklahoma City Thunder moneyline — safest rung",
-      "lane": "likely",
-      "lane_at_publish": "likely",
-      "blockers": [
-        {
-          "code": "GATE",
-          "gate": "sources",
-          "human": "sources: game-pick videos/X not tallied this pass (0 counted)"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "EV -4.1% ≤ 0 vs Pinnacle fair"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "R16: FD -560 beyond -200"
-        }
-      ],
-      "price": {
-        "fair_hit_pct": 81.4,
-        "fair_odds": -436,
-        "fair_source": "pinnacle",
-        "fair_method": "Pinnacle no-vig (exact) ∧ FD de-vig",
-        "price_group": "sharp",
-        "best_price": {
-          "american": -560,
-          "decimal": 1.1786
-        },
-        "best_book": "FanDuel",
-        "ev_pct": -4.11,
-        "breakeven_pct": 84.8,
-        "edge_pp": -3.49,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
-        "orderbook": {
-          "ask": 83,
-          "bid": 82,
-          "depth_at_ask": 391208.75,
-          "thin": false,
-          "limit_for_plus1c": null
-        },
-        "pinnacle_line": null,
-        "projection": 12.0,
-        "proj_range_25_75": null,
-        "proj_range_10_90": [
-          -4.6,
-          28.6
-        ],
-        "form_mc_pct": null,
-        "alts": [
-          {
-            "line": 0.0,
-            "label": "YES Oklahoma City Thunder to win · ask 83¢ (bid 82¢, +1.0¢ fee, size 391209) · after-fee EV -3.1%",
-            "fair_hit_pct": 81.4,
-            "ev_pct": -3.14,
-            "note": "Kalshi equivalent"
-          }
-        ]
-      },
-      "evidence": {
-        "counted": [],
-        "counts": {
-          "yt": 0,
-          "x": 0,
-          "web": 0,
-          "combined_weighted": 0.0,
-          "combined_raw": 0
-        }
-      },
-      "role": {
-        "last_games": 0,
-        "last": null,
-        "min_l5": null,
-        "min_season": null,
-        "starts_l5": null,
-        "team_outs": [],
-        "opp_outs": [],
-        "b2b": false
-      },
-      "monte_carlo": {
-        "trials": 50000,
-        "win_pct": 82.6,
-        "form_win_pct": 81.2,
-        "exp_profit_per100": -4.29,
-        "streak_med": 2,
-        "streak_p95": 4
-      },
-      "engine": {
-        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
-        "tier": "GAUGE",
-        "books_align_v2": false,
-        "triple_confirm": false
-      },
-      "live": {
-        "flag": false,
-        "detail": null,
-        "score": null,
-        "stat_so_far": null
-      },
-      "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -4.1% vs Pinnacle fair. Research only."
-      ],
-      "sort": {
-        "hit_pct": 81.4,
-        "ev_pct": -4.11,
-        "combined_sources": 0.0,
-        "start_time": "2026-12-02T19:00:00-06:00",
-        "price_group": "sharp",
-        "rank": 103
-      },
-      "row_id": "nba-2026-12-02-bknokc:Oklahoma City Thunder moneyline:moneyline:safest"
-    },
-    {
       "game_id": "nba-2026-12-02-indatl",
       "game": "IND@ATL",
       "away": "ind",
       "home": "atl",
       "start_time": "2026-12-02T19:00:00-06:00",
-      "line": 10.5,
+      "line": 15.5,
       "sport": "NBA",
       "status": "scheduled",
       "market_type": "prop",
-      "market": "Safest rung · spread",
-      "subject_type": "team",
-      "player": "Atlanta Hawks",
-      "team": "atl",
-      "side": "cover",
-      "selection": "Atlanta Hawks +10.5 — safest rung",
+      "market": "Safest rung · pts+reb",
+      "subject_type": "player",
+      "player": "Ivica Zubac",
+      "team": "ind",
+      "side": "over",
+      "selection": "Ivica Zubac over 15.5 pts+reb (16+) — safest rung",
       "lane": "likely",
       "lane_at_publish": "likely",
       "blockers": [
         {
           "code": "GATE",
           "gate": "sources",
-          "human": "sources: game-pick videos/X not tallied this pass (0 counted)"
+          "human": "YT 0<3"
         },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "R16: FD -950 beyond -200"
-        }
-      ],
-      "price": {
-        "fair_hit_pct": 85.3,
-        "fair_odds": -579,
-        "fair_source": "pinnacle",
-        "fair_method": "Pinnacle fit ∧ FD pair de-vig",
-        "price_group": "sharp",
-        "best_price": {
-          "american": -950,
-          "decimal": 1.1053
-        },
-        "best_book": "FanDuel",
-        "ev_pct": -5.75,
-        "breakeven_pct": 90.5,
-        "edge_pp": -5.21,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
-        "orderbook": null,
-        "pinnacle_line": null,
-        "projection": 6.0,
-        "proj_range_25_75": null,
-        "proj_range_10_90": [
-          -9.2,
-          21.1
-        ],
-        "form_mc_pct": null,
-        "alts": []
-      },
-      "evidence": {
-        "counted": [],
-        "counts": {
-          "yt": 0,
-          "x": 0,
-          "web": 0,
-          "combined_weighted": 0.0,
-          "combined_raw": 0
-        }
-      },
-      "role": {
-        "last_games": 0,
-        "last": null,
-        "min_l5": null,
-        "min_season": null,
-        "starts_l5": null,
-        "team_outs": [],
-        "opp_outs": [],
-        "b2b": false
-      },
-      "monte_carlo": {
-        "trials": 50000,
-        "win_pct": 92.0,
-        "form_win_pct": 85.3,
-        "exp_profit_per100": -5.72,
-        "streak_med": 2,
-        "streak_p95": 3
-      },
-      "engine": {
-        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
-        "tier": "GAUGE",
-        "books_align_v2": false,
-        "triple_confirm": false
-      },
-      "live": {
-        "flag": false,
-        "detail": null,
-        "score": null,
-        "stat_so_far": null
-      },
-      "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -5.8% vs Pinnacle fair. Research only."
-      ],
-      "sort": {
-        "hit_pct": 85.3,
-        "ev_pct": -5.75,
-        "combined_sources": 0.0,
-        "start_time": "2026-12-02T19:00:00-06:00",
-        "price_group": "sharp",
-        "rank": 104
-      },
-      "row_id": "nba-2026-12-02-indatl:Atlanta Hawks +10.5:spread:safest"
-    },
-    {
-      "game_id": "nba-2026-12-02-nymil",
-      "game": "NY@MIL",
-      "away": "ny",
-      "home": "mil",
-      "start_time": "2026-12-02T19:00:00-06:00",
-      "line": 23.5,
-      "sport": "NBA",
-      "status": "scheduled",
-      "market_type": "prop",
-      "market": "Safest rung · spread",
-      "subject_type": "team",
-      "player": "Milwaukee Bucks",
-      "team": "mil",
-      "side": "cover",
-      "selection": "Milwaukee Bucks +23.5 — safest rung",
-      "lane": "likely",
-      "lane_at_publish": "likely",
-      "blockers": [
         {
           "code": "GATE",
           "gate": "sources",
-          "human": "sources: game-pick videos/X not tallied this pass (0 counted)"
+          "human": "X 0<2"
         },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "R16: FD -950 beyond -200"
-        }
-      ],
-      "price": {
-        "fair_hit_pct": 85.3,
-        "fair_odds": -579,
-        "fair_source": "pinnacle",
-        "fair_method": "Pinnacle fit ∧ FD pair de-vig",
-        "price_group": "sharp",
-        "best_price": {
-          "american": -950,
-          "decimal": 1.1053
-        },
-        "best_book": "FanDuel",
-        "ev_pct": -5.75,
-        "breakeven_pct": 90.5,
-        "edge_pp": -5.21,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
-        "orderbook": null,
-        "pinnacle_line": null,
-        "projection": -7.5,
-        "proj_range_25_75": null,
-        "proj_range_10_90": [
-          -23.0,
-          8.1
-        ],
-        "form_mc_pct": null,
-        "alts": []
-      },
-      "evidence": {
-        "counted": [],
-        "counts": {
-          "yt": 0,
-          "x": 0,
-          "web": 0,
-          "combined_weighted": 0.0,
-          "combined_raw": 0
-        }
-      },
-      "role": {
-        "last_games": 0,
-        "last": null,
-        "min_l5": null,
-        "min_season": null,
-        "starts_l5": null,
-        "team_outs": [],
-        "opp_outs": [],
-        "b2b": false
-      },
-      "monte_carlo": {
-        "trials": 50000,
-        "win_pct": 90.7,
-        "form_win_pct": 85.0,
-        "exp_profit_per100": -6.01,
-        "streak_med": 2,
-        "streak_p95": 3
-      },
-      "engine": {
-        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
-        "tier": "GAUGE",
-        "books_align_v2": false,
-        "triple_confirm": false
-      },
-      "live": {
-        "flag": false,
-        "detail": null,
-        "score": null,
-        "stat_so_far": null
-      },
-      "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -5.8% vs Pinnacle fair. Research only."
-      ],
-      "sort": {
-        "hit_pct": 85.3,
-        "ev_pct": -5.75,
-        "combined_sources": 0.0,
-        "start_time": "2026-12-02T19:00:00-06:00",
-        "price_group": "sharp",
-        "rank": 105
-      },
-      "row_id": "nba-2026-12-02-nymil:Milwaukee Bucks +23.5:spread:safest"
-    },
-    {
-      "game_id": "nba-2026-12-02-memdet",
-      "game": "MEM@DET",
-      "away": "mem",
-      "home": "det",
-      "start_time": "2026-12-02T18:00:00-06:00",
-      "line": 19.5,
-      "sport": "NBA",
-      "status": "scheduled",
-      "market_type": "prop",
-      "market": "Safest rung · spread",
-      "subject_type": "team",
-      "player": "Memphis Grizzlies",
-      "team": "mem",
-      "side": "cover",
-      "selection": "Memphis Grizzlies +19.5 — safest rung",
-      "lane": "likely",
-      "lane_at_publish": "likely",
-      "blockers": [
         {
           "code": "GATE",
           "gate": "sources",
-          "human": "sources: game-pick videos/X not tallied this pass (0 counted)"
+          "human": "combined 0<5"
         },
         {
           "code": "GATE",
@@ -18912,28 +19848,28 @@ window.BET_BOARD_DATA = {
         }
       ],
       "price": {
-        "fair_hit_pct": 85.7,
-        "fair_odds": -600,
+        "fair_hit_pct": 85.8,
+        "fair_odds": -602,
         "fair_source": "pinnacle",
-        "fair_method": "Pinnacle fit ∧ FD pair de-vig",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
         "best_price": {
           "american": -1000,
           "decimal": 1.1
         },
         "best_book": "FanDuel",
-        "ev_pct": -5.72,
+        "ev_pct": -5.66,
         "breakeven_pct": 90.9,
-        "edge_pp": -5.2,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "edge_pp": -5.14,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": null,
         "pinnacle_line": null,
-        "projection": -3.8,
+        "projection": 25.1,
         "proj_range_25_75": null,
         "proj_range_10_90": [
-          -19.2,
-          11.6
+          16.0,
+          35.0
         ],
         "form_mc_pct": null,
         "alts": []
@@ -18949,20 +19885,22 @@ window.BET_BOARD_DATA = {
         }
       },
       "role": {
-        "last_games": 0,
+        "last_games": 5,
         "last": null,
-        "min_l5": null,
-        "min_season": null,
-        "starts_l5": null,
-        "team_outs": [],
+        "min_l5": 29,
+        "min_season": 25.4,
+        "starts_l5": 5,
+        "team_outs": [
+          "Tyrese Haliburton (Out, 30 mpg)"
+        ],
         "opp_outs": [],
-        "b2b": false
+        "b2b": true
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 90.3,
-        "form_win_pct": 85.7,
-        "exp_profit_per100": -5.75,
+        "win_pct": 92.3,
+        "form_win_pct": 85.6,
+        "exp_profit_per100": -5.88,
         "streak_med": 2,
         "streak_p95": 3
       },
@@ -18979,17 +19917,17 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -5.7% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.66% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 85.7,
-        "ev_pct": -5.72,
+        "hit_pct": 85.8,
+        "ev_pct": -5.66,
         "combined_sources": 0.0,
-        "start_time": "2026-12-02T18:00:00-06:00",
+        "start_time": "2026-12-02T19:00:00-06:00",
         "price_group": "sharp",
-        "rank": 106
+        "rank": 101
       },
-      "row_id": "nba-2026-12-02-memdet:Memphis Grizzlies +19.5:spread:safest"
+      "row_id": "nba-2026-12-02-indatl:Ivica Zubac over 15.5 pts+reb (16+):prop:safest"
     },
     {
       "game_id": "nba-2026-12-02-memdet",
@@ -19028,30 +19966,30 @@ window.BET_BOARD_DATA = {
         {
           "code": "GATE",
           "gate": "books",
-          "human": "EV -5.7% ≤ 0 vs Pinnacle fair"
+          "human": "EV -5.6% ≤ 0 vs Pinnacle fair"
         },
         {
           "code": "GATE",
           "gate": "books",
-          "human": "R16: FD -900 beyond -200"
+          "human": "R16: FD -1000 beyond -200"
         }
       ],
       "price": {
-        "fair_hit_pct": 84.9,
-        "fair_odds": -561,
+        "fair_hit_pct": 85.8,
+        "fair_odds": -605,
         "fair_source": "pinnacle",
         "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
         "best_price": {
-          "american": -900,
-          "decimal": 1.1111
+          "american": -1000,
+          "decimal": 1.1
         },
         "best_book": "FanDuel",
-        "ev_pct": -5.7,
-        "breakeven_pct": 90.0,
-        "edge_pp": -5.13,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "ev_pct": -5.6,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.08,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": null,
         "pinnacle_line": null,
         "projection": 23.7,
@@ -19087,9 +20025,9 @@ window.BET_BOARD_DATA = {
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 91.8,
-        "form_win_pct": 84.9,
-        "exp_profit_per100": -5.64,
+        "win_pct": 91.7,
+        "form_win_pct": 85.7,
+        "exp_profit_per100": -5.78,
         "streak_med": 2,
         "streak_p95": 3
       },
@@ -19106,144 +20044,17 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -5.7% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.60% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 84.9,
-        "ev_pct": -5.7,
+        "hit_pct": 85.8,
+        "ev_pct": -5.6,
         "combined_sources": 0.0,
         "start_time": "2026-12-02T18:00:00-06:00",
         "price_group": "sharp",
-        "rank": 107
+        "rank": 102
       },
       "row_id": "nba-2026-12-02-memdet:Ty Jerome over 14.5 pts+reb (15+):prop:safest"
-    },
-    {
-      "game_id": "nba-2026-12-02-chabos",
-      "game": "CHA@BOS",
-      "away": "cha",
-      "home": "bos",
-      "start_time": "2026-12-02T18:30:00-06:00",
-      "line": 14.5,
-      "sport": "NBA",
-      "status": "scheduled",
-      "market_type": "prop",
-      "market": "Safest rung · pts+reb",
-      "subject_type": "player",
-      "player": "Naz Reid",
-      "team": "cha",
-      "side": "over",
-      "selection": "Naz Reid over 14.5 pts+reb (15+) — safest rung",
-      "lane": "likely",
-      "lane_at_publish": "likely",
-      "blockers": [
-        {
-          "code": "GATE",
-          "gate": "sources",
-          "human": "YT 0<3"
-        },
-        {
-          "code": "GATE",
-          "gate": "sources",
-          "human": "X 0<2"
-        },
-        {
-          "code": "GATE",
-          "gate": "sources",
-          "human": "combined 0<5"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "EV -6.6% ≤ 0 vs Pinnacle fair"
-        },
-        {
-          "code": "GATE",
-          "gate": "books",
-          "human": "R16: FD -1000 beyond -200"
-        }
-      ],
-      "price": {
-        "fair_hit_pct": 84.9,
-        "fair_odds": -561,
-        "fair_source": "pinnacle",
-        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "price_group": "sharp",
-        "best_price": {
-          "american": -1000,
-          "decimal": 1.1
-        },
-        "best_book": "FanDuel",
-        "ev_pct": -6.64,
-        "breakeven_pct": 90.9,
-        "edge_pp": -6.04,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
-        "orderbook": null,
-        "pinnacle_line": null,
-        "projection": 23.7,
-        "proj_range_25_75": null,
-        "proj_range_10_90": [
-          15.0,
-          33.0
-        ],
-        "form_mc_pct": null,
-        "alts": []
-      },
-      "evidence": {
-        "counted": [],
-        "counts": {
-          "yt": 0,
-          "x": 0,
-          "web": 0,
-          "combined_weighted": 0.0,
-          "combined_raw": 0
-        }
-      },
-      "role": {
-        "last_games": 5,
-        "last": null,
-        "min_l5": 35.8,
-        "min_season": 31.9,
-        "starts_l5": 5,
-        "team_outs": [
-          "Dennis Schroder (Out, 30 mpg)"
-        ],
-        "opp_outs": [],
-        "b2b": false
-      },
-      "monte_carlo": {
-        "trials": 50000,
-        "win_pct": 91.7,
-        "form_win_pct": 84.8,
-        "exp_profit_per100": -6.76,
-        "streak_med": 2,
-        "streak_p95": 3
-      },
-      "engine": {
-        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
-        "tier": "GAUGE",
-        "books_align_v2": false,
-        "triple_confirm": false
-      },
-      "live": {
-        "flag": false,
-        "detail": null,
-        "score": null,
-        "stat_so_far": null
-      },
-      "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -6.6% vs Pinnacle fair. Research only."
-      ],
-      "sort": {
-        "hit_pct": 84.9,
-        "ev_pct": -6.64,
-        "combined_sources": 0.0,
-        "start_time": "2026-12-02T18:30:00-06:00",
-        "price_group": "sharp",
-        "rank": 108
-      },
-      "row_id": "nba-2026-12-02-chabos:Naz Reid over 14.5 pts+reb (15+):prop:safest"
     },
     {
       "game_id": "nba-2026-12-02-orldal",
@@ -19282,7 +20093,7 @@ window.BET_BOARD_DATA = {
         {
           "code": "GATE",
           "gate": "books",
-          "human": "EV -6.5% ≤ 0 vs Pinnacle fair"
+          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
         },
         {
           "code": "GATE",
@@ -19291,8 +20102,8 @@ window.BET_BOARD_DATA = {
         }
       ],
       "price": {
-        "fair_hit_pct": 83.1,
-        "fair_odds": -492,
+        "fair_hit_pct": 83.8,
+        "fair_odds": -517,
         "fair_source": "pinnacle",
         "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
@@ -19301,11 +20112,11 @@ window.BET_BOARD_DATA = {
           "decimal": 1.125
         },
         "best_book": "FanDuel",
-        "ev_pct": -6.5,
+        "ev_pct": -5.75,
         "breakeven_pct": 88.9,
-        "edge_pp": -5.78,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "edge_pp": -5.12,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": null,
         "pinnacle_line": null,
         "projection": 17.1,
@@ -19341,9 +20152,9 @@ window.BET_BOARD_DATA = {
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 91.5,
-        "form_win_pct": 83.0,
-        "exp_profit_per100": -6.67,
+        "win_pct": 91.2,
+        "form_win_pct": 83.9,
+        "exp_profit_per100": -5.58,
         "streak_med": 2,
         "streak_p95": 4
       },
@@ -19360,15 +20171,15 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -6.5% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.75% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 83.1,
-        "ev_pct": -6.5,
+        "hit_pct": 83.8,
+        "ev_pct": -5.75,
         "combined_sources": 0.0,
         "start_time": "2026-12-02T19:00:00-06:00",
         "price_group": "sharp",
-        "rank": 109
+        "rank": 103
       },
       "row_id": "nba-2026-12-02-orldal:P.J. Washington over 9.5 pts+reb (10+):prop:safest"
     },
@@ -19409,7 +20220,7 @@ window.BET_BOARD_DATA = {
         {
           "code": "GATE",
           "gate": "books",
-          "human": "EV -6.6% ≤ 0 vs Pinnacle fair"
+          "human": "EV -5.7% ≤ 0 vs Pinnacle fair"
         },
         {
           "code": "GATE",
@@ -19418,8 +20229,8 @@ window.BET_BOARD_DATA = {
         }
       ],
       "price": {
-        "fair_hit_pct": 84.9,
-        "fair_odds": -561,
+        "fair_hit_pct": 85.7,
+        "fair_odds": -600,
         "fair_source": "pinnacle",
         "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
@@ -19428,11 +20239,11 @@ window.BET_BOARD_DATA = {
           "decimal": 1.1
         },
         "best_book": "FanDuel",
-        "ev_pct": -6.64,
+        "ev_pct": -5.71,
         "breakeven_pct": 90.9,
-        "edge_pp": -6.04,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "edge_pp": -5.18,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": null,
         "pinnacle_line": null,
         "projection": 13.1,
@@ -19469,8 +20280,8 @@ window.BET_BOARD_DATA = {
       "monte_carlo": {
         "trials": 50000,
         "win_pct": 91.3,
-        "form_win_pct": 84.7,
-        "exp_profit_per100": -6.83,
+        "form_win_pct": 85.4,
+        "exp_profit_per100": -6.03,
         "streak_med": 2,
         "streak_p95": 3
       },
@@ -19487,34 +20298,34 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -6.6% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.71% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 84.9,
-        "ev_pct": -6.64,
+        "hit_pct": 85.7,
+        "ev_pct": -5.71,
         "combined_sources": 0.0,
         "start_time": "2026-12-02T19:00:00-06:00",
         "price_group": "sharp",
-        "rank": 110
+        "rank": 104
       },
       "row_id": "nba-2026-12-02-bknokc:Danny Wolf over 6.5 pts+reb (7+):prop:safest"
     },
     {
-      "game_id": "nba-2026-12-02-nymil",
-      "game": "NY@MIL",
-      "away": "ny",
-      "home": "mil",
-      "start_time": "2026-12-02T19:00:00-06:00",
-      "line": 5.5,
+      "game_id": "nba-2026-12-02-denphi",
+      "game": "DEN@PHI",
+      "away": "den",
+      "home": "phi",
+      "start_time": "2026-12-02T18:00:00-06:00",
+      "line": 21.5,
       "sport": "NBA",
       "status": "scheduled",
       "market_type": "prop",
-      "market": "Safest rung · rebounds",
+      "market": "Safest rung · pts+reb",
       "subject_type": "player",
-      "player": "Kel'el Ware",
-      "team": "mil",
+      "player": "Tyrese Maxey",
+      "team": "phi",
       "side": "over",
-      "selection": "Kel'el Ware over 5.5 rebounds (6+) — safest rung",
+      "selection": "Tyrese Maxey over 21.5 pts+reb (22+) — safest rung",
       "lane": "likely",
       "lane_at_publish": "likely",
       "blockers": [
@@ -19536,54 +20347,40 @@ window.BET_BOARD_DATA = {
         {
           "code": "GATE",
           "gate": "books",
-          "human": "EV -6.6% ≤ 0 vs Pinnacle fair"
+          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
         },
         {
           "code": "GATE",
           "gate": "books",
-          "human": "R16: FD -1000 beyond -200"
+          "human": "R16: FD -850 beyond -200"
         }
       ],
       "price": {
-        "fair_hit_pct": 84.9,
-        "fair_odds": -561,
+        "fair_hit_pct": 84.3,
+        "fair_odds": -538,
         "fair_source": "pinnacle",
         "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
         "best_price": {
-          "american": -1000,
-          "decimal": 1.1
+          "american": -850,
+          "decimal": 1.1176
         },
         "best_book": "FanDuel",
-        "ev_pct": -6.64,
-        "breakeven_pct": 90.9,
-        "edge_pp": -6.04,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
-        "orderbook": {
-          "ask": 89,
-          "bid": 88,
-          "depth_at_ask": 20.0,
-          "thin": true,
-          "limit_for_plus1c": null
-        },
+        "ev_pct": -5.75,
+        "breakeven_pct": 89.5,
+        "edge_pp": -5.17,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
         "pinnacle_line": null,
-        "projection": 10.0,
+        "projection": 32.1,
         "proj_range_25_75": null,
         "proj_range_10_90": [
-          6.0,
-          15.0
+          22.0,
+          43.0
         ],
         "form_mc_pct": null,
-        "alts": [
-          {
-            "line": 5.5,
-            "label": "YES 6+ (89¢ ask (+0.7¢ fee)) · ask 89¢ (bid 88¢, +0.7¢ fee, size 20, THIN → use a limit) · after-fee EV -5.4%",
-            "fair_hit_pct": 84.9,
-            "ev_pct": -5.38,
-            "note": "Kalshi equivalent"
-          }
-        ]
+        "alts": []
       },
       "evidence": {
         "counted": [],
@@ -19598,20 +20395,22 @@ window.BET_BOARD_DATA = {
       "role": {
         "last_games": 5,
         "last": null,
-        "min_l5": 25,
-        "min_season": 20.2,
-        "starts_l5": 1,
+        "min_l5": 33,
+        "min_season": 35.4,
+        "starts_l5": 5,
         "team_outs": [
-          "Myles Turner (Out, 25 mpg)"
+          "Jaylen Brown (Out, 31 mpg)",
+          "Joel Embiid (Out, 31 mpg)",
+          "LeBron James (Doubtful, 32 mpg)"
         ],
         "opp_outs": [],
-        "b2b": false
+        "b2b": true
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 90.6,
-        "form_win_pct": 84.9,
-        "exp_profit_per100": -6.57,
+        "win_pct": 91.3,
+        "form_win_pct": 84.2,
+        "exp_profit_per100": -5.84,
         "streak_med": 2,
         "streak_p95": 3
       },
@@ -19628,17 +20427,271 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -6.6% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.75% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 84.9,
-        "ev_pct": -6.64,
+        "hit_pct": 84.3,
+        "ev_pct": -5.75,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T18:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 105
+      },
+      "row_id": "nba-2026-12-02-denphi:Tyrese Maxey over 21.5 pts+reb (22+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-orldal",
+      "game": "ORL@DAL",
+      "away": "orl",
+      "home": "dal",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 16.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · pts+reb",
+      "subject_type": "player",
+      "player": "Kyrie Irving",
+      "team": "dal",
+      "side": "over",
+      "selection": "Kyrie Irving over 16.5 pts+reb (17+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.7% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -1000 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 85.7,
+        "fair_odds": -600,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -1000,
+          "decimal": 1.1
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.71,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.18,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 25.9,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          17.0,
+          36.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 30.8,
+        "min_season": 30.8,
+        "starts_l5": 5,
+        "team_outs": [
+          "Caleb Martin (Doubtful, 24 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 91.0,
+        "form_win_pct": 85.7,
+        "exp_profit_per100": -5.76,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.71% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 85.7,
+        "ev_pct": -5.71,
         "combined_sources": 0.0,
         "start_time": "2026-12-02T19:00:00-06:00",
         "price_group": "sharp",
-        "rank": 111
+        "rank": 106
       },
-      "row_id": "nba-2026-12-02-nymil:Kel'el Ware over 5.5 rebounds (6+):prop:safest"
+      "row_id": "nba-2026-12-02-orldal:Kyrie Irving over 16.5 pts+reb (17+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-torsa",
+      "game": "TOR@SA",
+      "away": "tor",
+      "home": "sa",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 29.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · pts+reb",
+      "subject_type": "player",
+      "player": "Victor Wembanyama",
+      "team": "sa",
+      "side": "over",
+      "selection": "Victor Wembanyama over 29.5 pts+reb (30+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.7% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -1000 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 85.7,
+        "fair_odds": -600,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -1000,
+          "decimal": 1.1
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.71,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.18,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 41.4,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          30.0,
+          54.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 33.2,
+        "min_season": 30.8,
+        "starts_l5": 5,
+        "team_outs": [
+          "Stephon Castle (Out, 33 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 91.0,
+        "form_win_pct": 85.8,
+        "exp_profit_per100": -5.61,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.71% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 85.7,
+        "ev_pct": -5.71,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 107
+      },
+      "row_id": "nba-2026-12-02-torsa:Victor Wembanyama over 29.5 pts+reb (30+):prop:safest"
     },
     {
       "game_id": "nba-2026-12-02-torsa",
@@ -19677,7 +20730,7 @@ window.BET_BOARD_DATA = {
         {
           "code": "GATE",
           "gate": "books",
-          "human": "EV -6.0% ≤ 0 vs Pinnacle fair"
+          "human": "EV -5.2% ≤ 0 vs Pinnacle fair"
         },
         {
           "code": "GATE",
@@ -19686,8 +20739,8 @@ window.BET_BOARD_DATA = {
         }
       ],
       "price": {
-        "fair_hit_pct": 84.6,
-        "fair_odds": -549,
+        "fair_hit_pct": 85.3,
+        "fair_odds": -580,
         "fair_source": "pinnacle",
         "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
@@ -19696,20 +20749,20 @@ window.BET_BOARD_DATA = {
           "decimal": 1.1111
         },
         "best_book": "FanDuel",
-        "ev_pct": -6.02,
+        "ev_pct": -5.23,
         "breakeven_pct": 90.0,
-        "edge_pp": -5.42,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "edge_pp": -4.71,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": {
-          "ask": 87,
+          "ask": 86,
           "bid": 85,
-          "depth_at_ask": 68.0,
-          "thin": true,
-          "limit_for_plus1c": null
+          "depth_at_ask": 239.0,
+          "thin": false,
+          "limit_for_plus1c": 84
         },
         "pinnacle_line": null,
-        "projection": 10.8,
+        "projection": 10.7,
         "proj_range_25_75": null,
         "proj_range_10_90": [
           5.0,
@@ -19719,9 +20772,9 @@ window.BET_BOARD_DATA = {
         "alts": [
           {
             "line": 4.5,
-            "label": "YES 5+ (87¢ ask (+0.8¢ fee)) · ask 87¢ (bid 85¢, +0.8¢ fee, size 68, THIN → use a limit) · after-fee EV -3.7%",
-            "fair_hit_pct": 84.6,
-            "ev_pct": -3.67,
+            "label": "YES 5+ · ask 86¢ / bid 85¢ (+0.9¢ fee, ask size 239) · after-fee EV at ask -1.9% · LIMIT BUY ≤ 84¢ → EV +0.3% if filled (resting order; may not fill)",
+            "fair_hit_pct": 85.3,
+            "ev_pct": -1.85,
             "note": "Kalshi equivalent"
           }
         ]
@@ -19752,11 +20805,11 @@ window.BET_BOARD_DATA = {
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 90.5,
-        "form_win_pct": 84.5,
-        "exp_profit_per100": -6.12,
+        "win_pct": 90.6,
+        "form_win_pct": 85.2,
+        "exp_profit_per100": -5.37,
         "streak_med": 2,
-        "streak_p95": 4
+        "streak_p95": 3
       },
       "engine": {
         "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
@@ -19771,15 +20824,15 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -6.0% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.23% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 84.6,
-        "ev_pct": -6.02,
+        "hit_pct": 85.3,
+        "ev_pct": -5.23,
         "combined_sources": 0.0,
         "start_time": "2026-12-02T19:00:00-06:00",
         "price_group": "sharp",
-        "rank": 112
+        "rank": 108
       },
       "row_id": "nba-2026-12-02-torsa:Allen Graves over 4.5 points (5+):prop:safest"
     },
@@ -19841,9 +20894,9 @@ window.BET_BOARD_DATA = {
         "best_book": "FanDuel",
         "ev_pct": -5.78,
         "breakeven_pct": 90.9,
-        "edge_pp": -5.26,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "edge_pp": -5.25,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": null,
         "pinnacle_line": null,
         "projection": 7.6,
@@ -19879,9 +20932,9 @@ window.BET_BOARD_DATA = {
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 90.6,
+        "win_pct": 90.2,
         "form_win_pct": 85.7,
-        "exp_profit_per100": -5.69,
+        "exp_profit_per100": -5.77,
         "streak_med": 2,
         "streak_p95": 3
       },
@@ -19898,7 +20951,7 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -5.8% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.78% vs fair. Research only."
       ],
       "sort": {
         "hit_pct": 85.7,
@@ -19906,7 +20959,7 @@ window.BET_BOARD_DATA = {
         "combined_sources": 0.0,
         "start_time": "2026-12-02T18:00:00-06:00",
         "price_group": "sharp",
-        "rank": 113
+        "rank": 109
       },
       "row_id": "nba-2026-12-02-memdet:Kris Murray over 2.5 points (3+):prop:safest"
     },
@@ -19947,7 +21000,7 @@ window.BET_BOARD_DATA = {
         {
           "code": "GATE",
           "gate": "books",
-          "human": "EV -6.5% ≤ 0 vs Pinnacle fair"
+          "human": "EV -5.7% ≤ 0 vs Pinnacle fair"
         },
         {
           "code": "GATE",
@@ -19956,8 +21009,8 @@ window.BET_BOARD_DATA = {
         }
       ],
       "price": {
-        "fair_hit_pct": 84.1,
-        "fair_odds": -531,
+        "fair_hit_pct": 84.9,
+        "fair_odds": -562,
         "fair_source": "pinnacle",
         "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
@@ -19966,11 +21019,11 @@ window.BET_BOARD_DATA = {
           "decimal": 1.1111
         },
         "best_book": "FanDuel",
-        "ev_pct": -6.51,
+        "ev_pct": -5.67,
         "breakeven_pct": 90.0,
-        "edge_pp": -5.86,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "edge_pp": -5.1,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": null,
         "pinnacle_line": null,
         "projection": 12.1,
@@ -20006,11 +21059,11 @@ window.BET_BOARD_DATA = {
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 90.1,
-        "form_win_pct": 84.1,
-        "exp_profit_per100": -6.5,
+        "win_pct": 90.2,
+        "form_win_pct": 84.7,
+        "exp_profit_per100": -5.91,
         "streak_med": 2,
-        "streak_p95": 4
+        "streak_p95": 3
       },
       "engine": {
         "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
@@ -20025,17 +21078,285 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -6.5% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.67% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 84.1,
-        "ev_pct": -6.51,
+        "hit_pct": 84.9,
+        "ev_pct": -5.67,
         "combined_sources": 0.0,
         "start_time": "2026-12-02T18:30:00-06:00",
         "price_group": "sharp",
-        "rank": 114
+        "rank": 110
       },
       "row_id": "nba-2026-12-02-chabos:Grayson Allen over 5.5 points (6+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-chabos",
+      "game": "CHA@BOS",
+      "away": "cha",
+      "home": "bos",
+      "start_time": "2026-12-02T18:30:00-06:00",
+      "line": 9.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Coby White",
+      "team": "cha",
+      "side": "over",
+      "selection": "Coby White over 9.5 points (10+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.7% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -900 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 84.8,
+        "fair_odds": -559,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -900,
+          "decimal": 1.1111
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.74,
+        "breakeven_pct": 90.0,
+        "edge_pp": -5.17,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 86,
+          "bid": 85,
+          "depth_at_ask": 1529.53,
+          "thin": false,
+          "limit_for_plus1c": 83
+        },
+        "pinnacle_line": null,
+        "projection": 17.5,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          9.0,
+          27.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 9.5,
+            "label": "YES 10+ · ask 86¢ / bid 85¢ (+0.9¢ fee, ask size 1530) · after-fee EV at ask -2.4% · LIMIT BUY ≤ 83¢ → EV +1.0% if filled (resting order; may not fill)",
+            "fair_hit_pct": 84.8,
+            "ev_pct": -2.38,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 28.2,
+        "min_season": 23.1,
+        "starts_l5": 5,
+        "team_outs": [
+          "Dennis Schroder (Out, 30 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 89.8,
+        "form_win_pct": 84.8,
+        "exp_profit_per100": -5.83,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.74% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 84.8,
+        "ev_pct": -5.74,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T18:30:00-06:00",
+        "price_group": "sharp",
+        "rank": 111
+      },
+      "row_id": "nba-2026-12-02-chabos:Coby White over 9.5 points (10+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-nymil",
+      "game": "NY@MIL",
+      "away": "ny",
+      "home": "mil",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 6.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Kyle Kuzma",
+      "team": "mil",
+      "side": "over",
+      "selection": "Kyle Kuzma over 6.5 points (7+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -6.5% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -1000 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 85.0,
+        "fair_odds": -566,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -1000,
+          "decimal": 1.1
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -6.51,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.91,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 13.3,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          6.0,
+          21.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 30.4,
+        "min_season": 27.9,
+        "starts_l5": 5,
+        "team_outs": [
+          "Myles Turner (Out, 25 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 89.2,
+        "form_win_pct": 85.1,
+        "exp_profit_per100": -6.4,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -6.51% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 85.0,
+        "ev_pct": -6.51,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 112
+      },
+      "row_id": "nba-2026-12-02-nymil:Kyle Kuzma over 6.5 points (7+):prop:safest"
     },
     {
       "game_id": "nba-2026-12-02-orldal",
@@ -20074,7 +21395,7 @@ window.BET_BOARD_DATA = {
         {
           "code": "GATE",
           "gate": "books",
-          "human": "EV -6.5% ≤ 0 vs Pinnacle fair"
+          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
         },
         {
           "code": "GATE",
@@ -20083,8 +21404,8 @@ window.BET_BOARD_DATA = {
         }
       ],
       "price": {
-        "fair_hit_pct": 85.0,
-        "fair_odds": -568,
+        "fair_hit_pct": 85.7,
+        "fair_odds": -597,
         "fair_source": "pinnacle",
         "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "price_group": "sharp",
@@ -20093,11 +21414,11 @@ window.BET_BOARD_DATA = {
           "decimal": 1.1
         },
         "best_book": "FanDuel",
-        "ev_pct": -6.46,
+        "ev_pct": -5.78,
         "breakeven_pct": 90.9,
-        "edge_pp": -5.87,
-        "quote_ts": "2026-12-02T14:24:00-06:00",
-        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 2:24 PM CT.",
+        "edge_pp": -5.25,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
         "orderbook": null,
         "pinnacle_line": null,
         "projection": 8.9,
@@ -20133,9 +21454,9 @@ window.BET_BOARD_DATA = {
       },
       "monte_carlo": {
         "trials": 50000,
-        "win_pct": 89.1,
-        "form_win_pct": 85.0,
-        "exp_profit_per100": -6.54,
+        "win_pct": 89.0,
+        "form_win_pct": 85.6,
+        "exp_profit_per100": -5.8,
         "streak_med": 2,
         "streak_p95": 3
       },
@@ -20152,17 +21473,2228 @@ window.BET_BOARD_DATA = {
         "stat_so_far": null
       },
       "flags": [
-        "Safest-rung section · tier GAUGE — no lock. Heavy-juice rung: high hit chance but EV -6.5% vs Pinnacle fair. Research only."
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.78% vs fair. Research only."
       ],
       "sort": {
-        "hit_pct": 85.0,
-        "ev_pct": -6.46,
+        "hit_pct": 85.7,
+        "ev_pct": -5.78,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 113
+      },
+      "row_id": "nba-2026-12-02-orldal:Zaccharie Risacher over 3.5 points (4+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-bknokc",
+      "game": "BKN@OKC",
+      "away": "bkn",
+      "home": "okc",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 7.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Jared McCain",
+      "team": "okc",
+      "side": "over",
+      "selection": "Jared McCain over 7.5 points (8+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.6% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -850 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 84.5,
+        "fair_odds": -544,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -850,
+          "decimal": 1.1176
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.58,
+        "breakeven_pct": 89.5,
+        "edge_pp": -5.02,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 14.5,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          7.0,
+          23.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 29.8,
+        "min_season": 28.0,
+        "starts_l5": 2,
+        "team_outs": [
+          "Chet Holmgren (Out, 30 mpg)",
+          "Jalen Williams (Out, 32 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 88.9,
+        "form_win_pct": 84.6,
+        "exp_profit_per100": -5.49,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.58% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 84.5,
+        "ev_pct": -5.58,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 114
+      },
+      "row_id": "nba-2026-12-02-bknokc:Jared McCain over 7.5 points (8+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-indatl",
+      "game": "IND@ATL",
+      "away": "ind",
+      "home": "atl",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 12.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Nickeil Alexander-Walker",
+      "team": "atl",
+      "side": "over",
+      "selection": "Nickeil Alexander-Walker over 12.5 points (13+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.7% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -1000 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 85.8,
+        "fair_odds": -602,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -1000,
+          "decimal": 1.1
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.66,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.14,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 21.1,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          12.0,
+          31.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 30,
+        "min_season": 31.4,
+        "starts_l5": 5,
+        "team_outs": [
+          "CJ McCollum (Out, 26 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": true
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 88.6,
+        "form_win_pct": 85.9,
+        "exp_profit_per100": -5.49,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.66% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 85.8,
+        "ev_pct": -5.66,
         "combined_sources": 0.0,
         "start_time": "2026-12-02T19:00:00-06:00",
         "price_group": "sharp",
         "rank": 115
       },
-      "row_id": "nba-2026-12-02-orldal:Zaccharie Risacher over 3.5 points (4+):prop:safest"
+      "row_id": "nba-2026-12-02-indatl:Nickeil Alexander-Walker over 12.5 points (13+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-nymil",
+      "game": "NY@MIL",
+      "away": "ny",
+      "home": "mil",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 12.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Tyler Herro",
+      "team": "mil",
+      "side": "over",
+      "selection": "Tyler Herro over 12.5 points (13+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -6.5% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -1000 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 85.0,
+        "fair_odds": -566,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -1000,
+          "decimal": 1.1
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -6.51,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.91,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 21.1,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          12.0,
+          31.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 36.2,
+        "min_season": 31.6,
+        "starts_l5": 5,
+        "team_outs": [
+          "Myles Turner (Out, 25 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 88.6,
+        "form_win_pct": 84.8,
+        "exp_profit_per100": -6.77,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -6.51% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 85.0,
+        "ev_pct": -6.51,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 116
+      },
+      "row_id": "nba-2026-12-02-nymil:Tyler Herro over 12.5 points (13+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-bknokc",
+      "game": "BKN@OKC",
+      "away": "bkn",
+      "home": "okc",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 11.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Michael Porter Jr.",
+      "team": "bkn",
+      "side": "over",
+      "selection": "Michael Porter Jr. over 11.5 points (12+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0.75<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -1000 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 85.7,
+        "fair_odds": -597,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -1000,
+          "decimal": 1.1
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.78,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.25,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 19.7,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          11.0,
+          29.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 1,
+          "combined_weighted": 0.75,
+          "combined_raw": 1
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 34.2,
+        "min_season": 33.2,
+        "starts_l5": 5,
+        "team_outs": [
+          "Nolan Traore (Out, 24 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 88.5,
+        "form_win_pct": 85.8,
+        "exp_profit_per100": -5.59,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.78% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 85.7,
+        "ev_pct": -5.78,
+        "combined_sources": 0.75,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 117
+      },
+      "row_id": "nba-2026-12-02-bknokc:Michael Porter Jr. over 11.5 points (12+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-sacphx",
+      "game": "SAC@PHX",
+      "away": "sac",
+      "home": "phx",
+      "start_time": "2026-12-02T20:00:00-06:00",
+      "line": 7.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · rebounds",
+      "subject_type": "player",
+      "player": "Domantas Sabonis",
+      "team": "sac",
+      "side": "over",
+      "selection": "Domantas Sabonis over 7.5 rebounds (8+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 1<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 1<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -6.5% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -670 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 81.3,
+        "fair_odds": -436,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -670,
+          "decimal": 1.1493
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -6.51,
+        "breakeven_pct": 87.0,
+        "edge_pp": -5.65,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 85,
+          "bid": 84,
+          "depth_at_ask": 20.76,
+          "thin": true,
+          "limit_for_plus1c": 79
+        },
+        "pinnacle_line": null,
+        "projection": 12.0,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          7.0,
+          17.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 7.5,
+            "label": "YES 8+ · ask 85¢ / bid 84¢ (+0.9¢ fee, ask size 21, THIN) · after-fee EV at ask -5.3% · LIMIT BUY ≤ 79¢ → EV +0.4% if filled (resting order; may not fill)",
+            "fair_hit_pct": 81.3,
+            "ev_pct": -5.3,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 1,
+          "web": 0,
+          "combined_weighted": 1.0,
+          "combined_raw": 1
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 29.2,
+        "min_season": 32.4,
+        "starts_l5": 5,
+        "team_outs": [
+          "Zach LaVine (Out, 32 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 88.1,
+        "form_win_pct": 81.2,
+        "exp_profit_per100": -6.67,
+        "streak_med": 2,
+        "streak_p95": 4
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -6.51% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 81.3,
+        "ev_pct": -6.51,
+        "combined_sources": 1.0,
+        "start_time": "2026-12-02T20:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 118
+      },
+      "row_id": "nba-2026-12-02-sacphx:Domantas Sabonis over 7.5 rebounds (8+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-bknokc",
+      "game": "BKN@OKC",
+      "away": "bkn",
+      "home": "okc",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 3.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Bennett Stirtz",
+      "team": "okc",
+      "side": "over",
+      "selection": "Bennett Stirtz over 3.5 points (4+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -580 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 80.4,
+        "fair_odds": -409,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -580,
+          "decimal": 1.1724
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.78,
+        "breakeven_pct": 85.3,
+        "edge_pp": -4.94,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 8.6,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          3.0,
+          15.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 23.8,
+        "min_season": 19.7,
+        "starts_l5": 3,
+        "team_outs": [
+          "Chet Holmgren (Out, 30 mpg)",
+          "Jalen Williams (Out, 32 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 87.6,
+        "form_win_pct": 80.6,
+        "exp_profit_per100": -5.56,
+        "streak_med": 2,
+        "streak_p95": 4
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.78% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 80.4,
+        "ev_pct": -5.78,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 119
+      },
+      "row_id": "nba-2026-12-02-bknokc:Bennett Stirtz over 3.5 points (4+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-orldal",
+      "game": "ORL@DAL",
+      "away": "orl",
+      "home": "dal",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 15.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Safest rung · points",
+      "subject_type": "player",
+      "player": "Franz Wagner",
+      "team": "orl",
+      "side": "over",
+      "selection": "Franz Wagner over 15.5 points (16+) — safest rung",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -5.8% ≤ 0 vs Pinnacle fair"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "R16: FD -1000 beyond -200"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 85.7,
+        "fair_odds": -598,
+        "fair_source": "pinnacle",
+        "fair_method": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -1000,
+          "decimal": 1.1
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -5.75,
+        "breakeven_pct": 90.9,
+        "edge_pp": -5.22,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 24.4,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          15.0,
+          35.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 34.6,
+        "min_season": 36.2,
+        "starts_l5": 5,
+        "team_outs": [
+          "Paolo Banchero (Out, 34 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 88.0,
+        "form_win_pct": 85.6,
+        "exp_profit_per100": -5.88,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Safest-rung props section · tier GAUGE — no lock. EV -5.75% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 85.7,
+        "ev_pct": -5.75,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 120
+      },
+      "row_id": "nba-2026-12-02-orldal:Franz Wagner over 15.5 points (16+):prop:safest"
+    },
+    {
+      "game_id": "nba-2026-12-02-lalno",
+      "game": "LAL@NO",
+      "away": "lal",
+      "home": "no",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 7.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · assists",
+      "subject_type": "player",
+      "player": "Jeremiah Fears",
+      "team": "no",
+      "side": "under",
+      "selection": "Jeremiah Fears under 7.5 assists — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -0.2% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 79.1,
+        "fair_odds": -379,
+        "fair_source": "kalshi",
+        "fair_method": "Kalshi scan fair",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -355,
+          "decimal": 1.2817
+        },
+        "best_book": "Kalshi",
+        "ev_pct": -0.23,
+        "breakeven_pct": 78.0,
+        "edge_pp": 1.12,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 78,
+          "bid": 77,
+          "depth_at_ask": 10.0,
+          "thin": true,
+          "limit_for_plus1c": 77
+        },
+        "pinnacle_line": null,
+        "projection": 5.5,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          2.0,
+          9.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 7.5,
+            "label": "NO 8+ · ask 78¢ / bid 77¢ (+1.3¢ fee, ask size 10, THIN) · after-fee EV at ask -0.2% · LIMIT BUY ≤ 77¢ → EV +0.2% if filled (resting order; may not fill)",
+            "fair_hit_pct": 79.1,
+            "ev_pct": -0.23,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 35.2,
+        "min_season": 31.2,
+        "starts_l5": 5,
+        "team_outs": [
+          "Herbert Jones (Out, 28 mpg)",
+          "Dejounte Murray (Out, 31 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 79.0,
+        "form_win_pct": 78.8,
+        "exp_profit_per100": -0.61,
+        "streak_med": 3,
+        "streak_p95": 4
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -0.23% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 79.1,
+        "ev_pct": -0.23,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 201
+      },
+      "row_id": "nba-2026-12-02-lalno:Jeremiah Fears under 7.5 assists:prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-sacphx",
+      "game": "SAC@PHX",
+      "away": "sac",
+      "home": "phx",
+      "start_time": "2026-12-02T20:00:00-06:00",
+      "line": 7.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · rebounds",
+      "subject_type": "player",
+      "player": "Keegan Murray",
+      "team": "sac",
+      "side": "under",
+      "selection": "Keegan Murray under 7.5 rebounds — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -0.5% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 83.6,
+        "fair_odds": -510,
+        "fair_source": "kalshi",
+        "fair_method": "Kalshi scan fair",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -488,
+          "decimal": 1.2049
+        },
+        "best_book": "Kalshi",
+        "ev_pct": -0.48,
+        "breakeven_pct": 83.0,
+        "edge_pp": 0.6,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 83,
+          "bid": 82,
+          "depth_at_ask": 17.0,
+          "thin": true,
+          "limit_for_plus1c": 81
+        },
+        "pinnacle_line": null,
+        "projection": 5.0,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          2.0,
+          8.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 7.5,
+            "label": "NO 8+ · ask 83¢ / bid 82¢ (+1.0¢ fee, ask size 17, THIN) · after-fee EV at ask -0.5% · LIMIT BUY ≤ 81¢ → EV +0.7% if filled (resting order; may not fill)",
+            "fair_hit_pct": 83.6,
+            "ev_pct": -0.48,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 34.6,
+        "min_season": 31.2,
+        "starts_l5": 5,
+        "team_outs": [
+          "Zach LaVine (Out, 32 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 83.9,
+        "form_win_pct": 83.4,
+        "exp_profit_per100": -0.77,
+        "streak_med": 2,
+        "streak_p95": 4
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -0.48% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 83.6,
+        "ev_pct": -0.48,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T20:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 202
+      },
+      "row_id": "nba-2026-12-02-sacphx:Keegan Murray under 7.5 rebounds:prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-sacphx",
+      "game": "SAC@PHX",
+      "away": "sac",
+      "home": "phx",
+      "start_time": "2026-12-02T20:00:00-06:00",
+      "line": 24.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · pts+reb",
+      "subject_type": "player",
+      "player": "Domantas Sabonis",
+      "team": "sac",
+      "side": "over",
+      "selection": "Domantas Sabonis over 24.5 pts+reb (25+) — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 1<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 1<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -0.6% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 55.8,
+        "fair_odds": -126,
+        "fair_source": "pinnacle",
+        "fair_method": "Pin-cal from Pinnacle component lines (points+rebounds)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -128,
+          "decimal": 1.7812
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -0.61,
+        "breakeven_pct": 56.1,
+        "edge_pp": -0.3,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 26.1,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          17.0,
+          36.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 1,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 1.0,
+          "combined_raw": 1
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 29.2,
+        "min_season": 32.4,
+        "starts_l5": 5,
+        "team_outs": [
+          "Zach LaVine (Out, 32 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 55.8,
+        "form_win_pct": 55.5,
+        "exp_profit_per100": -1.11,
+        "streak_med": 5,
+        "streak_p95": 8
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -0.61% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 55.8,
+        "ev_pct": -0.61,
+        "combined_sources": 1.0,
+        "start_time": "2026-12-02T20:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 203
+      },
+      "row_id": "nba-2026-12-02-sacphx:Domantas Sabonis over 24.5 pts+reb (25+):prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-indatl",
+      "game": "IND@ATL",
+      "away": "ind",
+      "home": "atl",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 12.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · points",
+      "subject_type": "player",
+      "player": "Kelly Oubre Jr",
+      "team": "ind",
+      "side": "over",
+      "selection": "Kelly Oubre Jr over 12.5 points (13+) — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 1<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 1.75<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -0.7% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 56.1,
+        "fair_odds": -128,
+        "fair_source": "pinnacle",
+        "fair_method": "Pinnacle no-vig (exact line)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -130,
+          "decimal": 1.7692
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -0.74,
+        "breakeven_pct": 56.5,
+        "edge_pp": -0.4,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 14.1,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          7.0,
+          22.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 1,
+          "x": 0,
+          "web": 1,
+          "combined_weighted": 1.75,
+          "combined_raw": 2
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 28,
+        "min_season": 25.3,
+        "starts_l5": 4,
+        "team_outs": [
+          "Tyrese Haliburton (Out, 30 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": true
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 56.5,
+        "form_win_pct": 56.4,
+        "exp_profit_per100": -0.3,
+        "streak_med": 5,
+        "streak_p95": 8
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -0.74% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 56.1,
+        "ev_pct": -0.74,
+        "combined_sources": 1.75,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 204
+      },
+      "row_id": "nba-2026-12-02-indatl:Kelly Oubre Jr over 12.5 points (13+):prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-lalno",
+      "game": "LAL@NO",
+      "away": "lal",
+      "home": "no",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 9.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · rebounds",
+      "subject_type": "player",
+      "player": "Zion Williamson",
+      "team": "no",
+      "side": "under",
+      "selection": "Zion Williamson under 9.5 rebounds — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -0.9% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 88.9,
+        "fair_odds": -803,
+        "fair_source": "kalshi",
+        "fair_method": "Kalshi scan fair",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -809,
+          "decimal": 1.1236
+        },
+        "best_book": "Kalshi",
+        "ev_pct": -0.87,
+        "breakeven_pct": 89.0,
+        "edge_pp": -0.08,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 89,
+          "bid": 88,
+          "depth_at_ask": 10.0,
+          "thin": true,
+          "limit_for_plus1c": 87
+        },
+        "pinnacle_line": null,
+        "projection": 5.9,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          3.0,
+          10.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 9.5,
+            "label": "NO 10+ · ask 89¢ / bid 88¢ (+0.7¢ fee, ask size 10, THIN) · after-fee EV at ask -0.9% · LIMIT BUY ≤ 87¢ → EV +1.0% if filled (resting order; may not fill)",
+            "fair_hit_pct": 88.9,
+            "ev_pct": -0.87,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 35.6,
+        "min_season": 33.1,
+        "starts_l5": 5,
+        "team_outs": [
+          "Herbert Jones (Out, 28 mpg)",
+          "Dejounte Murray (Out, 31 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 89.6,
+        "form_win_pct": 89.1,
+        "exp_profit_per100": -0.7,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -0.87% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 88.9,
+        "ev_pct": -0.87,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 205
+      },
+      "row_id": "nba-2026-12-02-lalno:Zion Williamson under 9.5 rebounds:prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-memdet",
+      "game": "MEM@DET",
+      "away": "mem",
+      "home": "det",
+      "start_time": "2026-12-02T18:00:00-06:00",
+      "line": 3.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · made threes",
+      "subject_type": "player",
+      "player": "Jaylen Wells",
+      "team": "mem",
+      "side": "under",
+      "selection": "Jaylen Wells under 3.5 made threes — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -0.9% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 88.9,
+        "fair_odds": -802,
+        "fair_source": "kalshi",
+        "fair_method": "Kalshi scan fair",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -809,
+          "decimal": 1.1236
+        },
+        "best_book": "Kalshi",
+        "ev_pct": -0.88,
+        "breakeven_pct": 89.0,
+        "edge_pp": -0.09,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 89,
+          "bid": 88,
+          "depth_at_ask": 10.0,
+          "thin": true,
+          "limit_for_plus1c": 87
+        },
+        "pinnacle_line": null,
+        "projection": 1.7,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          0.0,
+          4.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 3.5,
+            "label": "NO 4+ · ask 89¢ / bid 88¢ (+0.7¢ fee, ask size 10, THIN) · after-fee EV at ask -0.9% · LIMIT BUY ≤ 87¢ → EV +1.0% if filled (resting order; may not fill)",
+            "fair_hit_pct": 88.9,
+            "ev_pct": -0.88,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 25.2,
+        "min_season": 26.4,
+        "starts_l5": 5,
+        "team_outs": [
+          "Cameron Boozer (Out, 31 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": true
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 88.8,
+        "form_win_pct": 88.8,
+        "exp_profit_per100": -0.96,
+        "streak_med": 2,
+        "streak_p95": 3
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -0.88% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 88.9,
+        "ev_pct": -0.88,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T18:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 206
+      },
+      "row_id": "nba-2026-12-02-memdet:Jaylen Wells under 3.5 made threes:prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-torsa",
+      "game": "TOR@SA",
+      "away": "tor",
+      "home": "sa",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 16.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · pts+reb",
+      "subject_type": "player",
+      "player": "Allen Graves",
+      "team": "tor",
+      "side": "under",
+      "selection": "Allen Graves under 16.5 pts+reb — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -0.9% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 55.0,
+        "fair_odds": -122,
+        "fair_source": "pinnacle",
+        "fair_method": "Pin-cal from Pinnacle component lines (points+rebounds)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -125,
+          "decimal": 1.8
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -0.92,
+        "breakeven_pct": 55.6,
+        "edge_pp": -0.56,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 16.3,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          9.0,
+          24.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 29.8,
+        "min_season": 18.6,
+        "starts_l5": 5,
+        "team_outs": [
+          "RJ Barrett (Out, 35 mpg)",
+          "Kawhi Leonard (Out, 26 mpg)",
+          "Collin Murray-Boyles (Out, 26 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": true
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 55.4,
+        "form_win_pct": 55.4,
+        "exp_profit_per100": -0.37,
+        "streak_med": 5,
+        "streak_p95": 8
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -0.92% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 55.0,
+        "ev_pct": -0.92,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 207
+      },
+      "row_id": "nba-2026-12-02-torsa:Allen Graves under 16.5 pts+reb:prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-torsa",
+      "game": "TOR@SA",
+      "away": "tor",
+      "home": "sa",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 34.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · points",
+      "subject_type": "player",
+      "player": "Victor Wembanyama",
+      "team": "sa",
+      "side": "under",
+      "selection": "Victor Wembanyama under 34.5 points — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -1.1% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 72.7,
+        "fair_odds": -266,
+        "fair_source": "kalshi",
+        "fair_method": "Kalshi scan fair",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -257,
+          "decimal": 1.3891
+        },
+        "best_book": "Kalshi",
+        "ev_pct": -1.07,
+        "breakeven_pct": 72.0,
+        "edge_pp": 0.71,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 72,
+          "bid": 71,
+          "depth_at_ask": 15.0,
+          "thin": true,
+          "limit_for_plus1c": 70
+        },
+        "pinnacle_line": null,
+        "projection": 29.7,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          19.0,
+          41.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 34.5,
+            "label": "NO 35+ · ask 72¢ / bid 71¢ (+1.5¢ fee, ask size 15, THIN) · after-fee EV at ask -1.1% · LIMIT BUY ≤ 70¢ → EV +1.0% if filled (resting order; may not fill)",
+            "fair_hit_pct": 72.7,
+            "ev_pct": -1.07,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 33.2,
+        "min_season": 30.8,
+        "starts_l5": 5,
+        "team_outs": [
+          "Stephon Castle (Out, 33 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 72.9,
+        "form_win_pct": 72.6,
+        "exp_profit_per100": -1.28,
+        "streak_med": 3,
+        "streak_p95": 5
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -1.07% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 72.7,
+        "ev_pct": -1.07,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 208
+      },
+      "row_id": "nba-2026-12-02-torsa:Victor Wembanyama under 34.5 points:prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-orldal",
+      "game": "ORL@DAL",
+      "away": "orl",
+      "home": "dal",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 8.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · rebounds",
+      "subject_type": "player",
+      "player": "Wendell Carter Jr.",
+      "team": "orl",
+      "side": "under",
+      "selection": "Wendell Carter Jr. under 8.5 rebounds — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -1.1% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 57.7,
+        "fair_odds": -136,
+        "fair_source": "pinnacle",
+        "fair_method": "Pinnacle no-vig (exact line)",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -140,
+          "decimal": 1.7143
+        },
+        "best_book": "FanDuel",
+        "ev_pct": -1.11,
+        "breakeven_pct": 58.3,
+        "edge_pp": -0.61,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": null,
+        "pinnacle_line": null,
+        "projection": 8.1,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          4.0,
+          12.0
+        ],
+        "form_mc_pct": null,
+        "alts": []
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 32.8,
+        "min_season": 32.4,
+        "starts_l5": 5,
+        "team_outs": [
+          "Paolo Banchero (Out, 34 mpg)"
+        ],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 57.5,
+        "form_win_pct": 57.5,
+        "exp_profit_per100": -1.41,
+        "streak_med": 5,
+        "streak_p95": 8
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -1.11% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 57.7,
+        "ev_pct": -1.11,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 209
+      },
+      "row_id": "nba-2026-12-02-orldal:Wendell Carter Jr. under 8.5 rebounds:prop:value"
+    },
+    {
+      "game_id": "nba-2026-12-02-lalno",
+      "game": "LAL@NO",
+      "away": "lal",
+      "home": "no",
+      "start_time": "2026-12-02T19:00:00-06:00",
+      "line": 39.5,
+      "sport": "NBA",
+      "status": "scheduled",
+      "market_type": "prop",
+      "market": "Best value · points",
+      "subject_type": "player",
+      "player": "Luka Doncic",
+      "team": "lal",
+      "side": "under",
+      "selection": "Luka Doncic under 39.5 points — best value",
+      "lane": "likely",
+      "lane_at_publish": "likely",
+      "blockers": [
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "YT 0<3"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "X 0<2"
+        },
+        {
+          "code": "GATE",
+          "gate": "sources",
+          "human": "combined 0<5"
+        },
+        {
+          "code": "GATE",
+          "gate": "books",
+          "human": "EV -1.2% ≤ 0 vs Pinnacle fair"
+        }
+      ],
+      "price": {
+        "fair_hit_pct": 75.5,
+        "fair_odds": -307,
+        "fair_source": "kalshi",
+        "fair_method": "Kalshi scan fair",
+        "price_group": "sharp",
+        "best_price": {
+          "american": -300,
+          "decimal": 1.3333
+        },
+        "best_book": "Kalshi",
+        "ev_pct": -1.23,
+        "breakeven_pct": 75.0,
+        "edge_pp": 0.46,
+        "quote_ts": "2026-12-02T15:10:00-06:00",
+        "quote_note": "FanDuel sbapi (incl. alt ladders) + Pinnacle guest + Kalshi public books re-pulled 3:10 PM CT.",
+        "orderbook": {
+          "ask": 75,
+          "bid": 74,
+          "depth_at_ask": 20.0,
+          "thin": true,
+          "limit_for_plus1c": 73
+        },
+        "pinnacle_line": null,
+        "projection": 33.5,
+        "proj_range_25_75": null,
+        "proj_range_10_90": [
+          22.0,
+          46.0
+        ],
+        "form_mc_pct": null,
+        "alts": [
+          {
+            "line": 39.5,
+            "label": "NO 40+ · ask 75¢ / bid 74¢ (+1.4¢ fee, ask size 20, THIN) · after-fee EV at ask -1.2% · LIMIT BUY ≤ 73¢ → EV +0.6% if filled (resting order; may not fill)",
+            "fair_hit_pct": 75.5,
+            "ev_pct": -1.23,
+            "note": "Kalshi equivalent"
+          }
+        ]
+      },
+      "evidence": {
+        "counted": [],
+        "counts": {
+          "yt": 0,
+          "x": 0,
+          "web": 0,
+          "combined_weighted": 0.0,
+          "combined_raw": 0
+        }
+      },
+      "role": {
+        "last_games": 5,
+        "last": null,
+        "min_l5": 36.2,
+        "min_season": 36.3,
+        "starts_l5": 5,
+        "team_outs": [],
+        "opp_outs": [],
+        "b2b": false
+      },
+      "monte_carlo": {
+        "trials": 50000,
+        "win_pct": 75.4,
+        "form_win_pct": 75.4,
+        "exp_profit_per100": -1.26,
+        "streak_med": 3,
+        "streak_p95": 5
+      },
+      "engine": {
+        "version": "nba-dec1 v1 (FD price · Pinnacle no-vig/Pin-cal · 50k NB MC · form MC · Kalshi after-fee · books gates)",
+        "tier": "GAUGE",
+        "books_align_v2": false,
+        "triple_confirm": false
+      },
+      "live": {
+        "flag": false,
+        "detail": null,
+        "score": null,
+        "stat_so_far": null
+      },
+      "flags": [
+        "Best-value props section · tier GAUGE — no lock. EV -1.23% vs fair. Research only."
+      ],
+      "sort": {
+        "hit_pct": 75.5,
+        "ev_pct": -1.23,
+        "combined_sources": 0.0,
+        "start_time": "2026-12-02T19:00:00-06:00",
+        "price_group": "sharp",
+        "rank": 210
+      },
+      "row_id": "nba-2026-12-02-lalno:Luka Doncic under 39.5 points:prop:value"
     }
   ],
   "schema_version": "3.0.0",
@@ -199225,7 +202757,7 @@ window.BET_BOARD_DATA = {
         "sources": 1.0
       }
     ],
-    "safest": "SAFEST RUNGS added Wed Dec 2, 2:34 PM CT: prices for this section re-pulled 2:24 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); the NBA Top 25 above keeps its 10:16 AM CT prices. Rungs are the easier alt lines where the conservative fair hit chance is ≥80% (FanDuel juice capped at −1000). High hit rate at heavy juice is still −EV vs Pinnacle no-vig. 0 CLEARED — every row is GAUGE. Questionable/unfiled players dropped. No lock. Research only; no bets placed."
+    "safest": "PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed."
   },
   "nbaHighConfidence": [
     {
@@ -199308,284 +202840,78 @@ window.BET_BOARD_DATA = {
     }
   ],
   "nbaSafest": {
-    "built": "Wed Dec 2, 2:33 PM CT",
-    "book_ts": "2026-12-02T14:24:00-0600",
-    "note": "SAFEST RUNGS added Wed Dec 2, 2:34 PM CT: prices for this section re-pulled 2:24 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); the NBA Top 25 above keeps its 10:16 AM CT prices. Rungs are the easier alt lines where the conservative fair hit chance is ≥80% (FanDuel juice capped at −1000). High hit rate at heavy juice is still −EV vs Pinnacle no-vig. 0 CLEARED — every row is GAUGE. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
-    "ML": [
+    "built": "Wed Dec 2, 3:12 PM CT",
+    "book_ts": "2026-12-02T15:10:00-0600",
+    "note": "PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
+    "SAFE": [
       {
-        "kind": "moneyline",
-        "game": "TOR @ SA",
-        "gid": "401910088",
-        "timeCT": "7:00 PM CT",
-        "team": "San Antonio Spurs",
-        "team_ab": "SAS",
-        "opp": "Toronto Raptors",
-        "line": 0.0,
-        "label": "San Antonio Spurs moneyline",
-        "fd": -900,
-        "fair": 0.8574,
-        "fair_pin": 0.8574,
-        "fair_how": "Pinnacle no-vig (exact) ∧ FD de-vig",
-        "ev_pct": -4.74,
-        "kalshi": {
-          "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-          "label": "YES San Antonio Spurs to win",
-          "ask_c": 88,
-          "bid_c": 86,
-          "fee_c": 1.0,
-          "size": 107328.37,
-          "ev_pct": -3.67,
-          "thin": false
-        },
-        "mc_win": 0.86724,
-        "proj": 14.9,
-        "p10": -2.4,
-        "p90": 32.1,
-        "side": "home",
-        "mc": {
-          "trials": 50000,
-          "win_pct": 86.7,
-          "cons_win_pct": 85.7,
-          "exp_profit_per100": -4.74,
-          "worst_losing_streak_50k": 6,
-          "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 3
-        },
-        "tier": "GAUGE",
-        "gate_fails": [
-          "sources: game-pick videos/X not tallied this pass (0 counted)",
-          "EV -4.7% ≤ 0 vs Pinnacle fair",
-          "R16: FD -900 beyond -200"
-        ],
-        "yt": 0,
-        "x": 0,
-        "web": 0
-      },
-      {
-        "kind": "moneyline",
-        "game": "CHA @ BOS",
-        "gid": "401910078",
-        "timeCT": "6:30 PM CT",
-        "team": "Boston Celtics",
-        "team_ab": "BOS",
-        "opp": "Charlotte Hornets",
-        "line": 0.0,
-        "label": "Boston Celtics moneyline",
-        "fd": -590,
-        "fair": 0.8192,
-        "fair_pin": 0.8242,
-        "fair_how": "Pinnacle no-vig (exact) ∧ FD de-vig",
-        "ev_pct": -4.19,
-        "kalshi": {
-          "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
-          "label": "YES Boston Celtics to win",
-          "ask_c": 84,
-          "bid_c": 83,
-          "fee_c": 1.0,
-          "size": 365767.13,
-          "ev_pct": -3.62,
-          "thin": false
-        },
-        "mc_win": 0.83352,
-        "proj": 12.3,
-        "p10": -4.0,
-        "p90": 28.7,
-        "side": "home",
-        "mc": {
-          "trials": 50000,
-          "win_pct": 83.4,
-          "cons_win_pct": 81.8,
-          "exp_profit_per100": -4.28,
-          "worst_losing_streak_50k": 6,
-          "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 4
-        },
-        "tier": "GAUGE",
-        "gate_fails": [
-          "sources: game-pick videos/X not tallied this pass (0 counted)",
-          "EV -4.2% ≤ 0 vs Pinnacle fair",
-          "R16: FD -590 beyond -200"
-        ],
-        "yt": 0,
-        "x": 0,
-        "web": 0
-      },
-      {
-        "kind": "moneyline",
-        "game": "BKN @ OKC",
-        "gid": "401910082",
-        "timeCT": "7:00 PM CT",
-        "team": "Oklahoma City Thunder",
-        "team_ab": "OKC",
-        "opp": "Brooklyn Nets",
-        "line": 0.0,
-        "label": "Oklahoma City Thunder moneyline",
-        "fd": -560,
-        "fair": 0.8136,
-        "fair_pin": 0.8136,
-        "fair_how": "Pinnacle no-vig (exact) ∧ FD de-vig",
-        "ev_pct": -4.11,
-        "kalshi": {
-          "ticker": "KXNBAGAME-26DEC02BKNOKC-OKC",
-          "label": "YES Oklahoma City Thunder to win",
-          "ask_c": 83,
-          "bid_c": 82,
-          "fee_c": 1.0,
-          "size": 391208.75,
-          "ev_pct": -3.14,
-          "thin": false
-        },
-        "mc_win": 0.82648,
-        "proj": 12.0,
-        "p10": -4.6,
-        "p90": 28.6,
-        "side": "home",
-        "mc": {
-          "trials": 50000,
-          "win_pct": 82.6,
-          "cons_win_pct": 81.2,
-          "exp_profit_per100": -4.29,
-          "worst_losing_streak_50k": 7,
-          "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 4
-        },
-        "tier": "GAUGE",
-        "gate_fails": [
-          "sources: game-pick videos/X not tallied this pass (0 counted)",
-          "EV -4.1% ≤ 0 vs Pinnacle fair",
-          "R16: FD -560 beyond -200"
-        ],
-        "yt": 0,
-        "x": 0,
-        "web": 0
-      }
-    ],
-    "SP": [
-      {
-        "kind": "spread",
+        "kind": "prop",
+        "player": "Ivica Zubac",
+        "pn": "ivicazubac",
+        "team": "IND",
+        "opp": "ATL",
         "game": "IND @ ATL",
         "gid": "401910085",
         "timeCT": "7:00 PM CT",
-        "team": "Atlanta Hawks",
-        "team_ab": "ATL",
-        "opp": "Indiana Pacers",
-        "line": 10.5,
-        "label": "Atlanta Hawks +10.5",
-        "fd": -950,
-        "fair": 0.8527,
-        "fair_pin": 0.9186,
-        "fair_how": "Pinnacle fit ∧ FD pair de-vig",
-        "ev_pct": -5.75,
-        "kalshi": null,
-        "mc_win": 0.91986,
-        "proj": 6.0,
-        "p10": -9.2,
-        "p90": 21.1,
-        "side": "home",
-        "lineups_note": null,
-        "mc": {
-          "trials": 50000,
-          "win_pct": 92.0,
-          "cons_win_pct": 85.3,
-          "exp_profit_per100": -5.72,
-          "worst_losing_streak_50k": 5,
-          "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 3
-        },
-        "tier": "GAUGE",
-        "gate_fails": [
-          "sources: game-pick videos/X not tallied this pass (0 counted)",
-          "EV -5.8% ≤ 0 vs Pinnacle fair",
-          "R16: FD -950 beyond -200"
-        ],
-        "yt": 0,
-        "x": 0,
-        "web": 0
-      },
-      {
-        "kind": "spread",
-        "game": "NY @ MIL",
-        "gid": "401910080",
-        "timeCT": "7:00 PM CT",
-        "team": "Milwaukee Bucks",
-        "team_ab": "MIL",
-        "opp": "New York Knicks",
-        "line": 23.5,
-        "label": "Milwaukee Bucks +23.5",
-        "fd": -950,
-        "fair": 0.8527,
-        "fair_pin": 0.9071,
-        "fair_how": "Pinnacle fit ∧ FD pair de-vig",
-        "ev_pct": -5.75,
-        "kalshi": null,
-        "mc_win": 0.90678,
-        "proj": -7.5,
-        "p10": -23.0,
-        "p90": 8.1,
-        "side": "home",
-        "lineups_note": null,
-        "mc": {
-          "trials": 50000,
-          "win_pct": 90.7,
-          "cons_win_pct": 85.0,
-          "exp_profit_per100": -6.01,
-          "worst_losing_streak_50k": 5,
-          "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 3
-        },
-        "tier": "GAUGE",
-        "gate_fails": [
-          "sources: game-pick videos/X not tallied this pass (0 counted)",
-          "EV -5.8% ≤ 0 vs Pinnacle fair",
-          "R16: FD -950 beyond -200"
-        ],
-        "yt": 0,
-        "x": 0,
-        "web": 0
-      },
-      {
-        "kind": "spread",
-        "game": "MEM @ DET",
-        "gid": "401910076",
-        "timeCT": "6:00 PM CT",
-        "team": "Memphis Grizzlies",
-        "team_ab": "MEM",
-        "opp": "Detroit Pistons",
-        "line": 19.5,
-        "label": "Memphis Grizzlies +19.5",
+        "stat": "points_rebounds",
+        "side": "over",
+        "line": 15.5,
+        "threshold": 16,
+        "label": "Ivica Zubac over 15.5 pts+reb (16+)",
+        "board_line": 24.5,
+        "board_fd": -106,
+        "is_main": false,
         "fd": -1000,
-        "fair": 0.8571,
-        "fair_pin": 0.9042,
-        "fair_how": "Pinnacle fit ∧ FD pair de-vig",
-        "ev_pct": -5.72,
+        "fd_label": "over 15.5 (16+)",
+        "fair": 0.8576,
+        "model": 0.9202,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.66,
         "kalshi": null,
-        "mc_win": 0.90264,
-        "proj": -3.8,
-        "p10": -19.2,
-        "p90": 11.6,
-        "side": "away",
-        "lineups_note": null,
         "mc": {
           "trials": 50000,
-          "win_pct": 90.3,
-          "cons_win_pct": 85.7,
-          "exp_profit_per100": -5.75,
-          "worst_losing_streak_50k": 7,
+          "win_pct": 92.3,
+          "cons_win_pct": 85.6,
+          "exp_profit_per100": -5.88,
+          "worst_losing_streak_50k": 5,
           "losing_streak_med_100": 2,
           "losing_streak_p95_100": 3
         },
+        "mc_win": 0.92314,
+        "proj": 25.1,
+        "p10": 16.0,
+        "p90": 35.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 29,
+        "min_sea": 25.4,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": true,
+        "l10": {
+          "hit": 0.8,
+          "n": 10,
+          "lo": 7,
+          "hi": 32
+        },
+        "teammates_out": [
+          "Tyrese Haliburton (Out, 30 mpg)"
+        ],
         "tier": "GAUGE",
         "gate_fails": [
-          "sources: game-pick videos/X not tallied this pass (0 counted)",
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
           "EV -5.7% ≤ 0 vs Pinnacle fair",
           "R16: FD -1000 beyond -200"
-        ],
-        "yt": 0,
-        "x": 0,
-        "web": 0
-      }
-    ],
-    "PR": [
+        ]
+      },
       {
         "kind": "prop",
         "player": "Ty Jerome",
@@ -199601,23 +202927,26 @@ window.BET_BOARD_DATA = {
         "threshold": 15,
         "label": "Ty Jerome over 14.5 pts+reb (15+)",
         "board_line": 22.5,
-        "board_fd": -125,
-        "fd": -900,
+        "board_fd": -122,
+        "is_main": false,
+        "fd": -1000,
         "fd_label": "over 14.5 (15+)",
-        "fair": 0.8487,
-        "model": 0.9176,
+        "fair": 0.8582,
+        "model": 0.9157,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -5.7,
+        "ev_pct": -5.6,
         "kalshi": null,
         "mc": {
           "trials": 50000,
-          "win_pct": 91.8,
-          "cons_win_pct": 84.9,
-          "exp_profit_per100": -5.64,
+          "win_pct": 91.7,
+          "cons_win_pct": 85.7,
+          "exp_profit_per100": -5.78,
           "worst_losing_streak_50k": 5,
           "losing_streak_med_100": 2,
           "losing_streak_p95_100": 3
         },
+        "mc_win": 0.91664,
         "proj": 23.7,
         "p10": 15.0,
         "p90": 33.0,
@@ -199647,76 +202976,9 @@ window.BET_BOARD_DATA = {
           "YT 0<3",
           "X 0<2",
           "combined 0<5",
-          "EV -5.7% ≤ 0 vs Pinnacle fair",
-          "R16: FD -900 beyond -200"
-        ],
-        "mc_win": 0.91842
-      },
-      {
-        "kind": "prop",
-        "player": "Naz Reid",
-        "pn": "nazreid",
-        "team": "CHA",
-        "opp": "BOS",
-        "game": "CHA @ BOS",
-        "gid": "401910078",
-        "timeCT": "6:30 PM CT",
-        "stat": "points_rebounds",
-        "side": "over",
-        "line": 14.5,
-        "threshold": 15,
-        "label": "Naz Reid over 14.5 pts+reb (15+)",
-        "board_line": 22.5,
-        "board_fd": -128,
-        "fd": -1000,
-        "fd_label": "over 14.5 (15+)",
-        "fair": 0.8487,
-        "model": 0.9172,
-        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -6.64,
-        "kalshi": null,
-        "mc": {
-          "trials": 50000,
-          "win_pct": 91.7,
-          "cons_win_pct": 84.8,
-          "exp_profit_per100": -6.76,
-          "worst_losing_streak_50k": 6,
-          "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 3
-        },
-        "proj": 23.7,
-        "p10": 15.0,
-        "p90": 33.0,
-        "yt": 0,
-        "x": 0,
-        "web": 0,
-        "ytWho": [],
-        "xList": [],
-        "webWho": [],
-        "min_l5": 35.8,
-        "min_sea": 31.9,
-        "starts_l5": 5,
-        "starter": true,
-        "inj": "not on report / healthy",
-        "b2b": false,
-        "l10": {
-          "hit": 1.0,
-          "n": 10,
-          "lo": 20,
-          "hi": 38
-        },
-        "teammates_out": [
-          "Dennis Schroder (Out, 30 mpg)"
-        ],
-        "tier": "GAUGE",
-        "gate_fails": [
-          "YT 0<3",
-          "X 0<2",
-          "combined 0<5",
-          "EV -6.6% ≤ 0 vs Pinnacle fair",
+          "EV -5.6% ≤ 0 vs Pinnacle fair",
           "R16: FD -1000 beyond -200"
-        ],
-        "mc_win": 0.91714
+        ]
       },
       {
         "kind": "prop",
@@ -199733,23 +202995,26 @@ window.BET_BOARD_DATA = {
         "threshold": 10,
         "label": "P.J. Washington over 9.5 pts+reb (10+)",
         "board_line": 16.5,
-        "board_fd": -112,
+        "board_fd": -111,
+        "is_main": false,
         "fd": -800,
         "fd_label": "over 9.5 (10+)",
-        "fair": 0.8311,
+        "fair": 0.8378,
         "model": 0.9132,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -6.5,
+        "ev_pct": -5.75,
         "kalshi": null,
         "mc": {
           "trials": 50000,
-          "win_pct": 91.5,
-          "cons_win_pct": 83.0,
-          "exp_profit_per100": -6.67,
+          "win_pct": 91.2,
+          "cons_win_pct": 83.9,
+          "exp_profit_per100": -5.58,
           "worst_losing_streak_50k": 5,
           "losing_streak_med_100": 2,
           "losing_streak_p95_100": 4
         },
+        "mc_win": 0.91228,
         "proj": 17.1,
         "p10": 10.0,
         "p90": 25.0,
@@ -199779,10 +203044,9 @@ window.BET_BOARD_DATA = {
           "YT 0<3",
           "X 0<2",
           "combined 0<5",
-          "EV -6.5% ≤ 0 vs Pinnacle fair",
+          "EV -5.8% ≤ 0 vs Pinnacle fair",
           "R16: FD -800 beyond -200"
-        ],
-        "mc_win": 0.91528
+        ]
       },
       {
         "kind": "prop",
@@ -199799,23 +203063,26 @@ window.BET_BOARD_DATA = {
         "threshold": 7,
         "label": "Danny Wolf over 6.5 pts+reb (7+)",
         "board_line": 12.5,
-        "board_fd": -104,
+        "board_fd": -102,
+        "is_main": false,
         "fd": -1000,
         "fd_label": "over 6.5 (7+)",
-        "fair": 0.8487,
+        "fair": 0.8572,
         "model": 0.9131,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -6.64,
+        "ev_pct": -5.71,
         "kalshi": null,
         "mc": {
           "trials": 50000,
           "win_pct": 91.3,
-          "cons_win_pct": 84.7,
-          "exp_profit_per100": -6.83,
-          "worst_losing_streak_50k": 5,
+          "cons_win_pct": 85.4,
+          "exp_profit_per100": -6.03,
+          "worst_losing_streak_50k": 6,
           "losing_streak_med_100": 2,
           "losing_streak_p95_100": 3
         },
+        "mc_win": 0.91276,
         "proj": 13.1,
         "p10": 7.0,
         "p90": 20.0,
@@ -199845,86 +203112,215 @@ window.BET_BOARD_DATA = {
           "YT 0<3",
           "X 0<2",
           "combined 0<5",
-          "EV -6.6% ≤ 0 vs Pinnacle fair",
+          "EV -5.7% ≤ 0 vs Pinnacle fair",
           "R16: FD -1000 beyond -200"
-        ],
-        "mc_win": 0.91284
+        ]
       },
       {
         "kind": "prop",
-        "player": "Kel'el Ware",
-        "pn": "kelelware",
-        "team": "MIL",
-        "opp": "NY",
-        "game": "NY @ MIL",
-        "gid": "401910080",
-        "timeCT": "7:00 PM CT",
-        "stat": "rebounds",
+        "player": "Tyrese Maxey",
+        "pn": "tyresemaxey",
+        "team": "PHI",
+        "opp": "DEN",
+        "game": "DEN @ PHI",
+        "gid": "401910077",
+        "timeCT": "6:00 PM CT",
+        "stat": "points_rebounds",
         "side": "over",
-        "line": 5.5,
-        "threshold": 6,
-        "label": "Kel'el Ware over 5.5 rebounds (6+)",
-        "board_line": 9.5,
-        "board_fd": -128,
-        "fd": -1000,
-        "fd_label": "over 5.5 (6+)",
-        "fair": 0.8487,
-        "model": 0.9062,
+        "line": 21.5,
+        "threshold": 22,
+        "label": "Tyrese Maxey over 21.5 pts+reb (22+)",
+        "board_line": 31.5,
+        "board_fd": -111,
+        "is_main": false,
+        "fd": -850,
+        "fd_label": "over 21.5 (22+)",
+        "fair": 0.8433,
+        "model": 0.9128,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -6.64,
-        "kalshi": {
-          "ticker": "KXNBAREB-26DEC02NYKMIL-MILKWARE9-6",
-          "label": "YES 6+ (89¢ ask (+0.7¢ fee))",
-          "ask_c": 89,
-          "bid_c": 88,
-          "fee_c": 0.7,
-          "size": 20.0,
-          "ev_pct": -5.38,
-          "thin": true,
-          "limit_c": null
-        },
+        "ev_pct": -5.75,
+        "kalshi": null,
         "mc": {
           "trials": 50000,
-          "win_pct": 90.6,
-          "cons_win_pct": 84.9,
-          "exp_profit_per100": -6.57,
+          "win_pct": 91.3,
+          "cons_win_pct": 84.2,
+          "exp_profit_per100": -5.84,
           "worst_losing_streak_50k": 5,
           "losing_streak_med_100": 2,
           "losing_streak_p95_100": 3
         },
-        "proj": 10.0,
-        "p10": 6.0,
-        "p90": 15.0,
+        "mc_win": 0.91318,
+        "proj": 32.1,
+        "p10": 22.0,
+        "p90": 43.0,
         "yt": 0,
         "x": 0,
         "web": 0,
         "ytWho": [],
         "xList": [],
         "webWho": [],
-        "min_l5": 25,
-        "min_sea": 20.2,
-        "starts_l5": 1,
+        "min_l5": 33,
+        "min_sea": 35.4,
+        "starts_l5": 5,
         "starter": true,
         "inj": "not on report / healthy",
-        "b2b": false,
+        "b2b": true,
         "l10": {
           "hit": 0.7,
           "n": 10,
-          "lo": 3,
-          "hi": 14
+          "lo": 15,
+          "hi": 34
         },
         "teammates_out": [
-          "Myles Turner (Out, 25 mpg)"
+          "Jaylen Brown (Out, 31 mpg)",
+          "Joel Embiid (Out, 31 mpg)",
+          "LeBron James (Doubtful, 32 mpg)"
         ],
         "tier": "GAUGE",
         "gate_fails": [
           "YT 0<3",
           "X 0<2",
           "combined 0<5",
-          "EV -6.6% ≤ 0 vs Pinnacle fair",
-          "R16: FD -1000 beyond -200"
+          "EV -5.8% ≤ 0 vs Pinnacle fair",
+          "R16: FD -850 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Kyrie Irving",
+        "pn": "kyrieirving",
+        "team": "DAL",
+        "opp": "ORL",
+        "game": "ORL @ DAL",
+        "gid": "401910079",
+        "timeCT": "7:00 PM CT",
+        "stat": "points_rebounds",
+        "side": "over",
+        "line": 16.5,
+        "threshold": 17,
+        "label": "Kyrie Irving over 16.5 pts+reb (17+)",
+        "board_line": 25.5,
+        "board_fd": -108,
+        "is_main": false,
+        "fd": -1000,
+        "fd_label": "over 16.5 (17+)",
+        "fair": 0.8572,
+        "model": 0.9101,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.71,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 91.0,
+          "cons_win_pct": 85.7,
+          "exp_profit_per100": -5.76,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.91,
+        "proj": 25.9,
+        "p10": 17.0,
+        "p90": 36.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 30.8,
+        "min_sea": 30.8,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.7,
+          "n": 10,
+          "lo": 13,
+          "hi": 40
+        },
+        "teammates_out": [
+          "Caleb Martin (Doubtful, 24 mpg)"
         ],
-        "mc_win": 0.90612
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -5.7% ≤ 0 vs Pinnacle fair",
+          "R16: FD -1000 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Victor Wembanyama",
+        "pn": "victorwembanyama",
+        "team": "SA",
+        "opp": "TOR",
+        "game": "TOR @ SA",
+        "gid": "401910088",
+        "timeCT": "7:00 PM CT",
+        "stat": "points_rebounds",
+        "side": "over",
+        "line": 29.5,
+        "threshold": 30,
+        "label": "Victor Wembanyama over 29.5 pts+reb (30+)",
+        "board_line": 40.5,
+        "board_fd": -118,
+        "is_main": false,
+        "fd": -1000,
+        "fd_label": "over 29.5 (30+)",
+        "fair": 0.8572,
+        "model": 0.9078,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.71,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 91.0,
+          "cons_win_pct": 85.8,
+          "exp_profit_per100": -5.61,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.90968,
+        "proj": 41.4,
+        "p10": 30.0,
+        "p90": 54.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 33.2,
+        "min_sea": 30.8,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 24,
+          "hi": 68
+        },
+        "teammates_out": [
+          "Stephon Castle (Out, 33 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -5.7% ≤ 0 vs Pinnacle fair",
+          "R16: FD -1000 beyond -200"
+        ]
       },
       {
         "kind": "prop",
@@ -199941,34 +203337,39 @@ window.BET_BOARD_DATA = {
         "threshold": 5,
         "label": "Allen Graves over 4.5 points (5+)",
         "board_line": 10.5,
-        "board_fd": -106,
+        "board_fd": -104,
+        "is_main": false,
         "fd": -900,
         "fd_label": "over 4.5 (5+)",
-        "fair": 0.8458,
-        "model": 0.9051,
+        "fair": 0.8529,
+        "model": 0.9039,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -6.02,
+        "ev_pct": -5.23,
         "kalshi": {
           "ticker": "KXNBAPTS-26DEC02TORSAS-TORAGRAVES22-5",
-          "label": "YES 5+ (87¢ ask (+0.8¢ fee))",
-          "ask_c": 87,
+          "label": "YES 5+",
+          "ask_c": 86,
           "bid_c": 85,
-          "fee_c": 0.8,
-          "size": 68.0,
-          "ev_pct": -3.67,
-          "thin": true,
-          "limit_c": null
+          "fee_c": 0.9,
+          "size": 239.0,
+          "ev_pct": -1.85,
+          "thin": false,
+          "limit_c": 84,
+          "ev_limit_c": 0.3,
+          "protected": false
         },
         "mc": {
           "trials": 50000,
-          "win_pct": 90.5,
-          "cons_win_pct": 84.5,
-          "exp_profit_per100": -6.12,
+          "win_pct": 90.6,
+          "cons_win_pct": 85.2,
+          "exp_profit_per100": -5.37,
           "worst_losing_streak_50k": 5,
           "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 4
+          "losing_streak_p95_100": 3
         },
-        "proj": 10.8,
+        "mc_win": 0.90552,
+        "proj": 10.7,
         "p10": 5.0,
         "p90": 18.0,
         "yt": 0,
@@ -199999,10 +203400,9 @@ window.BET_BOARD_DATA = {
           "YT 0<3",
           "X 0<2",
           "combined 0<5",
-          "EV -6.0% ≤ 0 vs Pinnacle fair",
+          "EV -5.2% ≤ 0 vs Pinnacle fair",
           "R16: FD -900 beyond -200"
-        ],
-        "mc_win": 0.90542
+        ]
       },
       {
         "kind": "prop",
@@ -200020,22 +203420,25 @@ window.BET_BOARD_DATA = {
         "label": "Kris Murray over 2.5 points (3+)",
         "board_line": 6.5,
         "board_fd": -128,
+        "is_main": false,
         "fd": -1000,
         "fd_label": "over 2.5 (3+)",
         "fair": 0.8565,
         "model": 0.9026,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
         "ev_pct": -5.78,
         "kalshi": null,
         "mc": {
           "trials": 50000,
-          "win_pct": 90.6,
+          "win_pct": 90.2,
           "cons_win_pct": 85.7,
-          "exp_profit_per100": -5.69,
+          "exp_profit_per100": -5.77,
           "worst_losing_streak_50k": 5,
           "losing_streak_med_100": 2,
           "losing_streak_p95_100": 3
         },
+        "mc_win": 0.90162,
         "proj": 7.6,
         "p10": 3.0,
         "p90": 14.0,
@@ -200067,8 +203470,7 @@ window.BET_BOARD_DATA = {
           "combined 0<5",
           "EV -5.8% ≤ 0 vs Pinnacle fair",
           "R16: FD -1000 beyond -200"
-        ],
-        "mc_win": 0.90626
+        ]
       },
       {
         "kind": "prop",
@@ -200085,23 +203487,26 @@ window.BET_BOARD_DATA = {
         "threshold": 6,
         "label": "Grayson Allen over 5.5 points (6+)",
         "board_line": 11.5,
-        "board_fd": -112,
+        "board_fd": -106,
+        "is_main": false,
         "fd": -900,
         "fd_label": "over 5.5 (6+)",
-        "fair": 0.8414,
+        "fair": 0.849,
         "model": 0.9006,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -6.51,
+        "ev_pct": -5.67,
         "kalshi": null,
         "mc": {
           "trials": 50000,
-          "win_pct": 90.1,
-          "cons_win_pct": 84.1,
-          "exp_profit_per100": -6.5,
-          "worst_losing_streak_50k": 6,
+          "win_pct": 90.2,
+          "cons_win_pct": 84.7,
+          "exp_profit_per100": -5.91,
+          "worst_losing_streak_50k": 7,
           "losing_streak_med_100": 2,
-          "losing_streak_p95_100": 4
+          "losing_streak_p95_100": 3
         },
+        "mc_win": 0.90206,
         "proj": 12.1,
         "p10": 5.0,
         "p90": 20.0,
@@ -200131,10 +203536,157 @@ window.BET_BOARD_DATA = {
           "YT 0<3",
           "X 0<2",
           "combined 0<5",
-          "EV -6.5% ≤ 0 vs Pinnacle fair",
+          "EV -5.7% ≤ 0 vs Pinnacle fair",
           "R16: FD -900 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Coby White",
+        "pn": "cobywhite",
+        "team": "CHA",
+        "opp": "BOS",
+        "game": "CHA @ BOS",
+        "gid": "401910078",
+        "timeCT": "6:30 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 9.5,
+        "threshold": 10,
+        "label": "Coby White over 9.5 points (10+)",
+        "board_line": 16.5,
+        "board_fd": -115,
+        "is_main": false,
+        "fd": -900,
+        "fd_label": "over 9.5 (10+)",
+        "fair": 0.8483,
+        "model": 0.897,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.74,
+        "kalshi": {
+          "ticker": "KXNBAPTS-26DEC02CHABOS-CHACWHITE3-10",
+          "label": "YES 10+",
+          "ask_c": 86,
+          "bid_c": 85,
+          "fee_c": 0.9,
+          "size": 1529.53,
+          "ev_pct": -2.38,
+          "thin": false,
+          "limit_c": 83,
+          "ev_limit_c": 1.0,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 89.8,
+          "cons_win_pct": 84.8,
+          "exp_profit_per100": -5.83,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.89798,
+        "proj": 17.5,
+        "p10": 9.0,
+        "p90": 27.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 28.2,
+        "min_sea": 23.1,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 7,
+          "hi": 37
+        },
+        "teammates_out": [
+          "Dennis Schroder (Out, 30 mpg)"
         ],
-        "mc_win": 0.90116
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -5.7% ≤ 0 vs Pinnacle fair",
+          "R16: FD -900 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Kyle Kuzma",
+        "pn": "kylekuzma",
+        "team": "MIL",
+        "opp": "NY",
+        "game": "NY @ MIL",
+        "gid": "401910080",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 6.5,
+        "threshold": 7,
+        "label": "Kyle Kuzma over 6.5 points (7+)",
+        "board_line": 12.5,
+        "board_fd": -112,
+        "is_main": false,
+        "fd": -1000,
+        "fd_label": "over 6.5 (7+)",
+        "fair": 0.8499,
+        "model": 0.8932,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -6.51,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 89.2,
+          "cons_win_pct": 85.1,
+          "exp_profit_per100": -6.4,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.89232,
+        "proj": 13.3,
+        "p10": 6.0,
+        "p90": 21.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 30.4,
+        "min_sea": 27.9,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 5,
+          "hi": 26
+        },
+        "teammates_out": [
+          "Myles Turner (Out, 25 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -6.5% ≤ 0 vs Pinnacle fair",
+          "R16: FD -1000 beyond -200"
+        ]
       },
       {
         "kind": "prop",
@@ -200152,22 +203704,25 @@ window.BET_BOARD_DATA = {
         "label": "Zaccharie Risacher over 3.5 points (4+)",
         "board_line": 8.5,
         "board_fd": 100,
+        "is_main": false,
         "fd": -1000,
         "fd_label": "over 3.5 (4+)",
-        "fair": 0.8504,
+        "fair": 0.8565,
         "model": 0.8905,
+        "primary": "FanDuel alt",
         "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
-        "ev_pct": -6.46,
+        "ev_pct": -5.78,
         "kalshi": null,
         "mc": {
           "trials": 50000,
-          "win_pct": 89.1,
-          "cons_win_pct": 85.0,
-          "exp_profit_per100": -6.54,
+          "win_pct": 89.0,
+          "cons_win_pct": 85.6,
+          "exp_profit_per100": -5.8,
           "worst_losing_streak_50k": 5,
           "losing_streak_med_100": 2,
           "losing_streak_p95_100": 3
         },
+        "mc_win": 0.88978,
         "proj": 8.9,
         "p10": 3.0,
         "p90": 15.0,
@@ -200197,244 +203752,1806 @@ window.BET_BOARD_DATA = {
           "YT 0<3",
           "X 0<2",
           "combined 0<5",
+          "EV -5.8% ≤ 0 vs Pinnacle fair",
+          "R16: FD -1000 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Jared McCain",
+        "pn": "jaredmccain",
+        "team": "OKC",
+        "opp": "BKN",
+        "game": "BKN @ OKC",
+        "gid": "401910082",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 7.5,
+        "threshold": 8,
+        "label": "Jared McCain over 7.5 points (8+)",
+        "board_line": 14.5,
+        "board_fd": 104,
+        "is_main": false,
+        "fd": -850,
+        "fd_label": "over 7.5 (8+)",
+        "fair": 0.8448,
+        "model": 0.889,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.58,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 88.9,
+          "cons_win_pct": 84.6,
+          "exp_profit_per100": -5.49,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.88912,
+        "proj": 14.5,
+        "p10": 7.0,
+        "p90": 23.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 29.8,
+        "min_sea": 28.0,
+        "starts_l5": 2,
+        "starter": false,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 1.0,
+          "n": 10,
+          "lo": 9,
+          "hi": 23
+        },
+        "teammates_out": [
+          "Chet Holmgren (Out, 30 mpg)",
+          "Jalen Williams (Out, 32 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -5.6% ≤ 0 vs Pinnacle fair",
+          "R16: FD -850 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Nickeil Alexander-Walker",
+        "pn": "nickeilalexanderwalker",
+        "team": "ATL",
+        "opp": "IND",
+        "game": "IND @ ATL",
+        "gid": "401910085",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 12.5,
+        "threshold": 13,
+        "label": "Nickeil Alexander-Walker over 12.5 points (13+)",
+        "board_line": 20.5,
+        "board_fd": -106,
+        "is_main": false,
+        "fd": -1000,
+        "fd_label": "over 12.5 (13+)",
+        "fair": 0.8576,
+        "model": 0.889,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.66,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 88.6,
+          "cons_win_pct": 85.9,
+          "exp_profit_per100": -5.49,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.88624,
+        "proj": 21.1,
+        "p10": 12.0,
+        "p90": 31.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 30,
+        "min_sea": 31.4,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": true,
+        "l10": {
+          "hit": 1.0,
+          "n": 10,
+          "lo": 16,
+          "hi": 27
+        },
+        "teammates_out": [
+          "CJ McCollum (Out, 26 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -5.7% ≤ 0 vs Pinnacle fair",
+          "R16: FD -1000 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Tyler Herro",
+        "pn": "tylerherro",
+        "team": "MIL",
+        "opp": "NY",
+        "game": "NY @ MIL",
+        "gid": "401910080",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 12.5,
+        "threshold": 13,
+        "label": "Tyler Herro over 12.5 points (13+)",
+        "board_line": 20.5,
+        "board_fd": -112,
+        "is_main": false,
+        "fd": -1000,
+        "fd_label": "over 12.5 (13+)",
+        "fair": 0.8499,
+        "model": 0.889,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -6.51,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 88.6,
+          "cons_win_pct": 84.8,
+          "exp_profit_per100": -6.77,
+          "worst_losing_streak_50k": 6,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.88606,
+        "proj": 21.1,
+        "p10": 12.0,
+        "p90": 31.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 36.2,
+        "min_sea": 31.6,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.8,
+          "n": 10,
+          "lo": 5,
+          "hi": 50
+        },
+        "teammates_out": [
+          "Myles Turner (Out, 25 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
           "EV -6.5% ≤ 0 vs Pinnacle fair",
           "R16: FD -1000 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Michael Porter Jr.",
+        "pn": "michaelporter",
+        "team": "BKN",
+        "opp": "OKC",
+        "game": "BKN @ OKC",
+        "gid": "401910082",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 11.5,
+        "threshold": 12,
+        "label": "Michael Porter Jr. over 11.5 points (12+)",
+        "board_line": 18.5,
+        "board_fd": -128,
+        "is_main": false,
+        "fd": -1000,
+        "fd_label": "over 11.5 (12+)",
+        "fair": 0.8565,
+        "model": 0.885,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.78,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 88.5,
+          "cons_win_pct": 85.8,
+          "exp_profit_per100": -5.59,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.8852,
+        "proj": 19.7,
+        "p10": 11.0,
+        "p90": 29.0,
+        "yt": 0,
+        "x": 0,
+        "web": 1,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [
+          "TheLines"
         ],
-        "mc_win": 0.89102
+        "min_l5": 34.2,
+        "min_sea": 33.2,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.8,
+          "n": 10,
+          "lo": 5,
+          "hi": 25
+        },
+        "teammates_out": [
+          "Nolan Traore (Out, 24 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0.75<5",
+          "EV -5.8% ≤ 0 vs Pinnacle fair",
+          "R16: FD -1000 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Domantas Sabonis",
+        "pn": "domantassabonis",
+        "team": "SAC",
+        "opp": "PHX",
+        "game": "SAC @ PHX",
+        "gid": "401910083",
+        "timeCT": "8:00 PM CT",
+        "stat": "rebounds",
+        "side": "over",
+        "line": 7.5,
+        "threshold": 8,
+        "label": "Domantas Sabonis over 7.5 rebounds (8+)",
+        "board_line": 11.5,
+        "board_fd": -112,
+        "is_main": false,
+        "fd": -670,
+        "fd_label": "over 7.5 (8+)",
+        "fair": 0.8135,
+        "model": 0.8817,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -6.51,
+        "kalshi": {
+          "ticker": "KXNBAREB-26DEC02SACPHX-SACDSABONIS11-8",
+          "label": "YES 8+",
+          "ask_c": 85,
+          "bid_c": 84,
+          "fee_c": 0.9,
+          "size": 20.76,
+          "ev_pct": -5.3,
+          "thin": true,
+          "limit_c": 79,
+          "ev_limit_c": 0.4,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 88.1,
+          "cons_win_pct": 81.2,
+          "exp_profit_per100": -6.67,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 4
+        },
+        "mc_win": 0.88074,
+        "proj": 12.0,
+        "p10": 7.0,
+        "p90": 17.0,
+        "yt": 0,
+        "x": 1,
+        "web": 0,
+        "ytWho": [],
+        "xList": [
+          "BigBoiBets92"
+        ],
+        "webWho": [],
+        "min_l5": 29.2,
+        "min_sea": 32.4,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.8,
+          "n": 10,
+          "lo": 2,
+          "hi": 19
+        },
+        "teammates_out": [
+          "Zach LaVine (Out, 32 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 1<2",
+          "combined 1<5",
+          "EV -6.5% ≤ 0 vs Pinnacle fair",
+          "R16: FD -670 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Bennett Stirtz",
+        "pn": "bennettstirtz",
+        "team": "OKC",
+        "opp": "BKN",
+        "game": "BKN @ OKC",
+        "gid": "401910082",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 3.5,
+        "threshold": 4,
+        "label": "Bennett Stirtz over 3.5 points (4+)",
+        "board_line": 7.5,
+        "board_fd": -128,
+        "is_main": false,
+        "fd": -580,
+        "fd_label": "over 3.5 (4+)",
+        "fair": 0.8036,
+        "model": 0.8784,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.78,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 87.6,
+          "cons_win_pct": 80.6,
+          "exp_profit_per100": -5.56,
+          "worst_losing_streak_50k": 6,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 4
+        },
+        "mc_win": 0.87558,
+        "proj": 8.6,
+        "p10": 3.0,
+        "p90": 15.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 23.8,
+        "min_sea": 19.7,
+        "starts_l5": 3,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 0,
+          "hi": 21
+        },
+        "teammates_out": [
+          "Chet Holmgren (Out, 30 mpg)",
+          "Jalen Williams (Out, 32 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -5.8% ≤ 0 vs Pinnacle fair",
+          "R16: FD -580 beyond -200"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Franz Wagner",
+        "pn": "franzwagner",
+        "team": "ORL",
+        "opp": "DAL",
+        "game": "ORL @ DAL",
+        "gid": "401910079",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 15.5,
+        "threshold": 16,
+        "label": "Franz Wagner over 15.5 points (16+)",
+        "board_line": 23.5,
+        "board_fd": -113,
+        "is_main": false,
+        "fd": -1000,
+        "fd_label": "over 15.5 (16+)",
+        "fair": 0.8568,
+        "model": 0.8781,
+        "primary": "FanDuel alt",
+        "fair_how": "conservative: min(NB fit to Pinnacle mean, FD alt price de-vigged by main-line margin, Kalshi scan fair)",
+        "ev_pct": -5.75,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 88.0,
+          "cons_win_pct": 85.6,
+          "exp_profit_per100": -5.88,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.87978,
+        "proj": 24.4,
+        "p10": 15.0,
+        "p90": 35.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 34.6,
+        "min_sea": 36.2,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 1.0,
+          "n": 10,
+          "lo": 16,
+          "hi": 38
+        },
+        "teammates_out": [
+          "Paolo Banchero (Out, 34 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -5.8% ≤ 0 vs Pinnacle fair",
+          "R16: FD -1000 beyond -200"
+        ]
+      }
+    ],
+    "VALUE": [
+      {
+        "kind": "prop",
+        "player": "Jeremiah Fears",
+        "pn": "jeremiahfears",
+        "team": "NO",
+        "opp": "LAL",
+        "game": "LAL @ NO",
+        "gid": "401910081",
+        "timeCT": "7:00 PM CT",
+        "stat": "assists",
+        "side": "under",
+        "line": 7.5,
+        "threshold": null,
+        "label": "Jeremiah Fears under 7.5 assists",
+        "board_line": 5.5,
+        "board_fd": -146,
+        "is_main": false,
+        "fd": null,
+        "fd_label": null,
+        "fair": 0.7912,
+        "model": null,
+        "primary": "Kalshi",
+        "fair_how": "Kalshi scan fair",
+        "ev_pct": -0.23,
+        "kalshi": {
+          "ticker": "KXNBAAST-26DEC02LALNOP-NOPJFEARS0-8",
+          "label": "NO 8+",
+          "ask_c": 78,
+          "bid_c": 77,
+          "fee_c": 1.3,
+          "size": 10.0,
+          "ev_pct": -0.23,
+          "thin": true,
+          "limit_c": 77,
+          "ev_limit_c": 0.2,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 79.0,
+          "cons_win_pct": 78.8,
+          "exp_profit_per100": -0.61,
+          "worst_losing_streak_50k": 8,
+          "losing_streak_med_100": 3,
+          "losing_streak_p95_100": 4
+        },
+        "mc_win": 0.79026,
+        "proj": 5.5,
+        "p10": 2.0,
+        "p90": 9.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 35.2,
+        "min_sea": 31.2,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.8,
+          "n": 10,
+          "lo": 4,
+          "hi": 11
+        },
+        "teammates_out": [
+          "Herbert Jones (Out, 28 mpg)",
+          "Dejounte Murray (Out, 31 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -0.2% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Keegan Murray",
+        "pn": "keeganmurray",
+        "team": "SAC",
+        "opp": "PHX",
+        "game": "SAC @ PHX",
+        "gid": "401910083",
+        "timeCT": "8:00 PM CT",
+        "stat": "rebounds",
+        "side": "under",
+        "line": 7.5,
+        "threshold": null,
+        "label": "Keegan Murray under 7.5 rebounds",
+        "board_line": 4.5,
+        "board_fd": 104,
+        "is_main": false,
+        "fd": null,
+        "fd_label": null,
+        "fair": 0.836,
+        "model": null,
+        "primary": "Kalshi",
+        "fair_how": "Kalshi scan fair",
+        "ev_pct": -0.48,
+        "kalshi": {
+          "ticker": "KXNBAREB-26DEC02SACPHX-SACKMURRAY13-8",
+          "label": "NO 8+",
+          "ask_c": 83,
+          "bid_c": 82,
+          "fee_c": 1.0,
+          "size": 17.0,
+          "ev_pct": -0.48,
+          "thin": true,
+          "limit_c": 81,
+          "ev_limit_c": 0.7,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 83.9,
+          "cons_win_pct": 83.4,
+          "exp_profit_per100": -0.77,
+          "worst_losing_streak_50k": 5,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 4
+        },
+        "mc_win": 0.83918,
+        "proj": 5.0,
+        "p10": 2.0,
+        "p90": 8.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 34.6,
+        "min_sea": 31.2,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 1,
+          "hi": 12
+        },
+        "teammates_out": [
+          "Zach LaVine (Out, 32 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -0.5% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Domantas Sabonis",
+        "pn": "domantassabonis",
+        "team": "SAC",
+        "opp": "PHX",
+        "game": "SAC @ PHX",
+        "gid": "401910083",
+        "timeCT": "8:00 PM CT",
+        "stat": "points_rebounds",
+        "side": "over",
+        "line": 24.5,
+        "threshold": 25,
+        "label": "Domantas Sabonis over 24.5 pts+reb (25+)",
+        "board_line": 24.5,
+        "board_fd": -128,
+        "is_main": true,
+        "fd": -128,
+        "fd_label": "over 24.5 (board line)",
+        "fair": 0.558,
+        "model": null,
+        "primary": "FanDuel main",
+        "fair_how": "Pin-cal from Pinnacle component lines (points+rebounds)",
+        "ev_pct": -0.61,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 55.8,
+          "cons_win_pct": 55.5,
+          "exp_profit_per100": -1.11,
+          "worst_losing_streak_50k": 11,
+          "losing_streak_med_100": 5,
+          "losing_streak_p95_100": 8
+        },
+        "mc_win": 0.55798,
+        "proj": 26.1,
+        "p10": 17.0,
+        "p90": 36.0,
+        "yt": 1,
+        "x": 0,
+        "web": 0,
+        "ytWho": [
+          "SKYWALKER SPORTS"
+        ],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 29.2,
+        "min_sea": 32.4,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.6,
+          "n": 10,
+          "lo": 2,
+          "hi": 37
+        },
+        "teammates_out": [
+          "Zach LaVine (Out, 32 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 1<3",
+          "X 0<2",
+          "combined 1<5",
+          "EV -0.6% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Kelly Oubre Jr",
+        "pn": "kellyoubre",
+        "team": "IND",
+        "opp": "ATL",
+        "game": "IND @ ATL",
+        "gid": "401910085",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "over",
+        "line": 12.5,
+        "threshold": 13,
+        "label": "Kelly Oubre Jr over 12.5 points (13+)",
+        "board_line": 12.5,
+        "board_fd": -130,
+        "is_main": true,
+        "fd": -130,
+        "fd_label": "over 12.5 (board line)",
+        "fair": 0.561,
+        "model": null,
+        "primary": "FanDuel main",
+        "fair_how": "Pinnacle no-vig (exact line)",
+        "ev_pct": -0.74,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 56.5,
+          "cons_win_pct": 56.4,
+          "exp_profit_per100": -0.3,
+          "worst_losing_streak_50k": 12,
+          "losing_streak_med_100": 5,
+          "losing_streak_p95_100": 8
+        },
+        "mc_win": 0.56454,
+        "proj": 14.1,
+        "p10": 7.0,
+        "p90": 22.0,
+        "yt": 1,
+        "x": 0,
+        "web": 1,
+        "ytWho": [
+          "RiskMode"
+        ],
+        "xList": [],
+        "webWho": [
+          "Basketball Sphere"
+        ],
+        "min_l5": 28,
+        "min_sea": 25.3,
+        "starts_l5": 4,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": true,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 8,
+          "hi": 20
+        },
+        "teammates_out": [
+          "Tyrese Haliburton (Out, 30 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 1<3",
+          "X 0<2",
+          "combined 1.75<5",
+          "EV -0.7% ≤ 0 vs Pinnacle fair"
+        ],
+        "note_original": true
+      },
+      {
+        "kind": "prop",
+        "player": "Zion Williamson",
+        "pn": "zionwilliamson",
+        "team": "NO",
+        "opp": "LAL",
+        "game": "LAL @ NO",
+        "gid": "401910081",
+        "timeCT": "7:00 PM CT",
+        "stat": "rebounds",
+        "side": "under",
+        "line": 9.5,
+        "threshold": null,
+        "label": "Zion Williamson under 9.5 rebounds",
+        "board_line": 5.5,
+        "board_fd": 100,
+        "is_main": false,
+        "fd": null,
+        "fd_label": null,
+        "fair": 0.8892,
+        "model": null,
+        "primary": "Kalshi",
+        "fair_how": "Kalshi scan fair",
+        "ev_pct": -0.87,
+        "kalshi": {
+          "ticker": "KXNBAREB-26DEC02LALNOP-NOPZWILLIAMSON1-10",
+          "label": "NO 10+",
+          "ask_c": 89,
+          "bid_c": 88,
+          "fee_c": 0.7,
+          "size": 10.0,
+          "ev_pct": -0.87,
+          "thin": true,
+          "limit_c": 87,
+          "ev_limit_c": 1.0,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 89.6,
+          "cons_win_pct": 89.1,
+          "exp_profit_per100": -0.7,
+          "worst_losing_streak_50k": 4,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.89552,
+        "proj": 5.9,
+        "p10": 3.0,
+        "p90": 10.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 35.6,
+        "min_sea": 33.1,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 4,
+          "hi": 12
+        },
+        "teammates_out": [
+          "Herbert Jones (Out, 28 mpg)",
+          "Dejounte Murray (Out, 31 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -0.9% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Jaylen Wells",
+        "pn": "jaylenwells",
+        "team": "MEM",
+        "opp": "DET",
+        "game": "MEM @ DET",
+        "gid": "401910076",
+        "timeCT": "6:00 PM CT",
+        "stat": "threes",
+        "side": "under",
+        "line": 3.5,
+        "threshold": null,
+        "label": "Jaylen Wells under 3.5 made threes",
+        "board_line": 1.5,
+        "board_fd": -115,
+        "is_main": false,
+        "fd": null,
+        "fd_label": null,
+        "fair": 0.8891,
+        "model": null,
+        "primary": "Kalshi",
+        "fair_how": "Kalshi scan fair",
+        "ev_pct": -0.88,
+        "kalshi": {
+          "ticker": "KXNBA3PT-26DEC02MEMDET-MEMJWELLS0-4",
+          "label": "NO 4+",
+          "ask_c": 89,
+          "bid_c": 88,
+          "fee_c": 0.7,
+          "size": 10.0,
+          "ev_pct": -0.88,
+          "thin": true,
+          "limit_c": 87,
+          "ev_limit_c": 1.0,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 88.8,
+          "cons_win_pct": 88.8,
+          "exp_profit_per100": -0.96,
+          "worst_losing_streak_50k": 4,
+          "losing_streak_med_100": 2,
+          "losing_streak_p95_100": 3
+        },
+        "mc_win": 0.8884,
+        "proj": 1.7,
+        "p10": 0.0,
+        "p90": 4.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 25.2,
+        "min_sea": 26.4,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": true,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 0,
+          "hi": 4
+        },
+        "teammates_out": [
+          "Cameron Boozer (Out, 31 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -0.9% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Allen Graves",
+        "pn": "allengraves",
+        "team": "TOR",
+        "opp": "SA",
+        "game": "TOR @ SA",
+        "gid": "401910088",
+        "timeCT": "7:00 PM CT",
+        "stat": "points_rebounds",
+        "side": "under",
+        "line": 16.5,
+        "threshold": null,
+        "label": "Allen Graves under 16.5 pts+reb",
+        "board_line": 16.5,
+        "board_fd": -125,
+        "is_main": true,
+        "fd": -125,
+        "fd_label": "under 16.5 (board line)",
+        "fair": 0.5504,
+        "model": null,
+        "primary": "FanDuel main",
+        "fair_how": "Pin-cal from Pinnacle component lines (points+rebounds)",
+        "ev_pct": -0.92,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 55.4,
+          "cons_win_pct": 55.4,
+          "exp_profit_per100": -0.37,
+          "worst_losing_streak_50k": 15,
+          "losing_streak_med_100": 5,
+          "losing_streak_p95_100": 8
+        },
+        "mc_win": 0.55398,
+        "proj": 16.3,
+        "p10": 9.0,
+        "p90": 24.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 29.8,
+        "min_sea": 18.6,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": true,
+        "l10": {
+          "hit": 0.6,
+          "n": 10,
+          "lo": 2,
+          "hi": 30
+        },
+        "teammates_out": [
+          "RJ Barrett (Out, 35 mpg)",
+          "Kawhi Leonard (Out, 26 mpg)",
+          "Collin Murray-Boyles (Out, 26 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -0.9% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Victor Wembanyama",
+        "pn": "victorwembanyama",
+        "team": "SA",
+        "opp": "TOR",
+        "game": "TOR @ SA",
+        "gid": "401910088",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "under",
+        "line": 34.5,
+        "threshold": null,
+        "label": "Victor Wembanyama under 34.5 points",
+        "board_line": 29.5,
+        "board_fd": -125,
+        "is_main": false,
+        "fd": null,
+        "fd_label": null,
+        "fair": 0.7271,
+        "model": null,
+        "primary": "Kalshi",
+        "fair_how": "Kalshi scan fair",
+        "ev_pct": -1.07,
+        "kalshi": {
+          "ticker": "KXNBAPTS-26DEC02TORSAS-SASVWEMBANYAMA1-35",
+          "label": "NO 35+",
+          "ask_c": 72,
+          "bid_c": 71,
+          "fee_c": 1.5,
+          "size": 15.0,
+          "ev_pct": -1.07,
+          "thin": true,
+          "limit_c": 70,
+          "ev_limit_c": 1.0,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 72.9,
+          "cons_win_pct": 72.6,
+          "exp_profit_per100": -1.28,
+          "worst_losing_streak_50k": 9,
+          "losing_streak_med_100": 3,
+          "losing_streak_p95_100": 5
+        },
+        "mc_win": 0.72932,
+        "proj": 29.7,
+        "p10": 19.0,
+        "p90": 41.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 33.2,
+        "min_sea": 30.8,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.6,
+          "n": 10,
+          "lo": 12,
+          "hi": 50
+        },
+        "teammates_out": [
+          "Stephon Castle (Out, 33 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -1.1% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Wendell Carter Jr.",
+        "pn": "wendellcarter",
+        "team": "ORL",
+        "opp": "DAL",
+        "game": "ORL @ DAL",
+        "gid": "401910079",
+        "timeCT": "7:00 PM CT",
+        "stat": "rebounds",
+        "side": "under",
+        "line": 8.5,
+        "threshold": null,
+        "label": "Wendell Carter Jr. under 8.5 rebounds",
+        "board_line": 8.5,
+        "board_fd": -140,
+        "is_main": true,
+        "fd": -140,
+        "fd_label": "under 8.5 (board line)",
+        "fair": 0.5769,
+        "model": null,
+        "primary": "FanDuel main",
+        "fair_how": "Pinnacle no-vig (exact line)",
+        "ev_pct": -1.11,
+        "kalshi": null,
+        "mc": {
+          "trials": 50000,
+          "win_pct": 57.5,
+          "cons_win_pct": 57.5,
+          "exp_profit_per100": -1.41,
+          "worst_losing_streak_50k": 13,
+          "losing_streak_med_100": 5,
+          "losing_streak_p95_100": 8
+        },
+        "mc_win": 0.57542,
+        "proj": 8.1,
+        "p10": 4.0,
+        "p90": 12.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 32.8,
+        "min_sea": 32.4,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.7,
+          "n": 10,
+          "lo": 3,
+          "hi": 13
+        },
+        "teammates_out": [
+          "Paolo Banchero (Out, 34 mpg)"
+        ],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -1.1% ≤ 0 vs Pinnacle fair"
+        ]
+      },
+      {
+        "kind": "prop",
+        "player": "Luka Doncic",
+        "pn": "lukadoncic",
+        "team": "LAL",
+        "opp": "NO",
+        "game": "LAL @ NO",
+        "gid": "401910081",
+        "timeCT": "7:00 PM CT",
+        "stat": "points",
+        "side": "under",
+        "line": 39.5,
+        "threshold": null,
+        "label": "Luka Doncic under 39.5 points",
+        "board_line": 33.5,
+        "board_fd": -130,
+        "is_main": false,
+        "fd": null,
+        "fd_label": null,
+        "fair": 0.7546,
+        "model": null,
+        "primary": "Kalshi",
+        "fair_how": "Kalshi scan fair",
+        "ev_pct": -1.23,
+        "kalshi": {
+          "ticker": "KXNBAPTS-26DEC02LALNOP-LALLDONCIC77-40",
+          "label": "NO 40+",
+          "ask_c": 75,
+          "bid_c": 74,
+          "fee_c": 1.4,
+          "size": 20.0,
+          "ev_pct": -1.23,
+          "thin": true,
+          "limit_c": 73,
+          "ev_limit_c": 0.6,
+          "protected": false
+        },
+        "mc": {
+          "trials": 50000,
+          "win_pct": 75.4,
+          "cons_win_pct": 75.4,
+          "exp_profit_per100": -1.26,
+          "worst_losing_streak_50k": 7,
+          "losing_streak_med_100": 3,
+          "losing_streak_p95_100": 5
+        },
+        "mc_win": 0.75352,
+        "proj": 33.5,
+        "p10": 22.0,
+        "p90": 46.0,
+        "yt": 0,
+        "x": 0,
+        "web": 0,
+        "ytWho": [],
+        "xList": [],
+        "webWho": [],
+        "min_l5": 36.2,
+        "min_sea": 36.3,
+        "starts_l5": 5,
+        "starter": true,
+        "inj": "not on report / healthy",
+        "b2b": false,
+        "l10": {
+          "hit": 0.9,
+          "n": 10,
+          "lo": 25,
+          "hi": 43
+        },
+        "teammates_out": [],
+        "tier": "GAUGE",
+        "gate_fails": [
+          "YT 0<3",
+          "X 0<2",
+          "combined 0<5",
+          "EV -1.2% ≤ 0 vs Pinnacle fair"
+        ]
       }
     ],
     "PAR": [
       {
-        "name": "Parlay A · 3 props, cross-game (highest Pinnacle-calibrated fair)",
+        "name": "Parlay A · safest rungs, 3 legs cross-game",
         "legs": [
-          "Ty Jerome over 14.5 pts+reb (15+) (FD -900, fair 84.9%)",
-          "Naz Reid over 14.5 pts+reb (15+) (FD -1000, fair 84.9%)",
-          "P.J. Washington over 9.5 pts+reb (10+) (FD -800, fair 83.1%)"
+          "Ivica Zubac over 15.5 pts+reb (16+) (FD -1000, fair 85.8%)",
+          "Ty Jerome over 14.5 pts+reb (15+) (FD -1000, fair 85.8%)",
+          "P.J. Washington over 9.5 pts+reb (10+) (FD -800, fair 83.8%)"
         ],
         "games": [
-          "CHA @ BOS",
+          "IND @ ATL",
           "MEM @ DET",
           "ORL @ DAL"
         ],
-        "corr_hit": 60.2,
-        "indep_hit": 59.8,
-        "fair_odds": 1.66,
-        "fd_product_dec": 1.38,
-        "exp_profit_per100": -17.2,
+        "corr_hit": 61.7,
+        "indep_hit": 61.6,
+        "fair_odds": 1.62,
+        "fd_product_dec": 1.36,
+        "exp_profit_per100": -16.0,
         "streak_med_100": 4,
         "streak_p95_100": 7,
-        "note": "Cross-game, so FanDuel prices the parlay at the product of the singles. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Each leg is heavy juice, so the parlay is −EV even though it hits often."
+        "note": "Cross-game, so FanDuel prices it at the product of the singles. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Every leg is heavy juice: high hit rate, still −EV."
       },
       {
-        "name": "Parlay B · top moneyline + 1 prop, cross-game",
+        "name": "Parlay B · best-value legs, 3 legs cross-game (FanDuel-priced)",
         "legs": [
-          "San Antonio Spurs moneyline (FD -900, fair 85.7%)",
-          "Ty Jerome over 14.5 pts+reb (15+) (FD -900, fair 84.9%)"
+          "Domantas Sabonis over 24.5 pts+reb (25+) (FD -128, fair 55.8%)",
+          "Kelly Oubre Jr over 12.5 points (13+) (FD -130, fair 56.1%)",
+          "Allen Graves under 16.5 pts+reb (FD -125, fair 55.0%)"
         ],
         "games": [
-          "MEM @ DET",
+          "IND @ ATL",
+          "SAC @ PHX",
           "TOR @ SA"
         ],
-        "corr_hit": 72.7,
-        "indep_hit": 72.5,
-        "fair_odds": 1.38,
-        "fd_product_dec": 1.23,
-        "exp_profit_per100": -10.3,
-        "streak_med_100": 3,
-        "streak_p95_100": 5,
-        "note": "Moneyline favourite plus the best prop from a different game. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. "
+        "corr_hit": 17.5,
+        "indep_hit": 17.3,
+        "fair_odds": 5.73,
+        "fd_product_dec": 5.67,
+        "exp_profit_per100": -0.9,
+        "streak_med_100": 16,
+        "streak_p95_100": 29,
+        "note": "Built from the best-value list (legs closest to break-even/+EV at FanDuel). Cross-game, priced at the FanDuel product. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. "
       },
       {
         "name": "Parlay C · same-game pair (correlation check)",
         "legs": [
-          "Kris Murray over 2.5 points (3+) (FD -1000, fair 85.7%)",
-          "Daniss Jenkins over 8.5 points (9+) (FD -900, fair 84.9%)"
+          "Kyrie Irving over 16.5 pts+reb (17+) (FD -1000, fair 85.7%)",
+          "Franz Wagner over 15.5 points (16+) (FD -1000, fair 85.7%)"
         ],
         "games": [
-          "MEM @ DET"
+          "ORL @ DAL"
         ],
-        "corr_hit": 73.4,
-        "indep_hit": 72.5,
+        "corr_hit": 73.6,
+        "indep_hit": 73.7,
         "fair_odds": 1.36,
-        "fd_product_dec": 1.22,
-        "exp_profit_per100": null,
+        "fd_product_dec": 1.21,
+        "exp_profit_per100": -10.9,
         "streak_med_100": 3,
         "streak_p95_100": 5,
-        "note": "Same game: FanDuel same-game-parlay pricing is not public, so only the fair payout and the joint probability are shown (no EV). 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Teammates are modelled slightly negative (shared possessions); opponents slightly positive (pace/garbage-time). Straight-bet product shown for reference only; a real SGP price will be lower."
+        "note": "Same game: FanDuel same-game-parlay pricing is not public, so only the joint hit chance and fair payout are shown (EV not computed); the straight-bet product is for reference only. 50k-trial Gaussian copula (same player ρ=0.50, teammates −0.10, opponents +0.08, different games 0) vs independent ρ=0. Opponents are modelled slightly positive (pace / garbage time)."
       }
     ],
-    "kalshi_first_alternates": [
-      {
-        "player": "Tyrese Maxey",
-        "team": "PHI",
-        "game": "DEN @ PHI",
-        "timeCT": "6:00 PM CT",
-        "stat": "threes",
-        "side": "over",
-        "label": "YES 1+",
-        "price": "91¢ ask (+0.6¢ fee)",
-        "fair": 0.9168,
-        "ev_pct": 0.08,
-        "size": 83.0,
-        "limit_c": null,
-        "ticker": "KXNBA3PT-26DEC02DENPHI-PHITMAXEY0-1",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 33
-      },
-      {
-        "player": "Cedric Coward",
-        "team": "MEM",
-        "game": "MEM @ DET",
-        "timeCT": "6:00 PM CT",
-        "stat": "rebounds",
-        "side": "over",
-        "label": "YES 4+",
-        "price": "89¢ ask (+0.7¢ fee)",
-        "fair": 0.8992,
-        "ev_pct": 0.24,
-        "size": 6.67,
-        "limit_c": null,
-        "ticker": "KXNBAREB-26DEC02MEMDET-MEMCCOWARD23-4",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 28.8
-      },
-      {
-        "player": "Luka Doncic",
-        "team": "LAL",
-        "game": "LAL @ NO",
-        "timeCT": "7:00 PM CT",
-        "stat": "threes",
-        "side": "over",
-        "label": "YES 2+",
-        "price": "89¢ ask (+0.7¢ fee)",
-        "fair": 0.8988,
-        "ev_pct": 0.2,
-        "size": 10.0,
-        "limit_c": null,
-        "ticker": "KXNBA3PT-26DEC02LALNOP-LALLDONCIC77-2",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 36.2
-      },
-      {
-        "player": "Ty Jerome",
-        "team": "MEM",
-        "game": "MEM @ DET",
-        "timeCT": "6:00 PM CT",
-        "stat": "threes",
-        "side": "over",
-        "label": "YES 1+",
-        "price": "88¢ ask (+0.8¢ fee)",
-        "fair": 0.895,
-        "ev_pct": 0.79,
-        "size": 10.0,
-        "limit_c": null,
-        "ticker": "KXNBA3PT-26DEC02MEMDET-MEMTJEROME2-1",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 27
-      },
-      {
-        "player": "Cooper Flagg",
-        "team": "DAL",
-        "game": "ORL @ DAL",
-        "timeCT": "7:00 PM CT",
-        "stat": "points",
-        "side": "over",
-        "label": "YES 15+",
-        "price": "87¢ ask (+0.8¢ fee)",
-        "fair": 0.8802,
-        "ev_pct": 0.25,
-        "size": 200.0,
-        "limit_c": null,
-        "ticker": "KXNBAPTS-26DEC02ORLDAL-DALCFLAGG32-15",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 34.2
-      },
-      {
-        "player": "Kris Murray",
-        "team": "MEM",
-        "game": "MEM @ DET",
-        "timeCT": "6:00 PM CT",
-        "stat": "rebounds",
-        "side": "over",
-        "label": "YES 2+",
-        "price": "86¢ ask (+0.9¢ fee)",
-        "fair": 0.8798,
-        "ev_pct": 1.25,
-        "size": 10.0,
-        "limit_c": null,
-        "ticker": "KXNBAREB-26DEC02MEMDET-MEMKMURRAY24-2",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 31.2
-      },
-      {
-        "player": "Onyeka Okongwu",
-        "team": "ATL",
-        "game": "IND @ ATL",
-        "timeCT": "7:00 PM CT",
-        "stat": "threes",
-        "side": "over",
-        "label": "YES 1+",
-        "price": "85¢ ask (+0.9¢ fee)",
-        "fair": 0.8703,
-        "ev_pct": 1.31,
-        "size": 23.0,
-        "limit_c": null,
-        "ticker": "KXNBA3PT-26DEC02INDATL-ATLOOKONGWU17-1",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 31.4
-      },
-      {
-        "player": "Cedric Coward",
-        "team": "MEM",
-        "game": "MEM @ DET",
-        "timeCT": "6:00 PM CT",
-        "stat": "points",
-        "side": "over",
-        "label": "YES 10+",
-        "price": "83¢ ask (+1.0¢ fee)",
-        "fair": 0.8441,
-        "ev_pct": 0.49,
-        "size": 11.0,
-        "limit_c": null,
-        "ticker": "KXNBAPTS-26DEC02MEMDET-MEMCCOWARD23-10",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 28.8
-      },
-      {
-        "player": "Pascal Siakam",
-        "team": "IND",
-        "game": "IND @ ATL",
-        "timeCT": "7:00 PM CT",
-        "stat": "rebounds",
-        "side": "over",
-        "label": "YES 4+",
-        "price": "83¢ ask (+1.0¢ fee)",
-        "fair": 0.844,
-        "ev_pct": 0.47,
-        "size": 10.0,
-        "limit_c": null,
-        "ticker": "KXNBAREB-26DEC02INDATL-INDPSIAKAM43-4",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 31.2
-      },
-      {
-        "player": "Nickeil Alexander-Walker",
-        "team": "ATL",
-        "game": "IND @ ATL",
-        "timeCT": "7:00 PM CT",
-        "stat": "threes",
-        "side": "over",
-        "label": "YES 2+",
-        "price": "82¢ ask (+1.1¢ fee)",
-        "fair": 0.8411,
-        "ev_pct": 1.22,
-        "size": 10.0,
-        "limit_c": null,
-        "ticker": "KXNBA3PT-26DEC02INDATL-ATLNALEXANDERWALKER7-2",
-        "how": "conservative of NB model / FD alt de-vig",
-        "min_l5": 30
+    "inj_report": {
+      "report": "04_00PM",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_04_00PM.pdf",
+      "pending_teams": [
+        "LAC"
+      ],
+      "carry_forward": {
+        "Johnny Furphy": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "Ben Sheppard": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "Zack Austin": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "James Harden": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "Evan Mobley": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "Norchad Omier": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "Nae'Qwan Tomlin": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "Ernest Udeh Jr.": {
+          "status": "Out",
+          "team": "IND"
+        },
+        "Cameron Boozer": {
+          "status": "Out",
+          "team": "MEM"
+        },
+        "Zach Edey": {
+          "status": "Out",
+          "team": "MEM"
+        },
+        "Jerami Grant": {
+          "status": "Out",
+          "team": "MEM"
+        },
+        "GG Jackson": {
+          "status": "Out",
+          "team": "MEM"
+        },
+        "Karim Lopez": {
+          "status": "Out",
+          "team": "MEM"
+        },
+        "Scotty Pippen Jr.": {
+          "status": "Out",
+          "team": "MEM"
+        },
+        "Richie Saunders": {
+          "status": "Out",
+          "team": "MEM"
+        },
+        "Jaylen Brown": {
+          "status": "Out",
+          "team": "PHI"
+        },
+        "Justin Edwards": {
+          "status": "Out",
+          "team": "PHI"
+        },
+        "Ariel Hukporti": {
+          "status": "Out",
+          "team": "PHI"
+        },
+        "Dean Wade": {
+          "status": "Out",
+          "team": "PHI"
+        },
+        "Rafael Castro": {
+          "status": "Out",
+          "team": "ATL"
+        },
+        "Mouhamed Gueye": {
+          "status": "Out",
+          "team": "ATL"
+        },
+        "Jock Landale": {
+          "status": "Out",
+          "team": "ATL"
+        },
+        "CJ McCollum": {
+          "status": "Out",
+          "team": "ATL"
+        },
+        "Asa Newell": {
+          "status": "Out",
+          "team": "ATL"
+        },
+        "Henri Veesaar": {
+          "status": "Out",
+          "team": "ATL"
+        },
+        "Jalen Wilson": {
+          "status": "Out",
+          "team": "ATL"
+        },
+        "Jordan Clarkson": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "Andre Drummond": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "Josh Hart": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "Tobe Awaka": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "Leonard Miller": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "Norman Powell": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "Jaylin Sellers": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "Caleb Wilson": {
+          "status": "Out",
+          "team": "NY"
+        },
+        "RJ Barrett": {
+          "status": "Out",
+          "team": "TOR"
+        },
+        "Kawhi Leonard": {
+          "status": "Out",
+          "team": "TOR"
+        },
+        "Quadir Copeland": {
+          "status": "Out",
+          "team": "TOR"
+        },
+        "Isaiah Crawford": {
+          "status": "Out",
+          "team": "TOR"
+        },
+        "Julian Phillips": {
+          "status": "Out",
+          "team": "TOR"
+        },
+        "Fred VanVleet": {
+          "status": "Out",
+          "team": "TOR"
+        },
+        "Bradley Beal": {
+          "status": "Out",
+          "team": "LAC"
+        },
+        "Cam Christie": {
+          "status": "Out",
+          "team": "LAC"
+        },
+        "Nick Martinelli": {
+          "status": "Out",
+          "team": "LAC"
+        },
+        "Jordan Miller": {
+          "status": "Out",
+          "team": "LAC"
+        },
+        "Yanic Konan Niederhauser": {
+          "status": "Out",
+          "team": "LAC"
+        },
+        "Duop Reath": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Pat Spencer": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Drew Timme": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Mark Williams": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Jonas Aidoo": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Kobe Bufkin": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Harrison Ingram": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Jaren Jackson Jr.": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Lauri Markkanen": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Svi Mykhailiuk": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Jimmy Butler III": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Stephen Curry": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Moses Moody": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "Kristaps Porzingis": {
+          "status": "Out",
+          "team": "PHX"
+        },
+        "LaMelo Ball": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Jaylen Clark": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Donte DiVincenzo": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Anthony Edwards": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Vit Krejci": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Damian Lillard": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Shaedon Sharpe": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Robert Williams III": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Hansen Yang": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "Chris Youngblood": {
+          "status": "Out",
+          "team": "MIN"
+        },
+        "DaRon Holmes II": {
+          "status": "Out",
+          "team": "DEN"
+        },
+        "Bryce Hopkins": {
+          "status": "Out",
+          "team": "DEN"
+        },
+        "Spencer Jones": {
+          "status": "Out",
+          "team": "DEN"
+        },
+        "Cam Whitmore": {
+          "status": "Out",
+          "team": "DEN"
+        },
+        "Jalen Duren": {
+          "status": "Out",
+          "team": "DET"
+        },
+        "Ebuka Okorie": {
+          "status": "Out",
+          "team": "DET"
+        },
+        "Ugonna Onyenso": {
+          "status": "Out",
+          "team": "DET"
+        },
+        "Taurean Prince": {
+          "status": "Out",
+          "team": "DET"
+        },
+        "Michael Ajayi": {
+          "status": "Out",
+          "team": "CHA"
+        },
+        "Kylan Boswell": {
+          "status": "Out",
+          "team": "CHA"
+        },
+        "PJ Hall": {
+          "status": "Out",
+          "team": "CHA"
+        },
+        "Kon Knueppel": {
+          "status": "Out",
+          "team": "CHA"
+        },
+        "Dennis Schroder": {
+          "status": "Out",
+          "team": "CHA"
+        },
+        "Devin Carter": {
+          "status": "Out",
+          "team": "BOS"
+        },
+        "Dillon Mitchell": {
+          "status": "Out",
+          "team": "BOS"
+        },
+        "Joshua Jefferson": {
+          "status": "Out",
+          "team": "BKN"
+        },
+        "Drake Powell": {
+          "status": "Out",
+          "team": "BKN"
+        },
+        "Ben Saraf": {
+          "status": "Out",
+          "team": "BKN"
+        },
+        "Nolan Traore": {
+          "status": "Out",
+          "team": "BKN"
+        },
+        "Moritz Wagner": {
+          "status": "Out",
+          "team": "BKN"
+        },
+        "Chet Holmgren": {
+          "status": "Out",
+          "team": "OKC"
+        },
+        "Thomas Sorber": {
+          "status": "Out",
+          "team": "OKC"
+        },
+        "Cason Wallace": {
+          "status": "Out",
+          "team": "OKC"
+        },
+        "Jalen Williams": {
+          "status": "Out",
+          "team": "OKC"
+        },
+        "Jaylin Williams": {
+          "status": "Out",
+          "team": "OKC"
+        },
+        "Bronny James": {
+          "status": "Out",
+          "team": "LAL"
+        },
+        "Malik Dia": {
+          "status": "Doubtful",
+          "team": "NO"
+        },
+        "Dejounte Murray": {
+          "status": "Out",
+          "team": "NO"
+        },
+        "Julian Reese": {
+          "status": "Doubtful",
+          "team": "NO"
+        },
+        "Kasparas Jakucionis": {
+          "status": "Out",
+          "team": "MIL"
+        },
+        "Myles Turner": {
+          "status": "Out",
+          "team": "MIL"
+        },
+        "Paolo Banchero": {
+          "status": "Out",
+          "team": "ORL"
+        },
+        "Colin Castleton": {
+          "status": "Out",
+          "team": "ORL"
+        },
+        "Jonathan Isaac": {
+          "status": "Out",
+          "team": "ORL"
+        },
+        "Izaiyah Nelson": {
+          "status": "Out",
+          "team": "ORL"
+        },
+        "Noah Penda": {
+          "status": "Out",
+          "team": "ORL"
+        },
+        "Tarik Biberovic": {
+          "status": "Out",
+          "team": "DAL"
+        },
+        "Sergio Larrea": {
+          "status": "Out",
+          "team": "DAL"
+        },
+        "Tobi Lawal": {
+          "status": "Out",
+          "team": "DAL"
+        },
+        "Dereck Lively II": {
+          "status": "Out",
+          "team": "DAL"
+        },
+        "Caleb Martin": {
+          "status": "Doubtful",
+          "team": "DAL"
+        },
+        "Marcus Sasser": {
+          "status": "Out",
+          "team": "DAL"
+        },
+        "Stephon Castle": {
+          "status": "Out",
+          "team": "SA"
+        },
+        "Tobias Harris": {
+          "status": "Out",
+          "team": "SA"
+        },
+        "Jayden Quaintance": {
+          "status": "Out",
+          "team": "SA"
+        },
+        "Alex Karaban": {
+          "status": "Out",
+          "team": "SAC"
+        },
+        "Zach LaVine": {
+          "status": "Out",
+          "team": "SAC"
+        },
+        "Jonathan Mogbo": {
+          "status": "Out",
+          "team": "SAC"
+        },
+        "Sean Pedulla": {
+          "status": "Out",
+          "team": "SAC"
+        },
+        "Ben Simmons": {
+          "status": "Out",
+          "team": "SAC"
+        }
       }
-    ],
+    },
+    "readded": [],
     "drops": [
       [
         "Anfernee Simons",
@@ -201637,6 +206754,16 @@ window.BET_BOARD_DATA = {
         "no Pinnacle sharp fair"
       ],
       [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
         "Luguentz Dort",
         "ATL",
         "no Pinnacle sharp fair"
@@ -201667,12 +206794,32 @@ window.BET_BOARD_DATA = {
         "no Pinnacle sharp fair"
       ],
       [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
         "Kingston Flemings",
         "ATL",
         "no Pinnacle sharp fair"
       ],
       [
         "Kingston Flemings",
+        "ATL",
+        "no Pinnacle sharp fair"
+      ],
+      [
+        "Luguentz Dort",
+        "ATL",
+        "no Pinnacle sharp fair"
+      ],
+      [
+        "Luguentz Dort",
         "ATL",
         "no Pinnacle sharp fair"
       ],
@@ -201697,6 +206844,16 @@ window.BET_BOARD_DATA = {
         "no Pinnacle sharp fair"
       ],
       [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
         "Luguentz Dort",
         "ATL",
         "no Pinnacle sharp fair"
@@ -201725,6 +206882,16 @@ window.BET_BOARD_DATA = {
         "Aaron Nesmith",
         "IND",
         "no Pinnacle sharp fair"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
       ],
       [
         "Andrew Nembhard",
@@ -201775,6 +206942,16 @@ window.BET_BOARD_DATA = {
         "Aaron Nesmith",
         "IND",
         "no Pinnacle sharp fair"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
       ],
       [
         "Ivica Zubac",
@@ -201847,6 +207024,16 @@ window.BET_BOARD_DATA = {
         "no Pinnacle sharp fair"
       ],
       [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
         "Andrew Nembhard",
         "IND",
         "no Pinnacle sharp fair"
@@ -201935,6 +207122,16 @@ window.BET_BOARD_DATA = {
         "Aaron Nesmith",
         "IND",
         "no Pinnacle sharp fair"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
+      ],
+      [
+        "Aaron Wiggins",
+        "ATL",
+        "role: not a projected starter, <3 starts L5"
       ],
       [
         "Ivica Zubac",
@@ -202355,335 +207552,41 @@ window.BET_BOARD_DATA = {
         "Ryan Rollins",
         "MIL",
         "no Pinnacle sharp fair"
-      ],
-      [
-        "Jaime Jaquez Jr.",
-        "MIL",
-        "official report: Questionable"
-      ],
-      [
-        "Jaime Jaquez Jr.",
-        "MIL",
-        "official report: Questionable"
-      ],
-      [
-        "Josh Hart",
-        "NY",
-        "official report: Questionable"
-      ],
-      [
-        "Josh Hart",
-        "NY",
-        "official report: Questionable"
-      ],
-      [
-        "Kyle Kuzma",
-        "MIL",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "Kyle Kuzma",
-        "MIL",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "Landry Shamet",
-        "NY",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "Landry Shamet",
-        "NY",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "Mikal Bridges",
-        "NY",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "Mikal Bridges",
-        "NY",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "OG Anunoby",
-        "NY",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "OG Anunoby",
-        "NY",
-        "no Pinnacle sharp fair"
-      ],
-      [
-        "Jaime Jaquez Jr.",
-        "MIL",
-        "official report: Questionable"
-      ],
-      [
-        "Jaime Jaquez Jr.",
-        "MIL",
-        "official report: Questionable"
-      ],
-      [
-        "Josh Hart",
-        "NY",
-        "official report: Questionable"
-      ],
-      [
-        "Josh Hart",
-        "NY",
-        "official report: Questionable"
       ]
     ],
     "ctx": {
-      "BKN @ OKC": {
-        "game": "BKN @ OKC",
-        "gid": "401910082",
-        "start": "2026-12-02T19:00:00-06:00",
-        "timeCT": "7:00 PM CT",
-        "away": "Brooklyn Nets",
-        "home": "Oklahoma City Thunder",
-        "away_ab": "BKN",
-        "home_ab": "OKC",
-        "mu_home_margin": 12.03,
-        "sd": 12.95,
-        "pin_home_ml": -523,
-        "pin_away_ml": 420,
-        "fair_home": 0.8136,
-        "outs_away": [
-          "Nolan Traore (Out, 24 mpg)"
-        ],
-        "outs_home": [
-          "Chet Holmgren (Out, 30 mpg)",
-          "Jalen Williams (Out, 32 mpg)"
-        ],
-        "b2b_away": false,
-        "b2b_home": false
-      },
-      "NY @ MIL": {
-        "game": "NY @ MIL",
-        "gid": "401910080",
-        "start": "2026-12-02T19:00:00-06:00",
-        "timeCT": "7:00 PM CT",
-        "away": "New York Knicks",
-        "home": "Milwaukee Bucks",
-        "away_ab": "NY",
-        "home_ab": "MIL",
-        "mu_home_margin": -7.46,
-        "sd": 12.13,
-        "pin_home_ml": 243,
-        "pin_away_ml": -281,
-        "fair_home": 0.2833,
-        "outs_away": [],
-        "outs_home": [
-          "Myles Turner (Out, 25 mpg)"
-        ],
-        "b2b_away": true,
-        "b2b_home": false
-      },
       "DEN @ PHI": {
-        "game": "DEN @ PHI",
-        "gid": "401910077",
-        "start": "2026-12-02T18:00:00-06:00",
-        "timeCT": "6:00 PM CT",
-        "away": "Denver Nuggets",
-        "home": "Philadelphia 76ers",
-        "away_ab": "DEN",
-        "home_ab": "PHI",
-        "mu_home_margin": -8.23,
-        "sd": 13.19,
-        "pin_home_ml": 241,
-        "pin_away_ml": -270,
-        "fair_home": 0.2867,
-        "outs_away": [],
-        "outs_home": [
-          "Jaylen Brown (Out, 31 mpg)",
-          "Joel Embiid (Out, 31 mpg)",
-          "LeBron James (Doubtful, 32 mpg)",
-          "Dean Wade (Out, 26 mpg)"
-        ],
-        "b2b_away": false,
-        "b2b_home": true
-      },
-      "IND @ ATL": {
-        "game": "IND @ ATL",
-        "gid": "401910085",
-        "start": "2026-12-02T19:00:00-06:00",
-        "timeCT": "7:00 PM CT",
-        "away": "Indiana Pacers",
-        "home": "Atlanta Hawks",
-        "away_ab": "IND",
-        "home_ab": "ATL",
-        "mu_home_margin": 5.98,
-        "sd": 11.81,
-        "pin_home_ml": -227,
-        "pin_away_ml": 205,
-        "fair_home": 0.6792,
-        "outs_away": [
-          "Tyrese Haliburton (Out, 30 mpg)"
-        ],
-        "outs_home": [
-          "CJ McCollum (Out, 26 mpg)"
-        ],
-        "b2b_away": true,
-        "b2b_home": true
-      },
-      "SAC @ PHX": {
-        "game": "SAC @ PHX",
-        "gid": "401910083",
-        "start": "2026-12-02T20:00:00-06:00",
-        "timeCT": "8:00 PM CT",
-        "away": "Sacramento Kings",
-        "home": "Phoenix Suns",
-        "away_ab": "SAC",
-        "home_ab": "PHX",
-        "mu_home_margin": 9.17,
-        "sd": 12.83,
-        "pin_home_ml": -346,
-        "pin_away_ml": 284,
-        "fair_home": 0.7487,
-        "outs_away": [
-          "Zach LaVine (Out, 32 mpg)"
-        ],
-        "outs_home": [],
-        "b2b_away": false,
-        "b2b_home": true
-      },
-      "ORL @ DAL": {
-        "game": "ORL @ DAL",
-        "gid": "401910079",
-        "start": "2026-12-02T19:00:00-06:00",
-        "timeCT": "7:00 PM CT",
-        "away": "Orlando Magic",
-        "home": "Dallas Mavericks",
-        "away_ab": "ORL",
-        "home_ab": "DAL",
-        "mu_home_margin": 1.12,
-        "sd": 15.98,
-        "pin_home_ml": -117,
-        "pin_away_ml": 108,
-        "fair_home": 0.5286,
-        "outs_away": [
-          "Paolo Banchero (Out, 34 mpg)"
-        ],
-        "outs_home": [
-          "Caleb Martin (Doubtful, 24 mpg)"
-        ],
-        "b2b_away": false,
-        "b2b_home": false
+        "start": "2026-12-02T18:00:00-06:00"
       },
       "MEM @ DET": {
-        "game": "MEM @ DET",
-        "gid": "401910076",
-        "start": "2026-12-02T18:00:00-06:00",
-        "timeCT": "6:00 PM CT",
-        "away": "Memphis Grizzlies",
-        "home": "Detroit Pistons",
-        "away_ab": "MEM",
-        "home_ab": "DET",
-        "mu_home_margin": 3.8,
-        "sd": 12.02,
-        "pin_home_ml": -157,
-        "pin_away_ml": 144,
-        "fair_home": 0.5985,
-        "outs_away": [
-          "Cameron Boozer (Out, 31 mpg)"
-        ],
-        "outs_home": [
-          "Cade Cunningham (Out, 35 mpg)"
-        ],
-        "b2b_away": true,
-        "b2b_home": false
-      },
-      "LAL @ NO": {
-        "game": "LAL @ NO",
-        "gid": "401910081",
-        "start": "2026-12-02T19:00:00-06:00",
-        "timeCT": "7:00 PM CT",
-        "away": "Los Angeles Lakers",
-        "home": "New Orleans Pelicans",
-        "away_ab": "LAL",
-        "home_ab": "NO",
-        "mu_home_margin": -8.02,
-        "sd": 12.03,
-        "pin_home_ml": 267,
-        "pin_away_ml": -312,
-        "fair_home": 0.2646,
-        "outs_away": [],
-        "outs_home": [
-          "Herbert Jones (Out, 28 mpg)",
-          "Dejounte Murray (Out, 31 mpg)"
-        ],
-        "b2b_away": false,
-        "b2b_home": false
+        "start": "2026-12-02T18:00:00-06:00"
       },
       "CHA @ BOS": {
-        "game": "CHA @ BOS",
-        "gid": "401910078",
-        "start": "2026-12-02T18:30:00-06:00",
-        "timeCT": "6:30 PM CT",
-        "away": "Charlotte Hornets",
-        "home": "Boston Celtics",
-        "away_ab": "CHA",
-        "home_ab": "BOS",
-        "mu_home_margin": 12.32,
-        "sd": 12.75,
-        "pin_home_ml": -545,
-        "pin_away_ml": 455,
-        "fair_home": 0.8242,
-        "outs_away": [
-          "Dennis Schroder (Out, 30 mpg)"
-        ],
-        "outs_home": [],
-        "b2b_away": false,
-        "b2b_home": false
+        "start": "2026-12-02T18:30:00-06:00"
       },
-      "MIN @ LAC": {
-        "game": "MIN @ LAC",
-        "gid": "401910084",
-        "start": "2026-12-02T21:30:00-06:00",
-        "timeCT": "9:30 PM CT",
-        "away": "Minnesota Timberwolves",
-        "home": "Los Angeles Clippers",
-        "away_ab": "MIN",
-        "home_ab": "LAC",
-        "mu_home_margin": -5.81,
-        "sd": 12.33,
-        "pin_home_ml": 185,
-        "pin_away_ml": -214,
-        "fair_home": 0.3399,
-        "outs_away": [],
-        "outs_home": [],
-        "b2b_away": true,
-        "b2b_home": true
+      "BKN @ OKC": {
+        "start": "2026-12-02T19:00:00-06:00"
+      },
+      "IND @ ATL": {
+        "start": "2026-12-02T19:00:00-06:00"
+      },
+      "LAL @ NO": {
+        "start": "2026-12-02T19:00:00-06:00"
+      },
+      "NY @ MIL": {
+        "start": "2026-12-02T19:00:00-06:00"
+      },
+      "ORL @ DAL": {
+        "start": "2026-12-02T19:00:00-06:00"
       },
       "TOR @ SA": {
-        "game": "TOR @ SA",
-        "gid": "401910088",
-        "start": "2026-12-02T19:00:00-06:00",
-        "timeCT": "7:00 PM CT",
-        "away": "Toronto Raptors",
-        "home": "San Antonio Spurs",
-        "away_ab": "TOR",
-        "home_ab": "SA",
-        "mu_home_margin": 14.86,
-        "sd": 13.46,
-        "pin_home_ml": -814,
-        "pin_away_ml": 575,
-        "fair_home": 0.8574,
-        "outs_away": [
-          "RJ Barrett (Out, 35 mpg)",
-          "Kawhi Leonard (Out, 26 mpg)",
-          "Collin Murray-Boyles (Out, 26 mpg)",
-          "Immanuel Quickley (Out, 33 mpg)"
-        ],
-        "outs_home": [
-          "Stephon Castle (Out, 33 mpg)"
-        ],
-        "b2b_away": true,
-        "b2b_home": false
+        "start": "2026-12-02T19:00:00-06:00"
+      },
+      "SAC @ PHX": {
+        "start": "2026-12-02T20:00:00-06:00"
+      },
+      "MIN @ LAC": {
+        "start": "2026-12-02T21:30:00-06:00"
       }
     }
   }
