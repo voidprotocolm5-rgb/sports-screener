@@ -1,17 +1,23 @@
 /* Auto-generated companion to data.json for file:// fallback.
    Publishers must update BOTH data.json and this file together. */
 window.BET_BOARD_DATA = {
-  "updatedAt": "2026-11-30T17:59:02.563656-06:00",
-  "updatedAtLabel": "Mon Nov 30, 5:59 PM CT",
+  "updatedAt": "2026-12-01T18:16:30.768640-06:00",
+  "updatedAtLabel": "Tue Dec 1, 6:16 PM CT",
   "nearMiss": 0,
-  "slate": "Mon Nov 30 2026 — NFL Week 12 MNF (CAR @ TB, 7:15 PM CT)",
-  "sport": "NFL",
-  "defaultSport": "NFL",
+  "slate": "Tue Dec 1 2026 — NBA (8 games, 6:00–10:00 PM CT)",
+  "sport": "NBA",
+  "defaultSport": "NBA",
   "status": "published",
-  "summary": "MNF-only Top 25 for CAR @ TB (7:15 PM CT, Raymond James Stadium, ESPN). 0 CLEARED · 25 GAUGE · 0 Near-Miss. No bet is a lock — the board is ranked by highest pin-cal (or penalized form) hit among bets with an acceptable price, then confirmations. Sunday Week 12 cards are off this board (FINAL). GetOdds and FanDuel API snapshots refreshed after official inactives. Kalshi after-fee EV uses fee 0.07·p·(1-p) at the ask. Research only; no bets placed. Published Mon Nov 30, 5:58 PM CT.",
+  "summary": "NBA Tue Dec 1 Top 25 player props (8 games). 0 CLEARED · 25 GAUGE · 0 Near-Miss. There is no lock: nothing cleared the books gates (EV > 0 vs Pinnacle fair, +2.5pp MinEdge, YT ≥3 + X ≥2 + combined ≥5). Ranked by Pinnacle de-vigged hit chance, EV as tiebreak. Games already tipped are marked LIVE with the pre-game tier. FanDuel price, 50,000-trial Monte Carlo, Kalshi after-fee EV. Research only; no bets placed. Published Tue Dec 1, 6:16 PM CT.",
   "clearedCount": 0,
   "gaugeCount": 25,
   "sports": [
+    {
+      "id": "NBA",
+      "label": "Basketball (NBA) · Tue Dec 1 · props",
+      "nav": "NBA",
+      "short": "NBA"
+    },
     {
       "id": "NFL",
       "label": "Football (NFL) · Week 12 MNF · props",
@@ -622,6 +628,7 @@ window.BET_BOARD_DATA = {
   "playerProps": {
     "enabled": true,
     "order": [
+      "NBA",
       "NFL",
       "CFB"
     ],
@@ -4621,11 +4628,2447 @@ window.BET_BOARD_DATA = {
           "rationale": "no Pinnacle two-way on public feeds; FD 52.5 -114 (open 54.5); L5 [36, 22, 48, 51, 70] (ESPN game log); UCLA allows 88 rush yds/g (6th), 2.7 YPC; total 55.5→45.5; form/matchup MC 85.0%; Kalshi: no CFB player-prop market",
           "sources": []
         }
+      ],
+      "NBA": [
+        {
+          "rank": 1,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T22:00:00-06:00",
+          "timeCT": "10:00 PM CT",
+          "player": "Donovan Clingan",
+          "prop": "under 12.5 rebounds",
+          "odds": "-146",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "55.6%",
+          "evPct": -6.4,
+          "game": "MIN @ POR · 10:00 PM CT · Rotowire expected starter; min L5 29.6 / season 26.7, starts 5/5",
+          "yt": 2,
+          "ytWho": [
+            "HbFFQZmDVPY",
+            "SportsLine"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -6.40%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.80pp vs BE 59.3%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -146"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 2"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 2"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 2,
+          "rationale": "2 firm source(s): HbFFQZmDVPY, SportsLine; Pinnacle no-vig (exact line) 55.6% vs FD BE 59.3%; form MC 61.2% (L5 [13, 18, 8, 12, 13]); MIN DvP idx 0.953; teammates out: Damian Lillard (Out, 30 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -6.40%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.80pp vs BE 59.3%",
+            "Source floor YT ≥ 3 independent: YT 2",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 2"
+          ],
+          "mcMedian": 12.0,
+          "mcP25": 9.0,
+          "mcP75": 15.0,
+          "pinLine": 12.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 61.2,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "POR",
+          "flags": [
+            "SPLIT_SOURCES"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 55.7,
+            "exp_profit_per100": -6.4,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 8
+          },
+          "role": "Rotowire expected starter; min L5 29.6 / season 26.7, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 2,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T21:00:00-06:00",
+          "timeCT": "9:00 PM CT",
+          "player": "Keyonte George",
+          "prop": "over 5.5 assists",
+          "odds": "-140",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "54.4%",
+          "evPct": -6.8,
+          "game": "UTAH @ GS · 9:00 PM CT · Rotowire expected starter; min L5 34.4 / season 33.6, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "BankrollBrian"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -6.77%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.95pp vs BE 58.3%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -140"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): BankrollBrian; Pinnacle no-vig (exact line) 54.4% vs FD BE 58.3%; form MC 63.9% (L5 [6, 7, 2, 4, 5]); GS DvP idx 1.039; teammates out: Jaren Jackson Jr. (Out, 26 mpg); Lauri Markkanen (Out, 31 mpg); Svi Mykhailiuk (Out, 25 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -6.77%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.95pp vs BE 58.3%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 6.0,
+          "mcP25": 4.0,
+          "mcP75": 8.0,
+          "pinLine": 5.5,
+          "kalshiCents": 56,
+          "kalshiEvPct": -5.91,
+          "kalshiTicker": "KXNBAAST-26DEC01UTAGSW-UTAKGEORGE3-6",
+          "kalshiNote": "Kalshi YES 6+ ask 56¢ (bid 55¢, size 1835) · after-fee EV -5.9%",
+          "formMcPct": 63.9,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "UTAH",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 54.4,
+            "exp_profit_per100": -6.77,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 8
+          },
+          "role": "Rotowire expected starter; min L5 34.4 / season 33.6, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 3,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Karl-Anthony Towns",
+          "prop": "over 38.5 PRA",
+          "odds": "-122",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal (NB fit to Pinnacle 40.5 nv 45.6% over)",
+          "fair": "54.0%",
+          "evPct": -1.8,
+          "game": "NY @ CHI · 7:00 PM CT · Rotowire expected starter; min L5 32.4 / season 32.6, starts 5/5",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [
+            "__LordPenguin"
+          ],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pin-cal (NB fit to Pinnacle 40.5 nv 45.6% over)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -1.80%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-0.99pp vs BE 55.0%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -122"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 1"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): @__LordPenguin; Pin-cal (NB fit to Pinnacle 40.5 nv 45.6% over) 54.0% vs FD BE 55.0%; form MC 58.9% (L5 [38, 48, 29, 33, 42]); CHI DvP idx 1.078; teammates out: Josh Hart (Out, 30 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -1.80%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -0.99pp vs BE 55.0%",
+            "Source floor YT ≥ 3 independent: YT 0",
+            "Source floor X ≥ 2: X 1",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 40.0,
+          "mcP25": 33.0,
+          "mcP75": 46.0,
+          "pinLine": 40.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 58.9,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "NY",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 54.1,
+            "exp_profit_per100": -1.8,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire expected starter; min L5 32.4 / season 32.6, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 4,
+          "tier": "GAUGE",
+          "gameState": "in",
+          "startCT": "2026-12-01T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Cedric Coward",
+          "prop": "over 7.5 rebounds",
+          "odds": "-130",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "52.3%",
+          "evPct": -7.4,
+          "game": "MEM @ PHI · 6:00 PM CT · Rotowire confirmed starter; min L5 29 / season 28.8, starts 5/5",
+          "yt": 2,
+          "ytWho": [
+            "JediModi Sports Network",
+            "we52CUuCxYc"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -7.43%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-4.20pp vs BE 56.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -130"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 2"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 2"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 2,
+          "rationale": "2 firm source(s): JediModi Sports Network, we52CUuCxYc; Pinnacle no-vig (exact line) 52.3% vs FD BE 56.5%; form MC 45.1% (L5 [7, 9, 10, 3, 13]); PHI DvP idx 0.896; teammates out: Cameron Boozer (Out, 31 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -7.43%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -4.20pp vs BE 56.5%",
+            "Source floor YT ≥ 3 independent: YT 2",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 2"
+          ],
+          "mcMedian": 8.0,
+          "mcP25": 6.0,
+          "mcP75": 10.0,
+          "pinLine": 7.5,
+          "kalshiCents": 56,
+          "kalshiEvPct": -9.48,
+          "kalshiTicker": "KXNBAREB-26DEC01MEMPHI-MEMCCOWARD23-8",
+          "kalshiNote": "Kalshi YES 8+ ask 56¢ (bid 55¢, size 3716) · after-fee EV -9.5%",
+          "formMcPct": 45.1,
+          "formDivergence": false,
+          "live": true,
+          "liveInfo": "LIVE 8:03 - 1st · MEM 6 – PHI 11 — pre-game tier shown",
+          "team": "MEM",
+          "flags": [
+            "LIVE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 52.0,
+            "exp_profit_per100": -7.43,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire confirmed starter; min L5 29 / season 28.8, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 5,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Rui Hachimura",
+          "prop": "over 13.5 points",
+          "odds": "-130",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "51.9%",
+          "evPct": -8.1,
+          "game": "LAC @ PHX · 8:00 PM CT · Rotowire expected starter; min L5 33.2 / season 30.3, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "SportsLine"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -8.15%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-4.61pp vs BE 56.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -130"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): SportsLine; Pinnacle no-vig (exact line) 51.9% vs FD BE 56.5%; form MC 47.4% (L5 [19, 19, 14, 14, 19]); PHX DvP idx 0.902",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -8.15%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -4.61pp vs BE 56.5%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 14.0,
+          "mcP25": 10.0,
+          "mcP75": 18.0,
+          "pinLine": 13.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 47.4,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "LAC",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 51.5,
+            "exp_profit_per100": -8.15,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire expected starter; min L5 33.2 / season 30.3, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 6,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Brandon Ingram",
+          "prop": "under 18.5 points",
+          "odds": "-122",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "51.8%",
+          "evPct": -5.7,
+          "game": "LAC @ PHX · 8:00 PM CT · Rotowire expected starter; min L5 28.8 / season 28.8, starts 4/5",
+          "yt": 1,
+          "ytWho": [
+            "we52CUuCxYc"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -5.69%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.13pp vs BE 55.0%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -122"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): we52CUuCxYc; Pinnacle no-vig (exact line) 51.8% vs FD BE 55.0%; form MC 65.6% (L5 [16, 18, 15, 8]); PHX DvP idx 0.902",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -5.69%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.13pp vs BE 55.0%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 18.0,
+          "mcP25": 14.0,
+          "mcP75": 23.0,
+          "pinLine": 18.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 65.6,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "LAC",
+          "flags": [
+            "THIN_SAMPLE",
+            "SPLIT_SOURCES"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 52.1,
+            "exp_profit_per100": -5.69,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire expected starter; min L5 28.8 / season 28.8, starts 4/5",
+          "unsourced": false
+        },
+        {
+          "rank": 7,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T22:00:00-06:00",
+          "timeCT": "10:00 PM CT",
+          "player": "Terrence Shannon Jr.",
+          "prop": "over 18.5 pts+ast",
+          "odds": "-120",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal from Pinnacle component lines (points+assists)",
+          "fair": "51.8%",
+          "evPct": -5.1,
+          "game": "MIN @ POR · 10:00 PM CT · Rotowire expected starter; min L5 26 / season 23.6, starts 2/5",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [
+            "austinsprops"
+          ],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pin-cal from Pinnacle component lines (points+assists)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -5.05%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-2.76pp vs BE 54.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -120"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 1"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): @austinsprops; Pin-cal from Pinnacle component lines (points+assists) 51.8% vs FD BE 54.5%; form MC 34.3% (L5 [17, 22, 11, 18, 16]); POR DvP idx 0.943; teammates out: LaMelo Ball (Out, 30 mpg); Anthony Edwards (Out, 34 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -5.05%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -2.76pp vs BE 54.5%",
+            "Source floor YT ≥ 3 independent: YT 0",
+            "Source floor X ≥ 2: X 1",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 19.0,
+          "mcP25": 15.0,
+          "mcP75": 23.0,
+          "pinLine": 18.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi has no series for this combo stat",
+          "formMcPct": 34.3,
+          "formDivergence": true,
+          "live": false,
+          "liveInfo": null,
+          "team": "MIN",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 51.8,
+            "exp_profit_per100": -5.05,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire expected starter; min L5 26 / season 23.6, starts 2/5",
+          "unsourced": false
+        },
+        {
+          "rank": 8,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Karl-Anthony Towns",
+          "prop": "under 13.5 rebounds",
+          "odds": "-128",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "51.5%",
+          "evPct": -8.2,
+          "game": "NY @ CHI · 7:00 PM CT · Rotowire expected starter; min L5 32.4 / season 32.6, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "SKYWALKER SPORTS"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -8.25%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-4.63pp vs BE 56.1%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -128"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): SKYWALKER SPORTS; Pinnacle no-vig (exact line) 51.5% vs FD BE 56.1%; form MC 48.3% (L5 [12, 13, 10, 10, 11]); CHI DvP idx 1.113; teammates out: Josh Hart (Out, 30 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -8.25%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -4.63pp vs BE 56.1%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 13.0,
+          "mcP25": 11.0,
+          "mcP75": 16.0,
+          "pinLine": 13.5,
+          "kalshiCents": 52,
+          "kalshiEvPct": -4.26,
+          "kalshiTicker": "KXNBAREB-26DEC01NYKCHI-NYKKTOWNS32-14",
+          "kalshiNote": "Kalshi NO 14+ ask 52¢ (bid 51¢, size 762) · after-fee EV -4.3%",
+          "formMcPct": 48.3,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "NY",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 51.3,
+            "exp_profit_per100": -8.25,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire expected starter; min L5 32.4 / season 32.6, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 9,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Buddy Hield",
+          "prop": "under 13.5 points",
+          "odds": "-120",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "51.4%",
+          "evPct": -5.7,
+          "game": "NY @ CHI · 7:00 PM CT · Rotowire expected starter; min L5 29.8 / season 19.8, starts 4/5",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [
+            "BretonPicks"
+          ],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -5.73%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.13pp vs BE 54.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -120"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 1"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): @BretonPicks; Pinnacle no-vig (exact line) 51.4% vs FD BE 54.5%; form MC 59.1% (L5 [15, 33, 17, 9, 19]); NY DvP idx 0.974; teammates out: Norman Powell (Out, 30 mpg); Caleb Wilson (Out, 31 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -5.73%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.13pp vs BE 54.5%",
+            "Source floor YT ≥ 3 independent: YT 0",
+            "Source floor X ≥ 2: X 1",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 13.0,
+          "mcP25": 10.0,
+          "mcP75": 18.0,
+          "pinLine": 13.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 59.1,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "CHI",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 50.8,
+            "exp_profit_per100": -5.73,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire expected starter; min L5 29.8 / season 19.8, starts 4/5",
+          "unsourced": false
+        },
+        {
+          "rank": 10,
+          "tier": "GAUGE",
+          "gameState": "in",
+          "startCT": "2026-12-01T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Donovan Mitchell",
+          "prop": "over 39.5 PRA",
+          "odds": "-115",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "51.1%",
+          "evPct": -4.5,
+          "game": "IND @ CLE · 6:00 PM CT · Rotowire confirmed starter; min L5 34 / season 33.3, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "AfterHours Reg"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -4.45%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-2.38pp vs BE 53.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -115"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): AfterHours Reg; Pinnacle no-vig (exact line) 51.1% vs FD BE 53.5%; form MC 34.1% (L5 [41, 26, 36, 38, 40]); IND DvP idx 1.025; teammates out: James Harden (Out, 34 mpg); Evan Mobley (Out, 32 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -4.45%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -2.38pp vs BE 53.5%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 40.0,
+          "mcP25": 34.0,
+          "mcP75": 46.0,
+          "pinLine": 39.5,
+          "kalshiCents": 51,
+          "kalshiEvPct": -3.21,
+          "kalshiTicker": "KXNBAPRA-26DEC01INDCLE-CLEDMITCHELL45-40",
+          "kalshiNote": "Kalshi YES 40+ ask 51¢ (bid 49¢, size 500) · after-fee EV -3.2%",
+          "formMcPct": 34.1,
+          "formDivergence": true,
+          "live": true,
+          "liveInfo": "LIVE 9:39 - 1st · IND 3 – CLE 4 — pre-game tier shown",
+          "team": "CLE",
+          "flags": [
+            "FORM_PIN_DIVERGENCE",
+            "LIVE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 51.0,
+            "exp_profit_per100": -4.45,
+            "losing_streak_median_100bets": 5,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire confirmed starter; min L5 34 / season 33.3, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 11,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T21:00:00-06:00",
+          "timeCT": "9:00 PM CT",
+          "player": "Darryn Peterson",
+          "prop": "under 17.5 points",
+          "odds": "-115",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "50.4%",
+          "evPct": -5.8,
+          "game": "UTAH @ GS · 9:00 PM CT · Rotowire expected starter; min L5 30.6 / season 30.6, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "Straight Fire Picks"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -5.77%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.08pp vs BE 53.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -115"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): Straight Fire Picks; Pinnacle no-vig (exact line) 50.4% vs FD BE 53.5%; form MC 65.7% (L5 [20, 6, 13, 20, 19]); GS DvP idx 0.877; teammates out: Jaren Jackson Jr. (Out, 26 mpg); Lauri Markkanen (Out, 31 mpg); Svi Mykhailiuk (Out, 25 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -5.77%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.08pp vs BE 53.5%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 17.0,
+          "mcP25": 13.0,
+          "mcP75": 22.0,
+          "pinLine": 17.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 65.7,
+          "formDivergence": true,
+          "live": false,
+          "liveInfo": null,
+          "team": "UTAH",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 50.2,
+            "exp_profit_per100": -5.77,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 9
+          },
+          "role": "Rotowire expected starter; min L5 30.6 / season 30.6, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 12,
+          "tier": "GAUGE",
+          "gameState": "in",
+          "startCT": "2026-12-01T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "LeBron James",
+          "prop": "under 17.5 points",
+          "odds": "-122",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal (NB fit to Pinnacle 18.5 nv 45.8% over)",
+          "fair": "48.4%",
+          "evPct": -12.0,
+          "game": "MEM @ PHI · 6:00 PM CT · Rotowire confirmed starter; min L5 31.6 / season 32.2, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "m29qUluLdrs"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pin-cal (NB fit to Pinnacle 18.5 nv 45.8% over)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -11.97%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-6.58pp vs BE 55.0%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -122"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): m29qUluLdrs; Pin-cal (NB fit to Pinnacle 18.5 nv 45.8% over) 48.4% vs FD BE 55.0%; form MC 54.4% (L5 [22, 21, 23, 25, 21]); MEM DvP idx 0.968; teammates out: Jaylen Brown (Out, 31 mpg); Dean Wade (Out, 26 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -11.97%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -6.58pp vs BE 55.0%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 18.0,
+          "mcP25": 14.0,
+          "mcP75": 23.0,
+          "pinLine": 18.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 54.4,
+          "formDivergence": false,
+          "live": true,
+          "liveInfo": "LIVE 8:03 - 1st · MEM 6 – PHI 11 — pre-game tier shown",
+          "team": "PHI",
+          "flags": [
+            "LIVE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 48.3,
+            "exp_profit_per100": -11.97,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire confirmed starter; min L5 31.6 / season 32.2, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 13,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Brandon Ingram",
+          "prop": "over 18.5 points",
+          "odds": "-104",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "48.2%",
+          "evPct": -5.5,
+          "game": "LAC @ PHX · 8:00 PM CT · Rotowire expected starter; min L5 28.8 / season 28.8, starts 4/5",
+          "yt": 1,
+          "ytWho": [
+            "Split Labs"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -5.50%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-2.81pp vs BE 51.0%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -104"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): Split Labs; Pinnacle no-vig (exact line) 48.2% vs FD BE 51.0%; form MC 34.4% (L5 [16, 18, 15, 8]); PHX DvP idx 0.902",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -5.50%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -2.81pp vs BE 51.0%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 18.0,
+          "mcP25": 14.0,
+          "mcP75": 23.0,
+          "pinLine": 18.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 34.4,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "LAC",
+          "flags": [
+            "THIN_SAMPLE",
+            "SPLIT_SOURCES"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 47.8,
+            "exp_profit_per100": -5.5,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire expected starter; min L5 28.8 / season 28.8, starts 4/5",
+          "unsourced": false
+        },
+        {
+          "rank": 14,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T22:00:00-06:00",
+          "timeCT": "10:00 PM CT",
+          "player": "Jaden McDaniels",
+          "prop": "under 17.5 points",
+          "odds": "-104",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "48.2%",
+          "evPct": -5.5,
+          "game": "MIN @ POR · 10:00 PM CT · Rotowire expected starter; min L5 33 / season 33.7, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "SportsLine"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -5.50%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-2.81pp vs BE 51.0%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -104"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): SportsLine; Pinnacle no-vig (exact line) 48.2% vs FD BE 51.0%; form MC 49.9% (L5 [25, 34, 32, 13, 6]); POR DvP idx 0.901; teammates out: LaMelo Ball (Out, 30 mpg); Anthony Edwards (Out, 34 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -5.50%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -2.81pp vs BE 51.0%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 18.0,
+          "mcP25": 14.0,
+          "mcP75": 23.0,
+          "pinLine": 17.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 49.9,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "MIN",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 48.3,
+            "exp_profit_per100": -5.5,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire expected starter; min L5 33 / season 33.7, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 15,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Jalen Brunson",
+          "prop": "over 6.5 assists",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "48.2%",
+          "evPct": -9.2,
+          "game": "NY @ CHI · 7:00 PM CT · Rotowire expected starter; min L5 35 / season 34.5, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "SportsLine"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -9.19%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-4.88pp vs BE 53.1%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -113"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): SportsLine; Pinnacle no-vig (exact line) 48.2% vs FD BE 53.1%; form MC 45.0% (L5 [5, 7, 5, 8, 3]); CHI DvP idx 1.035; teammates out: Josh Hart (Out, 30 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -9.19%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -4.88pp vs BE 53.1%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 6.0,
+          "mcP25": 5.0,
+          "mcP75": 8.0,
+          "pinLine": 6.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 45.0,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "NY",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 48.2,
+            "exp_profit_per100": -9.19,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire expected starter; min L5 35 / season 34.5, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 16,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Miles Bridges",
+          "prop": "over 6.5 rebounds",
+          "odds": "+102",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "46.5%",
+          "evPct": -6.1,
+          "game": "LAC @ PHX · 8:00 PM CT · Rotowire expected starter; min L5 29.2 / season 29.3, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "NBA Gambling Podcast"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -6.09%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.02pp vs BE 49.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +102"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): NBA Gambling Podcast; Pinnacle no-vig (exact line) 46.5% vs FD BE 49.5%; form MC 57.3% (L5 [9, 11, 8, 5, 7]); LAC DvP idx 1.132",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -6.09%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.02pp vs BE 49.5%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 6.0,
+          "mcP25": 4.0,
+          "mcP75": 8.0,
+          "pinLine": 6.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 57.3,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "PHX",
+          "flags": [],
+          "safestRung": "YES 4+ @ 83¢ ask · fair 85.5% (conservative of NB model / FD alt de-vig) · after-fee EV +1.8% · bid-ask 82–83¢ · size 108",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 46.3,
+            "exp_profit_per100": -6.09,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire expected starter; min L5 29.2 / season 29.3, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 17,
+          "tier": "GAUGE",
+          "gameState": "in",
+          "startCT": "2026-12-01T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Ivica Zubac",
+          "prop": "over 11.5 rebounds",
+          "odds": "+102",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal (NB fit to Pinnacle 10.5 nv 56.9% over)",
+          "fair": "46.4%",
+          "evPct": -6.2,
+          "game": "IND @ CLE · 6:00 PM CT · Rotowire confirmed starter; min L5 28.4 / season 25.1, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "JediModi Sports Network"
+          ],
+          "xList": [
+            "PropBomb"
+          ],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pin-cal (NB fit to Pinnacle 10.5 nv 56.9% over)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -6.21%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.07pp vs BE 49.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +102"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 1"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 2"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 2,
+          "rationale": "2 firm source(s): JediModi Sports Network, @PropBomb; Pin-cal (NB fit to Pinnacle 10.5 nv 56.9% over) 46.4% vs FD BE 49.5%; form MC 47.1% (L5 [10, 14, 15, 16, 16]); CLE DvP idx 1.194",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -6.21%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.07pp vs BE 49.5%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 1",
+            "Combined floor ≥ 5: combined 2"
+          ],
+          "mcMedian": 11.0,
+          "mcP25": 9.0,
+          "mcP75": 14.0,
+          "pinLine": 10.5,
+          "kalshiCents": 45,
+          "kalshiEvPct": -0.79,
+          "kalshiTicker": "KXNBAREB-26DEC01INDCLE-INDIZUBAC40-12",
+          "kalshiNote": "Kalshi YES 12+ ask 45¢ (bid 44¢, size 2616) · after-fee EV -0.8%",
+          "formMcPct": 47.1,
+          "formDivergence": false,
+          "live": true,
+          "liveInfo": "LIVE 9:39 - 1st · IND 3 – CLE 4 — pre-game tier shown",
+          "team": "IND",
+          "flags": [
+            "LIVE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 46.3,
+            "exp_profit_per100": -6.21,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire confirmed starter; min L5 28.4 / season 25.1, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 18,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T19:30:00-06:00",
+          "timeCT": "7:30 PM CT",
+          "player": "Scottie Barnes",
+          "prop": "over 31.5 pts+reb",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal from Pinnacle component lines (points+rebounds)",
+          "fair": "46.3%",
+          "evPct": -12.8,
+          "game": "TOR @ HOU · 7:30 PM CT · Rotowire expected starter; min L5 36.6 / season 34.7, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "SKYWALKER SPORTS"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pin-cal from Pinnacle component lines (points+rebounds)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -12.82%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-6.80pp vs BE 53.1%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -113"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): SKYWALKER SPORTS; Pin-cal from Pinnacle component lines (points+rebounds) 46.3% vs FD BE 53.1%; form MC 57.8% (L5 [24, 34, 36, 35, 51]); HOU DvP idx 0.94; teammates out: RJ Barrett (Out, 35 mpg); Kawhi Leonard (Out, 26 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -12.82%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -6.80pp vs BE 53.1%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 31.0,
+          "mcP25": 26.0,
+          "mcP75": 36.0,
+          "pinLine": 31.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi has no series for this combo stat",
+          "formMcPct": 57.8,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "TOR",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 46.1,
+            "exp_profit_per100": -12.82,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire expected starter; min L5 36.6 / season 34.7, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 19,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T21:00:00-06:00",
+          "timeCT": "9:00 PM CT",
+          "player": "Draymond Green",
+          "prop": "under 4.5 assists",
+          "odds": "+114",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "46.2%",
+          "evPct": -1.1,
+          "game": "UTAH @ GS · 9:00 PM CT · Rotowire expected starter; min L5 25.8 / season 25.8, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "3vhkkACJVKA"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -1.11%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-0.52pp vs BE 46.7%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +114"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): 3vhkkACJVKA; Pinnacle no-vig (exact line) 46.2% vs FD BE 46.7%; form MC 39.1% (L5 [2, 3, 11, 2, 2]); UTAH DvP idx 0.935; teammates out: Stephen Curry (Out, 26 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -1.11%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -0.52pp vs BE 46.7%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 5.0,
+          "mcP25": 3.0,
+          "mcP75": 7.0,
+          "pinLine": 4.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 39.1,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "GS",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 46.3,
+            "exp_profit_per100": -1.11,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 10
+          },
+          "role": "Rotowire expected starter; min L5 25.8 / season 25.8, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 20,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T20:00:00-06:00",
+          "timeCT": "8:00 PM CT",
+          "player": "Darius Garland",
+          "prop": "over 18.5 points",
+          "odds": "+102",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "45.8%",
+          "evPct": -7.5,
+          "game": "LAC @ PHX · 8:00 PM CT · Rotowire expected starter; min L5 32.2 / season 32.9, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "SportsLine"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -7.46%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.69pp vs BE 49.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +102"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): SportsLine; Pinnacle no-vig (exact line) 45.8% vs FD BE 49.5%; form MC 53.6% (L5 [16, 26, 12, 19, 10]); PHX DvP idx 1.043",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -7.46%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.69pp vs BE 49.5%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 18.0,
+          "mcP25": 14.0,
+          "mcP75": 23.0,
+          "pinLine": 18.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 53.6,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "LAC",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 46.2,
+            "exp_profit_per100": -7.46,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 11
+          },
+          "role": "Rotowire expected starter; min L5 32.2 / season 32.9, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 21,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T18:30:00-06:00",
+          "timeCT": "6:30 PM CT",
+          "player": "Dyson Daniels",
+          "prop": "over 14.5 reb+ast",
+          "odds": "+104",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal from Pinnacle component lines (rebounds+assists)",
+          "fair": "45.4%",
+          "evPct": -7.3,
+          "game": "ATL @ MIA · 6:30 PM CT · Rotowire confirmed starter; min L5 35.4 / season 31.8, starts 5/5",
+          "yt": 2,
+          "ytWho": [
+            "JediModi Sports Network",
+            "Nick Love"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pin-cal from Pinnacle component lines (rebounds+assists)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -7.34%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.60pp vs BE 49.0%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +104"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 2"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 2"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 2,
+          "rationale": "2 firm source(s): JediModi Sports Network, Nick Love; Pin-cal from Pinnacle component lines (rebounds+assists) 45.4% vs FD BE 49.0%; form MC 65.9% (L5 [14, 18, 22, 11, 15]); MIA DvP idx 1.212; teammates out: CJ McCollum (Out, 26 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -7.34%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.60pp vs BE 49.0%",
+            "Source floor YT ≥ 3 independent: YT 2",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 2"
+          ],
+          "mcMedian": 14.0,
+          "mcP25": 11.0,
+          "mcP75": 17.0,
+          "pinLine": 14.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi has no series for this combo stat",
+          "formMcPct": 65.9,
+          "formDivergence": true,
+          "live": false,
+          "liveInfo": null,
+          "team": "ATL",
+          "flags": [
+            "FORM_PIN_DIVERGENCE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 44.9,
+            "exp_profit_per100": -7.34,
+            "losing_streak_median_100bets": 6,
+            "losing_streak_p95_100bets": 11
+          },
+          "role": "Rotowire confirmed starter; min L5 35.4 / season 31.8, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 22,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T22:00:00-06:00",
+          "timeCT": "10:00 PM CT",
+          "player": "Donovan Clingan",
+          "prop": "over 12.5 rebounds",
+          "odds": "+110",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "44.4%",
+          "evPct": -6.7,
+          "game": "MIN @ POR · 10:00 PM CT · Rotowire expected starter; min L5 29.6 / season 26.7, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "BankrollBrian"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -6.66%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-3.17pp vs BE 47.6%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +110"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): BankrollBrian; Pinnacle no-vig (exact line) 44.4% vs FD BE 47.6%; form MC 38.3% (L5 [13, 18, 8, 12, 13]); MIN DvP idx 0.953; teammates out: Damian Lillard (Out, 30 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -6.66%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -3.17pp vs BE 47.6%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 12.0,
+          "mcP25": 9.0,
+          "mcP75": 15.0,
+          "pinLine": 12.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi ladder exists, no rung at this exact line",
+          "formMcPct": 38.3,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "POR",
+          "flags": [
+            "SPLIT_SOURCES"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 44.1,
+            "exp_profit_per100": -6.66,
+            "losing_streak_median_100bets": 7,
+            "losing_streak_p95_100bets": 11
+          },
+          "role": "Rotowire expected starter; min L5 29.6 / season 26.7, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 23,
+          "tier": "GAUGE",
+          "gameState": "in",
+          "startCT": "2026-12-01T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Joel Embiid",
+          "prop": "over 13.5 reb+ast",
+          "odds": "-102",
+          "book": "FanDuel",
+          "fairLabel": "Pin-cal from Pinnacle component lines (rebounds+assists)",
+          "fair": "43.4%",
+          "evPct": -14.1,
+          "game": "MEM @ PHI · 6:00 PM CT · Rotowire confirmed starter; min L5 31.6 / season 31.7, starts 5/5",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [
+            "a1fantasy23"
+          ],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pin-cal from Pinnacle component lines (rebounds+assists)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -14.09%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-7.12pp vs BE 50.5%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD -102"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 0"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 1"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): @a1fantasy23; Pin-cal from Pinnacle component lines (rebounds+assists) 43.4% vs FD BE 50.5%; form MC 40.9% (L5 [7, 6, 13, 26, 14]); MEM DvP idx 1.013; teammates out: Jaylen Brown (Out, 31 mpg); Dean Wade (Out, 26 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -14.09%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -7.12pp vs BE 50.5%",
+            "Source floor YT ≥ 3 independent: YT 0",
+            "Source floor X ≥ 2: X 1",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 13.0,
+          "mcP25": 10.0,
+          "mcP75": 16.0,
+          "pinLine": 13.5,
+          "kalshiCents": null,
+          "kalshiEvPct": null,
+          "kalshiTicker": null,
+          "kalshiNote": "Kalshi has no series for this combo stat",
+          "formMcPct": 40.9,
+          "formDivergence": false,
+          "live": true,
+          "liveInfo": "LIVE 8:03 - 1st · MEM 6 – PHI 11 — pre-game tier shown",
+          "team": "PHI",
+          "flags": [
+            "LIVE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 43.3,
+            "exp_profit_per100": -14.09,
+            "losing_streak_median_100bets": 7,
+            "losing_streak_p95_100bets": 11
+          },
+          "role": "Rotowire confirmed starter; min L5 31.6 / season 31.7, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 24,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-01T19:30:00-06:00",
+          "timeCT": "7:30 PM CT",
+          "player": "Scottie Barnes",
+          "prop": "over 5.5 assists",
+          "odds": "+124",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "41.8%",
+          "evPct": -6.5,
+          "game": "TOR @ HOU · 7:30 PM CT · Rotowire expected starter; min L5 36.6 / season 34.7, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "BankrollBrian"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -6.46%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-2.88pp vs BE 44.6%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +124"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): BankrollBrian; Pinnacle no-vig (exact line) 41.8% vs FD BE 44.6%; form MC 39.1% (L5 [2, 5, 8, 5, 4]); HOU DvP idx 0.993; teammates out: RJ Barrett (Out, 35 mpg); Kawhi Leonard (Out, 26 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -6.46%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -2.88pp vs BE 44.6%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 5.0,
+          "mcP25": 3.0,
+          "mcP75": 7.0,
+          "pinLine": 5.5,
+          "kalshiCents": 42,
+          "kalshiEvPct": -4.66,
+          "kalshiTicker": "KXNBAAST-26DEC01TORHOU-TORSBARNES4-6",
+          "kalshiNote": "Kalshi YES 6+ ask 42¢ (bid 41¢, size 796) · after-fee EV -4.7%",
+          "formMcPct": 39.1,
+          "formDivergence": false,
+          "live": false,
+          "liveInfo": null,
+          "team": "TOR",
+          "flags": [],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 41.3,
+            "exp_profit_per100": -6.46,
+            "losing_streak_median_100bets": 7,
+            "losing_streak_p95_100bets": 12
+          },
+          "role": "Rotowire expected starter; min L5 36.6 / season 34.7, starts 5/5",
+          "unsourced": false
+        },
+        {
+          "rank": 25,
+          "tier": "GAUGE",
+          "gameState": "in",
+          "startCT": "2026-12-01T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Tyrese Maxey",
+          "prop": "over 2.5 made threes",
+          "odds": "+122",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (exact line)",
+          "fair": "40.8%",
+          "evPct": -9.3,
+          "game": "MEM @ PHI · 6:00 PM CT · Rotowire confirmed starter; min L5 32.6 / season 35.2, starts 5/5",
+          "yt": 1,
+          "ytWho": [
+            "Daft Previews"
+          ],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B2/B6 sharp fair (Pinnacle)",
+              "result": "pass",
+              "reason": "Pinnacle no-vig (exact line)"
+            },
+            {
+              "rule": "B1 price edge vs sharp fair (EV>0 at FD)",
+              "result": "fail",
+              "reason": "FD EV -9.32%"
+            },
+            {
+              "rule": "MinEdge ≥ 2.5pp vs FD break-even",
+              "result": "fail",
+              "reason": "-4.20pp vs BE 45.0%"
+            },
+            {
+              "rule": "R16 juice cap (no worse than −200)",
+              "result": "pass",
+              "reason": "FD +122"
+            },
+            {
+              "rule": "Source floor YT ≥ 3 independent",
+              "result": "fail",
+              "reason": "YT 1"
+            },
+            {
+              "rule": "Source floor X ≥ 2",
+              "result": "fail",
+              "reason": "X 0"
+            },
+            {
+              "rule": "Combined floor ≥ 5",
+              "result": "fail",
+              "reason": "combined 1"
+            }
+          ],
+          "passCount": 2,
+          "failCount": 5,
+          "combined": 1,
+          "rationale": "1 firm source(s): Daft Previews; Pinnacle no-vig (exact line) 40.8% vs FD BE 45.0%; form MC 37.2% (L5 [0, 2, 3, 0, 2]); MEM DvP idx 0.893; teammates out: Jaylen Brown (Out, 31 mpg); Dean Wade (Out, 26 mpg)",
+          "booksAlign": false,
+          "blockers": [
+            "B1 price edge vs sharp fair (EV>0 at FD): FD EV -9.32%",
+            "MinEdge ≥ 2.5pp vs FD break-even: -4.20pp vs BE 45.0%",
+            "Source floor YT ≥ 3 independent: YT 1",
+            "Source floor X ≥ 2: X 0",
+            "Combined floor ≥ 5: combined 1"
+          ],
+          "mcMedian": 2.0,
+          "mcP25": 1.0,
+          "mcP75": 3.0,
+          "pinLine": 2.5,
+          "kalshiCents": 43,
+          "kalshiEvPct": -8.82,
+          "kalshiTicker": "KXNBA3PT-26DEC01MEMPHI-PHITMAXEY0-3",
+          "kalshiNote": "Kalshi YES 3+ ask 43¢ (bid 42¢, size 558) · after-fee EV -8.8%",
+          "formMcPct": 37.2,
+          "formDivergence": false,
+          "live": true,
+          "liveInfo": "LIVE 8:03 - 1st · MEM 6 – PHI 11 — pre-game tier shown",
+          "team": "PHI",
+          "flags": [
+            "LIVE"
+          ],
+          "safestRung": "No Kalshi rung at 80%+ fair that clears after-fee break-even at an observed ask ≤88¢",
+          "tripleConfirm": false,
+          "tripleNote": null,
+          "mc": {
+            "trials": 50000,
+            "win_pct": 41.1,
+            "exp_profit_per100": -9.32,
+            "losing_streak_median_100bets": 7,
+            "losing_streak_p95_100bets": 12
+          },
+          "role": "Rotowire confirmed starter; min L5 32.6 / season 35.2, starts 5/5",
+          "unsourced": false
+        }
       ]
     },
-    "updatedAtLabel": "Mon Nov 30, 5:59 PM CT",
+    "updatedAtLabel": "Tue Dec 1, 6:16 PM CT",
     "engine": "Pin-cal 50k MC + form/matchup 50k MC + Kalshi after-fee + safest 80% rungs + 10-book gates (BOOKS-RULES-v2)",
-    "note": "Monday Week 12 NFL MNF only — Carolina Panthers at Tampa Bay Buccaneers, 7:15 PM CT, ESPN. Afternoon 3:05/3:25 cards are off this board (FINAL). The 12:00 PM CT window remains off. FanDuel price, Pinnacle no-vig fair, Kalshi after-fee EV, safest 80%+ rungs. No bet is a lock. Research only; no bets placed.",
+    "note": "NBA Tuesday Dec 1 — 8 games. FanDuel price, Pinnacle no-vig fair (exact line or Pin-cal), 50,000-trial MC, form MC, Kalshi after-fee EV and safest 80%+ rungs. Top 25 ranked by de-vigged hit chance among props with at least one firm capper single; book-only filler is labelled. NFL MNF and CFB tabs are unchanged. No bet is a lock. Research only; no bets placed.",
     "noEdgeNote": "0 CLEARED if no card beat both the source floors and the 10-book price gates at the observed FanDuel / Kalshi prices.",
     "emptyText": {
       "CFB": "No CFB player-prop board yet.",
@@ -4633,68 +7076,80 @@ window.BET_BOARD_DATA = {
     }
   },
   "siteName": "Bearish Bulls Picks",
-  "propsNote": "MNF-only Top 25 for CAR @ TB (7:15 PM CT, Raymond James Stadium, ESPN). 0 CLEARED · 25 GAUGE · 0 Near-Miss. No bet is a lock — the board is ranked by highest pin-cal (or penalized form) hit among bets with an acceptable price, then confirmations. Sunday Week 12 cards are off this board (FINAL). GetOdds and FanDuel API snapshots refreshed after official inactives. Kalshi after-fee EV uses fee 0.07·p·(1-p) at the ask. Research only; no bets placed. Published Mon Nov 30, 5:58 PM CT.",
-  "defaultSub": "NFL",
-  "subTabs": [
-    "NFL"
-  ],
+  "propsNote": "NBA Tue Dec 1 Top 25 player props (8 games). 0 CLEARED · 25 GAUGE · 0 Near-Miss. There is no lock: nothing cleared the books gates (EV > 0 vs Pinnacle fair, +2.5pp MinEdge, YT ≥3 + X ≥2 + combined ≥5). Ranked by Pinnacle de-vigged hit chance, EV as tiebreak. Games already tipped are marked LIVE with the pre-game tier. FanDuel price, 50,000-trial Monte Carlo, Kalshi after-fee EV. Research only; no bets placed. Published Tue Dec 1, 6:16 PM CT.",
+  "defaultSub": {
+    "NBA": "props"
+  },
+  "subTabs": {
+    "NBA": [
+      "props"
+    ]
+  },
   "monteCarlo": {
-    "title": "Monday Night Football — 50,000-trial Gaussian copula SGPs",
-    "sub": "Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. Pin-cal or observed safest-rung marginals. No live FanDuel SGP or Kalshi combo ticket observed — compare your live multiplier to the fair payout; no invented payouts. CFB Rivalry Saturday parlays remain on the CFB tab. Afternoon parlays are retired from this tab.",
+    "title": "NBA Tue Dec 1 — 50,000-trial Gaussian copula parlays",
+    "sub": "Legs from the ranked board, unstarted games only. Cross-game parlays priced at the FanDuel product of singles; same-game shows fair payout only (no FD SGP price observed). No Kalshi combo market observed. A simulation does not prove an edge.",
     "blocks": [
       {
-        "title": "CAR @ TB · 7:15 PM CT: Kenneth Gainwell over 43.5 rush+rec yards + Bucky Irving over 18.5 rush attempts",
+        "title": "NBA · Safer 2-leg (cross-game, highest fair): Keyonte George over 5.5 assists (FD -140, fair 54.4%) + Karl-Anthony Towns over 38.5 PRA (FD -122, fair 54.0%)",
         "cells": [
           {
             "label": "MC hit (corr)",
-            "value": "63.1%"
+            "value": "29.2%"
           },
           {
             "label": "MC hit (indep)",
-            "value": "62.6%"
+            "value": "29.5%"
           },
           {
             "label": "Fair payout",
-            "value": "1.58x"
+            "value": "3.43x"
+          },
+          {
+            "label": "Exp. profit / $100 at FD parlay",
+            "value": "-9.0"
           }
         ],
-        "note": "50k Gaussian copula. Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. Corr check is reported vs an independent (ρ=0) hit. No live FanDuel SGP multiplier was observed — compare your ticket to this fair payout; no invented book price."
+        "note": "Cross-game legs: FanDuel prices a standard parlay at the product of the singles, so expected profit uses that product. 50k Gaussian copula: same player ρ=0.50, teammates ρ=−0.10, opponents in one game ρ=+0.08, different games ρ=0. Compared with an independent (ρ=0) run."
       },
       {
-        "title": "CAR @ TB · 7:15 PM CT: Bucky Irving over 103.5 rush+rec yards + Bucky Irving over 18.5 rush attempts",
+        "title": "NBA · 3-leg (cross-game, highest fair): Keyonte George over 5.5 assists (FD -140, fair 54.4%) + Karl-Anthony Towns over 38.5 PRA (FD -122, fair 54.0%) + Rui Hachimura over 13.5 points (FD -130, fair 51.9%)",
         "cells": [
           {
             "label": "MC hit (corr)",
-            "value": "55.8%"
+            "value": "15.1%"
           },
           {
             "label": "MC hit (indep)",
-            "value": "49.0%"
+            "value": "15.2%"
           },
           {
             "label": "Fair payout",
-            "value": "1.79x"
+            "value": "6.61x"
+          },
+          {
+            "label": "Exp. profit / $100 at FD parlay",
+            "value": "-16.5"
           }
         ],
-        "note": "50k Gaussian copula. Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. Corr check is reported vs an independent (ρ=0) hit. No live FanDuel SGP multiplier was observed — compare your ticket to this fair payout; no invented book price."
+        "note": "Cross-game legs: FanDuel prices a standard parlay at the product of the singles, so expected profit uses that product. 50k Gaussian copula: same player ρ=0.50, teammates ρ=−0.10, opponents in one game ρ=+0.08, different games ρ=0. Compared with an independent (ρ=0) run."
       },
       {
-        "title": "CAR @ TB · 7:15 PM CT: Kenneth Gainwell over 43.5 rush+rec yards + Chuba Hubbard over 16.5 rush attempts",
+        "title": "NBA · Same-game pair (correlation check): Keyonte George over 5.5 assists (FD -140, fair 54.4%) + Darryn Peterson under 17.5 points (FD -115, fair 50.4%)",
         "cells": [
           {
             "label": "MC hit (corr)",
-            "value": "51.9%"
+            "value": "25.8%"
           },
           {
             "label": "MC hit (indep)",
-            "value": "51.5%"
+            "value": "27.3%"
           },
           {
             "label": "Fair payout",
-            "value": "1.93x"
+            "value": "3.88x"
           }
         ],
-        "note": "50k Gaussian copula. Same-player ρ=0.55, QB–WR ρ=0.40, cross-team rush ρ=−0.15. Corr check is reported vs an independent (ρ=0) hit. No live FanDuel SGP multiplier was observed — compare your ticket to this fair payout; no invented book price."
+        "note": "Same-game: no FanDuel SGP price was observed, so only a fair payout is shown. 50k Gaussian copula: same player ρ=0.50, teammates ρ=−0.10, opponents in one game ρ=+0.08, different games ρ=0. Compared with an independent (ρ=0) run."
       }
     ]
   },
@@ -187808,5 +190263,40 @@ window.BET_BOARD_DATA = {
       "transcribed": 47
     },
     "sourceWeights": "neutral (no CFB prop history)"
+  },
+  "nbaBoardPath": "nba-20261201-board.json",
+  "nbaNotes": {
+    "youtube": "TubeAlfred not used (free fallback, as on MNF): yt-dlp search + /workspace/bin/yt-asr.sh captions-first, Whisper fallback, --names-file of tonight's 114 priced players. 45 searches incl. 'bets prop bets for NBA today'; 230 unique videos scanned; 108 game + 63 props passed the in-window/off-topic filter (YouTube 'today' filter + 2 this-week queries); 59 skipped (recaps/highlights/other sports/live streams/AI). Transcribed and usable: 40 game-pick + 43 player-prop videos. Firm singles kept after manual review: 28 from 15 channels. Parlays, ladders, leans, PrizePicks/Underdog/fantasy apps, EV-tool read-outs (TheSportsNutz), and AI-narrated channels were counted 0. Source weights are neutral (no current NBA scorecard).",
+    "x": "Send-it list 1867962331566612965, 4 pages (100 posts, 10:28 AM–5:57 PM CT). Firm current-day singles: 7 from 6 posters (@__LordPenguin Towns 40+ PRA, @a1fantasy23 Embiid o12.5 R+A, @austinsprops T. Shannon Jr. o18.5 P+A, @CallingOurShot Jalen Smith o14.5 P+A, @PropBomb Zubac o10.5 reb, @BretonPicks Bassey u21.5 PRA + Hield u13.5 pts). Voided: BretonPicks Harden u6.5 ast (Harden OUT). Zeroed: parlays/megas/lottos (OCR of 5 slip images confirmed multi-leg), OddsJam/EVBettors tool plays, Covers projection bot, Dimers/MKB models, ladders, promos. No current-day pick reached 2 X posters.",
+    "odds": "FanDuel sportsbook API (8 events), Pinnacle guest API (322 player specials), Kalshi public API (642 player ladders), GetOdds public board (75 of 1,007 rows shown; Data: getoddsapi.com) all pulled 6:03 PM CT at pass start. No Odds API key in the environment. Pin fair = exact-line Pinnacle no-vig, else Pin-cal (negative-binomial fit to the Pinnacle main line), combo stats from Pinnacle component lines when Pinnacle has no combo. Never invented a price.",
+    "injuries": "Official NBA injury report 6:00 PM ET parsed (138 entries) + ESPN injuries + Rotowire lineups (3 early games Confirmed, 5 later Expected). Key outs: Harden (illness), Mobley (CLE); Edey, Grant, Pippen (MEM); Jaylen Brown, Wade (PHI); McCollum, Landale (ATL); Hart, Clarkson, Drummond (NYK); Powell, L. Miller (CHI); VanVleet rest (HOU); Barrett, Kawhi (TOR); Beal, Niederhauser (LAC); Markkanen, JJJ (UTA); Curry, Porzingis, Butler (GSW); Edwards, LaMelo Ball (MIN); Lillard, Sharpe, Yang (POR). Questionable: Avdija (POR), Melton/Podziemski/Santos (GSW), Graves (TOR).",
+    "missing": "No Pinnacle line (so no sharp fair; not rankable): Jrue Holiday over 4.5 assists, Jusuf Nurkic over 6.5 assists, Jusuf Nurkic under 24.5 PRA, Kris Murray over 7.5 points. Kalshi has no series for combo stats (P+R, P+A, R+A); KXNBAPR/PA/RA returned 0 markets. No Kalshi combo/parlay market observed. FD SGP prices not observed.",
+    "cleared_all": [],
+    "sourced_no_pin": [
+      {
+        "player": "Jrue Holiday",
+        "prop": "over 4.5 assists",
+        "fd": -106,
+        "sources": 1
+      },
+      {
+        "player": "Jusuf Nurkic",
+        "prop": "over 6.5 assists",
+        "fd": -102,
+        "sources": 1
+      },
+      {
+        "player": "Jusuf Nurkic",
+        "prop": "under 24.5 PRA",
+        "fd": -122,
+        "sources": 1
+      },
+      {
+        "player": "Kris Murray",
+        "prop": "over 7.5 points",
+        "fd": 104,
+        "sources": 1
+      }
+    ]
   }
 };
