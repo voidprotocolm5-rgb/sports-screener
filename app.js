@@ -960,7 +960,7 @@
     var h='<div class="n3-table-scroll"><table class="n3-table"><caption class="sr-only">Normalized rows with uniform fair price, best price, EV, fair source, line move, stale clock and public source ledger</caption><thead><tr>';
     [["Pick",null],["Game / start","start"],["Market",null],["Lane / why",null],["Price · fair / EV / quote",null],["Sources","sources"]].forEach(function(c){h+='<th scope="col">'+(c[1]?'<button type="button" data-n3-sort="'+c[1]+'">'+c[0]+'<span aria-hidden="true"> '+(n3State.sort===c[1]?(n3State.direction==="asc"?"↑":"↓"):"↕")+'</span></button>':c[0])+'</th>';});
     h+='</tr></thead><tbody>';
-    var descriptions={cleared:'3+ verified YouTube · 2+ X · 5+ combined · booksAlign · all gates pass · sharp fair · EV > 0.',likely:'Parlay research, one leg per player. Sharp-fair hit % first, EV tiebreak. All blockers stay visible.',near_miss:'Every other in-scope candidate; fair-price groups are subordinate to this single Near miss lane.'};
+    var descriptions={cleared:'Price-led (Dec 15): +EV at FanDuel vs Pinnacle no-vig under all de-vig methods · booksAlign · all gates pass · YouTube/X downgrade-only (old 3+ YT / 2+ X floors retired).',likely:'Parlay research, one leg per player. Sharp-fair hit % first, EV tiebreak. All blockers stay visible.',near_miss:'Every other in-scope candidate; fair-price groups are subordinate to this single Near miss lane.'};
     N3_LANES.forEach(function(l){var total=rows.filter(function(r){return r.lane===l.id;}).length;h+='<tr class="n3-lane-heading" data-lane="'+l.id+'"><th colspan="6"><div><span>'+l.label+'</span><b>'+total+'</b></div><p>'+descriptions[l.id]+'</p></th></tr>';
       if(!total){h+='<tr class="n3-empty-lane" data-lane="'+l.id+'"><td colspan="6">'+(l.id==='cleared'?'No rows cleared: every candidate missed at least one required source, booksAlign, sharp-fair, gate or EV &gt; 0 condition. Read its blocker chips below.':'No rows match this lane and current filters.')+'</td></tr>';return;}
       [['sharp','Sharp fair','Validated Pinnacle or exchange fair; not automatically publishable.'],['no_sharp_fair','No sharp fair · indicative only','Aggregate or insufficient per-book de-vig; canonical fair hit and EV stay null.'],['unpriced','Unpriced / no same-line quote','No observed best same-line price; exact quote time remains unobserved.']].forEach(function(g){var gr=rows.filter(function(r){return r.lane===l.id&&r.price.price_group===g[0];});if(!gr.length)return;h+='<tr class="n3-price-group" data-price-group="'+g[0]+'"><th colspan="6"><b>'+g[1]+' <small>'+gr.length+'</small></b><p>'+g[2]+'</p></th></tr>'+gr.map(n3RowHtml).join("");});
@@ -1521,7 +1521,7 @@
     var nmAll = (data && data.nearMiss) || {};
     var nmKey = (isNba && activeSub === "props") ? normalizeSport(sportId) + "-PROPS" : normalizeSport(sportId);
     if ((nmAll[nmKey] || []).some(function (n) { return n.engineTier; })) {
-      body = "Nothing for " + escapeHtml(label) + " reached the 5+ combined-source board floor this pass (CLEARED needs 3+ YouTube, 2+ X send-it and booksAlign). The engine-rated watch list is below, with the rules each pick passed and failed.";
+      body = "Nothing for " + escapeHtml(label) + " cleared the price-led gates this pass (CLEARED needs +EV at FanDuel vs Pinnacle no-vig under every de-vig method, booksAlign and clean injury/line-move/model checks; YouTube/X can only downgrade). The engine-rated watch list is below, with the rules each pick passed and failed.";
     } else if (isRealNba) {
       body =
         (activeSub === "props"
