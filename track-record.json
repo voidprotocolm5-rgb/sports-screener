@@ -6897,5 +6897,61 @@
   }
  ],
  "researchOnly": true,
- "noBetsPlaced": true
+ "noBetsPlaced": true,
+ "clvHeadline": {
+  "sample": 0,
+  "picksInScope": 322,
+  "avgClvPp": null,
+  "beatClose": 0,
+  "beatClosePct": null,
+  "matchClose": 0,
+  "lostToClose": 0,
+  "status": "building",
+  "definition": "CLV (pp) = implied(FanDuel close) - implied(published FanDuel price); positive = beat the close. Only picks with a saved closing capture are scored; missing closes stay unobserved and are never invented.",
+  "note": "Closing-line tracking started Dec 15, 2026. No closing prices captured yet, so CLV is building (sample 0).",
+  "watchInfoOnly": {
+   "sample": 0,
+   "picksInScope": 113,
+   "avgClvPp": null,
+   "beatClose": 0,
+   "beatClosePct": null,
+   "matchClose": 0,
+   "lostToClose": 0,
+   "status": "building",
+   "definition": "CLV (pp) = implied(FanDuel close) - implied(published FanDuel price); positive = beat the close. Only picks with a saved closing capture are scored; missing closes stay unobserved and are never invented.",
+   "note": "Closing-line tracking started Dec 15, 2026. No closing prices captured yet, so CLV is building (sample 0)."
+  }
+ },
+ "picksExclWatch": {
+  "record": "153-147-0",
+  "w": 153,
+  "l": 147,
+  "p": 0,
+  "void": 1,
+  "unsettled": 21,
+  "n": 322,
+  "settled": 300,
+  "units": -0.37,
+  "unitsN": 196,
+  "hitRate": 51.0,
+  "avgFair": 51.0,
+  "fairN": 233
+ },
+ "watchInfoOnly": {
+  "record": "57-53-0",
+  "w": 57,
+  "l": 53,
+  "p": 0,
+  "void": 0,
+  "unsettled": 3,
+  "n": 113,
+  "settled": 110,
+  "units": -5.92,
+  "unitsN": 110,
+  "hitRate": 51.8,
+  "avgFair": 53.1,
+  "fairN": 110,
+  "note": "WATCH tier is info-only from Dec 15, 2026 and is not counted as picks. Past WATCH rows stay in rows/byTier unchanged."
+ },
+ "headlinePolicy": "From Dec 15, 2026: headline = CLV (average CLV pp, % beat the close, sample). Win-loss and units are secondary. Pick counts exclude WATCH going forward; overall (all delivered rows incl. WATCH) is kept unchanged for history."
 }

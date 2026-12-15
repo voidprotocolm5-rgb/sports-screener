@@ -320,3 +320,13 @@ a{color:var(--accent-ink)}
 .tr-win{color:#1f9d55;font-weight:600}.tr-loss{color:#d64545;font-weight:600}.tr-unsettled,.tr-void{opacity:.6}
 .tr-parlays{padding-left:18px;font-size:.85rem}
 @media (max-width:600px){.track-record{margin:24px 8px;padding:14px}.tr-cards{grid-template-columns:repeat(2,1fr)}}
+
+/* ADDITION Dec 15 2026: CLV-first track record headline */
+.tr-clv{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;margin:14px 0 8px}
+.tr-clv-item{padding:16px 18px;border-radius:16px;background:rgba(127,127,127,.08)}
+.tr-clv-main{background:rgba(10,132,255,.10)}
+.tr-clv-val{font-size:2.1rem;font-weight:600;letter-spacing:-.02em;margin:4px 0}
+.tr-sub{margin:18px 0 0;font-size:1rem;font-weight:600;opacity:.85}
+.tr-cards-info .tr-card{opacity:.8}
+.tr-cards-info .tr-card-rec{font-size:1.2rem}
+@media (max-width:600px){.tr-clv{grid-template-columns:1fr 1fr}.tr-clv-main{grid-column:1 / -1}.tr-clv-val{font-size:1.7rem}}
