@@ -1,42 +1,57 @@
 {
  "title": "Track record",
  "siteName": "Bearish Bulls Picks",
- "generatedAt": "2026-12-15T14:27:47-06:00",
+ "generatedAt": "2026-12-16T12:22:03-06:00",
  "method": "Backfilled from saved slate boards (delivered CLEARED, GAUGE, near-miss, watch and parlay lists). Results settled only from ESPN public scoreboard/box scores; anything not verifiable stays unsettled. Units = flat 1u at the saved FanDuel price (blank when no FanDuel price was saved). Hit rate vs average Pinnacle no-vig fair % of settled picks.",
  "clv": {
   "status": "tracking from Dec 15",
   "note": "No closing FanDuel/Pinnacle prices were saved for these past picks, so CLV is blank. From Dec 15, capture a closing snapshot before the first game starts (see REFRESH-SPORTS.md)."
  },
  "overall": {
-  "record": "210-200-0",
-  "w": 210,
+  "record": "212-200-0",
+  "w": 212,
   "l": 200,
   "p": 0,
   "void": 1,
   "unsettled": 24,
-  "n": 435,
-  "settled": 410,
-  "units": -6.29,
-  "unitsN": 306,
-  "hitRate": 51.2,
-  "avgFair": 51.6,
-  "fairN": 343
+  "n": 437,
+  "settled": 412,
+  "units": -4.78,
+  "unitsN": 308,
+  "hitRate": 51.5,
+  "avgFair": 51.7,
+  "fairN": 345
  },
  "byTier": {
+  "CLEARED": {
+   "record": "1-0-0",
+   "w": 1,
+   "l": 0,
+   "p": 0,
+   "void": 0,
+   "unsettled": 0,
+   "n": 1,
+   "settled": 1,
+   "units": 0.76,
+   "unitsN": 1,
+   "hitRate": 100.0,
+   "avgFair": 59.0,
+   "fairN": 1
+  },
   "GAUGE": {
-   "record": "57-50-0",
-   "w": 57,
+   "record": "58-50-0",
+   "w": 58,
    "l": 50,
    "p": 0,
    "void": 1,
    "unsettled": 5,
-   "n": 113,
-   "settled": 107,
-   "units": -0.83,
-   "unitsN": 98,
-   "hitRate": 53.3,
-   "avgFair": 50.5,
-   "fairN": 96
+   "n": 114,
+   "settled": 108,
+   "units": -0.07,
+   "unitsN": 99,
+   "hitRate": 53.7,
+   "avgFair": 50.6,
+   "fairN": 97
   },
   "LISTED": {
    "record": "14-9-0",
@@ -159,6 +174,21 @@
    "hitRate": 48.5,
    "avgFair": 51.4,
    "fairN": 190
+  },
+  "NHL": {
+   "record": "2-0-0",
+   "w": 2,
+   "l": 0,
+   "p": 0,
+   "void": 0,
+   "unsettled": 0,
+   "n": 2,
+   "settled": 2,
+   "units": 1.52,
+   "unitsN": 2,
+   "hitRate": 100.0,
+   "avgFair": 58.8,
+   "fairN": 2
   }
  },
  "parlaysTally": {
@@ -177,6 +207,36 @@
   "fairN": 7
  },
  "rows": [
+  {
+   "date": "2026-12-15",
+   "sport": "NHL",
+   "board": "Dec 15 price-led picks",
+   "tier": "CLEARED",
+   "pick": "Under 6.5 (Washington Capitals @ Dallas Stars)",
+   "game": "Washington Capitals @ Dallas Stars",
+   "fd": -132,
+   "fair": 59.0,
+   "result": "win",
+   "result_note": "total 4 vs under 6.5 (ESPN)",
+   "units": 0.758,
+   "clv": null,
+   "source": "slate-2026-12-15/best_bets_final.md + veto_nhl_unders.json"
+  },
+  {
+   "date": "2026-12-15",
+   "sport": "NHL",
+   "board": "Dec 15 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Under 6.5 (New York Islanders @ Utah Mammoth)",
+   "game": "New York Islanders @ Utah Mammoth",
+   "fd": -132,
+   "fair": 58.5,
+   "result": "win",
+   "result_note": "total 5 vs under 6.5 (ESPN)",
+   "units": 0.758,
+   "clv": null,
+   "source": "slate-2026-12-15/best_bets_final.md + veto_nhl_unders.json"
+  },
   {
    "date": "2026-12-14",
    "sport": "NBA",
@@ -6900,7 +6960,7 @@
  "noBetsPlaced": true,
  "clvHeadline": {
   "sample": 0,
-  "picksInScope": 322,
+  "picksInScope": 324,
   "avgClvPp": null,
   "beatClose": 0,
   "beatClosePct": null,
@@ -6923,19 +6983,19 @@
   }
  },
  "picksExclWatch": {
-  "record": "153-147-0",
-  "w": 153,
+  "record": "155-147-0",
+  "w": 155,
   "l": 147,
   "p": 0,
   "void": 1,
   "unsettled": 21,
-  "n": 322,
-  "settled": 300,
-  "units": -0.37,
-  "unitsN": 196,
-  "hitRate": 51.0,
+  "n": 324,
+  "settled": 302,
+  "units": 1.14,
+  "unitsN": 198,
+  "hitRate": 51.3,
   "avgFair": 51.0,
-  "fairN": 233
+  "fairN": 235
  },
  "watchInfoOnly": {
   "record": "57-53-0",
@@ -6953,5 +7013,734 @@
   "fairN": 110,
   "note": "WATCH tier is info-only from Dec 15, 2026 and is not counted as picks. Past WATCH rows stay in rows/byTier unchanged."
  },
- "headlinePolicy": "From Dec 15, 2026: headline = CLV (average CLV pp, % beat the close, sample). Win-loss and units are secondary. Pick counts exclude WATCH going forward; overall (all delivered rows incl. WATCH) is kept unchanged for history."
+ "headlinePolicy": "From Dec 15, 2026: headline = CLV (average CLV pp, % beat the close, sample). Win-loss and units are secondary. Pick counts exclude WATCH going forward; overall (all delivered rows incl. WATCH) is kept unchanged for history.",
+ "calibration": {
+  "generated": "2026-12-16T12:22:03-06:00",
+  "statedChance": "Pinnacle no-vig fair saved with each pick (the hit chance we published)",
+  "overall": {
+   "n": 345,
+   "statedAvgPct": 51.69,
+   "actualPct": 49.86,
+   "gapPp": -1.83,
+   "brier": 0.2463,
+   "brierBaseRate": 0.25,
+   "brierSkill": 0.0147,
+   "logLoss": 0.6852,
+   "calibSlope": 1.16,
+   "calibIntercept": -0.085,
+   "reliability": [
+    {
+     "bin": "0.00-0.30",
+     "n": 2,
+     "statedPct": 18.8,
+     "actualPct": 0.0
+    },
+    {
+     "bin": "0.30-0.40",
+     "n": 9,
+     "statedPct": 36.4,
+     "actualPct": 33.3
+    },
+    {
+     "bin": "0.40-0.50",
+     "n": 70,
+     "statedPct": 47.0,
+     "actualPct": 47.1
+    },
+    {
+     "bin": "0.50-0.55",
+     "n": 189,
+     "statedPct": 51.9,
+     "actualPct": 48.7
+    },
+    {
+     "bin": "0.55-0.60",
+     "n": 60,
+     "statedPct": 56.8,
+     "actualPct": 60.0
+    },
+    {
+     "bin": "0.60-0.70",
+     "n": 14,
+     "statedPct": 61.8,
+     "actualPct": 50.0
+    },
+    {
+     "bin": "0.70-1.00",
+     "n": 1,
+     "statedPct": 88.7,
+     "actualPct": 100.0
+    }
+   ]
+  },
+  "byTier": {
+   "CLEARED": {
+    "n": 1,
+    "statedAvgPct": 59.0,
+    "actualPct": 100.0,
+    "gapPp": 41.0,
+    "brier": 0.1681,
+    "brierBaseRate": 0.0,
+    "brierSkill": null,
+    "logLoss": 0.5276,
+    "calibSlope": 1.0,
+    "calibIntercept": 0.0,
+    "reliability": [
+     {
+      "bin": "0.55-0.60",
+      "n": 1,
+      "statedPct": 59.0,
+      "actualPct": 100.0
+     }
+    ]
+   },
+   "GAUGE": {
+    "n": 97,
+    "statedAvgPct": 50.63,
+    "actualPct": 52.58,
+    "gapPp": 1.95,
+    "brier": 0.2427,
+    "brierBaseRate": 0.2493,
+    "brierSkill": 0.0265,
+    "logLoss": 0.6764,
+    "calibSlope": 1.389,
+    "calibIntercept": 0.07,
+    "reliability": [
+     {
+      "bin": "0.00-0.30",
+      "n": 2,
+      "statedPct": 18.8,
+      "actualPct": 0.0
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 26,
+      "statedPct": 46.5,
+      "actualPct": 53.8
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 58,
+      "statedPct": 51.8,
+      "actualPct": 51.7
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 8,
+      "statedPct": 56.6,
+      "actualPct": 62.5
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 2,
+      "statedPct": 60.3,
+      "actualPct": 50.0
+     },
+     {
+      "bin": "0.70-1.00",
+      "n": 1,
+      "statedPct": 88.7,
+      "actualPct": 100.0
+     }
+    ]
+   },
+   "NEAR-MISS": {
+    "n": 137,
+    "statedAvgPct": 51.28,
+    "actualPct": 45.99,
+    "gapPp": -5.3,
+    "brier": 0.2476,
+    "brierBaseRate": 0.2484,
+    "brierSkill": 0.0032,
+    "logLoss": 0.6883,
+    "calibSlope": 1.097,
+    "calibIntercept": -0.22,
+    "reliability": [
+     {
+      "bin": "0.30-0.40",
+      "n": 7,
+      "statedPct": 35.8,
+      "actualPct": 42.9
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 27,
+      "statedPct": 46.9,
+      "actualPct": 44.4
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 77,
+      "statedPct": 51.8,
+      "actualPct": 41.6
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 19,
+      "statedPct": 56.8,
+      "actualPct": 63.2
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 7,
+      "statedPct": 62.8,
+      "actualPct": 57.1
+     }
+    ]
+   },
+   "WATCH": {
+    "n": 110,
+    "statedAvgPct": 53.05,
+    "actualPct": 51.82,
+    "gapPp": -1.23,
+    "brier": 0.2486,
+    "brierBaseRate": 0.2497,
+    "brierSkill": 0.0042,
+    "logLoss": 0.6904,
+    "calibSlope": 0.841,
+    "calibIntercept": -0.03,
+    "reliability": [
+     {
+      "bin": "0.30-0.40",
+      "n": 2,
+      "statedPct": 38.5,
+      "actualPct": 0.0
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 17,
+      "statedPct": 47.9,
+      "actualPct": 41.2
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 54,
+      "statedPct": 52.3,
+      "actualPct": 55.6
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 32,
+      "statedPct": 56.8,
+      "actualPct": 56.2
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 5,
+      "statedPct": 60.9,
+      "actualPct": 40.0
+     }
+    ]
+   }
+  },
+  "bySport": {
+   "CFB": {
+    "n": 16,
+    "statedAvgPct": 52.69,
+    "actualPct": 37.5,
+    "gapPp": -15.19,
+    "brier": 0.2617,
+    "brierBaseRate": 0.2344,
+    "brierSkill": -0.1167,
+    "logLoss": 0.7166,
+    "calibSlope": -6.917,
+    "calibIntercept": 0.206,
+    "reliability": [
+     {
+      "bin": "0.50-0.55",
+      "n": 14,
+      "statedPct": 52.3,
+      "actualPct": 35.7
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 2,
+      "statedPct": 55.8,
+      "actualPct": 50.0
+     }
+    ]
+   },
+   "NBA": {
+    "n": 103,
+    "statedAvgPct": 51.9,
+    "actualPct": 53.4,
+    "gapPp": 1.5,
+    "brier": 0.2467,
+    "brierBaseRate": 0.2488,
+    "brierSkill": 0.0084,
+    "logLoss": 0.6867,
+    "calibSlope": 1.001,
+    "calibIntercept": 0.061,
+    "reliability": [
+     {
+      "bin": "0.30-0.40",
+      "n": 1,
+      "statedPct": 35.7,
+      "actualPct": 0.0
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 26,
+      "statedPct": 46.2,
+      "actualPct": 50.0
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 50,
+      "statedPct": 52.1,
+      "actualPct": 52.0
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 21,
+      "statedPct": 57.0,
+      "actualPct": 71.4
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 5,
+      "statedPct": 60.9,
+      "actualPct": 20.0
+     }
+    ]
+   },
+   "NCAAB": {
+    "n": 14,
+    "statedAvgPct": 52.84,
+    "actualPct": 64.29,
+    "gapPp": 11.45,
+    "brier": 0.2329,
+    "brierBaseRate": 0.2296,
+    "brierSkill": -0.0145,
+    "logLoss": 0.6587,
+    "calibSlope": 4.092,
+    "calibIntercept": 0.18,
+    "reliability": [
+     {
+      "bin": "0.40-0.50",
+      "n": 3,
+      "statedPct": 47.0,
+      "actualPct": 33.3
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 6,
+      "statedPct": 52.1,
+      "actualPct": 66.7
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 4,
+      "statedPct": 56.4,
+      "actualPct": 75.0
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 1,
+      "statedPct": 60.6,
+      "actualPct": 100.0
+     }
+    ]
+   },
+   "NCAAF": {
+    "n": 20,
+    "statedAvgPct": 51.2,
+    "actualPct": 45.0,
+    "gapPp": -6.2,
+    "brier": 0.2639,
+    "brierBaseRate": 0.2475,
+    "brierSkill": -0.0663,
+    "logLoss": 0.7211,
+    "calibSlope": -6.97,
+    "calibIntercept": 0.078,
+    "reliability": [
+     {
+      "bin": "0.40-0.50",
+      "n": 7,
+      "statedPct": 48.1,
+      "actualPct": 57.1
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 9,
+      "statedPct": 51.3,
+      "actualPct": 44.4
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 4,
+      "statedPct": 56.4,
+      "actualPct": 25.0
+     }
+    ]
+   },
+   "NFL": {
+    "n": 190,
+    "statedAvgPct": 51.38,
+    "actualPct": 47.89,
+    "gapPp": -3.48,
+    "brier": 0.2447,
+    "brierBaseRate": 0.2496,
+    "brierSkill": 0.0193,
+    "logLoss": 0.6815,
+    "calibSlope": 1.287,
+    "calibIntercept": -0.159,
+    "reliability": [
+     {
+      "bin": "0.00-0.30",
+      "n": 2,
+      "statedPct": 18.8,
+      "actualPct": 0.0
+     },
+     {
+      "bin": "0.30-0.40",
+      "n": 8,
+      "statedPct": 36.5,
+      "actualPct": 37.5
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 34,
+      "statedPct": 47.3,
+      "actualPct": 44.1
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 110,
+      "statedPct": 51.8,
+      "actualPct": 48.2
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 27,
+      "statedPct": 56.7,
+      "actualPct": 51.9
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 8,
+      "statedPct": 62.5,
+      "actualPct": 62.5
+     },
+     {
+      "bin": "0.70-1.00",
+      "n": 1,
+      "statedPct": 88.7,
+      "actualPct": 100.0
+     }
+    ]
+   },
+   "NHL": {
+    "n": 2,
+    "statedAvgPct": 58.75,
+    "actualPct": 100.0,
+    "gapPp": 41.25,
+    "brier": 0.1702,
+    "brierBaseRate": 0.0,
+    "brierSkill": null,
+    "logLoss": 0.5319,
+    "calibSlope": 0.244,
+    "calibIntercept": 7.161,
+    "reliability": [
+     {
+      "bin": "0.55-0.60",
+      "n": 2,
+      "statedPct": 58.7,
+      "actualPct": 100.0
+     }
+    ]
+   }
+  },
+  "exclWatch": {
+   "n": 235,
+   "statedAvgPct": 51.05,
+   "actualPct": 48.94,
+   "gapPp": -2.11,
+   "brier": 0.2453,
+   "brierBaseRate": 0.2499,
+   "brierSkill": 0.0185,
+   "logLoss": 0.6827,
+   "calibSlope": 1.229,
+   "calibIntercept": -0.096,
+   "reliability": [
+    {
+     "bin": "0.00-0.30",
+     "n": 2,
+     "statedPct": 18.8,
+     "actualPct": 0.0
+    },
+    {
+     "bin": "0.30-0.40",
+     "n": 7,
+     "statedPct": 35.8,
+     "actualPct": 42.9
+    },
+    {
+     "bin": "0.40-0.50",
+     "n": 53,
+     "statedPct": 46.7,
+     "actualPct": 49.1
+    },
+    {
+     "bin": "0.50-0.55",
+     "n": 135,
+     "statedPct": 51.8,
+     "actualPct": 45.9
+    },
+    {
+     "bin": "0.55-0.60",
+     "n": 28,
+     "statedPct": 56.9,
+     "actualPct": 64.3
+    },
+    {
+     "bin": "0.60-0.70",
+     "n": 9,
+     "statedPct": 62.3,
+     "actualPct": 55.6
+    },
+    {
+     "bin": "0.70-1.00",
+     "n": 1,
+     "statedPct": 88.7,
+     "actualPct": 100.0
+    }
+   ]
+  },
+  "backtest_model_vs_market": {
+   "joined": 205,
+   "modelKeys": [
+    "formMcPct",
+    "form_hit",
+    "model_p",
+    "sim"
+   ],
+   "model_metrics": {
+    "n": 205,
+    "statedAvgPct": 54.15,
+    "actualPct": 47.8,
+    "gapPp": -6.35,
+    "brier": 0.2802,
+    "brierBaseRate": 0.2495,
+    "brierSkill": -0.123,
+    "logLoss": 0.7605,
+    "calibSlope": -0.108,
+    "calibIntercept": -0.068,
+    "reliability": [
+     {
+      "bin": "0.00-0.30",
+      "n": 10,
+      "statedPct": 25.6,
+      "actualPct": 60.0
+     },
+     {
+      "bin": "0.30-0.40",
+      "n": 23,
+      "statedPct": 35.2,
+      "actualPct": 52.2
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 47,
+      "statedPct": 45.8,
+      "actualPct": 44.7
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 29,
+      "statedPct": 52.7,
+      "actualPct": 48.3
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 30,
+      "statedPct": 57.6,
+      "actualPct": 60.0
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 39,
+      "statedPct": 65.0,
+      "actualPct": 35.9
+     },
+     {
+      "bin": "0.70-1.00",
+      "n": 27,
+      "statedPct": 77.5,
+      "actualPct": 48.1
+     }
+    ]
+   },
+   "market_metrics_same_rows": {
+    "n": 205,
+    "statedAvgPct": 51.68,
+    "actualPct": 47.8,
+    "gapPp": -3.88,
+    "brier": 0.2483,
+    "brierBaseRate": 0.2495,
+    "brierSkill": 0.0051,
+    "logLoss": 0.689,
+    "calibSlope": 1.117,
+    "calibIntercept": -0.166,
+    "reliability": [
+     {
+      "bin": "0.00-0.30",
+      "n": 2,
+      "statedPct": 18.8,
+      "actualPct": 0.0
+     },
+     {
+      "bin": "0.30-0.40",
+      "n": 1,
+      "statedPct": 38.5,
+      "actualPct": 0.0
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 39,
+      "statedPct": 46.8,
+      "actualPct": 51.3
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 125,
+      "statedPct": 52.1,
+      "actualPct": 45.6
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 31,
+      "statedPct": 56.3,
+      "actualPct": 48.4
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 7,
+      "statedPct": 62.3,
+      "actualPct": 85.7
+     }
+    ]
+   },
+   "blend_metrics_same_rows": {
+    "n": 205,
+    "statedAvgPct": 51.96,
+    "actualPct": 47.8,
+    "gapPp": -4.16,
+    "brier": 0.2492,
+    "brierBaseRate": 0.2495,
+    "brierSkill": 0.0012,
+    "logLoss": 0.6911,
+    "calibSlope": 0.99,
+    "calibIntercept": -0.167,
+    "reliability": [
+     {
+      "bin": "0.00-0.30",
+      "n": 2,
+      "statedPct": 22.3,
+      "actualPct": 0.0
+     },
+     {
+      "bin": "0.40-0.50",
+      "n": 47,
+      "statedPct": 47.3,
+      "actualPct": 46.8
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 117,
+      "statedPct": 52.4,
+      "actualPct": 48.7
+     },
+     {
+      "bin": "0.55-0.60",
+      "n": 33,
+      "statedPct": 56.8,
+      "actualPct": 42.4
+     },
+     {
+      "bin": "0.60-0.70",
+      "n": 6,
+      "statedPct": 62.7,
+      "actualPct": 83.3
+     }
+    ]
+   },
+   "model_above_market_3pp": {
+    "n": 92,
+    "hitPct": 45.7,
+    "marketPct": 50.6,
+    "modelPct": 66.1
+   },
+   "model_within_3pp": {
+    "n": 44,
+    "hitPct": 50.0,
+    "marketPct": 52.3,
+    "modelPct": 52.6
+   },
+   "model_below_market_3pp": {
+    "n": 69,
+    "hitPct": 49.3,
+    "marketPct": 52.7,
+    "modelPct": 39.2
+   }
+  },
+  "backtest_devig_disagreement": {
+   "rows": 65,
+   "ALL_METHODS_+EV": {
+    "n": 2,
+    "hitPct": 100.0,
+    "units": 2.0
+   },
+   "DEVIG_DISAGREE": {
+    "n": 0,
+    "hitPct": null,
+    "units": null
+   },
+   "ALL_METHODS_-EV": {
+    "n": 63,
+    "hitPct": 50.8,
+    "units": -5.3
+   }
+  },
+  "nfl_devig_backtest": {
+   "games": 5488,
+   "source": "nflverse/nfldata games.csv closing moneylines (consensus close, not Pinnacle)",
+   "methods": {
+    "mult": {
+     "n": 5487,
+     "logLoss": 0.60933,
+     "brier": 0.21104
+    },
+    "add": {
+     "n": 5487,
+     "logLoss": 0.60918,
+     "brier": 0.21102
+    },
+    "power": {
+     "n": 5487,
+     "logLoss": 0.60916,
+     "brier": 0.21104
+    },
+    "shin": {
+     "n": 5487,
+     "logLoss": 0.60918,
+     "brier": 0.21102
+    },
+    "oddsratio": {
+     "n": 5487,
+     "logLoss": 0.60916,
+     "brier": 0.21102
+    }
+   },
+   "longshots_250plus": {
+    "n": 1697,
+    "actualDogWinPct": 19.92,
+    "multPct": 20.9,
+    "addPct": 20.1,
+    "powerPct": 19.65,
+    "shinPct": 20.1,
+    "oddsratioPct": 20.05
+   }
+  }
+ }
 }
