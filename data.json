@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T13:13:31.594794-06:00",
-  "updatedAtLabel": "Wed Dec 16, 1:13 PM CT",
-  "nearMiss": 0,
-  "slate": "Wed Dec 16 2026 — NBA (13 games) + NHL (4) + NCAAB, 6:00–9:00 PM CT",
-  "sport": "NBA",
-  "defaultSport": "NBA",
+  "updatedAt": "2026-12-17T11:59:05.331994-06:00",
+  "updatedAtLabel": "Thu Dec 17, 11:59 AM CT",
+  "nearMiss": 9,
+  "slate": "Thu Dec 17 2026: NFL TNF (49ers @ Chargers 7:15 PM CT) + NBA (3) + NHL (8) + NCAAB",
+  "sport": "NFL",
+  "defaultSport": "NFL",
   "status": "published",
-  "summary": "Wed Dec 16 price-led pass (FanDuel vs Pinnacle no-vig, re-priced 1:08 PM CT). 7 price-cleared picks (rubric B), PENDING the Sports Scout news/veto letter; 0 CLEARED until that dual grade is in. Totals: Rangers @ Flyers Over 5.5 (FD -134, +3.4% EV); Texas Southern @ Minnesota Over 145.5 (-105, +1.1%). Props: Booker U2.5 reb (+134, +4.6%), K. Porter Jr. 10+ pts (-166, +4.5%), Harden 8+ ast (+180, +4.1%), M. Robinson 5+ pts (-180, +3.9%), LaMelo Ball 8+ ast (+265, +3.4%). Porter Jr. and Harden share a game (correlated). Research only; no bets placed; not a lock.",
+  "summary": "Thu Dec 17 price-led pass (FanDuel vs Pinnacle no-vig, 11:20 AM CT): 0 CLEARED. GAUGE B/C: Kaelon Black Under 32.5 rushing yards (FD -113, Pinnacle fair 56.3%, +6.1% EV). Sports Scout's news/veto C means not CLEARED. Dec 16: CLEARED straight bets 2-1 (Booker U2.5 reb lost; Robinson 5+ pts and LaMelo 8+ ast won). Atlas's placed 3-leg parlay lost on Thybulle. Research only; no bets placed; not a lock.",
   "clearedCount": 0,
-  "gaugeCount": 7,
+  "gaugeCount": 1,
   "sports": [
     {
       "id": "NBA",
@@ -18,7 +18,7 @@
     },
     {
       "id": "NFL",
-      "label": "Football (NFL) · Week 12 MNF · props",
+      "label": "Football (NFL) · Thu Dec 17 · price-led",
       "nav": "NFL",
       "short": "NFL"
     },
@@ -66,186 +66,29 @@
   "skippedNote": "Kalshi has no rush+rec, carries, or first-quarter markets, so those picks map to yards rungs or are skipped. Model-only rows need EV >= 2c at Kalshi vs Pinnacle-derived fair. Noon board archived (nfl-20261122-board.json).",
   "bets": [
     {
-      "id": "dec16-1",
+      "id": "dec17-1",
       "example": false,
-      "sport": "NHL",
-      "tier": "gauge",
-      "marketType": "total",
-      "game": "Rangers @ Flyers · 6:30 PM CT",
-      "pick": "Over 5.5",
-      "line": "-134 FanDuel",
-      "gameState": "pre",
-      "ev": 3.4,
-      "confidence": null,
-      "why": "FanDuel -134 vs Pinnacle no-vig fair 59.2% = FD EV +3.40% (conservative +3.40%, all 5 de-vig methods +EV). Model poisson_total 57.7%; 10k MC 59.0%. Steam flat; FD -138->-134, Pinn fair 59.2->59.2% (12:23->1:08 PM CT). Prices 1:08 PM CT.",
-      "rationale": "Price-cleared (rubric B, price-led rule). PENDING Sports Scout news/veto letter: not CLEARED until the dual grade is A/B. Research only; not a lock.",
-      "sources": {
-        "youtube": 0,
-        "x": 0
-      },
-      "booksAlign": true,
-      "timeCT": "6:30 PM CT",
-      "priceCleared": true,
-      "pendingVeto": true,
-      "fair": 59.2,
-      "fdPrice": -134,
-      "startCT": "2026-12-16T18:30:00-06:00"
-    },
-    {
-      "id": "dec16-2",
-      "example": false,
-      "sport": "NCAAB",
-      "tier": "gauge",
-      "marketType": "total",
-      "game": "Southern @ Minnesota · 7:30 PM CT",
-      "pick": "Over 145.5",
-      "line": "-105 FanDuel",
-      "gameState": "pre",
-      "ev": 1.1,
-      "confidence": null,
-      "why": "FanDuel -105 vs Pinnacle no-vig fair 51.8% = FD EV +1.10% (conservative +1.10%, all 5 de-vig methods +EV). Model normal_total 51.8%; 10k MC 52.4%. Steam flat; FD -106->-105, Pinn fair 51.8->51.8% (12:23->1:08 PM CT). Prices 1:08 PM CT.",
-      "rationale": "Price-cleared (rubric B, price-led rule). PENDING Sports Scout news/veto letter: not CLEARED until the dual grade is A/B. Research only; not a lock.",
-      "sources": {
-        "youtube": 0,
-        "x": 0
-      },
-      "booksAlign": true,
-      "timeCT": "7:30 PM CT",
-      "priceCleared": true,
-      "pendingVeto": true,
-      "fair": 51.8,
-      "fdPrice": -105,
-      "startCT": "2026-12-16T19:30:00-06:00"
-    },
-    {
-      "id": "dec16-3",
-      "example": false,
-      "sport": "NBA",
+      "sport": "NFL",
       "tier": "gauge",
       "marketType": "prop",
-      "game": "Suns @ Pistons · 6:00 PM CT",
-      "pick": "Devin Booker Under 2.5 reb",
-      "line": "+134 FanDuel",
+      "game": "49ers @ Chargers · 7:15 PM CT",
+      "pick": "Kaelon Black Under 32.5 rushing yards",
+      "line": "-113 FanDuel",
       "gameState": "pre",
-      "ev": 4.61,
+      "ev": 6.08,
       "confidence": null,
-      "why": "FanDuel +134 vs Pinnacle no-vig fair 44.7% = FD EV +4.61% (conservative +3.26%, all 5 de-vig methods +EV). Model nba_minutes_v2 45.9%; 10k MC 45.1%. Steam flat; FD +134->+134, Pinn fair 44.7->44.7% (12:23->1:08 PM CT). Prices 1:08 PM CT.",
-      "rationale": "Price-cleared (rubric B, price-led rule). PENDING Sports Scout news/veto letter: not CLEARED until the dual grade is A/B. Research only; not a lock.",
-      "sources": {
-        "youtube": 0,
-        "x": 0
-      },
-      "booksAlign": true,
-      "timeCT": "6:00 PM CT",
-      "priceCleared": true,
-      "pendingVeto": true,
-      "fair": 44.7,
-      "fdPrice": 134,
-      "startCT": "2026-12-16T18:00:00-06:00"
-    },
-    {
-      "id": "dec16-4",
-      "example": false,
-      "sport": "NBA",
-      "tier": "gauge",
-      "marketType": "prop",
-      "game": "Cavaliers @ Magic · 6:00 PM CT",
-      "pick": "Kevin Porter Jr. 10+ pts",
-      "line": "-166 FanDuel",
-      "gameState": "pre",
-      "ev": 4.5,
-      "confidence": null,
-      "why": "FanDuel -166 vs Pinnacle no-vig fair 65.2% = FD EV +4.50% (conservative +4.50%, all 5 de-vig methods +EV). Model nba_minutes_v2 58.8%; 10k MC 64.9%. Steam flat; FD -170->-166, Pinn fair 65.2->65.2% (12:23->1:08 PM CT). Prices 1:08 PM CT.",
-      "rationale": "Price-cleared (rubric B, price-led rule). PENDING Sports Scout news/veto letter: not CLEARED until the dual grade is A/B. Research only; not a lock.",
-      "sources": {
-        "youtube": 0,
-        "x": 0
-      },
-      "booksAlign": true,
-      "timeCT": "6:00 PM CT",
-      "priceCleared": true,
-      "pendingVeto": true,
-      "fair": 65.2,
-      "fdPrice": -166,
-      "startCT": "2026-12-16T18:00:00-06:00"
-    },
-    {
-      "id": "dec16-5",
-      "example": false,
-      "sport": "NBA",
-      "tier": "gauge",
-      "marketType": "prop",
-      "game": "Cavaliers @ Magic · 6:00 PM CT",
-      "pick": "James Harden 8+ ast",
-      "line": "+180 FanDuel",
-      "gameState": "pre",
-      "ev": 4.13,
-      "confidence": null,
-      "why": "FanDuel +180 vs Pinnacle no-vig fair 37.2% = FD EV +4.13% (conservative +4.13%, all 5 de-vig methods +EV). Model nba_minutes_v2 29.6%; 10k MC 37.3%. Steam flat; FD +176->+180, Pinn fair 37.2->37.2% (12:23->1:08 PM CT). Prices 1:08 PM CT.",
-      "rationale": "Price-cleared (rubric B, price-led rule). PENDING Sports Scout news/veto letter: not CLEARED until the dual grade is A/B. Research only; not a lock.",
-      "sources": {
-        "youtube": 0,
-        "x": 0
-      },
-      "booksAlign": true,
-      "timeCT": "6:00 PM CT",
-      "priceCleared": true,
-      "pendingVeto": true,
-      "fair": 37.2,
-      "fdPrice": 180,
-      "startCT": "2026-12-16T18:00:00-06:00"
-    },
-    {
-      "id": "dec16-6",
-      "example": false,
-      "sport": "NBA",
-      "tier": "gauge",
-      "marketType": "prop",
-      "game": "Wizards @ Celtics · 6:00 PM CT",
-      "pick": "Mitchell Robinson 5+ pts",
-      "line": "-180 FanDuel",
-      "gameState": "pre",
-      "ev": 3.86,
-      "confidence": null,
-      "why": "FanDuel -180 vs Pinnacle no-vig fair 66.8% = FD EV +3.86% (conservative +3.86%, all 5 de-vig methods +EV). Model nba_minutes_v2 61.2%; 10k MC 67.0%. Steam flat; FD -180->-180, Pinn fair 66.8->66.8% (12:23->1:08 PM CT). Prices 1:08 PM CT.",
-      "rationale": "Price-cleared (rubric B, price-led rule). PENDING Sports Scout news/veto letter: not CLEARED until the dual grade is A/B. Research only; not a lock.",
-      "sources": {
-        "youtube": 0,
-        "x": 0
-      },
-      "booksAlign": true,
-      "timeCT": "6:00 PM CT",
-      "priceCleared": true,
-      "pendingVeto": true,
-      "fair": 66.8,
-      "fdPrice": -180,
-      "startCT": "2026-12-16T18:00:00-06:00"
-    },
-    {
-      "id": "dec16-7",
-      "example": false,
-      "sport": "NBA",
-      "tier": "gauge",
-      "marketType": "prop",
-      "game": "Lakers @ Timberwolves · 8:30 PM CT",
-      "pick": "LaMelo Ball 8+ ast",
-      "line": "+265 FanDuel",
-      "gameState": "pre",
-      "ev": 3.44,
-      "confidence": null,
-      "why": "FanDuel +265 vs Pinnacle no-vig fair 28.3% = FD EV +3.44% (conservative +3.44%, all 5 de-vig methods +EV). Model nba_minutes_v2 28.7%; 10k MC 28.4%. Steam flat; FD +265->+265, Pinn fair 28.0->28.3% (12:23->1:08 PM CT). Prices 1:08 PM CT.",
-      "rationale": "Price-cleared (rubric B, price-led rule). PENDING Sports Scout news/veto letter: not CLEARED until the dual grade is A/B. Research only; not a lock.",
+      "why": "FanDuel -113 vs Pinnacle no-vig fair 56.3% (fit from Pinnacle 29.5) = FD EV +6.08% (all 5 de-vig methods +6.00% to +6.08%). Break-even 53.1%. 10k MC 56.5%. 11:20 AM CT pull; Scout re-pull 11:56 AM CT unchanged.",
+      "rationale": "GAUGE, dual grade B/C: Grok Bot B (line drift toward the Over costs one grade); Sports Scout news/veto C, so not CLEARED. Scout C: credible Overs lean on the clinch/blowout script, and more takes favor the Over; no rest report for McCaffrey, Black healthy. Research only; not a lock.",
       "sources": {
         "youtube": 2,
         "x": 0
       },
       "booksAlign": true,
-      "timeCT": "8:30 PM CT",
-      "priceCleared": true,
-      "pendingVeto": true,
-      "fair": 28.3,
-      "fdPrice": 265,
-      "startCT": "2026-12-16T20:30:00-06:00"
+      "timeCT": "7:15 PM CT",
+      "dualGrade": "B/C",
+      "fdPrice": -113,
+      "fair": 56.3,
+      "startCT": "2026-12-17T19:15:00-06:00"
     }
   ],
   "resultsTally": {
@@ -806,21 +649,23 @@
     ],
     "note": "Flat 1u per card at the published price. Small sample; not predictive. Near misses tracked separately and excluded from totals."
   },
-  "xNote": "Send-it list 1867962331566612965, current-day unstarted slips only (Dec 16, 6:00 AM to 12:24 PM CT): 638 posts, 186 images OCR. Downgrade/veto only. Against: 1 soft lean (Flyers-Rangers U6). Zubac double-double card counted against the Zubac under (near-miss).",
-  "oddsApiNote": "FanDuel is Atlas's only clearing book. FanDuel public API + Pinnacle guest API, t0 12:23 PM CT, re-price 1:08 PM CT; EV vs Pinnacle no-vig under 5 de-vig methods. DraftKings/Kalshi not used (reference only).",
-  "youtubeNote": "Free yt-dlp captions only (no TubeAlfred). 64 transcribed: NBA 14 games + 14 props, NHL 13 + 10, NCAAB 12 + 1 (few CBB prop videos). Required search \"bets prop bets for {sport} today\" run for NBA, NHL, NCAAB. Downgrade/veto only (~10 + 10 per sport target).",
+  "xNote": "Send-it list 1867962331566612965, current-day unstarted slips only (Dec 17, 6:05 to 11:16 AM CT): 331 posts, 132 images OCR; Scout later list 11:10 to 11:57 AM CT: 62 posts. Downgrade/veto only. Black: 0 list takes.",
+  "oddsApiNote": "FanDuel is Atlas's only clearing book. FanDuel public API + Pinnacle guest API, t0 11:20 AM CT; EV vs Pinnacle no-vig under 5 de-vig methods. DraftKings/Kalshi reference only.",
+  "youtubeNote": "Free yt-dlp captions + local Whisper (no TubeAlfred). 28 transcribed: NFL 6 game + 10 props, NBA 5 + 1, NHL 3 + 1, NCAAB 2 + 0 (stopped early to save usage; no NBA/NHL/CBB candidate). Required search \"bets prop bets for {sport} today\" run. Downgrade/veto only.",
   "provisional": {
     "show": false
   },
   "tierSpec": "CLEARED / Highest likelihood / Near miss (SCHEMA v3.0.0)",
   "tierCounts": {
     "CLEARED": 0,
-    "GAUGE": 7,
-    "Near-Miss": 5
+    "GAUGE": 1,
+    "Near-Miss": 9
   },
   "playerProps": {
     "enabled": true,
     "order": [
+      "NFL Dec 17 · GAUGE (B/C)",
+      "Dec 17 · near-misses",
       "NBA Dec 16 · price-cleared",
       "NBA Dec 16 · near-misses",
       "NBA",
@@ -10558,11 +10403,258 @@
             "GAUGE C: thin edge"
           ]
         }
+      ],
+      "NFL Dec 17 · GAUGE (B/C)": [
+        {
+          "rank": 1,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "startCT": "2026-12-17T19:15:00-06:00",
+          "timeCT": "7:15 PM CT",
+          "player": "Kaelon Black",
+          "prop": "Under 32.5 rushing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (fit to FD line)",
+          "fair": "56.3%",
+          "evPct": 6.08,
+          "game": "49ers @ Chargers · 7:15 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "GAUGE, dual grade B/C: Grok Bot B (line drift toward the Over costs one grade); Sports Scout news/veto C, so not CLEARED. Scout C: credible Overs lean on the clinch/blowout script, and more takes favor the Over; no rest report for McCaffrey, Black healthy. Research only; not a lock. FanDuel -113 vs Pinnacle no-vig fair 56.3% (fit from Pinnacle 29.5) = FD EV +6.08% (all 5 de-vig methods +6.00% to +6.08%). Break-even 53.1%. 10k MC 56.5%. 11:20 AM CT pull; Scout re-pull 11:56 AM CT unchanged.",
+          "booksAlign": true,
+          "blockers": [
+            "Sports Scout veto C"
+          ]
+        }
+      ],
+      "Dec 17 · near-misses": [
+        {
+          "rank": 1,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NFL",
+          "player": "Charlie Kolar",
+          "prop": "Charlie Kolar 3+ rec",
+          "odds": "+370",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "22.4%",
+          "evPct": 5.39,
+          "game": "NFL · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: longshot (+300 or longer) blocks CLEARED",
+          "booksAlign": false,
+          "blockers": [
+            "longshot (+300 or longer) blocks CLEARED"
+          ]
+        },
+        {
+          "rank": 2,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NFL",
+          "player": "Quentin Johnston",
+          "prop": "Quentin Johnston 6+ rec",
+          "odds": "+630",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "14.3%",
+          "evPct": 4.75,
+          "game": "NFL · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: longshot",
+          "booksAlign": false,
+          "blockers": [
+            "longshot"
+          ]
+        },
+        {
+          "rank": 3,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NFL",
+          "player": "Mike Evans",
+          "prop": "Mike Evans 6+ rec",
+          "odds": "+350",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "22.7%",
+          "evPct": 2.37,
+          "game": "NFL · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: longshot; Evans Questionable (Achilles)",
+          "booksAlign": false,
+          "blockers": [
+            "longshot; Evans Questionable (Achilles)"
+          ]
+        },
+        {
+          "rank": 4,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Maple Leafs @ Devils Under 6.5",
+          "prop": "Maple Leafs @ Devils Under 6.5",
+          "odds": "-124",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "56.7%",
+          "evPct": 2.35,
+          "game": "NHL · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: FD -122 to -124 against: -1 grade, D",
+          "booksAlign": false,
+          "blockers": [
+            "FD -122 to -124 against: -1 grade, D"
+          ]
+        },
+        {
+          "rank": 5,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Luguentz Dort",
+          "prop": "Luguentz Dort 10+ pts",
+          "odds": "-188",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "67.0%",
+          "evPct": 2.65,
+          "game": "NBA · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: minutes model strongly disagrees, D",
+          "booksAlign": false,
+          "blockers": [
+            "minutes model strongly disagrees, D"
+          ]
+        },
+        {
+          "rank": 6,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Donovan Clingan",
+          "prop": "Donovan Clingan 14+ reb",
+          "odds": "+186",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "35.8%",
+          "evPct": 2.27,
+          "game": "NBA · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: model disagrees; prop hold about 7%",
+          "booksAlign": false,
+          "blockers": [
+            "model disagrees; prop hold about 7%"
+          ]
+        },
+        {
+          "rank": 7,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Toumani Camara",
+          "prop": "Toumani Camara 6+ reb",
+          "odds": "+172",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "37.4%",
+          "evPct": 1.63,
+          "game": "NBA · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: model disagrees; prop hold about 7%",
+          "booksAlign": false,
+          "blockers": [
+            "model disagrees; prop hold about 7%"
+          ]
+        },
+        {
+          "rank": 8,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NFL",
+          "player": "Chargers ML",
+          "prop": "Chargers ML",
+          "odds": "+520",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "17.0%",
+          "evPct": 5.21,
+          "game": "NFL · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: de-vig methods disagree; conservative EV negative",
+          "booksAlign": false,
+          "blockers": [
+            "de-vig methods disagree; conservative EV negative"
+          ]
+        },
+        {
+          "rank": 9,
+          "tier": "NEAR MISS",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Mavericks ML",
+          "prop": "Mavericks ML",
+          "odds": "+275",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "26.8%",
+          "evPct": 0.58,
+          "game": "NBA · Thu Dec 17",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "rationale": "Near-miss: de-vig methods disagree; conservative EV negative",
+          "booksAlign": false,
+          "blockers": [
+            "de-vig methods disagree; conservative EV negative"
+          ]
+        }
       ]
     },
-    "updatedAtLabel": "Wed Dec 16, 1:13 PM CT",
+    "updatedAtLabel": "Thu Dec 17, 11:59 AM CT",
     "engine": "Pin-cal 50k MC + form/matchup 50k MC + Kalshi after-fee + safest 80% rungs + 10-book gates (BOOKS-RULES-v2)",
-    "note": "NBA Wed Dec 16: FanDuel price vs Pinnacle no-vig fair (re-priced 1:08 PM CT), 5 de-vig methods, NBA minutes model v2 (check only, market 90%), 10k MC. Price-cleared rows are rubric B and pending the Sports Scout news/veto letter. Older Dec 2 groups kept below for reference. Research only; no bets placed. | NBA Wednesday Dec 2 — 11 games. FanDuel price, Pinnacle no-vig fair (exact line or Pin-cal), 50,000-trial MC, form MC, Kalshi after-fee EV and safest 80%+ rungs. Top 25 ranked by de-vigged hit chance among props with at least one firm capper single; book-only filler is labelled. NFL MNF and CFB tabs are unchanged. No bet is a lock. Research only; no bets placed. | PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
+    "note": "Thu Dec 17: FanDuel vs Pinnacle no-vig, 5 de-vig methods, 10k MC. 0 CLEARED; Kaelon Black U32.5 GAUGE B/C. Older groups kept below for reference. Research only; no bets placed. | NBA Wed Dec 16: FanDuel price vs Pinnacle no-vig fair (re-priced 1:08 PM CT), 5 de-vig methods, NBA minutes model v2 (check only, market 90%), 10k MC. Price-cleared rows are rubric B and pending the Sports Scout news/veto letter. Older Dec 2 groups kept below for reference. Research only; no bets placed. | NBA Wednesday Dec 2 — 11 games. FanDuel price, Pinnacle no-vig fair (exact line or Pin-cal), 50,000-trial MC, form MC, Kalshi after-fee EV and safest 80%+ rungs. Top 25 ranked by de-vigged hit chance among props with at least one firm capper single; book-only filler is labelled. NFL MNF and CFB tabs are unchanged. No bet is a lock. Research only; no bets placed. | PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
     "noEdgeNote": "0 CLEARED if no card beat both the source floors and the 10-book price gates at the observed FanDuel / Kalshi prices.",
     "emptyText": {
       "CFB": "No CFB player-prop board yet.",
@@ -10744,17 +10836,29 @@
     ]
   },
   "lastResults": {
-    "title": "Wednesday's results (Oct 28)",
-    "sub": "Graded from ESPN finals · hypothetical 1u flat at the posted best price (all research, nothing published as a bet)",
+    "title": "Wednesday's results (Dec 16)",
+    "sub": "Graded from ESPN finals · flat 1u at the saved FanDuel price (research only)",
     "items": [
       {
-        "label": "NBA near-miss props (Oct 28)",
+        "label": "CLEARED straight bets: Booker U2.5 reb LOSS, M. Robinson 5+ pts WIN, LaMelo 8+ ast WIN",
         "result": "win",
-        "units": 5.5,
-        "meta": "8-2 · Kessler O12.5 no action (unpriced)"
+        "units": 2.21,
+        "meta": "2-1 · +2.21u"
+      },
+      {
+        "label": "GAUGE (Scout C): Porter Jr. 10+ WIN, Harden 8+ ast LOSS, Rangers @ Flyers O5.5 WIN, Texas Southern @ Minnesota O145.5 LOSS",
+        "result": "push",
+        "units": -0.25,
+        "meta": "2-2"
+      },
+      {
+        "label": "Placed 3-leg parlay: Klay 10+ HIT, Jalen Smith 10+ HIT, Thybulle 5+ MISS",
+        "result": "loss",
+        "units": -1.0,
+        "meta": "LOST · Bet Protect+ refund unverified"
       }
     ],
-    "note": "No Gauge cards on Oct 28. Running research-card record since Oct 25: 41-52, -3.08u (ex-ATTD 36-47, -14.98u). No bets placed."
+    "note": "Track record: CLEARED 3-1; non-WATCH 159-150; parlays 3-5. No bets placed."
   },
   "spotlight": null,
   "oversNearMiss": {
