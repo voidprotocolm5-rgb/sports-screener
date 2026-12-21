@@ -1,57 +1,57 @@
 {
  "title": "Track record",
  "siteName": "Bearish Bulls Picks",
- "generatedAt": "2026-12-20T10:15:17-06:00",
+ "generatedAt": "2026-12-21T11:51:52-06:00",
  "method": "Backfilled from saved slate boards (delivered CLEARED, GAUGE, near-miss, watch and parlay lists). Results settled only from ESPN public scoreboard/box scores; anything not verifiable stays unsettled. Units = flat 1u at the saved FanDuel price (blank when no FanDuel price was saved). Hit rate vs average Pinnacle no-vig fair % of settled picks.",
  "clv": {
   "status": "tracking from Dec 15",
   "note": "No closing FanDuel/Pinnacle prices were saved for these past picks, so CLV is blank. From Dec 15, capture a closing snapshot before the first game starts (see REFRESH-SPORTS.md)."
  },
  "overall": {
-  "record": "229-218-0",
-  "w": 229,
-  "l": 218,
+  "record": "243-231-0",
+  "w": 243,
+  "l": 231,
   "p": 0,
   "void": 2,
-  "unsettled": 23,
-  "n": 472,
-  "settled": 447,
-  "units": -6.73,
-  "unitsN": 343,
-  "hitRate": 51.2,
-  "avgFair": 51.8,
-  "fairN": 380
+  "unsettled": 25,
+  "n": 501,
+  "settled": 474,
+  "units": 0.69,
+  "unitsN": 370,
+  "hitRate": 51.3,
+  "avgFair": 51.3,
+  "fairN": 407
  },
  "byTier": {
   "CLEARED": {
-   "record": "6-3-0",
-   "w": 6,
+   "record": "10-3-0",
+   "w": 10,
    "l": 3,
    "p": 0,
    "void": 1,
    "unsettled": 0,
-   "n": 10,
-   "settled": 9,
-   "units": 2.96,
-   "unitsN": 9,
-   "hitRate": 66.7,
-   "avgFair": 55.7,
-   "fairN": 9
+   "n": 14,
+   "settled": 13,
+   "units": 7.91,
+   "unitsN": 13,
+   "hitRate": 76.9,
+   "avgFair": 53.6,
+   "fairN": 13
   },
   "GAUGE": {
-   "record": "69-65-0",
-   "w": 69,
-   "l": 65,
+   "record": "79-78-0",
+   "w": 79,
+   "l": 78,
    "p": 0,
    "void": 1,
-   "unsettled": 5,
-   "n": 140,
-   "settled": 134,
-   "units": -5.12,
-   "unitsN": 125,
-   "hitRate": 51.5,
-   "avgFair": 51.0,
-   "fairN": 123
+   "unsettled": 7,
+   "n": 165,
+   "settled": 157,
+   "units": -2.64,
+   "unitsN": 148,
+   "hitRate": 50.3,
+   "avgFair": 49.8,
+   "fairN": 146
   },
   "LISTED": {
    "record": "14-9-0",
@@ -116,34 +116,34 @@
    "fairN": 16
   },
   "NBA": {
-   "record": "77-63-0",
-   "w": 77,
-   "l": 63,
+   "record": "80-65-0",
+   "w": 80,
+   "l": 65,
    "p": 0,
    "void": 2,
-   "unsettled": 1,
-   "n": 143,
-   "settled": 140,
-   "units": 5.22,
-   "unitsN": 95,
-   "hitRate": 55.0,
+   "unsettled": 2,
+   "n": 149,
+   "settled": 145,
+   "units": 7.29,
+   "unitsN": 100,
+   "hitRate": 55.2,
    "avgFair": 51.7,
-   "fairN": 113
+   "fairN": 118
   },
   "NCAAB": {
-   "record": "25-21-0",
-   "w": 25,
-   "l": 21,
+   "record": "26-23-0",
+   "w": 26,
+   "l": 23,
    "p": 0,
    "void": 0,
    "unsettled": 2,
-   "n": 48,
-   "settled": 46,
-   "units": -0.24,
-   "unitsN": 46,
-   "hitRate": 54.3,
-   "avgFair": 54.1,
-   "fairN": 23
+   "n": 51,
+   "settled": 49,
+   "units": -1.3,
+   "unitsN": 49,
+   "hitRate": 53.1,
+   "avgFair": 53.9,
+   "fairN": 26
   },
   "NCAAF": {
    "record": "9-11-0",
@@ -161,19 +161,19 @@
    "fairN": 20
   },
   "NFL": {
-   "record": "102-106-0",
-   "w": 102,
-   "l": 106,
+   "record": "112-115-0",
+   "w": 112,
+   "l": 115,
    "p": 0,
    "void": 0,
-   "unsettled": 19,
-   "n": 227,
-   "settled": 208,
-   "units": -11.72,
-   "unitsN": 174,
-   "hitRate": 49.0,
-   "avgFair": 51.4,
-   "fairN": 200
+   "unsettled": 20,
+   "n": 247,
+   "settled": 227,
+   "units": -5.31,
+   "unitsN": 193,
+   "hitRate": 49.3,
+   "avgFair": 50.5,
+   "fairN": 219
   },
   "NHL": {
    "record": "6-0-0",
@@ -222,6 +222,441 @@
   "fairN": 8
  },
  "rows": [
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "CLEARED",
+   "pick": "Marvin Harrison Jr. 4+ receptions",
+   "game": "Jacksonville Jaguars @ Houston Texans",
+   "fd": 198,
+   "fair": 35.67,
+   "result": "win",
+   "result_note": "Marvin Harrison Jr. rec 4 vs over 3.5 (ESPN box score, event 401873132)",
+   "units": 1.98,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "CLEARED",
+   "pick": "Pat Bryant Over 43.5 receiving yards",
+   "game": "Denver Broncos @ Las Vegas Raiders",
+   "fd": -113,
+   "fair": 54.87,
+   "result": "win",
+   "result_note": "Pat Bryant recyds 84 vs over 43.5 (ESPN box score, event 401873137)",
+   "units": 0.885,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "CLEARED",
+   "pick": "Germie Bernard 15+ receiving yards",
+   "game": "Baltimore Ravens @ Pittsburgh Steelers",
+   "fd": -166,
+   "fair": 63.85,
+   "result": "win",
+   "result_note": "Germie Bernard recyds 46 vs over 14.5 (ESPN box score, event 401873128)",
+   "units": 0.602,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "CLEARED",
+   "pick": "Xavier Hutchinson 4+ receptions",
+   "game": "Jacksonville Jaguars @ Houston Texans",
+   "fd": 148,
+   "fair": 41.22,
+   "result": "win",
+   "result_note": "Xavier Hutchinson rec 4 vs over 3.5 (ESPN box score, event 401873132)",
+   "units": 1.48,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Tee Higgins 7+ receptions",
+   "game": "Cincinnati Bengals @ Carolina Panthers",
+   "fd": 290,
+   "fair": 28.87,
+   "result": "loss",
+   "result_note": "Tee Higgins rec 6 vs over 6.5 (ESPN box score, event 401873129)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Rico Dowdle 3+ receptions",
+   "game": "Baltimore Ravens @ Pittsburgh Steelers",
+   "fd": 255,
+   "fair": 31.36,
+   "result": "win",
+   "result_note": "Rico Dowdle rec 3 vs over 2.5 (ESPN box score, event 401873128)",
+   "units": 2.55,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Rashod Bateman 3+ receptions",
+   "game": "Baltimore Ravens @ Pittsburgh Steelers",
+   "fd": 240,
+   "fair": 32.01,
+   "result": "loss",
+   "result_note": "Rashod Bateman rec 0 vs over 2.5 (ESPN box score, event 401873128)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Mike Gesicki 3+ receptions",
+   "game": "Cincinnati Bengals @ Carolina Panthers",
+   "fd": 220,
+   "fair": 33.45,
+   "result": "loss",
+   "result_note": "Mike Gesicki rec 0 vs over 2.5 (ESPN box score, event 401873129)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Blake Corum 3+ receptions",
+   "game": "Dallas Cowboys @ Los Angeles Rams",
+   "fd": 210,
+   "fair": 34.4,
+   "result": "loss",
+   "result_note": "Blake Corum rec 2 vs over 2.5 (ESPN box score, event 401873136)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Jacob Saylors Under 3.5 rushing yards",
+   "game": "Detroit Lions @ Minnesota Vikings",
+   "fd": -106,
+   "fair": 54.57,
+   "result": "win",
+   "result_note": "Jacob Saylors rushyds 3 vs under 3.5 (ESPN box score, event 401873138)",
+   "units": 0.943,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Derrick Henry 3+ receptions",
+   "game": "Baltimore Ravens @ Pittsburgh Steelers",
+   "fd": 230,
+   "fair": 31.63,
+   "result": "win",
+   "result_note": "Derrick Henry rec 3 vs over 2.5 (ESPN box score, event 401873128)",
+   "units": 2.3,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Josh Williams 15+ rushing yards",
+   "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+   "fd": -194,
+   "fair": 68.73,
+   "result": "loss",
+   "result_note": "Josh Williams rushyds 7 vs over 14.5 (ESPN box score, event 401873134)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Anthony Richardson Over 1.5 passing TDs",
+   "game": "Indianapolis Colts @ Tennessee Titans",
+   "fd": 205,
+   "fair": 34.04,
+   "result": "loss",
+   "result_note": "Anthony Richardson Sr. passtd 0 vs over 1.5 (ESPN box score, event 401873131)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Bijan Robinson Over 25.5 receiving yards",
+   "game": "Atlanta Falcons @ Washington Commanders",
+   "fd": -113,
+   "fair": 54.72,
+   "result": "win",
+   "result_note": "Bijan Robinson recyds 37 vs over 25.5 (ESPN box score, event 401873127)",
+   "units": 0.885,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Kenyon Sadiq 3+ receptions",
+   "game": "New York Jets @ Arizona Cardinals",
+   "fd": 225,
+   "fair": 31.55,
+   "result": "win",
+   "result_note": "Kenyon Sadiq rec 4 vs over 2.5 (ESPN box score, event 401873135)",
+   "units": 2.25,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Chris Godwin 4+ receptions",
+   "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+   "fd": 162,
+   "fair": 39.05,
+   "result": "loss",
+   "result_note": "Chris Godwin Jr. rec 0 vs over 3.5 (ESPN box score, event 401873134)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "KC Concepcion 6+ receptions",
+   "game": "Cleveland Browns @ New York Giants",
+   "fd": 194,
+   "fair": 34.8,
+   "result": "loss",
+   "result_note": "KC Concepcion rec 2 vs over 5.5 (ESPN box score, event 401873130)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Ashton Dulin Over 1.5 receptions",
+   "game": "Indianapolis Colts @ Tennessee Titans",
+   "fd": 182,
+   "fair": 36.27,
+   "result": "loss",
+   "result_note": "Ashton Dulin rec 1 vs over 1.5 (ESPN box score, event 401873131)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Ja'Marr Chase 110+ receiving yards",
+   "game": "Cincinnati Bengals @ Carolina Panthers",
+   "fd": 154,
+   "fair": 40.27,
+   "result": "win",
+   "result_note": "Ja'Marr Chase recyds 121 vs over 109.5 (ESPN box score, event 401873129)",
+   "units": 1.54,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NFL",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Kayshon Boutte 10+ receiving yards",
+   "game": "Jacksonville Jaguars @ Houston Texans",
+   "fd": -162,
+   "fair": 62.98,
+   "result": "unsettled",
+   "result_note": "Kayshon Boutte not listed in ESPN box score (DNP or name mismatch; not assumed)",
+   "units": null,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NBA",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Klay Thompson Under 3.5 threes",
+   "game": "Sacramento Kings @ Miami Heat",
+   "fd": -114,
+   "fair": 54.31,
+   "result": "win",
+   "result_note": "Klay Thompson 3pm 3 vs under 3.5 (ESPN box score, event 401910153)",
+   "units": 0.877,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NBA",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Michael Porter Jr. 8+ rebounds",
+   "game": "San Antonio Spurs @ New Orleans Pelicans",
+   "fd": 215,
+   "fair": 32.75,
+   "result": "win",
+   "result_note": "Michael Porter Jr. reb 11 vs over 7.5 (ESPN box score, event 401910155)",
+   "units": 2.15,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NBA",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Herbert Jones 5+ points",
+   "game": "San Antonio Spurs @ New Orleans Pelicans",
+   "fd": -150,
+   "fair": 61.9,
+   "result": "loss",
+   "result_note": "Herbert Jones pts 0 vs over 4.5 (ESPN box score, event 401910155)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NBA",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Mikel Brown Jr. Under 17.5 points",
+   "game": "Washington Wizards @ Brooklyn Nets",
+   "fd": -113,
+   "fair": 53.71,
+   "result": "loss",
+   "result_note": "Mikel Brown Jr. pts 20 vs under 17.5 (ESPN box score, event 401910149)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NBA",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Danny Wolf Under 5.5 rebounds",
+   "game": "Washington Wizards @ Brooklyn Nets",
+   "fd": 104,
+   "fair": 49.6,
+   "result": "win",
+   "result_note": "Danny Wolf reb 3 vs under 5.5 (ESPN box score, event 401910149)",
+   "units": 1.04,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NBA",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Trey Murphy III 6+ rebounds",
+   "game": "San Antonio Spurs @ New Orleans Pelicans",
+   "fd": 176,
+   "fair": 36.98,
+   "result": "unsettled",
+   "result_note": "Trey Murphy III not listed in ESPN box score (DNP or name mismatch; not assumed)",
+   "units": null,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NCAAB",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Gardner-Webb +29.5",
+   "game": "Gardner-Webb @ Georgia",
+   "fd": -106,
+   "fair": 51.7,
+   "result": "win",
+   "result_note": "UGA/GWEB 50-71 (ESPN final, event 401906789)",
+   "units": 0.943,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NCAAB",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Over 128.5",
+   "game": "New Haven @ Boston College",
+   "fd": -110,
+   "fair": 52.5,
+   "result": "loss",
+   "result_note": "total 128 vs over 128.5 (ESPN)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
+  {
+   "date": "2026-12-20",
+   "sport": "NCAAB",
+   "board": "Dec 20 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Under 141.5",
+   "game": "Howard @ UTEP",
+   "fd": -110,
+   "fair": 53.1,
+   "result": "loss",
+   "result_note": "total 147 vs under 141.5 (ESPN)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-20/publish/build_site_dec20.py"
+  },
   {
    "date": "2026-12-19",
    "sport": "NFL",
@@ -7530,7 +7965,7 @@
  "noBetsPlaced": true,
  "clvHeadline": {
   "sample": 0,
-  "picksInScope": 359,
+  "picksInScope": 388,
   "avgClvPp": null,
   "beatClose": 0,
   "beatClosePct": null,
@@ -7553,19 +7988,19 @@
   }
  },
  "picksExclWatch": {
-  "record": "171-165-0",
-  "w": 171,
-  "l": 165,
+  "record": "185-178-0",
+  "w": 185,
+  "l": 178,
   "p": 0,
   "void": 2,
-  "unsettled": 21,
-  "n": 359,
-  "settled": 336,
-  "units": -1.7,
-  "unitsN": 232,
-  "hitRate": 50.9,
-  "avgFair": 51.3,
-  "fairN": 269
+  "unsettled": 23,
+  "n": 388,
+  "settled": 363,
+  "units": 5.72,
+  "unitsN": 259,
+  "hitRate": 51.0,
+  "avgFair": 50.6,
+  "fairN": 296
  },
  "watchInfoOnly": {
   "record": "58-53-0",
@@ -7585,43 +8020,43 @@
  },
  "headlinePolicy": "From Dec 15, 2026: headline = CLV (average CLV pp, % beat the close, sample). Win-loss and units are secondary. Pick counts exclude WATCH going forward; overall (all delivered rows incl. WATCH) is kept unchanged for history.",
  "calibration": {
-  "generated": "2026-12-20T10:15:17-06:00",
+  "generated": "2026-12-21T11:51:52-06:00",
   "statedChance": "Pinnacle no-vig fair saved with each pick (the hit chance we published)",
   "overall": {
-   "n": 380,
-   "statedAvgPct": 51.8,
-   "actualPct": 49.74,
-   "gapPp": -2.07,
-   "brier": 0.2457,
+   "n": 407,
+   "statedAvgPct": 51.29,
+   "actualPct": 49.88,
+   "gapPp": -1.42,
+   "brier": 0.2467,
    "brierBaseRate": 0.25,
-   "brierSkill": 0.0173,
-   "logLoss": 0.6839,
-   "calibSlope": 1.114,
-   "calibIntercept": -0.093,
+   "brierSkill": 0.0132,
+   "logLoss": 0.6862,
+   "calibSlope": 0.844,
+   "calibIntercept": -0.049,
    "reliability": [
     {
      "bin": "0.00-0.30",
-     "n": 4,
-     "statedPct": 23.7,
-     "actualPct": 25.0
+     "n": 5,
+     "statedPct": 24.7,
+     "actualPct": 20.0
     },
     {
      "bin": "0.30-0.40",
-     "n": 12,
-     "statedPct": 36.1,
-     "actualPct": 25.0
+     "n": 24,
+     "statedPct": 35.0,
+     "actualPct": 33.3
     },
     {
      "bin": "0.40-0.50",
-     "n": 75,
-     "statedPct": 46.9,
-     "actualPct": 46.7
+     "n": 78,
+     "statedPct": 46.7,
+     "actualPct": 48.7
     },
     {
      "bin": "0.50-0.55",
-     "n": 197,
+     "n": 205,
      "statedPct": 52.0,
-     "actualPct": 48.2
+     "actualPct": 48.8
     },
     {
      "bin": "0.55-0.60",
@@ -7631,9 +8066,9 @@
     },
     {
      "bin": "0.60-0.70",
-     "n": 22,
-     "statedPct": 63.3,
-     "actualPct": 54.5
+     "n": 25,
+     "statedPct": 63.5,
+     "actualPct": 52.0
     },
     {
      "bin": "0.70-1.00",
@@ -7645,16 +8080,16 @@
   },
   "byTier": {
    "CLEARED": {
-    "n": 9,
-    "statedAvgPct": 55.69,
-    "actualPct": 66.67,
-    "gapPp": 10.98,
-    "brier": 0.2344,
-    "brierBaseRate": 0.2222,
-    "brierSkill": -0.0547,
-    "logLoss": 0.6651,
-    "calibSlope": 0.468,
-    "calibIntercept": 0.593,
+    "n": 13,
+    "statedAvgPct": 53.6,
+    "actualPct": 76.92,
+    "gapPp": 23.32,
+    "brier": 0.2464,
+    "brierBaseRate": 0.1775,
+    "brierSkill": -0.388,
+    "logLoss": 0.6886,
+    "calibSlope": -0.005,
+    "calibIntercept": 1.205,
     "reliability": [
      {
       "bin": "0.00-0.30",
@@ -7663,10 +8098,22 @@
       "actualPct": 100.0
      },
      {
+      "bin": "0.30-0.40",
+      "n": 1,
+      "statedPct": 35.7,
+      "actualPct": 100.0
+     },
+     {
       "bin": "0.40-0.50",
-      "n": 2,
-      "statedPct": 47.0,
-      "actualPct": 0.0
+      "n": 3,
+      "statedPct": 45.1,
+      "actualPct": 33.3
+     },
+     {
+      "bin": "0.50-0.55",
+      "n": 1,
+      "statedPct": 54.9,
+      "actualPct": 100.0
      },
      {
       "bin": "0.55-0.60",
@@ -7676,47 +8123,47 @@
      },
      {
       "bin": "0.60-0.70",
-      "n": 4,
-      "statedPct": 65.4,
-      "actualPct": 75.0
+      "n": 5,
+      "statedPct": 65.1,
+      "actualPct": 80.0
      }
     ]
    },
    "GAUGE": {
-    "n": 123,
-    "statedAvgPct": 50.98,
-    "actualPct": 50.41,
-    "gapPp": -0.57,
-    "brier": 0.2419,
+    "n": 146,
+    "statedAvgPct": 49.76,
+    "actualPct": 49.32,
+    "gapPp": -0.45,
+    "brier": 0.2446,
     "brierBaseRate": 0.25,
-    "brierSkill": 0.0323,
-    "logLoss": 0.6751,
-    "calibSlope": 1.255,
-    "calibIntercept": -0.034,
+    "brierSkill": 0.0213,
+    "logLoss": 0.6812,
+    "calibSlope": 0.841,
+    "calibIntercept": -0.019,
     "reliability": [
      {
       "bin": "0.00-0.30",
-      "n": 3,
-      "statedPct": 22.1,
+      "n": 4,
+      "statedPct": 23.8,
       "actualPct": 0.0
      },
      {
       "bin": "0.30-0.40",
-      "n": 3,
-      "statedPct": 35.1,
-      "actualPct": 0.0
+      "n": 14,
+      "statedPct": 34.0,
+      "actualPct": 28.6
      },
      {
       "bin": "0.40-0.50",
-      "n": 29,
-      "statedPct": 46.2,
-      "actualPct": 55.2
+      "n": 31,
+      "statedPct": 46.1,
+      "actualPct": 58.1
      },
      {
       "bin": "0.50-0.55",
-      "n": 65,
-      "statedPct": 51.8,
-      "actualPct": 49.2
+      "n": 72,
+      "statedPct": 52.0,
+      "actualPct": 50.0
      },
      {
       "bin": "0.55-0.60",
@@ -7726,9 +8173,9 @@
      },
      {
       "bin": "0.60-0.70",
-      "n": 6,
-      "statedPct": 64.4,
-      "actualPct": 50.0
+      "n": 8,
+      "statedPct": 64.7,
+      "actualPct": 37.5
      },
      {
       "bin": "0.70-1.00",
@@ -7855,16 +8302,16 @@
     ]
    },
    "NBA": {
-    "n": 113,
-    "statedAvgPct": 51.75,
-    "actualPct": 53.1,
-    "gapPp": 1.35,
-    "brier": 0.2458,
-    "brierBaseRate": 0.249,
-    "brierSkill": 0.0131,
-    "logLoss": 0.6849,
-    "calibSlope": 0.899,
-    "calibIntercept": 0.062,
+    "n": 118,
+    "statedAvgPct": 51.69,
+    "actualPct": 53.39,
+    "gapPp": 1.7,
+    "brier": 0.2488,
+    "brierBaseRate": 0.2489,
+    "brierSkill": 0.0001,
+    "logLoss": 0.6912,
+    "calibSlope": 0.51,
+    "calibIntercept": 0.102,
     "reliability": [
      {
       "bin": "0.00-0.30",
@@ -7874,21 +8321,21 @@
      },
      {
       "bin": "0.30-0.40",
-      "n": 3,
-      "statedPct": 35.2,
-      "actualPct": 0.0
+      "n": 4,
+      "statedPct": 34.6,
+      "actualPct": 25.0
      },
      {
       "bin": "0.40-0.50",
-      "n": 29,
-      "statedPct": 46.1,
-      "actualPct": 48.3
+      "n": 30,
+      "statedPct": 46.2,
+      "actualPct": 50.0
      },
      {
       "bin": "0.50-0.55",
-      "n": 50,
-      "statedPct": 52.1,
-      "actualPct": 52.0
+      "n": 52,
+      "statedPct": 52.2,
+      "actualPct": 51.9
      },
      {
       "bin": "0.55-0.60",
@@ -7898,23 +8345,23 @@
      },
      {
       "bin": "0.60-0.70",
-      "n": 9,
-      "statedPct": 63.7,
-      "actualPct": 44.4
+      "n": 10,
+      "statedPct": 63.5,
+      "actualPct": 40.0
      }
     ]
    },
    "NCAAB": {
-    "n": 23,
-    "statedAvgPct": 54.12,
-    "actualPct": 47.83,
-    "gapPp": -6.29,
-    "brier": 0.2609,
-    "brierBaseRate": 0.2495,
-    "brierSkill": -0.0455,
-    "logLoss": 0.7161,
-    "calibSlope": -1.051,
-    "calibIntercept": 0.087,
+    "n": 26,
+    "statedAvgPct": 53.92,
+    "actualPct": 46.15,
+    "gapPp": -7.77,
+    "brier": 0.2612,
+    "brierBaseRate": 0.2485,
+    "brierSkill": -0.051,
+    "logLoss": 0.7166,
+    "calibSlope": -1.055,
+    "calibIntercept": 0.012,
     "reliability": [
      {
       "bin": "0.40-0.50",
@@ -7924,9 +8371,9 @@
      },
      {
       "bin": "0.50-0.55",
-      "n": 12,
-      "statedPct": 52.3,
-      "actualPct": 50.0
+      "n": 15,
+      "statedPct": 52.4,
+      "actualPct": 46.7
      },
      {
       "bin": "0.55-0.60",
@@ -7975,40 +8422,40 @@
     ]
    },
    "NFL": {
-    "n": 200,
-    "statedAvgPct": 51.39,
-    "actualPct": 48.5,
-    "gapPp": -2.89,
-    "brier": 0.2428,
-    "brierBaseRate": 0.2498,
-    "brierSkill": 0.028,
-    "logLoss": 0.6775,
-    "calibSlope": 1.453,
-    "calibIntercept": -0.146,
+    "n": 219,
+    "statedAvgPct": 50.5,
+    "actualPct": 48.86,
+    "gapPp": -1.64,
+    "brier": 0.2431,
+    "brierBaseRate": 0.2499,
+    "brierSkill": 0.0272,
+    "logLoss": 0.6783,
+    "calibSlope": 1.083,
+    "calibIntercept": -0.07,
     "reliability": [
      {
       "bin": "0.00-0.30",
-      "n": 3,
-      "statedPct": 22.1,
+      "n": 4,
+      "statedPct": 23.8,
       "actualPct": 0.0
      },
      {
       "bin": "0.30-0.40",
-      "n": 9,
-      "statedPct": 36.3,
-      "actualPct": 33.3
+      "n": 20,
+      "statedPct": 35.1,
+      "actualPct": 35.0
      },
      {
       "bin": "0.40-0.50",
-      "n": 35,
-      "statedPct": 47.2,
-      "actualPct": 45.7
+      "n": 37,
+      "statedPct": 46.9,
+      "actualPct": 48.6
      },
      {
       "bin": "0.50-0.55",
-      "n": 111,
+      "n": 114,
       "statedPct": 51.9,
-      "actualPct": 48.6
+      "actualPct": 50.0
      },
      {
       "bin": "0.55-0.60",
@@ -8018,9 +8465,9 @@
      },
      {
       "bin": "0.60-0.70",
-      "n": 10,
-      "statedPct": 62.7,
-      "actualPct": 70.0
+      "n": 12,
+      "statedPct": 63.3,
+      "actualPct": 66.7
      },
      {
       "bin": "0.70-1.00",
@@ -8078,40 +8525,40 @@
    }
   },
   "exclWatch": {
-   "n": 269,
-   "statedAvgPct": 51.29,
-   "actualPct": 48.7,
-   "gapPp": -2.59,
-   "brier": 0.2446,
-   "brierBaseRate": 0.2498,
-   "brierSkill": 0.0211,
-   "logLoss": 0.6815,
-   "calibSlope": 1.14,
-   "calibIntercept": -0.114,
+   "n": 296,
+   "statedAvgPct": 50.63,
+   "actualPct": 48.99,
+   "gapPp": -1.65,
+   "brier": 0.2461,
+   "brierBaseRate": 0.2499,
+   "brierSkill": 0.0152,
+   "logLoss": 0.6848,
+   "calibSlope": 0.831,
+   "calibIntercept": -0.063,
    "reliability": [
     {
      "bin": "0.00-0.30",
-     "n": 4,
-     "statedPct": 23.7,
-     "actualPct": 25.0
+     "n": 5,
+     "statedPct": 24.7,
+     "actualPct": 20.0
     },
     {
      "bin": "0.30-0.40",
-     "n": 10,
-     "statedPct": 35.6,
-     "actualPct": 30.0
+     "n": 22,
+     "statedPct": 34.7,
+     "actualPct": 36.4
     },
     {
      "bin": "0.40-0.50",
-     "n": 58,
-     "statedPct": 46.6,
-     "actualPct": 48.3
+     "n": 61,
+     "statedPct": 46.4,
+     "actualPct": 50.8
     },
     {
      "bin": "0.50-0.55",
-     "n": 142,
-     "statedPct": 51.8,
-     "actualPct": 45.1
+     "n": 150,
+     "statedPct": 51.9,
+     "actualPct": 46.0
     },
     {
      "bin": "0.55-0.60",
@@ -8121,9 +8568,9 @@
     },
     {
      "bin": "0.60-0.70",
-     "n": 17,
-     "statedPct": 64.0,
-     "actualPct": 58.8
+     "n": 20,
+     "statedPct": 64.1,
+     "actualPct": 55.0
     },
     {
      "bin": "0.70-1.00",
