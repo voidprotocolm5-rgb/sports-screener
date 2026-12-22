@@ -1,57 +1,57 @@
 {
  "title": "Track record",
  "siteName": "Bearish Bulls Picks",
- "generatedAt": "2026-12-21T11:51:52-06:00",
+ "generatedAt": "2026-12-22T08:40:19-06:00",
  "method": "Backfilled from saved slate boards (delivered CLEARED, GAUGE, near-miss, watch and parlay lists). Results settled only from ESPN public scoreboard/box scores; anything not verifiable stays unsettled. Units = flat 1u at the saved FanDuel price (blank when no FanDuel price was saved). Hit rate vs average Pinnacle no-vig fair % of settled picks.",
  "clv": {
   "status": "tracking from Dec 15",
   "note": "No closing FanDuel/Pinnacle prices were saved for these past picks, so CLV is blank. From Dec 15, capture a closing snapshot before the first game starts (see REFRESH-SPORTS.md)."
  },
  "overall": {
-  "record": "243-231-0",
-  "w": 243,
-  "l": 231,
+  "record": "246-233-0",
+  "w": 246,
+  "l": 233,
   "p": 0,
   "void": 2,
   "unsettled": 25,
-  "n": 501,
-  "settled": 474,
-  "units": 0.69,
-  "unitsN": 370,
-  "hitRate": 51.3,
+  "n": 506,
+  "settled": 479,
+  "units": 0.92,
+  "unitsN": 375,
+  "hitRate": 51.4,
   "avgFair": 51.3,
-  "fairN": 407
+  "fairN": 412
  },
  "byTier": {
   "CLEARED": {
-   "record": "10-3-0",
-   "w": 10,
+   "record": "11-3-0",
+   "w": 11,
    "l": 3,
    "p": 0,
    "void": 1,
    "unsettled": 0,
-   "n": 14,
-   "settled": 13,
-   "units": 7.91,
-   "unitsN": 13,
-   "hitRate": 76.9,
-   "avgFair": 53.6,
-   "fairN": 13
+   "n": 15,
+   "settled": 14,
+   "units": 8.63,
+   "unitsN": 14,
+   "hitRate": 78.6,
+   "avgFair": 54.5,
+   "fairN": 14
   },
   "GAUGE": {
-   "record": "79-78-0",
-   "w": 79,
-   "l": 78,
+   "record": "81-80-0",
+   "w": 81,
+   "l": 80,
    "p": 0,
    "void": 1,
    "unsettled": 7,
-   "n": 165,
-   "settled": 157,
-   "units": -2.64,
-   "unitsN": 148,
+   "n": 169,
+   "settled": 161,
+   "units": -3.14,
+   "unitsN": 152,
    "hitRate": 50.3,
    "avgFair": 49.8,
-   "fairN": 146
+   "fairN": 150
   },
   "LISTED": {
    "record": "14-9-0",
@@ -131,19 +131,19 @@
    "fairN": 118
   },
   "NCAAB": {
-   "record": "26-23-0",
-   "w": 26,
+   "record": "27-23-0",
+   "w": 27,
    "l": 23,
    "p": 0,
    "void": 0,
    "unsettled": 2,
-   "n": 51,
-   "settled": 49,
-   "units": -1.3,
-   "unitsN": 49,
-   "hitRate": 53.1,
+   "n": 52,
+   "settled": 50,
+   "units": -0.39,
+   "unitsN": 50,
+   "hitRate": 54.0,
    "avgFair": 53.9,
-   "fairN": 26
+   "fairN": 27
   },
   "NCAAF": {
    "record": "9-11-0",
@@ -161,19 +161,19 @@
    "fairN": 20
   },
   "NFL": {
-   "record": "112-115-0",
-   "w": 112,
-   "l": 115,
+   "record": "114-117-0",
+   "w": 114,
+   "l": 117,
    "p": 0,
    "void": 0,
    "unsettled": 20,
-   "n": 247,
-   "settled": 227,
-   "units": -5.31,
-   "unitsN": 193,
-   "hitRate": 49.3,
-   "avgFair": 50.5,
-   "fairN": 219
+   "n": 251,
+   "settled": 231,
+   "units": -5.99,
+   "unitsN": 197,
+   "hitRate": 49.4,
+   "avgFair": 50.6,
+   "fairN": 223
   },
   "NHL": {
    "record": "6-0-0",
@@ -222,6 +222,81 @@
   "fairN": 8
  },
  "rows": [
+  {
+   "date": "2026-12-21",
+   "sport": "NFL",
+   "board": "Dec 21 price-led picks",
+   "tier": "CLEARED",
+   "pick": "Patrick Mahomes 5+ rushing yards",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "fd": -138,
+   "fair": 65.87,
+   "result": "win",
+   "result_note": "Patrick Mahomes rushyds 21 vs over 4.5 (ESPN box score, event 401873139)",
+   "units": 0.725,
+   "clv": null,
+   "source": "slate-2026-12-21/publish/build_site_dec21.py"
+  },
+  {
+   "date": "2026-12-21",
+   "sport": "NFL",
+   "board": "Dec 21 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Xavier Worthy 10+ receiving yards",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "fd": -168,
+   "fair": 65.51,
+   "result": "win",
+   "result_note": "Xavier Worthy recyds 10 vs over 9.5 (ESPN box score, event 401873139)",
+   "units": 0.595,
+   "clv": null,
+   "source": "slate-2026-12-21/publish/build_site_dec21.py"
+  },
+  {
+   "date": "2026-12-21",
+   "sport": "NFL",
+   "board": "Dec 21 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Kenneth Walker III 4+ receptions",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "fd": 194,
+   "fair": 35.47,
+   "result": "loss",
+   "result_note": "Kenneth Walker III rec 1 vs over 3.5 (ESPN box score, event 401873139)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-21/publish/build_site_dec21.py"
+  },
+  {
+   "date": "2026-12-21",
+   "sport": "NFL",
+   "board": "Dec 21 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Eli Raridon Under 18.5 receiving yards",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "fd": -113,
+   "fair": 54.77,
+   "result": "loss",
+   "result_note": "Eli Raridon recyds 75 vs under 18.5 (ESPN box score, event 401873139)",
+   "units": -1.0,
+   "clv": null,
+   "source": "slate-2026-12-21/publish/build_site_dec21.py"
+  },
+  {
+   "date": "2026-12-21",
+   "sport": "NCAAB",
+   "board": "Dec 21 price-led picks",
+   "tier": "GAUGE",
+   "pick": "Over 137.5",
+   "game": "California Baptist @ Purdue",
+   "fd": -110,
+   "fair": 52.92,
+   "result": "win",
+   "result_note": "total 178 vs over 137.5 (ESPN)",
+   "units": 0.909,
+   "clv": null,
+   "source": "slate-2026-12-21/publish/build_site_dec21.py"
+  },
   {
    "date": "2026-12-20",
    "sport": "NFL",
@@ -7965,7 +8040,7 @@
  "noBetsPlaced": true,
  "clvHeadline": {
   "sample": 0,
-  "picksInScope": 388,
+  "picksInScope": 393,
   "avgClvPp": null,
   "beatClose": 0,
   "beatClosePct": null,
@@ -7988,19 +8063,19 @@
   }
  },
  "picksExclWatch": {
-  "record": "185-178-0",
-  "w": 185,
-  "l": 178,
+  "record": "188-180-0",
+  "w": 188,
+  "l": 180,
   "p": 0,
   "void": 2,
   "unsettled": 23,
-  "n": 388,
-  "settled": 363,
-  "units": 5.72,
-  "unitsN": 259,
-  "hitRate": 51.0,
-  "avgFair": 50.6,
-  "fairN": 296
+  "n": 393,
+  "settled": 368,
+  "units": 5.95,
+  "unitsN": 264,
+  "hitRate": 51.1,
+  "avgFair": 50.7,
+  "fairN": 301
  },
  "watchInfoOnly": {
   "record": "58-53-0",
@@ -8020,19 +8095,19 @@
  },
  "headlinePolicy": "From Dec 15, 2026: headline = CLV (average CLV pp, % beat the close, sample). Win-loss and units are secondary. Pick counts exclude WATCH going forward; overall (all delivered rows incl. WATCH) is kept unchanged for history.",
  "calibration": {
-  "generated": "2026-12-21T11:51:52-06:00",
+  "generated": "2026-12-22T08:40:19-06:00",
   "statedChance": "Pinnacle no-vig fair saved with each pick (the hit chance we published)",
   "overall": {
-   "n": 407,
-   "statedAvgPct": 51.29,
-   "actualPct": 49.88,
-   "gapPp": -1.42,
-   "brier": 0.2467,
+   "n": 412,
+   "statedAvgPct": 51.34,
+   "actualPct": 50.0,
+   "gapPp": -1.34,
+   "brier": 0.2459,
    "brierBaseRate": 0.25,
-   "brierSkill": 0.0132,
-   "logLoss": 0.6862,
-   "calibSlope": 0.844,
-   "calibIntercept": -0.049,
+   "brierSkill": 0.0166,
+   "logLoss": 0.6844,
+   "calibSlope": 0.922,
+   "calibIntercept": -0.05,
    "reliability": [
     {
      "bin": "0.00-0.30",
@@ -8042,9 +8117,9 @@
     },
     {
      "bin": "0.30-0.40",
-     "n": 24,
+     "n": 25,
      "statedPct": 35.0,
-     "actualPct": 33.3
+     "actualPct": 32.0
     },
     {
      "bin": "0.40-0.50",
@@ -8054,7 +8129,7 @@
     },
     {
      "bin": "0.50-0.55",
-     "n": 205,
+     "n": 207,
      "statedPct": 52.0,
      "actualPct": 48.8
     },
@@ -8066,9 +8141,9 @@
     },
     {
      "bin": "0.60-0.70",
-     "n": 25,
-     "statedPct": 63.5,
-     "actualPct": 52.0
+     "n": 27,
+     "statedPct": 63.7,
+     "actualPct": 55.6
     },
     {
      "bin": "0.70-1.00",
@@ -8080,16 +8155,16 @@
   },
   "byTier": {
    "CLEARED": {
-    "n": 13,
-    "statedAvgPct": 53.6,
-    "actualPct": 76.92,
-    "gapPp": 23.32,
-    "brier": 0.2464,
-    "brierBaseRate": 0.1775,
-    "brierSkill": -0.388,
-    "logLoss": 0.6886,
-    "calibSlope": -0.005,
-    "calibIntercept": 1.205,
+    "n": 14,
+    "statedAvgPct": 54.48,
+    "actualPct": 78.57,
+    "gapPp": 24.09,
+    "brier": 0.2371,
+    "brierBaseRate": 0.1684,
+    "brierSkill": -0.4083,
+    "logLoss": 0.6692,
+    "calibSlope": 0.171,
+    "calibIntercept": 1.27,
     "reliability": [
      {
       "bin": "0.00-0.30",
@@ -8123,23 +8198,23 @@
      },
      {
       "bin": "0.60-0.70",
-      "n": 5,
-      "statedPct": 65.1,
-      "actualPct": 80.0
+      "n": 6,
+      "statedPct": 65.2,
+      "actualPct": 83.3
      }
     ]
    },
    "GAUGE": {
-    "n": 146,
-    "statedAvgPct": 49.76,
-    "actualPct": 49.32,
-    "gapPp": -0.45,
-    "brier": 0.2446,
+    "n": 150,
+    "statedAvgPct": 49.83,
+    "actualPct": 49.33,
+    "gapPp": -0.49,
+    "brier": 0.2432,
     "brierBaseRate": 0.25,
-    "brierSkill": 0.0213,
-    "logLoss": 0.6812,
-    "calibSlope": 0.841,
-    "calibIntercept": -0.019,
+    "brierSkill": 0.0269,
+    "logLoss": 0.6783,
+    "calibSlope": 0.93,
+    "calibIntercept": -0.021,
     "reliability": [
      {
       "bin": "0.00-0.30",
@@ -8149,9 +8224,9 @@
      },
      {
       "bin": "0.30-0.40",
-      "n": 14,
-      "statedPct": 34.0,
-      "actualPct": 28.6
+      "n": 15,
+      "statedPct": 34.1,
+      "actualPct": 26.7
      },
      {
       "bin": "0.40-0.50",
@@ -8161,8 +8236,8 @@
      },
      {
       "bin": "0.50-0.55",
-      "n": 72,
-      "statedPct": 52.0,
+      "n": 74,
+      "statedPct": 52.1,
       "actualPct": 50.0
      },
      {
@@ -8173,9 +8248,9 @@
      },
      {
       "bin": "0.60-0.70",
-      "n": 8,
+      "n": 9,
       "statedPct": 64.7,
-      "actualPct": 37.5
+      "actualPct": 44.4
      },
      {
       "bin": "0.70-1.00",
@@ -8352,16 +8427,16 @@
     ]
    },
    "NCAAB": {
-    "n": 26,
-    "statedAvgPct": 53.92,
-    "actualPct": 46.15,
-    "gapPp": -7.77,
-    "brier": 0.2612,
-    "brierBaseRate": 0.2485,
-    "brierSkill": -0.051,
-    "logLoss": 0.7166,
-    "calibSlope": -1.055,
-    "calibIntercept": 0.012,
+    "n": 27,
+    "statedAvgPct": 53.89,
+    "actualPct": 48.15,
+    "gapPp": -5.74,
+    "brier": 0.2597,
+    "brierBaseRate": 0.2497,
+    "brierSkill": -0.0403,
+    "logLoss": 0.7136,
+    "calibSlope": -1.139,
+    "calibIntercept": 0.104,
     "reliability": [
      {
       "bin": "0.40-0.50",
@@ -8371,9 +8446,9 @@
      },
      {
       "bin": "0.50-0.55",
-      "n": 15,
+      "n": 16,
       "statedPct": 52.4,
-      "actualPct": 46.7
+      "actualPct": 50.0
      },
      {
       "bin": "0.55-0.60",
@@ -8422,16 +8497,16 @@
     ]
    },
    "NFL": {
-    "n": 219,
-    "statedAvgPct": 50.5,
-    "actualPct": 48.86,
-    "gapPp": -1.64,
-    "brier": 0.2431,
+    "n": 223,
+    "statedAvgPct": 50.59,
+    "actualPct": 48.88,
+    "gapPp": -1.71,
+    "brier": 0.2417,
     "brierBaseRate": 0.2499,
-    "brierSkill": 0.0272,
-    "logLoss": 0.6783,
-    "calibSlope": 1.083,
-    "calibIntercept": -0.07,
+    "brierSkill": 0.0328,
+    "logLoss": 0.6754,
+    "calibSlope": 1.191,
+    "calibIntercept": -0.076,
     "reliability": [
      {
       "bin": "0.00-0.30",
@@ -8441,9 +8516,9 @@
      },
      {
       "bin": "0.30-0.40",
-      "n": 20,
+      "n": 21,
       "statedPct": 35.1,
-      "actualPct": 35.0
+      "actualPct": 33.3
      },
      {
       "bin": "0.40-0.50",
@@ -8453,9 +8528,9 @@
      },
      {
       "bin": "0.50-0.55",
-      "n": 114,
-      "statedPct": 51.9,
-      "actualPct": 50.0
+      "n": 115,
+      "statedPct": 52.0,
+      "actualPct": 49.6
      },
      {
       "bin": "0.55-0.60",
@@ -8465,9 +8540,9 @@
      },
      {
       "bin": "0.60-0.70",
-      "n": 12,
-      "statedPct": 63.3,
-      "actualPct": 66.7
+      "n": 14,
+      "statedPct": 63.6,
+      "actualPct": 71.4
      },
      {
       "bin": "0.70-1.00",
@@ -8525,16 +8600,16 @@
    }
   },
   "exclWatch": {
-   "n": 296,
-   "statedAvgPct": 50.63,
-   "actualPct": 48.99,
-   "gapPp": -1.65,
-   "brier": 0.2461,
+   "n": 301,
+   "statedAvgPct": 50.71,
+   "actualPct": 49.17,
+   "gapPp": -1.54,
+   "brier": 0.2449,
    "brierBaseRate": 0.2499,
-   "brierSkill": 0.0152,
-   "logLoss": 0.6848,
-   "calibSlope": 0.831,
-   "calibIntercept": -0.063,
+   "brierSkill": 0.02,
+   "logLoss": 0.6824,
+   "calibSlope": 0.921,
+   "calibIntercept": -0.06,
    "reliability": [
     {
      "bin": "0.00-0.30",
@@ -8544,9 +8619,9 @@
     },
     {
      "bin": "0.30-0.40",
-     "n": 22,
+     "n": 23,
      "statedPct": 34.7,
-     "actualPct": 36.4
+     "actualPct": 34.8
     },
     {
      "bin": "0.40-0.50",
@@ -8556,9 +8631,9 @@
     },
     {
      "bin": "0.50-0.55",
-     "n": 150,
-     "statedPct": 51.9,
-     "actualPct": 46.0
+     "n": 152,
+     "statedPct": 52.0,
+     "actualPct": 46.1
     },
     {
      "bin": "0.55-0.60",
@@ -8568,9 +8643,9 @@
     },
     {
      "bin": "0.60-0.70",
-     "n": 20,
-     "statedPct": 64.1,
-     "actualPct": 55.0
+     "n": 22,
+     "statedPct": 64.3,
+     "actualPct": 59.1
     },
     {
      "bin": "0.70-1.00",
