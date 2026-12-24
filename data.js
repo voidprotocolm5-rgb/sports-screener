@@ -1,26 +1,26 @@
 /* Auto-generated companion to data.json for file:// fallback.
    Publishers must update BOTH data.json and this file together. */
 window.BET_BOARD_DATA = {
-  "updatedAt": "2026-12-22T14:02:12.754922-06:00",
-  "updatedAtLabel": "Tue Dec 22, 2:02 PM CT (midday)",
-  "nearMiss": 6,
-  "slate": "Tue Dec 22 2026 midday: NCAAB (64 unstarted) + NBA (3) + NHL (11) + college football bowls (2). No NFL or big-4 soccer today.",
+  "updatedAt": "2026-12-24T09:39:09.667558-06:00",
+  "updatedAtLabel": "Thu Dec 24, 9:39 AM CT",
+  "nearMiss": 2,
+  "slate": "Thu Dec 24 2026: college football bowls (Wyoming @ Tulane 1:30 PM CT, San Diego State @ UNLV 6:00 PM CT) + NFL (Houston Texans @ Philadelphia Eagles 7:15 PM CT). No NBA, NHL, college basketball or soccer today.",
   "sport": "NCAAB",
   "defaultSport": "NCAAB",
   "status": "published",
-  "summary": "Tue Dec 22 midday re-scan (FanDuel vs Pinnacle no-vig, 5 de-vig methods, t1 1:46 PM CT; Sports Scout news/veto grades 2:02 PM CT). Dual grade = Grok Bot price grade / Sports Scout news-veto. 0 CLEARED. 1 GAUGE: Presbyterian @ Wake Forest Presbyterian +18.5 (FD -102, 3:00 PM CT), dual grade A/C: price A, Pinnacle -100/-116 (3.70% hold), fair 51.79%, EV +2.56% to +2.75%; Sports Scout C: rosters healthy and Presbyterian stayed within 18.5 in all of its last 5, with takes for from Pump Fake Pod and Tdog Sports Picks, but blowout risk since Wake Forest is 7-0 at home by an average of 26.6, and Presbyterian is 1-6 on the road. WATCH / demoted: Marist @ Cincinnati Over 132.5 (FD -110, 6:00 PM CT), dual grade B/D: price B, EV +2.14% to +2.17%; Sports Scout D red flag: Marist went over 132.5 in only 2 of 11 games this season, and two credible Under takes (Action Network's Kyle Hunter and Pump Fake Pod). Morning Dec 22 NCAAB picks are no longer active: Portland @ Long Beach State Long Beach State ML (morning C/C): FanDuel now -113, Pinnacle -119/+102, EV -1.37% — no longer +EV at FanDuel; Little Rock @ Memphis Little Rock +16.5 (morning C/B): FanDuel now -102, Pinnacle home -16.5 -107 / away +16.5 -109, EV -0.54% — no longer +EV at FanDuel; American @ Pennsylvania Under 149.5 (morning C/C): morning line no longer offered on FanDuel; now Under 150.5 -105, EV -2.38%; Morgan State @ VCU Over 151.5 (morning D/C): morning line no longer offered on FanDuel; now Over 152.5 -115, EV -1.94%. Midday best parlay priced at the scan: Presbyterian +18.5 + Marist/Cincinnati Over 132.5 at about +278 (27.71% fair, +4.76% EV), but the Over was demoted by Sports Scout D, so no parlay is published. Sports Scout midday: YouTube was reachable again; 14 same-day college basketball videos had captions read (others hit HTTP 429). X send-it list: 327 posts from 8:48 AM to ~1:51 PM CT, 146 images OCR; no firm singles on either game. Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Principles: FanDuel +EV vs Pinnacle no-vig (B1), sharp Pinnacle benchmark (B2), Pinnacle hold under 5% (B3), 4–5% hold tiers down (B4), prop hold limit 6% (B6), streaks are context only (B23), −200 odds cap (R16), one side per game (R15). Track record through Dec 21 (unchanged): CLEARED 11-3, 1 void, 78.6% (+8.63u); GAUGE 81-80, 1 void (-3.14u). Research only; not a lock.",
+  "summary": "Thu Dec 24 sports board (FanDuel vs Pinnacle no-vig, 5 de-vig methods; prices as of 9:34 AM CT). No play qualified today: 0 CLEARED and 0 GAUGE. Games: Wyoming @ Tulane 1:30 PM CT, San Diego State @ UNLV 6:00 PM CT, Houston Texans @ Philadelphia Eagles 7:15 PM CT. Every moneyline, spread and main total was a bad price at FanDuel against the Pinnacle no-vig fair price. No parlay is offered, because no leg passed on its own. WATCH · info only (not picks, Sports Scout news check pending): Tanner McKee Under 8.5 rushing yards, Texans @ Eagles (FanDuel -113, Pinnacle fair 55.6%, EV +4.85%, under in 3 of 5 games); Xavier Hutchinson Under 30.5 receiving yards, Texans @ Eagles (FanDuel -113, Pinnacle fair 54.0%, EV about +1.8%, under in 6 of 14 games). Neither is cleared because of rule B6: Pinnacle's built-in margin on these props is above 6% (6.3% and 6.1%) and no prop model of ours backs them. Prices are from the 9:34 AM CT pull; FanDuel lines can move before kickoff. Verify the FanDuel price before betting. Principles: FanDuel +EV vs Pinnacle no-vig (B1, a pick must be +EV at the price you can actually bet), sharp Pinnacle benchmark (B2, fair chance comes from Pinnacle with the vig removed), Pinnacle hold under 5% (B3, a market with more than 5% hold fails), prop hold limit 6% (B6, a prop from a market with 6%+ hold fails unless a model probability exists), streaks are context only (B23). Dec 22 picks are archived below and are no longer active. Track record through Dec 22: CLEARED 11-3, 1 void, 78.6% (+8.63u); GAUGE 83-82, 1 void (-3.20u). Dec 22 GAUGE went 2-2: Long Beach State ML lost, Little Rock +16.5 lost, American @ Penn Under 149.5 won, Presbyterian +18.5 won. Atlas's Dec 22 ~+229 NBA prop parlay (Sarr 10+ pts, Robinson 10+ pts, Podziemski 15+ pts) won, +2.29u; it was price-only, never graded by Sports Scout, and is logged separately, outside CLEARED. Research only; no bets placed.",
   "clearedCount": 0,
-  "gaugeCount": 1,
+  "gaugeCount": 0,
   "sports": [
     {
       "id": "NBA",
-      "label": "Basketball (NBA) · Tue Dec 22 · price-led",
+      "label": "Basketball (NBA) · Thu Dec 24 · price-led",
       "nav": "NBA",
       "short": "NBA"
     },
     {
       "id": "NFL",
-      "label": "Football (NFL) · Tue Dec 22 · price-led",
+      "label": "Football (NFL) · Thu Dec 24 · price-led",
       "nav": "NFL",
       "short": "NFL"
     },
@@ -32,19 +32,19 @@ window.BET_BOARD_DATA = {
     },
     {
       "id": "NHL",
-      "label": "Hockey (NHL) · Tue Dec 22 · price-led",
+      "label": "Hockey (NHL) · Thu Dec 24 · price-led",
       "nav": "NHL",
       "short": "NHL"
     },
     {
       "id": "NCAAB",
-      "label": "College basketball (NCAAB) · Tue Dec 22 · price-led",
+      "label": "College basketball (NCAAB) · Thu Dec 24 · price-led",
       "nav": "NCAAB",
       "short": "NCAAB"
     },
     {
       "id": "Soccer",
-      "label": "Soccer · Tue Dec 22 · price-led",
+      "label": "Soccer · Thu Dec 24 · price-led",
       "nav": "Soccer",
       "short": "Soccer"
     }
@@ -72,34 +72,7 @@ window.BET_BOARD_DATA = {
   "researchOnly": true,
   "noBetsPlaced": true,
   "skippedNote": "Kalshi has no rush+rec, carries, or first-quarter markets, so those picks map to yards rungs or are skipped. Model-only rows need EV >= 2c at Kalshi vs Pinnacle-derived fair. Noon board archived (nfl-20261122-board.json).",
-  "bets": [
-    {
-      "id": "dec22-midday-1",
-      "example": false,
-      "sport": "NCAAB",
-      "tier": "gauge",
-      "marketType": "spread",
-      "game": "Presbyterian @ Wake Forest · 3:00 PM CT",
-      "pick": "Presbyterian +18.5",
-      "line": "-102 FanDuel",
-      "gameState": "pre",
-      "ev": 2.56,
-      "confidence": null,
-      "why": "FanDuel -102 vs Pinnacle main home -18.5 -100 / away +18.5 -116 (hold 3.70%); exact Pinnacle main line +18.5; Pinnacle no-vig fair chance 51.79%–51.88% (conservative 51.79%) = FD EV +2.56% to +2.75%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -115). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
-      "rationale": "GAUGE (close call, not CLEARED), dual grade A/C: price-cleared (Grok Bot price grade A, rubric 85.6); Sports Scout news/veto C (some concern), so not CLEARED. Sports Scout C: No new injury news and Presbyterian stayed within 18.5 in all of its L5, but Wake Forest is 7-0 in true home games by an average of 26.6 and covered -18.5 in 5 of those 7, and Presbyterian lost by 28+ twice this season (34 at NC State, 28 at Tennessee Tech) and is 1-6 on the road. Injuries: Tip-Off Status (1:26 PM CT) and Covers: Presbyterian 'No injuries to report.'; Wake C Antonio Dorn listed questionable (undisclosed, Dec 14/15). ESPN box scores: Dorn started and played 8-22 min from Nov 26 to Dec 6, DNP Dec 9 (Hampton) and Dec 15 (Gardner-Webb), then played 6 min off the bench vs West Virginia on Dec 19, so he is a limited reserve, not a starter. Wake starters vs WVU: Gallagher Placide, Gavin Placide, Kevair Kennedy, Justin Ray, Jamari McDowell. Presbyterian starters at Navy (Dec 19): Chidi Chiakwelu, Jaylen Peterson, Erik Taylor, Triston Wilson, Carl Parrish (Parrish leads at 15.2 ppg per PC notes); bench DNPs are reserves. Takes for: YouTube Pump Fake Pod (rYrmF0ycAfk): one host: 'I'm all over Presbyterian plus the 18 and a half' (the other host: no bet). Other notes (not counted as takes): Tdog Sports Picks (web, shown on Tip-Off Status): free play Presbyterian +19 (-110) - for; Dimers model (web): Wake Forest -18.5 spread 53.3% cover probability - slight against (model, not a handicapper take); Covers (web): Wake Forest has won all seven home games by an average of 26.6 points - context against. X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Presbyterian Blue Hose (6-7): L5 avg total 146.4, avg margin +10.8; L10 avg total 152.9. L5: L 60-69 vs MORE (tot 129, margin -9), L 82-88 vs ETSU (tot 170, margin -6), W 73-57 vs SAM (tot 130, margin +16), W 107-65 vs ALNU (tot 172, margin +42), W 71-60 vs NAVY (tot 131, margin +11) || Wake Forest Demon Deacons (9-4): L5 avg total 158.0, avg margin +17.6; L10 avg total 156.2. L5: L 80-84 vs LSU (tot 164, margin -4), W 88-59 vs MASS (tot 147, margin +29), W 106-64 vs HAMP (tot 170, margin +42), W 96-61 vs GWEB (tot 157, margin +35), L 69-83 vs WVU (tot 152, margin -14) Pinnacle hold 3.70% is under the 5% main-market hold cap (B3) and under the 4% band that tiers a pick down (B4). Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock.",
-      "sources": {
-        "youtube": 1,
-        "x": 0
-      },
-      "booksAlign": true,
-      "timeCT": "3:00 PM CT",
-      "dualGrade": "A/C",
-      "fdPrice": -102,
-      "fair": 51.79,
-      "startCT": "2026-12-22T15:00:00-06:00",
-      "rank": 1
-    }
-  ],
+  "bets": [],
   "resultsTally": {
     "cleared": "4-5-0",
     "gauge": "30-27-0",
@@ -658,31 +631,34 @@ window.BET_BOARD_DATA = {
     ],
     "note": "Flat 1u per card at the published price. Small sample; not predictive. Near misses tracked separately and excluded from totals."
   },
-  "xNote": "Send-it list 1867962331566612965, midday (Dec 22, 8:48 AM to ~1:51 PM CT): 327 posts, 146 images OCR (Sports Scout). Downgrade/veto only. No firm straight singles for or against Presbyterian @ Wake Forest or Marist @ Cincinnati.",
-  "oddsApiNote": "FanDuel is the only clearing book. FanDuel public API + Pinnacle guest API, midday t1 1:46 PM CT; EV vs Pinnacle no-vig under 5 de-vig methods. DraftKings/Kalshi reference only.",
-  "youtubeNote": "Sports Scout midday: YouTube was reachable again; 14 same-day college basketball videos had captions read (others hit HTTP 429). X send-it list: 327 posts from 8:48 AM to ~1:51 PM CT, 146 images OCR; no firm singles on either game. Downgrade/veto only.",
+  "xNote": "Not used for clearing (price-led since Dec 15). Downgrade/veto only.",
+  "oddsApiNote": "FanDuel is the only clearing book. FanDuel public API + Pinnacle guest API, t0 9:02 AM CT and t1 9:34 AM CT; EV vs Pinnacle no-vig under 5 de-vig methods. DraftKings/Kalshi reference only.",
+  "youtubeNote": "Not used for clearing (price-led since Dec 15). Downgrade/veto only.",
   "provisional": {
     "show": false
   },
   "tierSpec": "CLEARED / Highest likelihood / Near miss (SCHEMA v3.0.0)",
   "tierCounts": {
     "CLEARED": 0,
-    "GAUGE": 1,
-    "WATCH / demoted (Scout D)": 1,
-    "WATCH near-miss (info only)": 6
+    "GAUGE": 0,
+    "WATCH · info only (not picks)": 2
   },
   "playerProps": {
     "enabled": true,
     "order": [
-      "Dec 22 midday · CLEARED (A/B)",
-      "Dec 22 midday · GAUGE (A/C)",
-      "Dec 22 midday · WATCH / demoted (B/D, Sports Scout D)",
-      "Dec 22 midday · near-misses (WATCH D, not checked by Sports Scout)",
-      "Dec 22 midday · morning picks update (no longer active)",
-      "Dec 22 morning · CLEARED (A/B)",
-      "Dec 22 morning · GAUGE (C/C, C/B)",
-      "Dec 22 morning · WATCH (info only, D/C)",
-      "Dec 22 morning · near-misses (other WATCH, not checked by Sports Scout)",
+      "Dec 24 · CLEARED (0)",
+      "Dec 24 · GAUGE (0)",
+      "Dec 24 · WATCH · info only (not picks; Sports Scout news check pending)",
+      "Dec 24 · no play qualified (board note)",
+      "Archived · Dec 22 midday · CLEARED (A/B) · settled, no longer active",
+      "Archived · Dec 22 midday · GAUGE (A/C) · settled, no longer active",
+      "Archived · Dec 22 midday · WATCH / demoted (B/D, Sports Scout D) · settled, no longer active",
+      "Archived · Dec 22 midday · near-misses (WATCH D, not checked by Sports Scout) · settled, no longer active",
+      "Archived · Dec 22 midday · morning picks update (no longer active) · settled, no longer active",
+      "Archived · Dec 22 morning · CLEARED (A/B) · settled, no longer active",
+      "Archived · Dec 22 morning · GAUGE (C/C, C/B) · settled, no longer active",
+      "Archived · Dec 22 morning · WATCH (info only, D/C) · settled, no longer active",
+      "Archived · Dec 22 morning · near-misses (other WATCH, not checked by Sports Scout) · settled, no longer active",
       "Dec 21 · CLEARED (A/B)",
       "Dec 21 · GAUGE (Sports Scout C)",
       "Dec 21 · Vetoed / not recommended (Sports Scout D)",
@@ -13318,230 +13294,12 @@ window.BET_BOARD_DATA = {
           "dualGrade": "C"
         }
       ],
-      "Dec 22 morning · CLEARED (A/B)": [],
-      "Dec 22 morning · GAUGE (C/C, C/B)": [
+      "Archived · Dec 22 midday · CLEARED (A/B) · settled, no longer active": [],
+      "Archived · Dec 22 midday · GAUGE (A/C) · settled, no longer active": [
         {
           "rank": 1,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "sport": "NCAAB",
-          "startCT": "2026-12-22T16:00:00-06:00",
-          "timeCT": "4:00 PM CT",
-          "player": "Portland @ Long Beach State",
-          "prop": "Long Beach State ML",
-          "odds": "-113",
-          "book": "FanDuel",
-          "fairLabel": "Pinnacle no-vig (conservative)",
-          "fair": "53.07%",
-          "evPct": 0.03,
-          "game": "Portland @ Long Beach State · 4:00 PM CT",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [],
-          "passCount": null,
-          "failCount": null,
-          "rationale": "GAUGE (close call, not CLEARED), dual grade C/C: Grok Bot price grade C (rubric 60.3, GAUGE tier); Sports Scout news/veto C. Sports Scout C: No new injury news, but LBSU's primary point guard Yohann Sissoko (13.7 ppg in his 3 starts) has not played in the last 8 games, LBSU is 0 wins all-time vs Portland, and BangTheBook picks Portland ML. Injuries: Tip-Off Status, Covers and BangTheBook: no injuries reported for either team. LBSU notes: Sissoko, Kaleb Smith and Blake Bahr have missed extended/all season; ESPN box scores confirm all three DNP in the last 8 games (ongoing, already priced in). Portland: Vito Perkovic (backup big) day-to-day after missing nine games; O'Donnell back since Dec 10. Other notes (not counted as takes): BangTheBook (web): 'Winner pick: Portland Pilots' ML +100 (recorded Dec 21, 7:00 PM ET) - against; Dimers model (web): Long Beach State 54.4% win probability, predicted LBSU 74-72 - for (model, not a handicapper take); YouTube unchecked (bot-check block). X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Long Beach State (4-7, 3-2 L5: W 65-64, W 80-68, W 91-84, L 71-80, L 54-78; avg margin -2.6 L5) hosts Portland (6-8, 2-3 L5: W 66-60, W 88-79, L 72-89, L 68-75, L 59-63; avg margin -2.6 L5). Pinnacle hold 3.94% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -113 vs Pinnacle -123/+105 (hold 3.94%); exact Pinnacle moneyline; Pinnacle no-vig fair chance 53.07%–53.25% (conservative 53.07%) = FD EV +0.03% to +0.37%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -115). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
-          "booksAlign": true,
-          "blockers": [
-            "Grok Bot price grade C (GAUGE tier); Sports Scout news/veto C"
-          ],
-          "dualGrade": "C/C"
-        },
-        {
-          "rank": 2,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "sport": "NCAAB",
-          "startCT": "2026-12-22T19:00:00-06:00",
-          "timeCT": "7:00 PM CT",
-          "player": "Little Rock @ Memphis",
-          "prop": "Little Rock +16.5",
-          "odds": "-102",
-          "book": "FanDuel",
-          "fairLabel": "Pinnacle no-vig (conservative)",
-          "fair": "50.67%",
-          "evPct": 0.34,
-          "game": "Little Rock @ Memphis · 7:00 PM CT",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [],
-          "passCount": null,
-          "failCount": null,
-          "rationale": "GAUGE (close call, not CLEARED), dual grade C/B: Grok Bot price grade C (rubric 63.4, GAUGE tier); Sports Scout news/veto B. Sports Scout B: No Little Rock injuries reported, Little Rock stayed within 16.5 in all of its last 5 (lost by 14, 11, 6, won by 15, lost by 12), and Memphis has lost 3 straight and won by 17+ only once in its last 5; no takes against found on X (YouTube unchecked). Injuries: Little Rock: Covers and BangTheBook list no injuries. Memphis: Nemanja Popovic (F) out, Achilles (Covers; DNP Dec 12 and Dec 17 per ESPN box). Maxim Logue listed questionable (concussion) on Tip-Off Status from a Dec 12 Action Network note, but he started and played 20 min at Texas Dec 17, so likely stale. Other notes (not counted as takes): BangTheBook (web): Memphis ML -2100 winner pick; says Memphis 'should win by a comfortable margin' - mild lean against the +16.5, not a spread pick; Dimers model (web): Little Rock +16.5 cover 50.4% - neutral; YouTube unchecked (bot-check block). X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Little Rock (5-8, 1-4 L5, avg margin -5.6 L5; lost by 14, 11, 6, 12 in L4 losses — covered +16.5 in all 5 L5 games) visits Memphis (7-5, 1-4 L5, avg margin -2.8 L5; only 1 win by 17+ in L5: W 83-57). Pinnacle hold 3.83% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -102 vs Pinnacle home -16.5 -105 / away +16.5 -111 (hold 3.83%); exact Pinnacle line +16.5; Pinnacle no-vig fair chance 50.67%–50.71% (conservative 50.67%) = FD EV +0.34% to +0.42%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
-          "booksAlign": true,
-          "blockers": [
-            "Grok Bot price grade C (GAUGE tier); Sports Scout news/veto B"
-          ],
-          "dualGrade": "C/B"
-        },
-        {
-          "rank": 3,
-          "tier": "GAUGE",
-          "gameState": "pre",
-          "sport": "NCAAB",
-          "startCT": "2026-12-22T17:00:00-06:00",
-          "timeCT": "5:00 PM CT",
-          "player": "American @ Pennsylvania",
-          "prop": "Under 149.5",
-          "odds": "-105",
-          "book": "FanDuel",
-          "fairLabel": "Pinnacle no-vig (conservative)",
-          "fair": "51.99%",
-          "evPct": 1.51,
-          "game": "American @ Pennsylvania · 5:00 PM CT",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [],
-          "passCount": null,
-          "failCount": null,
-          "rationale": "GAUGE (close call, not CLEARED), dual grade C/C: Grok Bot price grade C (rubric 75.1, GAUGE tier); Sports Scout news/veto C. Sports Scout C: Penn's games went over 149.5 in 4 of its last 5 (L5 avg total 159.2), and Penn got guard Sir Mohammed (13.8 ppg) back on Dec 19; American's recent low totals (under in 3 of L5) and an iHeart under lean the other way. Injuries: Tip-Off Status: no injuries reported for either team. Penn: Sir Mohammed returned Dec 19 after missing nine games (13 pts, 9 ast vs Monmouth); AJ Levine returned Dec 5 from ankle. American: Carson McDonald returned Dec 9 after ACL. Other notes (not counted as takes): iHeart predictions (web): 'Pick OU: Under (148.5)', prediction Penn 76-72 American - for; Dimers model (web): Over 149.5 50.3% - neutral/slight against; YouTube unchecked (bot-check block). X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): American (7-6, 2-3 L5) avg total 145.0 L5 / 140.2 L10 (under 149.5 in 3 of L5: 139, 170, 144, 155, 117). Penn (9-4, 5-0 L5) avg total 159.2 L5 / 153.6 L10 (under 149.5 in 1 of L5: 151, 174, 182, 157, 132). Pinnacle 149.5 hold 5.69% is above the 5% main-market hold cap (B3; B4 tiers down holds of 4–5%), which dropped this pick from B to C. Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -105 vs Pinnacle alt 149.5 o-103/u-122 (hold 5.69%); exact Pinnacle alt total 149.5; Pinnacle no-vig fair chance 51.99%–52.17% (conservative 51.99%) = FD EV +1.51% to +1.85%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
-          "booksAlign": true,
-          "blockers": [
-            "Grok Bot price grade C (GAUGE tier); Sports Scout news/veto C",
-            "Pinnacle hold 5.69% above the 5% cap (B3)"
-          ],
-          "dualGrade": "C/C"
-        }
-      ],
-      "Dec 22 morning · WATCH (info only, D/C)": [
-        {
-          "rank": 1,
-          "tier": "WATCH",
-          "gameState": "pre",
-          "sport": "NCAAB",
-          "startCT": "2026-12-22T18:00:00-06:00",
-          "timeCT": "6:00 PM CT",
-          "player": "Morgan State @ VCU",
-          "prop": "Over 151.5",
-          "odds": "-115",
-          "book": "FanDuel",
-          "fairLabel": "Pinnacle no-vig (conservative)",
-          "fair": "54.74%",
-          "evPct": 2.35,
-          "game": "Morgan State @ VCU · 6:00 PM CT",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [],
-          "passCount": null,
-          "failCount": null,
-          "rationale": "WATCH (info only, not a pick), dual grade D/C: Grok Bot price grade D (rubric 63.5, WATCH tier); Sports Scout news/veto C. Sports Scout C: High-EV WATCH: no injuries reported, but recent totals are mixed (VCU over 151.5 in 3 of L5 incl. a 105; Morgan State in 2 of L5), Morgan State has lost 8 straight and averages 65.9 ppg, and the market total is 153.5 at DK/Pinnacle. Injuries: Tip-Off Status, Covers and DRatings: no injuries reported for Morgan State or VCU. Morgan State leading scorer Alfred Worrell Jr. (18.8 ppg) started Dec 19 but played 16 min and went 0-10 (no injury reported). Other notes (not counted as takes): YouTube unchecked (bot-check block); no web total picks found for this game. X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): VCU (9-3, 4-1 L5, avg margin +20.8) avg total 147.6 L5 / 149.5 L10 (over 151.5 in 3 of L5: 148, 156, 153, 105, 176). Morgan State (4-9, 0-5 L5, avg margin -24.6) avg total 149.4 L5 / 147.4 L10 (over 151.5 in 2 of L5: 146, 140, 157, 146, 158). Pinnacle hold 4.76% is under the 5% cap (B3) but in the 4–5% band that tiers a pick down one grade (B4). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -115 vs Pinnacle 153.5 o-109/u-111 (hold 4.76%); shifted line; fair projected from Pinnacle main total 153.5; Pinnacle no-vig fair chance 54.74%–54.76% (conservative 54.74%) = FD EV +2.35% to +2.38%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -110), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull. Fair chance is a projection from a different Pinnacle line, not an exact-line comparison.",
-          "booksAlign": true,
-          "blockers": [
-            "Grok Bot price grade D (WATCH tier): FanDuel moved against, -110 to -115",
-            "info only, excluded from pick counts"
-          ],
-          "dualGrade": "D/C"
-        }
-      ],
-      "Dec 22 morning · near-misses (other WATCH, not checked by Sports Scout)": [
-        {
-          "rank": 1,
-          "tier": "WATCH",
-          "gameState": "pre",
-          "sport": "NCAAB",
-          "startCT": "2026-12-22T18:00:00-06:00",
-          "timeCT": "6:00 PM CT",
-          "player": "Fairleigh Dickinson @ Indiana",
-          "prop": "Fairleigh Dickinson +36.5",
-          "odds": "-114",
-          "book": "FanDuel",
-          "fairLabel": "Pinnacle no-vig (conservative)",
-          "fair": "53.83%",
-          "evPct": 1.06,
-          "game": "Fairleigh Dickinson @ Indiana · 6:00 PM CT",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [],
-          "passCount": null,
-          "failCount": null,
-          "rationale": "WATCH (info only, not a pick), dual grade D: Grok Bot price grade D (rubric 50.6, WATCH tier); not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Fairleigh Dickinson (8-5, 3-2 L5, avg margin -5.0; lost by 42 once at 57-99, covered +36.5 in 4 of L5) visits unbeaten Indiana (13-0, 5-0 L5, avg margin +20.8; biggest L5 win was +35, 92-57). Pinnacle hold 4.64% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -114 vs Pinnacle alt home -36.5 +107 / away +36.5 -129 (hold 4.64%); Pinnacle alt line +36.5; Pinnacle no-vig fair chance 53.83%–54.10% (conservative 53.83%) = FD EV +1.06% to +1.56%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -106), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
-          "booksAlign": true,
-          "blockers": [
-            "Grok Bot price grade D (WATCH tier): FanDuel moved against",
-            "not checked by Sports Scout",
-            "info only"
-          ],
-          "dualGrade": "D"
-        },
-        {
-          "rank": 2,
-          "tier": "WATCH",
-          "gameState": "pre",
-          "sport": "NCAAB",
-          "startCT": "2026-12-22T17:00:00-06:00",
-          "timeCT": "5:00 PM CT",
-          "player": "Oakland @ Michigan State",
-          "prop": "Oakland +26.5",
-          "odds": "-110",
-          "book": "FanDuel",
-          "fairLabel": "Pinnacle no-vig (conservative)",
-          "fair": "52.82%",
-          "evPct": 0.84,
-          "game": "Oakland @ Michigan State · 5:00 PM CT",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [],
-          "passCount": null,
-          "failCount": null,
-          "rationale": "WATCH (info only, not a pick), dual grade D: Grok Bot price grade D (rubric 48.4, WATCH tier); not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Oakland (1-12, 0-5 L5, avg margin -14.2; lost by 31, 9, 3, 27, 1 — covered +26.5 in 3 of L5) visits Michigan State (11-1, 5-0 L5, avg margin +12.8; biggest L5 win was +28, 83-55). Pinnacle hold 4.42% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -110 vs Pinnacle alt home -26.5 +103 / away +26.5 -123 (hold 4.42%); Pinnacle alt line +26.5; Pinnacle no-vig fair chance 52.82%–53.01% (conservative 52.82%) = FD EV +0.84% to +1.20%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -104), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
-          "booksAlign": true,
-          "blockers": [
-            "Grok Bot price grade D (WATCH tier): FanDuel moved against",
-            "not checked by Sports Scout",
-            "info only"
-          ],
-          "dualGrade": "D"
-        },
-        {
-          "rank": 3,
-          "tier": "WATCH",
-          "gameState": "pre",
-          "sport": "NCAAB",
-          "startCT": "2026-12-22T17:00:00-06:00",
-          "timeCT": "5:00 PM CT",
-          "player": "Indiana State @ Kansas",
-          "prop": "Indiana State +32.5",
-          "odds": "-115",
-          "book": "FanDuel",
-          "fairLabel": "Pinnacle no-vig (conservative)",
-          "fair": "53.87%",
-          "evPct": 0.71,
-          "game": "Indiana State @ Kansas · 5:00 PM CT",
-          "yt": 0,
-          "ytWho": [],
-          "xList": [],
-          "xOutside": [],
-          "rules": [],
-          "passCount": null,
-          "failCount": null,
-          "rationale": "WATCH (info only, not a pick), dual grade D: Grok Bot price grade D (rubric 47.1, WATCH tier); not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Indiana State +32.5 at Kansas; FD moved against (-108 to -115). Pinnacle hold 4.22% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -115 vs Pinnacle alt home -32.5 +108 / away +32.5 -128 (hold 4.22%); Pinnacle alt line +32.5; Pinnacle no-vig fair chance 53.87%–54.11% (conservative 53.87%) = FD EV +0.71% to +1.17%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -108), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
-          "booksAlign": true,
-          "blockers": [
-            "Grok Bot price grade D (WATCH tier): FanDuel moved against",
-            "not checked by Sports Scout",
-            "info only"
-          ],
-          "dualGrade": "D"
-        }
-      ],
-      "Dec 22 midday · CLEARED (A/B)": [],
-      "Dec 22 midday · GAUGE (A/C)": [
-        {
-          "rank": 1,
-          "tier": "GAUGE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · WIN",
+          "gameState": "final",
           "sport": "NCAAB",
           "startCT": "2026-12-22T15:00:00-06:00",
           "timeCT": "3:00 PM CT",
@@ -13560,7 +13318,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "GAUGE (close call, not CLEARED), dual grade A/C: price-cleared (Grok Bot price grade A, rubric 85.6); Sports Scout news/veto C (some concern), so not CLEARED. Sports Scout C: No new injury news and Presbyterian stayed within 18.5 in all of its L5, but Wake Forest is 7-0 in true home games by an average of 26.6 and covered -18.5 in 5 of those 7, and Presbyterian lost by 28+ twice this season (34 at NC State, 28 at Tennessee Tech) and is 1-6 on the road. Injuries: Tip-Off Status (1:26 PM CT) and Covers: Presbyterian 'No injuries to report.'; Wake C Antonio Dorn listed questionable (undisclosed, Dec 14/15). ESPN box scores: Dorn started and played 8-22 min from Nov 26 to Dec 6, DNP Dec 9 (Hampton) and Dec 15 (Gardner-Webb), then played 6 min off the bench vs West Virginia on Dec 19, so he is a limited reserve, not a starter. Wake starters vs WVU: Gallagher Placide, Gavin Placide, Kevair Kennedy, Justin Ray, Jamari McDowell. Presbyterian starters at Navy (Dec 19): Chidi Chiakwelu, Jaylen Peterson, Erik Taylor, Triston Wilson, Carl Parrish (Parrish leads at 15.2 ppg per PC notes); bench DNPs are reserves. Takes for: YouTube Pump Fake Pod (rYrmF0ycAfk): one host: 'I'm all over Presbyterian plus the 18 and a half' (the other host: no bet). Other notes (not counted as takes): Tdog Sports Picks (web, shown on Tip-Off Status): free play Presbyterian +19 (-110) - for; Dimers model (web): Wake Forest -18.5 spread 53.3% cover probability - slight against (model, not a handicapper take); Covers (web): Wake Forest has won all seven home games by an average of 26.6 points - context against. X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Presbyterian Blue Hose (6-7): L5 avg total 146.4, avg margin +10.8; L10 avg total 152.9. L5: L 60-69 vs MORE (tot 129, margin -9), L 82-88 vs ETSU (tot 170, margin -6), W 73-57 vs SAM (tot 130, margin +16), W 107-65 vs ALNU (tot 172, margin +42), W 71-60 vs NAVY (tot 131, margin +11) || Wake Forest Demon Deacons (9-4): L5 avg total 158.0, avg margin +17.6; L10 avg total 156.2. L5: L 80-84 vs LSU (tot 164, margin -4), W 88-59 vs MASS (tot 147, margin +29), W 106-64 vs HAMP (tot 170, margin +42), W 96-61 vs GWEB (tot 157, margin +35), L 69-83 vs WVU (tot 152, margin -14) Pinnacle hold 3.70% is under the 5% main-market hold cap (B3) and under the 4% band that tiers a pick down (B4). Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -102 vs Pinnacle main home -18.5 -100 / away +18.5 -116 (hold 3.70%); exact Pinnacle main line +18.5; Pinnacle no-vig fair chance 51.79%–51.88% (conservative 51.79%) = FD EV +2.56% to +2.75%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -115). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. GAUGE (close call, not CLEARED), dual grade A/C: price-cleared (Grok Bot price grade A, rubric 85.6); Sports Scout news/veto C (some concern), so not CLEARED. Sports Scout C: No new injury news and Presbyterian stayed within 18.5 in all of its L5, but Wake Forest is 7-0 in true home games by an average of 26.6 and covered -18.5 in 5 of those 7, and Presbyterian lost by 28+ twice this season (34 at NC State, 28 at Tennessee Tech) and is 1-6 on the road. Injuries: Tip-Off Status (1:26 PM CT) and Covers: Presbyterian 'No injuries to report.'; Wake C Antonio Dorn listed questionable (undisclosed, Dec 14/15). ESPN box scores: Dorn started and played 8-22 min from Nov 26 to Dec 6, DNP Dec 9 (Hampton) and Dec 15 (Gardner-Webb), then played 6 min off the bench vs West Virginia on Dec 19, so he is a limited reserve, not a starter. Wake starters vs WVU: Gallagher Placide, Gavin Placide, Kevair Kennedy, Justin Ray, Jamari McDowell. Presbyterian starters at Navy (Dec 19): Chidi Chiakwelu, Jaylen Peterson, Erik Taylor, Triston Wilson, Carl Parrish (Parrish leads at 15.2 ppg per PC notes); bench DNPs are reserves. Takes for: YouTube Pump Fake Pod (rYrmF0ycAfk): one host: 'I'm all over Presbyterian plus the 18 and a half' (the other host: no bet). Other notes (not counted as takes): Tdog Sports Picks (web, shown on Tip-Off Status): free play Presbyterian +19 (-110) - for; Dimers model (web): Wake Forest -18.5 spread 53.3% cover probability - slight against (model, not a handicapper take); Covers (web): Wake Forest has won all seven home games by an average of 26.6 points - context against. X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Presbyterian Blue Hose (6-7): L5 avg total 146.4, avg margin +10.8; L10 avg total 152.9. L5: L 60-69 vs MORE (tot 129, margin -9), L 82-88 vs ETSU (tot 170, margin -6), W 73-57 vs SAM (tot 130, margin +16), W 107-65 vs ALNU (tot 172, margin +42), W 71-60 vs NAVY (tot 131, margin +11) || Wake Forest Demon Deacons (9-4): L5 avg total 158.0, avg margin +17.6; L10 avg total 156.2. L5: L 80-84 vs LSU (tot 164, margin -4), W 88-59 vs MASS (tot 147, margin +29), W 106-64 vs HAMP (tot 170, margin +42), W 96-61 vs GWEB (tot 157, margin +35), L 69-83 vs WVU (tot 152, margin -14) Pinnacle hold 3.70% is under the 5% main-market hold cap (B3) and under the 4% band that tiers a pick down (B4). Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -102 vs Pinnacle main home -18.5 -100 / away +18.5 -116 (hold 3.70%); exact Pinnacle main line +18.5; Pinnacle no-vig fair chance 51.79%–51.88% (conservative 51.79%) = FD EV +2.56% to +2.75%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -115). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Price-cleared A, but Sports Scout news/veto C: not CLEARED"
@@ -13568,11 +13326,11 @@ window.BET_BOARD_DATA = {
           "dualGrade": "A/C"
         }
       ],
-      "Dec 22 midday · WATCH / demoted (B/D, Sports Scout D)": [
+      "Archived · Dec 22 midday · WATCH / demoted (B/D, Sports Scout D) · settled, no longer active": [
         {
           "rank": 1,
-          "tier": "WATCH",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · LOSS",
+          "gameState": "final",
           "sport": "NCAAB",
           "startCT": "2026-12-22T18:00:00-06:00",
           "timeCT": "6:00 PM CT",
@@ -13591,7 +13349,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "WATCH / DEMOTED, not recommended, dual grade B/D: price-cleared (Grok Bot price grade B, rubric 81.4), but Sports Scout news/veto D (red flag), so it is demoted to WATCH and is not a recommendation. Sports Scout D: Red flag for the Over: every one of Marist's L5 totals (117, 117, 112, 126, 95) and 3 of Cincinnati's L5 (129, 128, 113) were under 132.5, Marist averages 60.3 ppg with the 356th-ranked offense, Cincinnati guard Akai Fleming has missed the last 3 games, and Action Network and Pump Fake Pod both pick the Under. Injuries: Tip-Off Status (1:26 PM CT) and Covers: Marist 'No injuries to report.'; Cincinnati F Jayden Hastings questionable (shoulder) and G Akai Fleming questionable (knee), both dated Dec 13. ESPN box scores: Fleming DNP vs Xavier (Dec 6), Stetson (Dec 14) and Clemson (Dec 19), i.e. the last 3 games; Hastings DNP vs Stetson but played 13 min (4 pts) off the bench vs Clemson. Neither is a current Cincinnati starter (starters vs Clemson: Adlan Elamin, Tyler Tejada, Riley Allenspach, Elijah Perryman, MJ Collins Jr.). Fleming's ongoing absence is a mild drag on Cincinnati scoring. Marist starters at Tennessee (Dec 20): Edward Onyia, Jordan Gabriel, Dywane Chess, Jadin Collins-Roberts, Jack Graham; DNPs are reserves. Takes against: YouTube Pump Fake Pod (rYrmF0ycAfk): one host: 'I'm actually going to be on the under 132 and a half here' (slow pace, Marist offense). Other notes (not counted as takes): Action Network, Kyle Hunter (web): 'Pick: Under 133' - against; Dimers model (web): pick Over 133.5 (-105), 54.8% - for (model, not a handicapper take); X Josh_Insights 'Tuesday CBB Sharp Report' includes Marist-Cincinnati, but the side is behind a paywall - not counted. X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Marist Red Foxes (4-7): L5 avg total 113.4, avg margin -9.0; L10 avg total 124.0. L5: L 42-75 vs GMU (tot 117, margin -33), L 54-63 vs SHU (tot 117, margin -9), L 55-57 vs IONA (tot 112, margin -2), W 77-49 vs SNYO (tot 126, margin +28), L 33-62 vs TENN (tot 95, margin -29) || Cincinnati Bearcats (11-1): L5 avg total 139.8, avg margin +17.0; L10 avg total 144.5. L5: W 70-59 vs BC (tot 129, margin +11), W 75-53 vs MONM (tot 128, margin +22), W 95-81 vs XAV (tot 176, margin +14), W 89-64 vs STET (tot 153, margin +25), W 63-50 vs CLEM (tot 113, margin +13) Pinnacle hold 4.76% is under the 5% cap (B3) but in the 4–5% band that tiers a pick down one grade (B4). Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -110 vs Pinnacle 134 o-109/u-111 (hold 4.76%); shifted line; fair projected from Pinnacle main total 134 with the totals-distribution model (B6-style model pricing for a line Pinnacle does not list); Pinnacle no-vig fair chance 53.50%–53.52% (conservative 53.50%) = FD EV +2.14% to +2.17%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -115). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). Fair chance is a projection from a different Pinnacle line, not an exact-line comparison. t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH / DEMOTED, not recommended, dual grade B/D: price-cleared (Grok Bot price grade B, rubric 81.4), but Sports Scout news/veto D (red flag), so it is demoted to WATCH and is not a recommendation. Sports Scout D: Red flag for the Over: every one of Marist's L5 totals (117, 117, 112, 126, 95) and 3 of Cincinnati's L5 (129, 128, 113) were under 132.5, Marist averages 60.3 ppg with the 356th-ranked offense, Cincinnati guard Akai Fleming has missed the last 3 games, and Action Network and Pump Fake Pod both pick the Under. Injuries: Tip-Off Status (1:26 PM CT) and Covers: Marist 'No injuries to report.'; Cincinnati F Jayden Hastings questionable (shoulder) and G Akai Fleming questionable (knee), both dated Dec 13. ESPN box scores: Fleming DNP vs Xavier (Dec 6), Stetson (Dec 14) and Clemson (Dec 19), i.e. the last 3 games; Hastings DNP vs Stetson but played 13 min (4 pts) off the bench vs Clemson. Neither is a current Cincinnati starter (starters vs Clemson: Adlan Elamin, Tyler Tejada, Riley Allenspach, Elijah Perryman, MJ Collins Jr.). Fleming's ongoing absence is a mild drag on Cincinnati scoring. Marist starters at Tennessee (Dec 20): Edward Onyia, Jordan Gabriel, Dywane Chess, Jadin Collins-Roberts, Jack Graham; DNPs are reserves. Takes against: YouTube Pump Fake Pod (rYrmF0ycAfk): one host: 'I'm actually going to be on the under 132 and a half here' (slow pace, Marist offense). Other notes (not counted as takes): Action Network, Kyle Hunter (web): 'Pick: Under 133' - against; Dimers model (web): pick Over 133.5 (-105), 54.8% - for (model, not a handicapper take); X Josh_Insights 'Tuesday CBB Sharp Report' includes Marist-Cincinnati, but the side is behind a paywall - not counted. X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Marist Red Foxes (4-7): L5 avg total 113.4, avg margin -9.0; L10 avg total 124.0. L5: L 42-75 vs GMU (tot 117, margin -33), L 54-63 vs SHU (tot 117, margin -9), L 55-57 vs IONA (tot 112, margin -2), W 77-49 vs SNYO (tot 126, margin +28), L 33-62 vs TENN (tot 95, margin -29) || Cincinnati Bearcats (11-1): L5 avg total 139.8, avg margin +17.0; L10 avg total 144.5. L5: W 70-59 vs BC (tot 129, margin +11), W 75-53 vs MONM (tot 128, margin +22), W 95-81 vs XAV (tot 176, margin +14), W 89-64 vs STET (tot 153, margin +25), W 63-50 vs CLEM (tot 113, margin +13) Pinnacle hold 4.76% is under the 5% cap (B3) but in the 4–5% band that tiers a pick down one grade (B4). Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -110 vs Pinnacle 134 o-109/u-111 (hold 4.76%); shifted line; fair projected from Pinnacle main total 134 with the totals-distribution model (B6-style model pricing for a line Pinnacle does not list); Pinnacle no-vig fair chance 53.50%–53.52% (conservative 53.50%) = FD EV +2.14% to +2.17%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -115). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). Fair chance is a projection from a different Pinnacle line, not an exact-line comparison. t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Sports Scout veto D: red flag, demoted / not recommended"
@@ -13599,11 +13357,11 @@ window.BET_BOARD_DATA = {
           "dualGrade": "B/D"
         }
       ],
-      "Dec 22 midday · near-misses (WATCH D, not checked by Sports Scout)": [
+      "Archived · Dec 22 midday · near-misses (WATCH D, not checked by Sports Scout) · settled, no longer active": [
         {
           "rank": 1,
-          "tier": "WATCH",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
           "sport": "NCAAB",
           "startCT": "2026-12-22T15:00:00-06:00",
           "timeCT": "3:00 PM CT",
@@ -13622,7 +13380,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "WATCH (info only, not a pick), Grok Bot price grade D (rubric 63.7): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 5.25% is above the 5% hold cap (B3), so it is tiered down. FanDuel moved against this side, which dropped it a grade. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): San Diego Toreros (9-4): L5 avg total 135.8, avg margin -1.4; L10 avg total 137.9. L5: W 69-68 vs HAW (tot 137, margin +1), L 62-65 vs WYO (tot 127, margin -3), L 59-66 vs USC (tot 125, margin -7), W 87-66 vs PV (tot 153, margin +21), L 59-78 vs ASU (tot 137, margin -19) Research only; not a lock. FanDuel -115 vs Pinnacle alt 142.5 o-136/u+110 (hold 5.25%); Pinnacle alt 142.5 o-136/u+110; Pinnacle no-vig fair chance 54.75%–55.13% (conservative 54.75%) = FD EV +2.37% to +3.08%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), Grok Bot price grade D (rubric 63.7): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 5.25% is above the 5% hold cap (B3), so it is tiered down. FanDuel moved against this side, which dropped it a grade. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): San Diego Toreros (9-4): L5 avg total 135.8, avg margin -1.4; L10 avg total 137.9. L5: W 69-68 vs HAW (tot 137, margin +1), L 62-65 vs WYO (tot 127, margin -3), L 59-66 vs USC (tot 125, margin -7), W 87-66 vs PV (tot 153, margin +21), L 59-78 vs ASU (tot 137, margin -19) Research only; not a lock. FanDuel -115 vs Pinnacle alt 142.5 o-136/u+110 (hold 5.25%); Pinnacle alt 142.5 o-136/u+110; Pinnacle no-vig fair chance 54.75%–55.13% (conservative 54.75%) = FD EV +2.37% to +3.08%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Grok Bot price grade D (WATCH tier)",
@@ -13633,8 +13391,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 2,
-          "tier": "WATCH",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
           "sport": "NCAAB",
           "startCT": "2026-12-22T17:00:00-06:00",
           "timeCT": "5:00 PM CT",
@@ -13653,7 +13411,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "WATCH (info only, not a pick), Grok Bot price grade D (rubric 51.2): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 5.26% is above the 5% hold cap (B3), so it is tiered down. FanDuel moved against this side, which dropped it a grade. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Norfolk State Spartans (5-11): L5 avg total 163.2, avg margin +12.0; L10 avg total 149.7. L5: L 72-84 vs CAM (tot 156, margin -12), W 92-47 vs APPR (tot 139, margin +45), L 73-86 vs HAMP (tot 159, margin -13), L 77-89 vs COLU (tot 166, margin -12), W 124-72 vs VUL (tot 196, margin +52) || Drexel Dragons (6-6): L5 avg total 134.6, avg margin -5.8; L10 avg total 136.5. L5: L 55-65 vs ODU (tot 120, margin -10), L 64-74 vs LAS (tot 138, margin -10), W 62-50 vs NJIT (tot 112, margin +12), L 67-93 vs PITT (tot 160, margin -26), W 74-69 vs UALB (tot 143, margin +5) Research only; not a lock. FanDuel -110 vs Pinnacle alt 139.5 o+102/u-126 (hold 5.26%); Pinnacle alt 139.5 o+102/u-126; Pinnacle no-vig fair chance 52.97%–53.20% (conservative 52.97%) = FD EV +1.12% to +1.57%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -105). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), Grok Bot price grade D (rubric 51.2): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 5.26% is above the 5% hold cap (B3), so it is tiered down. FanDuel moved against this side, which dropped it a grade. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Norfolk State Spartans (5-11): L5 avg total 163.2, avg margin +12.0; L10 avg total 149.7. L5: L 72-84 vs CAM (tot 156, margin -12), W 92-47 vs APPR (tot 139, margin +45), L 73-86 vs HAMP (tot 159, margin -13), L 77-89 vs COLU (tot 166, margin -12), W 124-72 vs VUL (tot 196, margin +52) || Drexel Dragons (6-6): L5 avg total 134.6, avg margin -5.8; L10 avg total 136.5. L5: L 55-65 vs ODU (tot 120, margin -10), L 64-74 vs LAS (tot 138, margin -10), W 62-50 vs NJIT (tot 112, margin +12), L 67-93 vs PITT (tot 160, margin -26), W 74-69 vs UALB (tot 143, margin +5) Research only; not a lock. FanDuel -110 vs Pinnacle alt 139.5 o+102/u-126 (hold 5.26%); Pinnacle alt 139.5 o+102/u-126; Pinnacle no-vig fair chance 52.97%–53.20% (conservative 52.97%) = FD EV +1.12% to +1.57%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -105). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Grok Bot price grade D (WATCH tier)",
@@ -13664,8 +13422,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 3,
-          "tier": "WATCH",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
           "sport": "NCAAB",
           "startCT": "2026-12-22T15:00:00-06:00",
           "timeCT": "3:00 PM CT",
@@ -13684,7 +13442,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "WATCH (info only, not a pick), Grok Bot price grade D (rubric 69.2): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 5.04% is above the 5% hold cap (B3), so it is tiered down. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Binghamton Bearcats (8-5): L5 avg total 145.2, avg margin -1.6; L10 avg total 143.5. L5: L 70-76 vs FDU (tot 146, margin -6), W 60-59 vs LEM (tot 119, margin +1), W 81-76 vs AFST (tot 157, margin +5), L 57-74 vs DSU (tot 131, margin -17), W 91-82 vs NIA (tot 173, margin +9) || Syracuse Orange (10-2): L5 avg total 139.8, avg margin +29.0; L10 avg total 146.8. L5: W 66-62 vs OU (tot 128, margin +4), W 81-57 vs COLG (tot 138, margin +24), W 91-51 vs MERC (tot 142, margin +40), W 104-47 vs CAN (tot 151, margin +57), W 80-60 vs PROV (tot 140, margin +20) Research only; not a lock. FanDuel -106 vs Pinnacle alt 142.5 o-102/u-120 (hold 5.04%); Pinnacle alt 142.5 o-102/u-120; Pinnacle no-vig fair chance 51.93%–52.08% (conservative 51.93%) = FD EV +0.92% to +1.20%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), Grok Bot price grade D (rubric 69.2): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 5.04% is above the 5% hold cap (B3), so it is tiered down. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Binghamton Bearcats (8-5): L5 avg total 145.2, avg margin -1.6; L10 avg total 143.5. L5: L 70-76 vs FDU (tot 146, margin -6), W 60-59 vs LEM (tot 119, margin +1), W 81-76 vs AFST (tot 157, margin +5), L 57-74 vs DSU (tot 131, margin -17), W 91-82 vs NIA (tot 173, margin +9) || Syracuse Orange (10-2): L5 avg total 139.8, avg margin +29.0; L10 avg total 146.8. L5: W 66-62 vs OU (tot 128, margin +4), W 81-57 vs COLG (tot 138, margin +24), W 91-51 vs MERC (tot 142, margin +40), W 104-47 vs CAN (tot 151, margin +57), W 80-60 vs PROV (tot 140, margin +20) Research only; not a lock. FanDuel -106 vs Pinnacle alt 142.5 o-102/u-120 (hold 5.04%); Pinnacle alt 142.5 o-102/u-120; Pinnacle no-vig fair chance 51.93%–52.08% (conservative 51.93%) = FD EV +0.92% to +1.20%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Grok Bot price grade D (WATCH tier)",
@@ -13695,8 +13453,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 4,
-          "tier": "WATCH",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
           "sport": "NBA",
           "startCT": "2026-12-22T18:10:00-06:00",
           "timeCT": "6:10 PM CT",
@@ -13715,7 +13473,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "WATCH (info only, not a pick), Grok Bot price grade D (rubric 59.4): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 7.01% is above the 5% hold cap (B3), so it is tiered down. Pinnacle prop hold 7.01% is above the 6% prop hold limit (B6). FanDuel moved against this side, which dropped it a grade. The quant model disagrees with the market on EV. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Jamison Battle: hit in 13 of 27 season games, 4 of last 10, 1 of last 5. Last 10 PTS: [13, 9, 2, 6, 10, 14, 23, 7, 15, 10] Research only; not a lock. FanDuel -138 vs Pinnacle 8.5 o-125/u-106 (pinn hold 7.0%) (hold 7.01%); Pinnacle 8.5 o-125/u-106 (pinn hold 7.0%); Pinnacle no-vig fair chance 59.69%–59.89% (conservative 59.69%) = FD EV +2.94% to +3.29%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -136). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), Grok Bot price grade D (rubric 59.4): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 7.01% is above the 5% hold cap (B3), so it is tiered down. Pinnacle prop hold 7.01% is above the 6% prop hold limit (B6). FanDuel moved against this side, which dropped it a grade. The quant model disagrees with the market on EV. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Jamison Battle: hit in 13 of 27 season games, 4 of last 10, 1 of last 5. Last 10 PTS: [13, 9, 2, 6, 10, 14, 23, 7, 15, 10] Research only; not a lock. FanDuel -138 vs Pinnacle 8.5 o-125/u-106 (pinn hold 7.0%) (hold 7.01%); Pinnacle 8.5 o-125/u-106 (pinn hold 7.0%); Pinnacle no-vig fair chance 59.69%–59.89% (conservative 59.69%) = FD EV +2.94% to +3.29%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -136). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Grok Bot price grade D (WATCH tier)",
@@ -13726,8 +13484,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 5,
-          "tier": "WATCH",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
           "sport": "NBA",
           "startCT": "2026-12-22T21:40:00-06:00",
           "timeCT": "9:40 PM CT",
@@ -13746,7 +13504,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "WATCH (info only, not a pick), Grok Bot price grade D (rubric 53.0): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 6.83% is above the 5% hold cap (B3), so it is tiered down. Pinnacle prop hold 6.83% is above the 6% prop hold limit (B6). The quant model disagrees with the market on EV. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Santi Aldama: hit in 6 of 18 season games, 4 of last 10, 3 of last 5. Last 10 PTS: [3, 6, 17, 0, 5, 10, 3, 10, 23, 7] Research only; not a lock. FanDuel -188 vs Pinnacle 10.5 o-152/u+115 (pinn hold 6.8%) (hold 6.83%); Pinnacle 10.5 o-152/u+115 (pinn hold 6.8%); Pinnacle no-vig fair chance 66.12%–66.76% (conservative 66.12%) = FD EV +1.30% to +2.27%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -192). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), Grok Bot price grade D (rubric 53.0): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 6.83% is above the 5% hold cap (B3), so it is tiered down. Pinnacle prop hold 6.83% is above the 6% prop hold limit (B6). The quant model disagrees with the market on EV. Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Santi Aldama: hit in 6 of 18 season games, 4 of last 10, 3 of last 5. Last 10 PTS: [3, 6, 17, 0, 5, 10, 3, 10, 23, 7] Research only; not a lock. FanDuel -188 vs Pinnacle 10.5 o-152/u+115 (pinn hold 6.8%) (hold 6.83%); Pinnacle 10.5 o-152/u+115 (pinn hold 6.8%); Pinnacle no-vig fair chance 66.12%–66.76% (conservative 66.12%) = FD EV +1.30% to +2.27%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -192). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Grok Bot price grade D (WATCH tier)",
@@ -13757,8 +13515,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 6,
-          "tier": "WATCH",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
           "sport": "NBA",
           "startCT": "2026-12-22T21:40:00-06:00",
           "timeCT": "9:40 PM CT",
@@ -13777,7 +13535,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "WATCH (info only, not a pick), Grok Bot price grade D (rubric 66.4): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 6.88% is above the 5% hold cap (B3), so it is tiered down. Pinnacle prop hold 6.88% is above the 6% prop hold limit (B6). Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Zaccharie Risacher: hit in 19 of 31 season games, 5 of last 10, 1 of last 5. Last 10 PTS: [12, 10, 3, 6, 6, 3, 18, 13, 12, 15] Research only; not a lock. FanDuel -132 vs Pinnacle 10.5 o-128/u-103 (pinn hold 6.9%) (hold 6.88%); Pinnacle 10.5 o-128/u-103 (pinn hold 6.9%); Pinnacle no-vig fair chance 57.26%–57.53% (conservative 57.26%) = FD EV +0.64% to +1.11%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -136). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), Grok Bot price grade D (rubric 66.4): +EV at FanDuel vs Pinnacle no-vig but not price-cleared. Pinnacle hold 6.88% is above the 5% hold cap (B3), so it is tiered down. Pinnacle prop hold 6.88% is above the 6% prop hold limit (B6). Not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Zaccharie Risacher: hit in 19 of 31 season games, 5 of last 10, 1 of last 5. Last 10 PTS: [12, 10, 3, 6, 6, 3, 18, 13, 12, 15] Research only; not a lock. FanDuel -132 vs Pinnacle 10.5 o-128/u-103 (pinn hold 6.9%) (hold 6.88%); Pinnacle 10.5 o-128/u-103 (pinn hold 6.9%); Pinnacle no-vig fair chance 57.26%–57.53% (conservative 57.26%) = FD EV +0.64% to +1.11%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -136). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t1 midday 1:46 PM CT pull.",
           "booksAlign": true,
           "blockers": [
             "Grok Bot price grade D (WATCH tier)",
@@ -13787,11 +13545,11 @@ window.BET_BOARD_DATA = {
           "dualGrade": "D"
         }
       ],
-      "Dec 22 midday · morning picks update (no longer active)": [
+      "Archived · Dec 22 midday · morning picks update (no longer active) · settled, no longer active": [
         {
           "rank": 1,
-          "tier": "NO LONGER ACTIVE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · LOSS",
+          "gameState": "final",
           "sport": "NCAAB",
           "player": "Portland @ Long Beach State",
           "prop": "Long Beach State ML",
@@ -13808,7 +13566,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "Portland @ Long Beach State Long Beach State ML (morning C/C): FanDuel now -113, Pinnacle -119/+102, EV -1.37% — no longer +EV at FanDuel. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. Portland @ Long Beach State Long Beach State ML (morning C/C): FanDuel now -113, Pinnacle -119/+102, EV -1.37% — no longer +EV at FanDuel. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
           "booksAlign": false,
           "blockers": [
             "NO LONGER +EV at FanDuel"
@@ -13817,8 +13575,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 2,
-          "tier": "NO LONGER ACTIVE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · LOSS",
+          "gameState": "final",
           "sport": "NCAAB",
           "player": "Little Rock @ Memphis",
           "prop": "Little Rock +16.5",
@@ -13835,7 +13593,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "Little Rock @ Memphis Little Rock +16.5 (morning C/B): FanDuel now -102, Pinnacle home -16.5 -107 / away +16.5 -109, EV -0.54% — no longer +EV at FanDuel. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. Little Rock @ Memphis Little Rock +16.5 (morning C/B): FanDuel now -102, Pinnacle home -16.5 -107 / away +16.5 -109, EV -0.54% — no longer +EV at FanDuel. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
           "booksAlign": false,
           "blockers": [
             "NO LONGER +EV at FanDuel"
@@ -13844,8 +13602,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 3,
-          "tier": "NO LONGER ACTIVE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · WIN",
+          "gameState": "final",
           "sport": "NCAAB",
           "player": "American @ Pennsylvania",
           "prop": "Under 149.5",
@@ -13862,7 +13620,7 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "American @ Pennsylvania Under 149.5 (morning C/C): morning line no longer offered on FanDuel; now Under 150.5 -105, EV -2.38%. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. American @ Pennsylvania Under 149.5 (morning C/C): morning line no longer offered on FanDuel; now Under 150.5 -105, EV -2.38%. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
           "booksAlign": false,
           "blockers": [
             "Morning line no longer offered on FanDuel (line moved); game not started"
@@ -13871,8 +13629,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 4,
-          "tier": "NO LONGER ACTIVE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 22 · WIN",
+          "gameState": "final",
           "sport": "NCAAB",
           "player": "Morgan State @ VCU",
           "prop": "Over 151.5",
@@ -13889,18 +13647,331 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "Morgan State @ VCU Over 151.5 (morning D/C): morning line no longer offered on FanDuel; now Over 152.5 -115, EV -1.94%. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. Morgan State @ VCU Over 151.5 (morning D/C): morning line no longer offered on FanDuel; now Over 152.5 -115, EV -1.94%. Removed from the active board at the 1:46 PM CT midday re-scan. Research only; not a lock.",
           "booksAlign": false,
           "blockers": [
             "Morning line no longer offered on FanDuel (line moved); game not started"
           ],
           "dualGrade": "D/C"
         }
+      ],
+      "Archived · Dec 22 morning · CLEARED (A/B) · settled, no longer active": [],
+      "Archived · Dec 22 morning · GAUGE (C/C, C/B) · settled, no longer active": [
+        {
+          "rank": 1,
+          "tier": "ARCHIVED · Dec 22 · LOSS",
+          "gameState": "final",
+          "sport": "NCAAB",
+          "startCT": "2026-12-22T16:00:00-06:00",
+          "timeCT": "4:00 PM CT",
+          "player": "Portland @ Long Beach State",
+          "prop": "Long Beach State ML",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (conservative)",
+          "fair": "53.07%",
+          "evPct": 0.03,
+          "game": "Portland @ Long Beach State · 4:00 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. GAUGE (close call, not CLEARED), dual grade C/C: Grok Bot price grade C (rubric 60.3, GAUGE tier); Sports Scout news/veto C. Sports Scout C: No new injury news, but LBSU's primary point guard Yohann Sissoko (13.7 ppg in his 3 starts) has not played in the last 8 games, LBSU is 0 wins all-time vs Portland, and BangTheBook picks Portland ML. Injuries: Tip-Off Status, Covers and BangTheBook: no injuries reported for either team. LBSU notes: Sissoko, Kaleb Smith and Blake Bahr have missed extended/all season; ESPN box scores confirm all three DNP in the last 8 games (ongoing, already priced in). Portland: Vito Perkovic (backup big) day-to-day after missing nine games; O'Donnell back since Dec 10. Other notes (not counted as takes): BangTheBook (web): 'Winner pick: Portland Pilots' ML +100 (recorded Dec 21, 7:00 PM ET) - against; Dimers model (web): Long Beach State 54.4% win probability, predicted LBSU 74-72 - for (model, not a handicapper take); YouTube unchecked (bot-check block). X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Long Beach State (4-7, 3-2 L5: W 65-64, W 80-68, W 91-84, L 71-80, L 54-78; avg margin -2.6 L5) hosts Portland (6-8, 2-3 L5: W 66-60, W 88-79, L 72-89, L 68-75, L 59-63; avg margin -2.6 L5). Pinnacle hold 3.94% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -113 vs Pinnacle -123/+105 (hold 3.94%); exact Pinnacle moneyline; Pinnacle no-vig fair chance 53.07%–53.25% (conservative 53.07%) = FD EV +0.03% to +0.37%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -115). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
+          "booksAlign": true,
+          "blockers": [
+            "Grok Bot price grade C (GAUGE tier); Sports Scout news/veto C"
+          ],
+          "dualGrade": "C/C"
+        },
+        {
+          "rank": 2,
+          "tier": "ARCHIVED · Dec 22 · LOSS",
+          "gameState": "final",
+          "sport": "NCAAB",
+          "startCT": "2026-12-22T19:00:00-06:00",
+          "timeCT": "7:00 PM CT",
+          "player": "Little Rock @ Memphis",
+          "prop": "Little Rock +16.5",
+          "odds": "-102",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (conservative)",
+          "fair": "50.67%",
+          "evPct": 0.34,
+          "game": "Little Rock @ Memphis · 7:00 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. GAUGE (close call, not CLEARED), dual grade C/B: Grok Bot price grade C (rubric 63.4, GAUGE tier); Sports Scout news/veto B. Sports Scout B: No Little Rock injuries reported, Little Rock stayed within 16.5 in all of its last 5 (lost by 14, 11, 6, won by 15, lost by 12), and Memphis has lost 3 straight and won by 17+ only once in its last 5; no takes against found on X (YouTube unchecked). Injuries: Little Rock: Covers and BangTheBook list no injuries. Memphis: Nemanja Popovic (F) out, Achilles (Covers; DNP Dec 12 and Dec 17 per ESPN box). Maxim Logue listed questionable (concussion) on Tip-Off Status from a Dec 12 Action Network note, but he started and played 20 min at Texas Dec 17, so likely stale. Other notes (not counted as takes): BangTheBook (web): Memphis ML -2100 winner pick; says Memphis 'should win by a comfortable margin' - mild lean against the +16.5, not a spread pick; Dimers model (web): Little Rock +16.5 cover 50.4% - neutral; YouTube unchecked (bot-check block). X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): Little Rock (5-8, 1-4 L5, avg margin -5.6 L5; lost by 14, 11, 6, 12 in L4 losses — covered +16.5 in all 5 L5 games) visits Memphis (7-5, 1-4 L5, avg margin -2.8 L5; only 1 win by 17+ in L5: W 83-57). Pinnacle hold 3.83% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -102 vs Pinnacle home -16.5 -105 / away +16.5 -111 (hold 3.83%); exact Pinnacle line +16.5; Pinnacle no-vig fair chance 50.67%–50.71% (conservative 50.67%) = FD EV +0.34% to +0.42%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
+          "booksAlign": true,
+          "blockers": [
+            "Grok Bot price grade C (GAUGE tier); Sports Scout news/veto B"
+          ],
+          "dualGrade": "C/B"
+        },
+        {
+          "rank": 3,
+          "tier": "ARCHIVED · Dec 22 · WIN",
+          "gameState": "final",
+          "sport": "NCAAB",
+          "startCT": "2026-12-22T17:00:00-06:00",
+          "timeCT": "5:00 PM CT",
+          "player": "American @ Pennsylvania",
+          "prop": "Under 149.5",
+          "odds": "-105",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (conservative)",
+          "fair": "51.99%",
+          "evPct": 1.51,
+          "game": "American @ Pennsylvania · 5:00 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. GAUGE (close call, not CLEARED), dual grade C/C: Grok Bot price grade C (rubric 75.1, GAUGE tier); Sports Scout news/veto C. Sports Scout C: Penn's games went over 149.5 in 4 of its last 5 (L5 avg total 159.2), and Penn got guard Sir Mohammed (13.8 ppg) back on Dec 19; American's recent low totals (under in 3 of L5) and an iHeart under lean the other way. Injuries: Tip-Off Status: no injuries reported for either team. Penn: Sir Mohammed returned Dec 19 after missing nine games (13 pts, 9 ast vs Monmouth); AJ Levine returned Dec 5 from ankle. American: Carson McDonald returned Dec 9 after ACL. Other notes (not counted as takes): iHeart predictions (web): 'Pick OU: Under (148.5)', prediction Penn 76-72 American - for; Dimers model (web): Over 149.5 50.3% - neutral/slight against; YouTube unchecked (bot-check block). X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): American (7-6, 2-3 L5) avg total 145.0 L5 / 140.2 L10 (under 149.5 in 3 of L5: 139, 170, 144, 155, 117). Penn (9-4, 5-0 L5) avg total 159.2 L5 / 153.6 L10 (under 149.5 in 1 of L5: 151, 174, 182, 157, 132). Pinnacle 149.5 hold 5.69% is above the 5% main-market hold cap (B3; B4 tiers down holds of 4–5%), which dropped this pick from B to C. Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -105 vs Pinnacle alt 149.5 o-103/u-122 (hold 5.69%); exact Pinnacle alt total 149.5; Pinnacle no-vig fair chance 51.99%–52.17% (conservative 51.99%) = FD EV +1.51% to +1.85%, all 5 de-vig methods +EV. FanDuel moved toward this side (previous -110). Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
+          "booksAlign": true,
+          "blockers": [
+            "Grok Bot price grade C (GAUGE tier); Sports Scout news/veto C",
+            "Pinnacle hold 5.69% above the 5% cap (B3)"
+          ],
+          "dualGrade": "C/C"
+        }
+      ],
+      "Archived · Dec 22 morning · WATCH (info only, D/C) · settled, no longer active": [
+        {
+          "rank": 1,
+          "tier": "ARCHIVED · Dec 22 · WIN",
+          "gameState": "final",
+          "sport": "NCAAB",
+          "startCT": "2026-12-22T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Morgan State @ VCU",
+          "prop": "Over 151.5",
+          "odds": "-115",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (conservative)",
+          "fair": "54.74%",
+          "evPct": 2.35,
+          "game": "Morgan State @ VCU · 6:00 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), dual grade D/C: Grok Bot price grade D (rubric 63.5, WATCH tier); Sports Scout news/veto C. Sports Scout C: High-EV WATCH: no injuries reported, but recent totals are mixed (VCU over 151.5 in 3 of L5 incl. a 105; Morgan State in 2 of L5), Morgan State has lost 8 straight and averages 65.9 ppg, and the market total is 153.5 at DK/Pinnacle. Injuries: Tip-Off Status, Covers and DRatings: no injuries reported for Morgan State or VCU. Morgan State leading scorer Alfred Worrell Jr. (18.8 ppg) started Dec 19 but played 16 min and went 0-10 (no injury reported). Other notes (not counted as takes): YouTube unchecked (bot-check block); no web total picks found for this game. X send-it list: 0 for / 0 against. Recent form (B23, streaks are context only, not the edge): VCU (9-3, 4-1 L5, avg margin +20.8) avg total 147.6 L5 / 149.5 L10 (over 151.5 in 3 of L5: 148, 156, 153, 105, 176). Morgan State (4-9, 0-5 L5, avg margin -24.6) avg total 149.4 L5 / 147.4 L10 (over 151.5 in 2 of L5: 146, 140, 157, 146, 158). Pinnacle hold 4.76% is under the 5% cap (B3) but in the 4–5% band that tiers a pick down one grade (B4). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -115 vs Pinnacle 153.5 o-109/u-111 (hold 4.76%); shifted line; fair projected from Pinnacle main total 153.5; Pinnacle no-vig fair chance 54.74%–54.76% (conservative 54.74%) = FD EV +2.35% to +2.38%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -110), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull. Fair chance is a projection from a different Pinnacle line, not an exact-line comparison.",
+          "booksAlign": true,
+          "blockers": [
+            "Grok Bot price grade D (WATCH tier): FanDuel moved against, -110 to -115",
+            "info only, excluded from pick counts"
+          ],
+          "dualGrade": "D/C"
+        }
+      ],
+      "Archived · Dec 22 morning · near-misses (other WATCH, not checked by Sports Scout) · settled, no longer active": [
+        {
+          "rank": 1,
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
+          "sport": "NCAAB",
+          "startCT": "2026-12-22T18:00:00-06:00",
+          "timeCT": "6:00 PM CT",
+          "player": "Fairleigh Dickinson @ Indiana",
+          "prop": "Fairleigh Dickinson +36.5",
+          "odds": "-114",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (conservative)",
+          "fair": "53.83%",
+          "evPct": 1.06,
+          "game": "Fairleigh Dickinson @ Indiana · 6:00 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), dual grade D: Grok Bot price grade D (rubric 50.6, WATCH tier); not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Fairleigh Dickinson (8-5, 3-2 L5, avg margin -5.0; lost by 42 once at 57-99, covered +36.5 in 4 of L5) visits unbeaten Indiana (13-0, 5-0 L5, avg margin +20.8; biggest L5 win was +35, 92-57). Pinnacle hold 4.64% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -114 vs Pinnacle alt home -36.5 +107 / away +36.5 -129 (hold 4.64%); Pinnacle alt line +36.5; Pinnacle no-vig fair chance 53.83%–54.10% (conservative 53.83%) = FD EV +1.06% to +1.56%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -106), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
+          "booksAlign": true,
+          "blockers": [
+            "Grok Bot price grade D (WATCH tier): FanDuel moved against",
+            "not checked by Sports Scout",
+            "info only"
+          ],
+          "dualGrade": "D"
+        },
+        {
+          "rank": 2,
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
+          "sport": "NCAAB",
+          "startCT": "2026-12-22T17:00:00-06:00",
+          "timeCT": "5:00 PM CT",
+          "player": "Oakland @ Michigan State",
+          "prop": "Oakland +26.5",
+          "odds": "-110",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (conservative)",
+          "fair": "52.82%",
+          "evPct": 0.84,
+          "game": "Oakland @ Michigan State · 5:00 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), dual grade D: Grok Bot price grade D (rubric 48.4, WATCH tier); not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Oakland (1-12, 0-5 L5, avg margin -14.2; lost by 31, 9, 3, 27, 1 — covered +26.5 in 3 of L5) visits Michigan State (11-1, 5-0 L5, avg margin +12.8; biggest L5 win was +28, 83-55). Pinnacle hold 4.42% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -110 vs Pinnacle alt home -26.5 +103 / away +26.5 -123 (hold 4.42%); Pinnacle alt line +26.5; Pinnacle no-vig fair chance 52.82%–53.01% (conservative 52.82%) = FD EV +0.84% to +1.20%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -104), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
+          "booksAlign": true,
+          "blockers": [
+            "Grok Bot price grade D (WATCH tier): FanDuel moved against",
+            "not checked by Sports Scout",
+            "info only"
+          ],
+          "dualGrade": "D"
+        },
+        {
+          "rank": 3,
+          "tier": "ARCHIVED · Dec 22 · settled",
+          "gameState": "final",
+          "sport": "NCAAB",
+          "startCT": "2026-12-22T17:00:00-06:00",
+          "timeCT": "5:00 PM CT",
+          "player": "Indiana State @ Kansas",
+          "prop": "Indiana State +32.5",
+          "odds": "-115",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig (conservative)",
+          "fair": "53.87%",
+          "evPct": 0.71,
+          "game": "Indiana State @ Kansas · 5:00 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "ARCHIVED Dec 22 board, settled from ESPN finals; no longer active. WATCH (info only, not a pick), dual grade D: Grok Bot price grade D (rubric 47.1, WATCH tier); not checked by Sports Scout. Recent form (B23, streaks are context only, not the edge): Indiana State +32.5 at Kansas; FD moved against (-108 to -115). Pinnacle hold 4.22% is under the 5% main-market hold cap (B3). Different games from the other listed picks, so the same-game correlation caution (B32) does not apply. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Research only; not a lock. FanDuel -115 vs Pinnacle alt home -32.5 +108 / away +32.5 -128 (hold 4.22%); Pinnacle alt line +32.5; Pinnacle no-vig fair chance 53.87%–54.11% (conservative 53.87%) = FD EV +0.71% to +1.17%, all 5 de-vig methods +EV. FanDuel moved against this side (previous -108), so the line-move check dropped it one grade. Principles: FanDuel must be +EV vs the Pinnacle no-vig fair price (B1, the FanDuel price-edge gate), fair price from the sharp Pinnacle market (B2, sharp benchmark), all 5 de-vig methods agree it is +EV, one side per game (R15), −200 odds cap (R16). t0 8:40 AM CT pull.",
+          "booksAlign": true,
+          "blockers": [
+            "Grok Bot price grade D (WATCH tier): FanDuel moved against",
+            "not checked by Sports Scout",
+            "info only"
+          ],
+          "dualGrade": "D"
+        }
+      ],
+      "Dec 24 · CLEARED (0)": [],
+      "Dec 24 · GAUGE (0)": [],
+      "Dec 24 · WATCH · info only (not picks; Sports Scout news check pending)": [
+        {
+          "rank": 1,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NFL",
+          "startCT": "2026-12-24T19:15:00-06:00",
+          "timeCT": "7:15 PM CT",
+          "player": "Tanner McKee",
+          "prop": "Tanner McKee Under 8.5 rushing yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "55.6%",
+          "evPct": 4.85,
+          "game": "Houston Texans @ Philadelphia Eagles · 7:15 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "WATCH · info only, not counted as a pick. Price grade D. Not cleared because of rule B6: Pinnacle's built-in margin (hold) on this prop is 6.3%, above the 6% prop limit, and no prop model of ours backs it (a prop from a market with 6%+ hold fails unless a model probability exists). Pinnacle hold 6.3% is also above the 5% hold cap (B3, a market with more than 5% hold fails). FanDuel line 8.5 is shifted from Pinnacle 7.5. He went under in 3 of 5 games, but the two misses were 20 and 25 yards, so one scramble can beat it. Stays +EV down to about -125. Injury: Active; expected Eagles starting QB (Milton on IR). ESPN NFL injuries, pulled 9:04 and 9:35 AM CT. Sports Scout news check: pending. Research only; no bets placed. WATCH · info only, not a pick. FanDuel -113 at 9:02 and 9:34 AM CT (flat). Pinnacle 7.5 o-108/u-119 (pinn hold 6.3%); Pinnacle no-vig fair chance 55.6% (fair price -125), FD EV +4.85% to +5.06% across the 5 de-vig methods. Recent form (B23, streaks are context only, not the edge): Rush yds 2026 (5 games): 20, 0, 25, 1, 0 -> under 8.5 in 3/5. Starts (WSH 11/2, DAL 10/27, CAR 10/18): 25, 1, 0 -> 2/3 under. Small sample.",
+          "booksAlign": true,
+          "blockers": [
+            "B6: Pinnacle prop margin above 6%, no prop model of ours",
+            "Sports Scout news check pending",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D / news check pending"
+        },
+        {
+          "rank": 2,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NFL",
+          "startCT": "2026-12-24T19:15:00-06:00",
+          "timeCT": "7:15 PM CT",
+          "player": "Xavier Hutchinson",
+          "prop": "Xavier Hutchinson Under 30.5 receiving yards",
+          "odds": "-113",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "54.0%",
+          "evPct": 1.8,
+          "game": "Houston Texans @ Philadelphia Eagles · 7:15 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "WATCH · info only, not counted as a pick. Price grade D. Not cleared because of rule B6: Pinnacle's built-in margin (hold) on this prop is 6.1%, above the 6% prop limit, and no prop model of ours backs it (a prop from a market with 6%+ hold fails unless a model probability exists). Pinnacle hold 6.1% is also above the 5% hold cap (B3, a market with more than 5% hold fails). FanDuel line 30.5 is shifted from Pinnacle 28.5. Under in 6 of 14 games this season. Stays +EV down to about -117. Injury: Active (hip, full practice Tuesday). ESPN, 9:04/9:35 AM CT. Sports Scout news check: pending. Research only; no bets placed. WATCH · info only, not a pick. FanDuel -113 at 9:02 and 9:34 AM CT (flat). Pinnacle 28.5 o-114/u-112 (pinn hold 6.1%); Pinnacle no-vig fair chance 54.0% (fair price -118), FD EV +1.80% to +1.83% across the 5 de-vig methods. Recent form (B23, streaks are context only, not the edge): Rec yds last 10: 24, 47, 83, 11, 13, 58, 29, 17, 10, 65 -> under 30.5 in 6/10 (season 6/14).",
+          "booksAlign": true,
+          "blockers": [
+            "B6: Pinnacle prop margin above 6%, no prop model of ours",
+            "Sports Scout news check pending",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D / news check pending"
+        }
+      ],
+      "Dec 24 · no play qualified (board note)": [
+        {
+          "rank": 1,
+          "tier": "NO PLAY QUALIFIED",
+          "gameState": "pre",
+          "sport": "NFL",
+          "player": "Thu Dec 24 slate (3 games)",
+          "prop": "No play qualified today: 0 CLEARED, 0 GAUGE",
+          "odds": "—",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "n/a",
+          "evPct": null,
+          "game": "Wyoming @ Tulane 1:30 PM CT · San Diego State @ UNLV 6:00 PM CT · Texans @ Eagles 7:15 PM CT",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [],
+          "passCount": null,
+          "failCount": null,
+          "rationale": "No play qualified today (Thu Dec 24): 0 CLEARED and 0 GAUGE. Only three games: Wyoming @ Tulane 1:30 PM CT, San Diego State @ UNLV 6:00 PM CT, Houston Texans @ Philadelphia Eagles 7:15 PM CT. Every moneyline, spread and main total on those games was a bad price at FanDuel against the Pinnacle no-vig fair price at the 9:34 AM CT pull. No parlay is offered, because no leg passed on its own. Research only; no bets placed.",
+          "booksAlign": false,
+          "blockers": [
+            "No moneyline, spread or total was +EV at FanDuel at 9:34 AM CT"
+          ],
+          "dualGrade": null
+        }
       ]
     },
-    "updatedAtLabel": "Tue Dec 22, 2:02 PM CT (midday)",
+    "updatedAtLabel": "Thu Dec 24, 9:39 AM CT",
     "engine": "Pin-cal 50k MC + form/matchup 50k MC + Kalshi after-fee + safest 80% rungs + 10-book gates (BOOKS-RULES-v2)",
-    "note": "Tue Dec 22 midday re-scan (FanDuel vs Pinnacle no-vig, 5 de-vig methods, t1 1:46 PM CT; Sports Scout news/veto grades 2:02 PM CT). Dual grade = Grok Bot price grade / Sports Scout news-veto. 0 CLEARED. 1 GAUGE: Presbyterian @ Wake Forest Presbyterian +18.5 (FD -102, 3:00 PM CT), dual grade A/C: price A, Pinnacle -100/-116 (3.70% hold), fair 51.79%, EV +2.56% to +2.75%; Sports Scout C: rosters healthy and Presbyterian stayed within 18.5 in all of its last 5, with takes for from Pump Fake Pod and Tdog Sports Picks, but blowout risk since Wake Forest is 7-0 at home by an average of 26.6, and Presbyterian is 1-6 on the road. WATCH / demoted: Marist @ Cincinnati Over 132.5 (FD -110, 6:00 PM CT), dual grade B/D: price B, EV +2.14% to +2.17%; Sports Scout D red flag: Marist went over 132.5 in only 2 of 11 games this season, and two credible Under takes (Action Network's Kyle Hunter and Pump Fake Pod). Morning Dec 22 NCAAB picks are no longer active: Portland @ Long Beach State Long Beach State ML (morning C/C): FanDuel now -113, Pinnacle -119/+102, EV -1.37% — no longer +EV at FanDuel; Little Rock @ Memphis Little Rock +16.5 (morning C/B): FanDuel now -102, Pinnacle home -16.5 -107 / away +16.5 -109, EV -0.54% — no longer +EV at FanDuel; American @ Pennsylvania Under 149.5 (morning C/C): morning line no longer offered on FanDuel; now Under 150.5 -105, EV -2.38%; Morgan State @ VCU Over 151.5 (morning D/C): morning line no longer offered on FanDuel; now Over 152.5 -115, EV -1.94%. Midday best parlay priced at the scan: Presbyterian +18.5 + Marist/Cincinnati Over 132.5 at about +278 (27.71% fair, +4.76% EV), but the Over was demoted by Sports Scout D, so no parlay is published. Sports Scout midday: YouTube was reachable again; 14 same-day college basketball videos had captions read (others hit HTTP 429). X send-it list: 327 posts from 8:48 AM to ~1:51 PM CT, 146 images OCR; no firm singles on either game. Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Principles: FanDuel +EV vs Pinnacle no-vig (B1), sharp Pinnacle benchmark (B2), Pinnacle hold under 5% (B3), 4–5% hold tiers down (B4), prop hold limit 6% (B6), streaks are context only (B23), −200 odds cap (R16), one side per game (R15). Track record through Dec 21 (unchanged): CLEARED 11-3, 1 void, 78.6% (+8.63u); GAUGE 81-80, 1 void (-3.14u). Research only; not a lock. Older groups (Dec 22 morning and earlier) kept below for reference. | 0 CLEARED today. Tue Dec 22 price-led pass (FanDuel vs Pinnacle no-vig, 5 de-vig methods, t0 8:40 AM CT; Sports Scout news/veto grades 8:57 AM CT). Dual grade = Grok Bot price grade / Sports Scout news-veto. 3 GAUGE: Portland @ Long Beach State Long Beach State ML (-113, C/C), Little Rock @ Memphis Little Rock +16.5 (-102, C/B), American @ Pennsylvania Under 149.5 (-105, C/C). WATCH (info only): Morgan State @ VCU Over 151.5 (-115, D/C). Other WATCH near-misses listed separately. No parlay is published as CLEARED today (0 CLEARED). Phase 1 priced the 3 GAUGE legs as a 3-leg parlay at about +629 (13.98% fair vs 13.72% implied, +1.89% EV), but those legs are GAUGE, not CLEARED, so it is not a recommendation. Prices are from the 8:40 AM CT pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Older groups (Dec 21 and earlier) kept below for reference. Research only; not a lock. | Mon Dec 21 price-led pass (FanDuel vs Pinnacle no-vig, 5 de-vig methods, t0 ~11:46-11:47 AM CT; Sports Scout news/veto grades 12:10 PM CT). Dual grade = Grok Bot rubric / Sports Scout news-veto. 1 CLEARED: Patrick Mahomes 5+ rushing yards -138 (A/B). 4 GAUGE (Sports Scout C): Over 137.5 (-110, B/C), Xavier Worthy 10+ receiving yards (-168, A/C), Kenneth Walker III 4+ receptions (+194, A/C), Eli Raridon Under 18.5 receiving yards (-113, B/C). 2 price-cleared props graded Sports Scout D are listed separately as vetoed / not recommended: Dylan Harper Under 4.5 rebounds (+124, B/D), Emmett Johnson 10+ rushing yards (-198, B/D). Borderline Section B (not checked by Sports Scout) is listed under near-misses. No parlay is published as CLEARED today (only one leg cleared the dual grade). Same-game correlation (B32, correlated same-game caution): four of today's listed picks are in Patriots @ Chiefs (Mahomes 5+ rush yds CLEARED; Worthy 10+ rec yds, Walker 4+ rec and Raridon Under 18.5 rec yds GAUGE), so do not treat them as independent parlay legs. Grades were made before inactives; NFL inactives for Patriots @ Chiefs (7:15 PM CT) come out around 5:45 PM CT. Verify the FanDuel price before kickoff. Older groups (Dec 20 and earlier) kept below for reference. Research only; not a lock. | Sun Dec 20: FanDuel vs Pinnacle no-vig, 5 de-vig methods, t0 10:15-10:16 AM CT; Sports Scout news/veto grades ~10:35 AM CT. 4 CLEARED NFL props: Marvin Harrison Jr. 4+ rec +198 (A/B), Pat Bryant Over 43.5 rec yds -113 (A/B), Germie Bernard 15+ rec yds -166 (B/B), Xavier Hutchinson 4+ rec +148 (B/B). All four fair chances are projections from a different Pinnacle line. No moneyline, spread or total cleared. 25 GAUGE: 16 price-cleared NFL props downgraded by Sports Scout C + 9 borderline C (3 NCAAB lines, 6 NBA props with Pinnacle hold above 6%; Section B not checked by Sports Scout). 4 price-cleared props graded Sports Scout D are listed separately as not recommended. No parlay is published as CLEARED today: the price-only parlay builds include Sports Scout C or D legs. Same-game correlation (B32): CLEARED Marvin Harrison Jr. 4+ rec and CLEARED Xavier Hutchinson 4+ rec are both in Jaguars @ Texans; do not treat them as independent parlay legs. Grades were made before inactives; inactives for the 12:01 PM CT games are due around 11:30 AM CT. Older groups (Dec 19 and earlier) kept below for reference. Research only; not a lock. | Sat Dec 19: FanDuel vs Pinnacle no-vig, 5 de-vig methods, 10k MC. 2 CLEARED (B/B): Utah ML -188, Keon Coleman 15+ rec yds -140 (Coleman tiered from A to B for 5.7% Pinnacle prop hold). 2-leg CLEARED parlay (separate games, rho = 0): Utah ML (FD -188, fair 66.35%) + Keon Coleman 15+ rec yds (FD -140, fair 61.0%). FanDuel parlay +163; fair hit 40.5% (fair +147); EV about +6.3%. Research only; no bets placed. 15 GAUGE: 7 price-cleared picks downgraded by Sports Scout news/veto C (Utah -4.5, Creighton -5.5, Hull TT Under 0.5, Hull @ Man City BTTS No, Ertz Under 11.5 rec yds, Ty Johnson 3+ rec, James Cook 3+ rec) + 8 borderline C. Older groups kept below for reference. Research only; no bets placed. | Fri Dec 18: FanDuel vs Pinnacle no-vig, 5 de-vig methods, 10k MC. 3 CLEARED (B/B): NYI @ VGK Under 6.5, Diabaté 10+ pts, Sensabaugh 10+ pts. 5 GAUGE. Older groups kept below for reference. Research only; no bets placed. | Thu Dec 17: FanDuel vs Pinnacle no-vig, 5 de-vig methods, 10k MC. 0 CLEARED; Kaelon Black U32.5 GAUGE B/C. Older groups kept below for reference. Research only; no bets placed. | NBA Wed Dec 16: FanDuel price vs Pinnacle no-vig fair (re-priced 1:08 PM CT), 5 de-vig methods, NBA minutes model v2 (check only, market 90%), 10k MC. Price-cleared rows are rubric B and pending the Sports Scout news/veto letter. Older Dec 2 groups kept below for reference. Research only; no bets placed. | NBA Wednesday Dec 2 — 11 games. FanDuel price, Pinnacle no-vig fair (exact line or Pin-cal), 50,000-trial MC, form MC, Kalshi after-fee EV and safest 80%+ rungs. Top 25 ranked by de-vigged hit chance among props with at least one firm capper single; book-only filler is labelled. NFL MNF and CFB tabs are unchanged. No bet is a lock. Research only; no bets placed. | PROPS-ONLY SAFEST RUNGS updated Wed Dec 2, 3:15 PM CT: prices for these two groups re-pulled 3:10 PM CT (FanDuel alt ladders, Pinnacle no-vig, Kalshi after fee); official NBA injury report 4:00 PM ET/3:00 PM CT (MIN filed, LAC still pending). The NBA Top 25 keeps its 10:16 AM CT prices. 20 safest rungs = easier alt lines with conservative fair ≥80% and L10 ≥70%, ranked by fair hit chance; 10 best-value props = closest to break-even at FanDuel or Kalshi after fee. 0 CLEARED — every row is GAUGE; 80%+ rungs at heavy juice are −EV. Questionable/unfiled players dropped. No lock. Research only; no bets placed.",
+    "note": "Thu Dec 24 sports board (FanDuel vs Pinnacle no-vig, 5 de-vig methods; prices as of 9:34 AM CT). No play qualified today: 0 CLEARED and 0 GAUGE. Games: Wyoming @ Tulane 1:30 PM CT, San Diego State @ UNLV 6:00 PM CT, Houston Texans @ Philadelphia Eagles 7:15 PM CT. Every moneyline, spread and main total was a bad price at FanDuel against the Pinnacle no-vig fair price. No parlay is offered, because no leg passed on its own. WATCH · info only (not picks, Sports Scout news check pending): Tanner McKee Under 8.5 rushing yards, Texans @ Eagles (FanDuel -113, Pinnacle fair 55.6%, EV +4.85%, under in 3 of 5 games); Xavier Hutchinson Under 30.5 receiving yards, Texans @ Eagles (FanDuel -113, Pinnacle fair 54.0%, EV about +1.8%, under in 6 of 14 games). Neither is cleared because of rule B6: Pinnacle's built-in margin on these props is above 6% (6.3% and 6.1%) and no prop model of ours backs them. Prices are from the 9:34 AM CT pull; FanDuel lines can move before kickoff. Verify the FanDuel price before betting. Principles: FanDuel +EV vs Pinnacle no-vig (B1, a pick must be +EV at the price you can actually bet), sharp Pinnacle benchmark (B2, fair chance comes from Pinnacle with the vig removed), Pinnacle hold under 5% (B3, a market with more than 5% hold fails), prop hold limit 6% (B6, a prop from a market with 6%+ hold fails unless a model probability exists), streaks are context only (B23). Dec 22 picks are archived below and are no longer active. Track record through Dec 22: CLEARED 11-3, 1 void, 78.6% (+8.63u); GAUGE 83-82, 1 void (-3.20u). Dec 22 GAUGE went 2-2: Long Beach State ML lost, Little Rock +16.5 lost, American @ Penn Under 149.5 won, Presbyterian +18.5 won. Atlas's Dec 22 ~+229 NBA prop parlay (Sarr 10+ pts, Robinson 10+ pts, Podziemski 15+ pts) won, +2.29u; it was price-only, never graded by Sports Scout, and is logged separately, outside CLEARED. Research only; no bets placed. Older groups (Dec 22 and earlier) are archived below for reference.",
     "noEdgeNote": "0 CLEARED if no card beat both the source floors and the 10-book price gates at the observed FanDuel / Kalshi prices.",
     "emptyText": {
       "CFB": "No CFB player-prop board yet.",
@@ -14082,23 +14153,29 @@ window.BET_BOARD_DATA = {
     ]
   },
   "lastResults": {
-    "title": "Monday's results (Dec 21)",
+    "title": "Tuesday's results (Dec 22)",
     "sub": "Graded from ESPN finals · flat 1u at the saved FanDuel price (research only)",
     "items": [
       {
-        "label": "CLEARED: Patrick Mahomes 5+ rushing yards WIN",
-        "result": "win",
-        "units": 0.725,
-        "meta": "1-0 · +0.72u"
+        "label": "GAUGE: 2-2: Long Beach State ML -113 LOSS, Little Rock +16.5 -102 LOSS, American @ Penn Under 149.5 -105 WIN, Presbyterian +18.5 -102 WIN",
+        "result": "loss",
+        "units": -0.07,
+        "meta": "2-2 · -0.07u"
       },
       {
-        "label": "GAUGE: 2-2 (-0.50u): Xavier Worthy 10+ receiving yards WIN, Kenneth Walker III 4+ receptions LOSS, Eli Raridon Under 18.5 receiving yards LOSS, California Baptist @ Purdue Over 137.5 WIN",
-        "result": "loss",
-        "units": -0.5,
-        "meta": "2-2 · -0.50u"
+        "label": "Atlas's ~+229 NBA prop parlay (price-only, not CLEARED): Sarr 10+ pts WIN, Robinson 10+ pts WIN, Podziemski 15+ pts WIN",
+        "result": "win",
+        "units": 2.29,
+        "meta": "WIN · +2.29u"
+      },
+      {
+        "label": "WATCH · info only: Morgan State @ VCU Over 151.5 WIN, Marist @ Cincinnati Over 132.5 LOSS",
+        "result": "win",
+        "units": -0.13,
+        "meta": "1-1 · info only"
       }
     ],
-    "note": "Dec 21 CLEARED went 1-0 (+0.72u); Dec 21 GAUGE went 2-2 (-0.50u); Dec 21 combined 3-2 (+0.23u). Track record through Dec 21: CLEARED 11-3, 1 void, 78.6% (+8.63u); GAUGE 81-80, 1 void (-3.14u); non-WATCH 188-180 (+5.95u); parlays 3-5 (+2.87u). CLV headline sample 0 (no closing prices captured yet). No bets placed."
+    "note": "Track record through Dec 22: CLEARED 11-3, 1 void, 78.6% (+8.63u); GAUGE 83-82, 1 void (-3.20u). Dec 22 GAUGE went 2-2: Long Beach State ML lost, Little Rock +16.5 lost, American @ Penn Under 149.5 won, Presbyterian +18.5 won. Atlas's Dec 22 ~+229 NBA prop parlay (Sarr 10+ pts, Robinson 10+ pts, Podziemski 15+ pts) won, +2.29u; it was price-only, never graded by Sports Scout, and is logged separately, outside CLEARED. No bets placed."
   },
   "spotlight": null,
   "oversNearMiss": {
@@ -14831,7 +14908,7 @@ window.BET_BOARD_DATA = {
     },
     "noMc": true
   },
-  "earlyLookNote": "Prices are from the 1:46 PM CT midday pull; FanDuel lines can move before tip. Verify the FanDuel price before betting. Non-conference college games have no official availability reports, so lineups are not confirmed before tip. Morning Dec 22 NCAAB picks are no longer active: Portland @ Long Beach State Long Beach State ML (morning C/C): FanDuel now -113, Pinnacle -119/+102, EV -1.37% — no longer +EV at FanDuel; Little Rock @ Memphis Little Rock +16.5 (morning C/B): FanDuel now -102, Pinnacle home -16.5 -107 / away +16.5 -109, EV -0.54% — no longer +EV at FanDuel; American @ Pennsylvania Under 149.5 (morning C/C): morning line no longer offered on FanDuel; now Under 150.5 -105, EV -2.38%; Morgan State @ VCU Over 151.5 (morning D/C): morning line no longer offered on FanDuel; now Over 152.5 -115, EV -1.94%.",
+  "earlyLookNote": "Prices are from the 9:34 AM CT pull; FanDuel lines can move before kickoff. Verify the FanDuel price before betting. Dec 22 picks are archived and no longer active.",
   "normalized_rows": [
     {
       "game_id": "nfl-2026-11-22-minsf",
