@@ -449,3 +449,90 @@ a{color:var(--accent-ink)}
 .pb-custom-boost input{width:64px;padding:6px 8px;border:1px solid var(--hair);border-radius:10px;background:var(--card);color:var(--text);font:500 13px/1 var(--font)}
 .pb-slip-stats-boost{margin-top:10px;padding-top:10px;border-top:1px dashed var(--hair)}
 .pb-corr-note{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+
+/* ADDITION (Dec 28, 2026, Phase 3): mobile board tables become stacked cards (<= 768px), zero horizontal page scroll */
+@media (max-width: 768px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  .app, .main, #board-view, #board-content, #normalized-board, .page-view, .page, .track-record { max-width: 100%; min-width: 0; }
+  img, svg, video, canvas { max-width: 100%; }
+  .n3-table-scroll { max-height: none; border: 0; background: transparent; overflow: visible; max-width: 100%; }
+  .n3-table, .n3-view-table .n3-table, .n3-view-cards .n3-table { min-width: 0 !important; width: 100%; display: block; }
+  .n3-table thead { display: none; }
+  .n3-table tbody, .n3-table .n3-lane-heading, .n3-table .n3-lane-heading th, .n3-table .n3-price-group, .n3-table .n3-price-group th { display: block; }
+  .n3-table .n3-price-group th, .n3-table .n3-lane-heading th { white-space: normal; }
+  .n3-table tr[data-row-id] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--card); border: 1px solid var(--hair); border-radius: var(--r); padding: 12px; margin: 0 0 12px; gap: 12px 8px; }
+  .n3-table td { display: block; padding: 0; border: 0; min-width: 0; overflow-wrap: anywhere; }
+  .n3-table td::before { display: block; content: attr(data-label); color: var(--muted); font-size: 10px; font-weight: 600; margin-bottom: 4px; }
+  .n3-table td[data-label="Pick"], .n3-table td[data-label="Lane / why"], .n3-table td[data-label="Price · fair / EV / quote"], .n3-table td[data-label="Sources"] { grid-column: 1 / -1; }
+  .n3-table td[data-label="Price · fair / EV / quote"] { padding: 8px; background: var(--surface); border-radius: 10px; }
+  .n3-table .n3-price { min-width: 0; }
+  .n3-table .n3-empty-lane { display: block; border: 1px solid var(--hair); padding: 12px; border-radius: 12px; margin: 0 0 12px; }
+  .n3-table .n3-empty-lane td { padding: 0; }
+  .n3-table .n3-empty-lane td::before { display: none; }
+  .n3-table .n3-ledger-row { display: block; }
+  .n3-table .n3-ledger-row > td { display: block; grid-column: 1 / -1; }
+  .n3-table .n3-ledger-row > td::before { display: none; }
+  .n3-table .n3-notes, .n3-table .n3-notes p { min-width: 0; max-width: none; }
+  .n3-price dl { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+  .n3-price dt { white-space: normal; }
+
+  /* Track-record row table and market table -> stacked cards */
+  .tr-scroll { overflow-x: visible; max-width: 100%; }
+  .tr-table { display: block; width: 100%; }
+  .tr-table thead { display: none; }
+  .tr-table caption { display: none; }
+  .tr-table tbody { display: block; }
+  .tr-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; padding: 10px 12px; margin: 0 0 8px; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
+  .tr-table td, .tr-table th { display: block; padding: 0; border: 0; white-space: normal; overflow-wrap: anywhere; text-align: left; min-width: 0; font-weight: inherit; }
+  .tr-table td::before, .tr-table th::before { display: block; content: attr(data-label); color: var(--muted); font-size: 10px; font-weight: 600; margin-bottom: 2px; text-transform: uppercase; letter-spacing: .03em; }
+  .tr-table td[data-label="Pick"] { grid-column: 1 / -1; }
+  .tr-market-table th[scope="row"] { grid-column: 1 / -1; font-weight: 600; font-size: .95rem; }
+  .tr-market-table th[scope="row"]::before { display: none; }
+
+  /* Props / spotlight tables: wrap instead of forcing a wide min-width */
+  /* Props / spotlight tables become stacked cards (shrinking 10 columns to 390px made them unreadable) */
+  .spot-table { min-width: 0 !important; width: 100% !important; display: block; }
+  .spot-table thead { display: none; }
+  .spot-table tbody { display: block; }
+  .spot-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; padding: 10px 12px; margin: 0 0 10px; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
+  .spot-table td { display: block; min-width: 0 !important; padding: 0 !important; border: 0 !important; white-space: normal !important; overflow-wrap: anywhere; }
+  .spot-table td::before { display: block; content: attr(data-label); color: var(--muted); font-size: 10px; font-weight: 600; margin-bottom: 2px; text-transform: uppercase; letter-spacing: .03em; }
+  .spot-table td[data-label^="Player"], .spot-table td[data-label^="Safer alt"], .spot-table td[data-label="Flags"] { grid-column: 1 / -1; }
+  .table-wrap, .i6-table { max-width: 100%; }
+  table.ptable { min-width: 0 !important; }
+  table.ptable th, table.ptable td { white-space: normal; overflow-wrap: anywhere; }
+  .table-wrap, .n3-table-scroll, [style*="overflow-x:auto"] { max-width: 100%; }
+  .bb-card-grid { grid-template-columns: minmax(0, 1fr); }
+  .bb-explorer, .bb-exp-card, .bb-filter-bar { max-width: 100%; min-width: 0; }
+  .steam-badge, .ugate-badge { white-space: normal; }
+}
+
+/* ADDITION (Dec 28, 2026, Phase 3): parlay ledger, profit by market type, calibration & CLV panel */
+.tr-panel { margin-top: 22px; padding-top: 6px; border-top: 1px solid var(--hair); }
+.tr-card-note { margin-top: 4px; opacity: .75; }
+.tr-market-table th[scope="row"] { font-weight: 600; text-align: left; }
+.tr-total th, .tr-total td { font-weight: 700; border-top: 1px solid var(--hair); }
+.tr-sub-sm { font-size: .92rem; margin-top: 16px; }
+.cal-legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: .8rem; color: var(--muted); margin: 6px 0 8px; }
+.cal-swatch { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.cal-stated, .cal-fill.cal-stated { background: #0a84ff; }
+.cal-actual, .cal-fill.cal-actual { background: #34c759; }
+.cal-bars { display: grid; gap: 8px; }
+.cal-row { display: grid; grid-template-columns: 92px minmax(0, 1fr) 64px; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 12px; background: rgba(127,127,127,.06); }
+.cal-bin { font-size: .85rem; font-weight: 600; }
+.cal-n { display: block; font-size: .72rem; font-weight: 500; color: var(--muted); }
+.cal-pair { display: grid; gap: 4px; min-width: 0; }
+.cal-line { display: grid; grid-template-columns: minmax(0, 1fr) 52px; gap: 8px; align-items: center; }
+.cal-track { display: block; height: 8px; border-radius: 999px; background: rgba(127,127,127,.16); overflow: hidden; }
+.cal-fill { display: block; height: 100%; border-radius: 999px; }
+.cal-val { font-size: .78rem; font-variant-numeric: tabular-nums; text-align: right; }
+.cal-gap { font-size: .78rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.cal-callout { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border-left: 3px solid #ff9f0a; background: rgba(255,159,10,.10); font-size: .86rem; line-height: 1.5; }
+.clv-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
+.clv-cell { padding: 12px 14px; border-radius: 14px; background: rgba(127,127,127,.08); min-width: 0; }
+.clv-val { font-size: 1.35rem; font-weight: 600; margin: 3px 0; overflow-wrap: anywhere; }
+.clv-building { margin: 10px 0 4px; padding: 10px 12px; border-radius: 12px; border: 1px dashed var(--hair); font-size: .88rem; font-weight: 600; }
+@media (max-width: 768px) {
+  .cal-row { grid-template-columns: 70px minmax(0, 1fr) 56px; gap: 8px; padding: 8px; }
+  .clv-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
