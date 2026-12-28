@@ -183,7 +183,11 @@
         lineType: detectLineType({ prop: pick, rationale: b.why || "" }),
         rationale: b.why || b.rationale || "",
         groupLabel: "Main Board",
-        rules: extractRuleCodes({ rationale: b.why || "", rules: b.rules || [] })
+        rules: extractRuleCodes({ rationale: b.why || "", rules: b.rules || [] }),
+        steam: b.steam || null,
+        steamDir: b.steamDir || null,
+        uGates: b.uGates || null,
+        team: b.team || null
       });
     });
 
@@ -231,7 +235,11 @@
           lineType: detectLineType(c),
           rationale: c.rationale || "",
           groupLabel: gName,
-          rules: extractRuleCodes(c)
+          rules: extractRuleCodes(c),
+          steam: c.steam || null,
+          steamDir: c.steamDir || null,
+          uGates: c.uGates || null,
+          team: c.team || null
         });
       });
     });
@@ -239,8 +247,70 @@
     return items;
   }
 
+
+  // ---- ADDITION (Dec 28, 2026, Phase 2): Steam badges (Open -> Current) and U1-U3 gate badges ----
+  function fmtAmNum(a) {
+    if (a == null || !isFinite(a)) return "n/a";
+    var n = Math.round(a);
+    return n > 0 ? "+" + n : String(n);
+  }
+  function fmtLineNum(x) {
+    if (x == null || !isFinite(x)) return "";
+    return (Math.round(x * 10) / 10).toString();
+  }
+  function steamBadge(it) {
+    var st = it.steam;
+    if (!st || !st.lineMove) return "";
+    var lm = st.lineMove;
+    var dir = String(it.steamDir || st.steamDir || "");
+    var openTxt = (lm.openLine != null ? fmtLineNum(lm.openLine) + " " : "") + fmtAmNum(lm.openPrice);
+    var curTxt = (lm.currentLine != null ? fmtLineNum(lm.currentLine) + " " : "") + fmtAmNum(lm.currentPrice);
+    var cls = "steam-flat", label = "Flat", tip = "";
+    if (dir === "no_open") {
+      cls = "steam-none"; label = "Open recorded";
+      tip = "First seen on this slate. This snapshot is the open; movement shows after a later refresh. Nothing is estimated.";
+      return '<span class="steam-badge ' + cls + '" tabindex="0" title="' + esc(tip) + '">Open ' + esc(curTxt) + ' · ' + label + '</span>';
+    }
+    if (dir === "with_us") { cls = "steam-with"; label = "Steaming With"; }
+    else if (dir === "with_us_minor") { cls = "steam-with"; label = "Moved toward (minor)"; }
+    else if (dir === "against_us") { cls = "steam-against"; label = st.gradeDropped ? "Steaming Against (−1 grade)" : "Steaming Against"; }
+    else if (dir === "against_us_minor") { cls = "steam-against-minor"; label = "Moved against (minor)"; }
+    var bits = [];
+    if (lm.openFairPct != null && lm.currentFairPct != null) bits.push("Pinnacle fair " + Number(lm.openFairPct).toFixed(1) + "% → " + Number(lm.currentFairPct).toFixed(1) + "%");
+    if (st.pinnacleTag) bits.push(st.pinnacleTag);
+    tip = "Open " + openTxt + " → Current " + curTxt + (bits.length ? " · " + bits.join(" · ") : "") +
+      ". Dec 5 rule: a line move of 1.0+ or a FanDuel price 15+ cents worse against the pick drops one letter grade.";
+    return '<span class="steam-badge ' + cls + '" tabindex="0" title="' + esc(tip) + '">Open ' + esc(openTxt) + ' → Now ' + esc(curTxt) + ' · ' + esc(label) + '</span>';
+  }
+  function uGateBadges(it) {
+    var u = it.uGates;
+    if (!u) return "";
+    var out = [];
+    function chip(code, state, text, tip) {
+      return '<span class="ugate-badge ug-' + state + '" tabindex="0" title="' + esc(tip || "") + '">' + code + " " + esc(text) + "</span>";
+    }
+    var u1 = u.u1 || {};
+    if (u1.applicable) {
+      if (u1.needs_data) out.push(chip("U1", "na", "usage n/a", u1.reason));
+      else out.push(chip("U1", u1.passed ? "pass" : "fail", u1.passed ? "usage ok" : "low usage", u1.reason + (u1.usageSource ? " · " + u1.usageSource : "")));
+    }
+    var u2 = u.u2 || {};
+    if (u2.applicable) out.push(chip("U2", u2.passed === false ? "fail" : (u2.was_capped ? "cap" : "pass"), u2.was_capped ? "model capped" : "model ok",
+      "Model fair " + (u2.raw_model_fair != null ? (u2.raw_model_fair * 100).toFixed(1) + "%" : "n/a") + " vs market " + (u2.market_fair != null ? (u2.market_fair * 100).toFixed(1) + "%" : "n/a") + (u2.was_capped ? "; capped at market + 3.0 pp" : "")));
+    var u3 = u.u3 || {};
+    if (u3.is_nfl_prop) out.push(chip("U3", u3.passed === false ? "fail" : "pass", u3.passed === false ? "EV < +3%" : "EV ≥ +3%", u3.reason));
+    if (u.downgraded) out.push('<span class="ugate-badge ug-fail" title="' + esc("Downgraded from " + u.tierBefore) + '">Downgraded from ' + esc(u.tierBefore) + "</span>");
+    return out.join(" ");
+  }
+  function steamBucket(it) {
+    var d = String(it.steamDir || (it.steam && it.steam.steamDir) || "");
+    if (d.indexOf("against") === 0) return "against";
+    if (d.indexOf("with") === 0) return "with";
+    if (d === "flat") return "flat";
+    return "none";
+  }
   // ---- 1. Main Board Filter Bar + Active Slate Explorer ----
-  var boardFilterState = { sport: "ALL", tier: "ALL", lineType: "ALL", query: "" };
+  var boardFilterState = { sport: "ALL", tier: "ALL", lineType: "ALL", steam: "ALL", query: "" };
 
   function renderExplorerCard(it) {
     var tierCls = it.tierBucket === "CLEARED" ? "tg-cleared" : (it.tierBucket === "GAUGE" ? "tg-gauge" : "tg-near");
@@ -258,6 +328,7 @@
       "</div>" +
       '<div class="bb-card-pick">' + esc(it.prop) + "</div>" +
       '<div class="bb-card-meta"><b>FanDuel ' + esc(it.oddsDisplay) + "</b> · Fair " + esc(it.fairDisplay) + " · " + esc(it.game) + "</div>" +
+      (steamBadge(it) || uGateBadges(it) ? '<div class="bb-badge-row">' + steamBadge(it) + " " + uGateBadges(it) + "</div>" : "") +
       chips +
       (it.rationale ? '<p class="bb-card-why">' + decorateRuleText(it.rationale) + "</p>" : "") +
     "</article>";
@@ -288,6 +359,7 @@
         if (boardFilterState.sport !== "ALL" && it.sport !== boardFilterState.sport) return false;
         if (boardFilterState.tier !== "ALL" && it.tierBucket !== boardFilterState.tier) return false;
         if (boardFilterState.lineType !== "ALL" && it.lineType !== boardFilterState.lineType) return false;
+        if (boardFilterState.steam !== "ALL" && steamBucket(it) !== boardFilterState.steam) return false;
         if (q) {
           var hay = (it.prop + " " + it.player + " " + it.game + " " + it.sport + " " + it.tier + " " + it.rationale).toLowerCase();
           if (hay.indexOf(q) === -1) return false;
@@ -310,6 +382,11 @@
         return '<button type="button" class="bb-pill' + active + '" data-f-line="' + esc(t[0]) + '">' + esc(t[1]) + "</button>";
       }).join("");
 
+      var steamPills = [["ALL", "All moves"], ["with", "Steaming with"], ["against", "Against us"], ["flat", "Flat"], ["none", "Open only"]].map(function (t) {
+        var active = boardFilterState.steam === t[0] ? " is-active" : "";
+        return '<button type="button" class="bb-pill' + active + '" data-f-steam="' + esc(t[0]) + '">' + esc(t[1]) + "</button>";
+      }).join("");
+
       host.innerHTML =
         '<div class="bb-exp-head">' +
           '<div><h2 class="bb-exp-title">Active Slate Board <span class="tab-count">' + filtered.length + " / " + allItems.length + "</span></h2>" +
@@ -319,6 +396,7 @@
           '<div class="bb-filter-group"><span class="bb-filter-lbl">Sport</span><div class="bb-pills">' + sportPills + "</div></div>" +
           '<div class="bb-filter-group"><span class="bb-filter-lbl">Tier</span><div class="bb-pills">' + tierPills + "</div></div>" +
           '<div class="bb-filter-group"><span class="bb-filter-lbl">Line</span><div class="bb-pills">' + linePills + "</div></div>" +
+          '<div class="bb-filter-group"><span class="bb-filter-lbl">Steam</span><div class="bb-pills">' + steamPills + "</div></div>" +
           '<div class="bb-filter-group bb-filter-search"><label class="bb-filter-lbl" for="bb-search-input">Search</label><input id="bb-search-input" class="bb-search" type="search" placeholder="Player, team, market…" value="' + esc(boardFilterState.query) + '" /></div>' +
         "</div>" +
         '<div class="bb-card-grid">' +
@@ -333,6 +411,9 @@
       });
       host.querySelectorAll("[data-f-line]").forEach(function (btn) {
         btn.addEventListener("click", function () { boardFilterState.lineType = btn.getAttribute("data-f-line"); paint(); });
+      });
+      host.querySelectorAll("[data-f-steam]").forEach(function (btn) {
+        btn.addEventListener("click", function () { boardFilterState.steam = btn.getAttribute("data-f-steam"); paint(); });
       });
       var inp = host.querySelector("#bb-search-input");
       if (inp) {
@@ -406,7 +487,141 @@
   }
 
   var parlayLogFilter = { played: "ALL", result: "ALL", sport: "ALL", query: "" };
-  var builderState = { targetLegs: 2, selectedIds: [] };
+
+  // ---- ADDITION (Dec 28, 2026, Phase 2): FanDuel Profit Boost + SGP correlation calculator ----
+  // Correlation priors match quantlib.py RHO_DEFAULT: same_player +0.50, teammates_same_stat -0.10, same_game_other +0.08.
+  var RHO = { same_player: 0.50, teammates: -0.10, opponents: 0.08, same_game_unknown: 0.08, different_games: 0 };
+
+  function boostedDecimal(dec, boostPct) {
+    if (dec == null) return null;
+    var b = Math.max(0, Number(boostPct) || 0) / 100;
+    return 1 + (dec - 1) * (1 + b);
+  }
+
+  function legSide(leg) {
+    var prop = String(leg.prop || "");
+    var player = String(leg.player || "");
+    var rest = player && prop.indexOf(player + " ") === 0 ? prop.slice(player.length + 1).trim() : prop;
+    if (/^(Over|Under)\b/i.test(rest) && !player) return "total";
+    if (/^ML\b/i.test(rest)) return "team";
+    if (/^[+\-\u2212]\d/.test(rest)) return "team";
+    return "player";
+  }
+  function marketKeyOf(leg) {
+    var prop = String(leg.prop || "");
+    var player = String(leg.player || "");
+    var rest = player && prop.indexOf(player + " ") === 0 ? prop.slice(player.length + 1) : prop;
+    return normKey(rest.replace(/\b\d+(\.\d+)?\+?/g, " ").replace(/\b(over|under)\b/gi, " ").replace(/\(.*?\)/g, " "));
+  }
+  function sameDuplicate(a, b) {
+    return normKey(a.player) === normKey(b.player) && marketKeyOf(a) === marketKeyOf(b);
+  }
+  function pairRelation(a, b) {
+    if (!a.gameKey || !b.gameKey || a.gameKey !== b.gameKey) return { rel: "different_games", rho: RHO.different_games };
+    if (normKey(a.player) && normKey(a.player) === normKey(b.player)) return { rel: "same_player", rho: RHO.same_player };
+    var ta = a.team ? normKey(a.team) : (legSide(a) === "team" ? normKey(a.player) : null);
+    var tb = b.team ? normKey(b.team) : (legSide(b) === "team" ? normKey(b.player) : null);
+    if (ta && tb) return ta === tb ? { rel: "teammates", rho: RHO.teammates } : { rel: "opponents", rho: RHO.opponents };
+    return { rel: "same_game_unknown", rho: RHO.same_game_unknown };
+  }
+  function relLabel(rel) {
+    return { same_player: "same player (+0.50)", teammates: "teammates (−0.10)", opponents: "same-game opponents (+0.08)",
+      same_game_unknown: "same game, teams not listed (+0.08 same-game prior)", different_games: "different games (0)" }[rel] || rel;
+  }
+
+  // Deterministic RNG + normal helpers for an in-browser Gaussian copula
+  function mulberry32(seed) {
+    var t = seed >>> 0;
+    return function () {
+      t += 0x6D2B79F5;
+      var r = t;
+      r = Math.imul(r ^ (r >>> 15), r | 1);
+      r ^= r + Math.imul(r ^ (r >>> 7), r | 61);
+      return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function randNormal(rng) {
+    var u = 0, v = 0;
+    while (u === 0) u = rng();
+    while (v === 0) v = rng();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  }
+  function invNorm(p) {
+    // Acklam's approximation
+    var a = [-3.969683028665376e+01, 2.209460984245205e+02, -2.759285104469687e+02, 1.383577518672690e+02, -3.066479806614716e+01, 2.506628277459239e+00];
+    var b = [-5.447609879822406e+01, 1.615858368580409e+02, -1.556989798598866e+02, 6.680131188771972e+01, -1.328068155288572e+01];
+    var c = [-7.784894002430293e-03, -3.223964580411365e-01, -2.400758277161838e+00, -2.549732539343734e+00, 4.374664141464968e+00, 2.938163982698783e+00];
+    var d = [7.784695709041462e-03, 3.224671290700398e-01, 2.445134137142996e+00, 3.754408661907416e+00];
+    var pl = 0.02425, q, r;
+    if (p < pl) { q = Math.sqrt(-2 * Math.log(p)); return (((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1); }
+    if (p <= 1 - pl) { q = p - 0.5; r = q * q; return (((((a[0] * r + a[1]) * r + a[2]) * r + a[3]) * r + a[4]) * r + a[5]) * q / (((((b[0] * r + b[1]) * r + b[2]) * r + b[3]) * r + b[4]) * r + 1); }
+    q = Math.sqrt(-2 * Math.log(1 - p)); return -(((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1);
+  }
+  function cholJS(A) {
+    var n = A.length, L = [], i, j, k;
+    for (i = 0; i < n; i++) L.push(new Array(n).fill(0));
+    for (i = 0; i < n; i++) {
+      for (j = 0; j <= i; j++) {
+        var sum = 0;
+        for (k = 0; k < j; k++) sum += L[i][k] * L[j][k];
+        if (i === j) {
+          var v = A[i][i] - sum;
+          if (v <= 1e-12) return null;
+          L[i][j] = Math.sqrt(v);
+        } else L[i][j] = (A[i][j] - sum) / L[j][j];
+      }
+    }
+    return L;
+  }
+  function copulaJointJS(probs, rho, n, seed) {
+    var k = probs.length;
+    var L = cholJS(rho);
+    if (!L) { // shrink toward identity until positive definite
+      for (var f = 0.95; f > 0 && !L; f -= 0.05) {
+        var B = rho.map(function (row, i) { return row.map(function (v, j) { return i === j ? 1 : v * f; }); });
+        L = cholJS(B);
+      }
+      if (!L) return null;
+    }
+    var rng = mulberry32(seed || 7);
+    var cut = probs.map(function (p) { return invNorm(Math.min(Math.max(p, 1e-6), 1 - 1e-6)); });
+    var hit = 0;
+    for (var t = 0; t < n; t++) {
+      var z = [], i, j;
+      for (i = 0; i < k; i++) z.push(randNormal(rng));
+      var ok = true;
+      for (i = 0; i < k; i++) {
+        var x = 0;
+        for (j = 0; j <= i; j++) x += L[i][j] * z[j];
+        if (!(x < cut[i])) { ok = false; break; }
+      }
+      if (ok) hit++;
+    }
+    return hit / n;
+  }
+  function correlatedFair(selected) {
+    var k = selected.length;
+    var probs = selected.map(function (x) { return x.fairProb; });
+    if (probs.some(function (p) { return p == null; })) return { joint: null, pairs: [] };
+    var rho = [], pairs = [];
+    for (var i = 0; i < k; i++) {
+      rho.push(new Array(k).fill(0));
+      rho[i][i] = 1;
+    }
+    for (var a = 0; a < k; a++) {
+      for (var b = a + 1; b < k; b++) {
+        var pr = pairRelation(selected[a], selected[b]);
+        rho[a][b] = rho[b][a] = pr.rho;
+        if (pr.rel !== "different_games") pairs.push({ a: selected[a].prop, b: selected[b].prop, rel: pr.rel, rho: pr.rho });
+      }
+    }
+    var ind = probs.reduce(function (acc, p) { return acc * p; }, 1);
+    if (!pairs.length) return { joint: ind, independent: ind, pairs: pairs };
+    var joint = k === 1 ? probs[0] : copulaJointJS(probs, rho, 40000, 7);
+    return { joint: joint, independent: ind, pairs: pairs };
+  }
+  window.bbParlayMath = { boostedDecimal: boostedDecimal, correlatedFair: correlatedFair, pairRelation: pairRelation, copulaJointJS: copulaJointJS };
+  var builderState = { targetLegs: 2, selectedIds: [], mode: "cross", boost: 0, customBoost: "" };
 
   function renderParlaysPage() {
     return '<div id="bb-parlays-root"><p class="muted">Loading Parlay Tracker &amp; Builder…</p></div>';
@@ -443,6 +658,16 @@
         var beProb = combDec ? 1 / combDec : null;
         var combEv = (combDec && combFair != null) ? (combFair * combDec - 1) * 100 : null;
         var minAm = combFair ? decToAm(1 / combFair) : null;
+        var sgpMode = builderState.mode === "sgp";
+        var corr = selected.length ? correlatedFair(selected) : { joint: null, pairs: [] };
+        var corrFair = corr.joint;
+        var usedFair = sgpMode && corrFair != null ? corrFair : combFair;
+        var boostPct = Math.max(0, Number(builderState.boost) || 0);
+        var boostDec = combDec ? boostedDecimal(combDec, boostPct) : null;
+        var boostAm = boostDec ? decToAm(boostDec) : null;
+        var boostBe = boostDec ? 1 / boostDec : null;
+        var boostEv = (boostDec && usedFair != null) ? (usedFair * boostDec - 1) * 100 : null;
+        var plainEvUsed = (combDec && usedFair != null) ? (usedFair * combDec - 1) * 100 : null;
 
         var builderSummaryHtml = selected.length
           ? '<div class="pb-slip-stats">' +
@@ -450,6 +675,14 @@
               '<div class="pb-stat"><span>Indep. Fair Chance</span><strong>' + (combFair != null ? (combFair * 100).toFixed(1) + "%" : "—") + "</strong><small>BE " + (beProb != null ? (beProb * 100).toFixed(1) + "%" : "—") + "</small></div>" +
               '<div class="pb-stat"><span>Combined EV</span><strong class="' + (combEv != null && combEv > 0 ? "up" : "down") + '">' + (combEv != null ? (combEv >= 0 ? "+" : "") + combEv.toFixed(1) + "%" : "—") + "</strong><small>Skip below " + esc(fmtAm(minAm)) + "</small></div>" +
             "</div>" +
+            '<div class="pb-slip-stats pb-slip-stats-boost" id="pb-boost-stats">' +
+              (sgpMode ? '<div class="pb-stat"><span>Correlated Fair %</span><strong id="pb-corr-fair">' + (corrFair != null ? (corrFair * 100).toFixed(1) + "%" : "—") + "</strong><small>Gaussian copula, 40k draws, seed 7</small></div>" +
+                '<div class="pb-stat"><span>Independent Fair %</span><strong id="pb-ind-fair">' + (combFair != null ? (combFair * 100).toFixed(1) + "%" : "—") + "</strong><small>product of leg fairs</small></div>" : "") +
+              '<div class="pb-stat"><span>Boosted Odds' + (boostPct ? " (+" + boostPct + "%)" : "") + '</span><strong id="pb-boost-odds">' + esc(fmtAm(boostPct ? boostAm : combAm)) + "</strong><small>" + (boostDec ? boostDec.toFixed(2) + "x dec" : "") + (boostPct ? "" : " · no boost") + "</small></div>" +
+              '<div class="pb-stat"><span>Boosted Break-even</span><strong id="pb-boost-be">' + (boostBe != null ? (boostBe * 100).toFixed(1) + "%" : "—") + "</strong><small>" + (beProb != null ? "unboosted " + (beProb * 100).toFixed(1) + "%" : "") + "</small></div>" +
+              '<div class="pb-stat"><span>Boosted EV %</span><strong id="pb-boost-ev" class="' + (boostEv != null && boostEv > 0 ? "up" : "down") + '">' + (boostEv != null ? (boostEv >= 0 ? "+" : "") + boostEv.toFixed(1) + "%" : "—") + "</strong><small>" + (sgpMode ? "uses correlated fair" : "uses independent fair") + (plainEvUsed != null && boostPct ? " · unboosted " + (plainEvUsed >= 0 ? "+" : "") + plainEvUsed.toFixed(1) + "%" : "") + "</small></div>" +
+            "</div>" +
+            (sgpMode ? '<p class="pb-corr-note" id="pb-corr-pairs">' + (corr.pairs && corr.pairs.length ? "Correlation used: " + corr.pairs.map(function (p) { return esc(p.a) + " × " + esc(p.b) + " = " + esc(relLabel(p.rel)); }).join("; ") : "All selected legs are in different games (correlation 0), so correlated fair equals independent fair.") + " SGP prices shown are multiplied leg prices, not a FanDuel SGP quote.</p>" : "") +
             '<ul class="pb-selected-list">' + selected.map(function (s) {
               return '<li><span><b>' + esc(s.prop) + "</b> (" + esc(s.oddsDisplay) + ") · " + esc(s.game) + '</span><button type="button" class="pb-rm" data-pb-toggle="' + esc(s.id) + '" aria-label="Remove leg">✕</button></li>';
             }).join("") + "</ul>" +
@@ -465,8 +698,11 @@
               var isSel = builderState.selectedIds.indexOf(leg.id) !== -1;
               var sameGame = !isSel && leg.gameKey && selectedGames[leg.gameKey];
               var samePlayer = !isSel && leg.player && selectedPlayers[normKey(leg.player)];
+              var dupLeg = !isSel && sgpMode && selected.some(function (x) { return sameDuplicate(x, leg); });
               var atMax = !isSel && selected.length >= builderState.targetLegs;
-              var blockReason = samePlayer ? "Blocked: repeated player" : (sameGame ? "Blocked (B32): same-game correlation" : (atMax ? "Ticket full (" + builderState.targetLegs + " legs)" : ""));
+              var blockReason = sgpMode
+                ? (dupLeg ? "Blocked: identical player + market" : (atMax ? "Ticket full (" + builderState.targetLegs + " legs)" : ""))
+                : (samePlayer ? "Blocked: repeated player" : (sameGame ? "Blocked (B32): same-game correlation" : (atMax ? "Ticket full (" + builderState.targetLegs + " legs)" : "")));
               var cls = "pb-leg-row" + (isSel ? " is-selected" : "") + (blockReason ? " is-blocked" : "");
               return '<button type="button" class="' + cls + '" data-pb-toggle="' + esc(leg.id) + '"' + (blockReason ? ' disabled title="' + esc(blockReason) + '"' : "") + ">" +
                 '<span class="pb-leg-main">' +
@@ -551,11 +787,24 @@
 
           '<section class="parlay-builder" aria-label="Interactive parlay builder">' +
             '<div class="pb-head">' +
-              '<div><h2>Interactive Parlay Builder</h2><p class="muted">Build a 2-leg or 3-leg research ticket from the active board. Zero repeated players &amp; zero same-game correlation (' + renderRuleChip("B32") + ') enforced live.</p></div>' +
+              '<div><h2>Interactive Parlay Builder</h2><p class="muted">Build a 2-leg or 3-leg research ticket from the active board. Zero repeated players &amp; zero same-game correlation (' + renderRuleChip("B32") + ') enforced live in Cross-Game mode; SGP mode allows same-game legs and prices the correlation.</p></div>' +
               '<div class="bb-pills">' +
                 '<button type="button" class="bb-pill' + (builderState.targetLegs === 2 ? " is-active" : "") + '" data-pb-size="2">2-Leg</button>' +
                 '<button type="button" class="bb-pill' + (builderState.targetLegs === 3 ? " is-active" : "") + '" data-pb-size="3">3-Leg</button>' +
               "</div>" +
+            "</div>" +
+            '<div class="pb-controls" id="pb-controls">' +
+              '<div class="bb-filter-group"><span class="bb-filter-lbl">Mode</span><div class="bb-pills">' +
+                '<button type="button" class="bb-pill' + (!sgpMode ? " is-active" : "") + '" data-pb-mode="cross">Cross-Game Only (Zero Correlation)</button>' +
+                '<button type="button" class="bb-pill' + (sgpMode ? " is-active" : "") + '" data-pb-mode="sgp">Allow SGP (Correlated)</button>' +
+              "</div></div>" +
+              '<div class="bb-filter-group"><span class="bb-filter-lbl">FanDuel Profit Boost</span><div class="bb-pills">' +
+                [0, 25, 30, 50].map(function (b) {
+                  var active = !builderState.customBoost && boostPct === b ? " is-active" : "";
+                  return '<button type="button" class="bb-pill' + active + '" data-pb-boost="' + b + '">' + (b === 0 ? "No boost" : b + "%") + "</button>";
+                }).join("") +
+                '<label class="pb-custom-boost">Custom <input id="pb-boost-custom" type="number" min="0" max="200" step="1" inputmode="decimal" placeholder="%" value="' + esc(builderState.customBoost) + '" /> %</label>' +
+              "</div></div>" +
             "</div>" +
             '<div class="pb-slip">' + builderSummaryHtml + "</div>" +
             '<div class="pb-legs-grid">' + builderLegsHtml + "</div>" +
@@ -600,6 +849,46 @@
             renderAll();
           });
         });
+        root.querySelectorAll("[data-pb-mode]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var m = btn.getAttribute("data-pb-mode");
+            builderState.mode = m;
+            if (m === "cross") {
+              // Drop legs that would break the cross-game rules (same game or repeated player).
+              var kept = [], games = {}, players = {};
+              builderState.selectedIds.forEach(function (id) {
+                var leg = boardLegs.find(function (x) { return x.id === id; });
+                if (!leg) return;
+                if (leg.gameKey && games[leg.gameKey]) return;
+                if (leg.player && players[normKey(leg.player)]) return;
+                kept.push(id);
+                if (leg.gameKey) games[leg.gameKey] = true;
+                if (leg.player) players[normKey(leg.player)] = true;
+              });
+              builderState.selectedIds = kept;
+            }
+            renderAll();
+          });
+        });
+        root.querySelectorAll("[data-pb-boost]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            builderState.boost = parseFloat(btn.getAttribute("data-pb-boost")) || 0;
+            builderState.customBoost = "";
+            renderAll();
+          });
+        });
+        var customBoost = root.querySelector("#pb-boost-custom");
+        if (customBoost) {
+          customBoost.addEventListener("input", function () {
+            var v = customBoost.value;
+            builderState.customBoost = v;
+            builderState.boost = v === "" ? 0 : Math.max(0, Math.min(200, parseFloat(v) || 0));
+            var pos = customBoost.selectionStart;
+            renderAll();
+            var again = root.querySelector("#pb-boost-custom");
+            if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) {} }
+          });
+        }
         var clearBtn = root.querySelector("#pb-clear-btn");
         if (clearBtn) clearBtn.addEventListener("click", function () { builderState.selectedIds = []; renderAll(); });
         var copyBtn = root.querySelector("#pb-copy-btn");

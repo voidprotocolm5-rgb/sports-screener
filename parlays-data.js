@@ -410,13 +410,15 @@ window.PARLAY_LOG_DATA = {
           "leg": "Makai Lemon Under 3.5 receptions",
           "fd": -138,
           "game": "Houston Texans @ Philadelphia Eagles",
-          "result": null
+          "result": "loss",
+          "result_note": "Makai Lemon rec 4 vs under 3.5 (ESPN box score, event 401873140)"
         },
         {
           "leg": "Nico Collins Under 4.5 receptions",
           "fd": -130,
           "game": "Houston Texans @ Philadelphia Eagles",
-          "result": null
+          "result": "win",
+          "result_note": "Nico Collins rec 3 vs under 4.5 (ESPN box score, event 401873140)"
         }
       ],
       "fd_parlay_price": 205,
@@ -429,9 +431,11 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": null,
       "boost": null,
       "played": null,
-      "result": null,
+      "result": "loss",
       "source": "slate-2026-12-24/tnf_parlay/REPORT.md; parlay_results.json",
-      "notes": "Same-game: +205 is the multiplied estimate; no FanDuel SGP quote found. Chance 33.0% independent; 31.5-34.2% across correlation assumptions. Atlas replied 'i dont know about unders'. Leg results not saved."
+      "notes": "Same-game: +205 is the multiplied estimate; no FanDuel SGP quote found. Chance 33.0% independent; 31.5-34.2% across correlation assumptions. Atlas replied 'i dont know about unders'. Leg results not saved.",
+      "graded_at": "2026-12-28T14:18:13-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     },
     {
       "id": "P012",
@@ -449,7 +453,8 @@ window.PARLAY_LOG_DATA = {
           "leg": "Makai Lemon Under 3.5 receptions",
           "fd": -138,
           "game": "Houston Texans @ Philadelphia Eagles",
-          "result": null
+          "result": "loss",
+          "result_note": "Makai Lemon rec 4 vs under 3.5 (ESPN box score, event 401873140)"
         }
       ],
       "fd_parlay_price": 283,
@@ -462,9 +467,11 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": null,
       "boost": null,
       "played": null,
-      "result": null,
+      "result": "loss",
       "source": "slate-2026-12-24/tnf_parlay/REPORT.md; parlay_results.json; slate-2026-12-25/grade/last_night.md",
-      "notes": "Chance and EV are the shrunk-correlation scenario; independent chance 26.2%, EV +0.3%. Eagles +4.5 won (lost by 4); Lemon leg result not saved."
+      "notes": "Chance and EV are the shrunk-correlation scenario; independent chance 26.2%, EV +0.3%. Eagles +4.5 won (lost by 4); Lemon leg result not saved.",
+      "graded_at": "2026-12-28T14:18:13-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     },
     {
       "id": "P013",
@@ -1266,14 +1273,16 @@ window.PARLAY_LOG_DATA = {
           "fd": -113,
           "game": "Tennessee Titans @ Las Vegas Raiders (3:05 PM CT)",
           "dual_grade": "B/B CLEARED",
-          "result": null
+          "result": "loss",
+          "result_note": "Cam Ward passyds 225 vs over 229.5 (ESPN box score, event 401873152)"
         },
         {
           "leg": "Mark Andrews Over 22.5 receiving yards",
           "fd": -113,
           "game": "Cleveland Browns @ Baltimore Ravens (12:00 PM CT)",
           "dual_grade": "B/C GAUGE",
-          "result": null
+          "result": "win",
+          "result_note": "Mark Andrews recyds 39 vs over 22.5 (ESPN box score, event 401873149)"
         }
       ],
       "fd_parlay_price": 255,
@@ -1289,8 +1298,10 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": "less is more: 2-leg player-prop parlays, legs -210 or better, after the 10:30 AM CT NFL inactives",
       "boost": null,
       "played": false,
-      "result": null,
-      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json"
+      "result": "loss",
+      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json",
+      "graded_at": "2026-12-28T14:18:13-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     },
     {
       "id": "P033",
@@ -1301,14 +1312,16 @@ window.PARLAY_LOG_DATA = {
           "fd": -113,
           "game": "Cleveland Browns @ Baltimore Ravens (12:00 PM CT)",
           "dual_grade": "B/C GAUGE",
-          "result": null
+          "result": "win",
+          "result_note": "Mark Andrews recyds 39 vs over 22.5 (ESPN box score, event 401873149)"
         },
         {
           "leg": "Chris Godwin 10+ receiving yards",
           "fd": -128,
           "game": "Tampa Bay Buccaneers @ Atlanta Falcons (12:00 PM CT)",
           "dual_grade": "C GAUGE runner-up, not news-checked",
-          "result": null
+          "result": "win",
+          "result_note": "Chris Godwin Jr. recyds 46 vs over 9.5 (ESPN box score, event 401873146)"
         }
       ],
       "fd_parlay_price": 236,
@@ -1324,8 +1337,10 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": "less is more: 2-leg player-prop parlays, legs -210 or better, after the 10:30 AM CT NFL inactives",
       "boost": null,
       "played": false,
-      "result": null,
-      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json"
+      "result": "win",
+      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json",
+      "graded_at": "2026-12-28T14:18:13-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     },
     {
       "id": "P034",
@@ -1336,14 +1351,16 @@ window.PARLAY_LOG_DATA = {
           "fd": -168,
           "game": "New England Patriots @ New York Jets (12:00 PM CT)",
           "dual_grade": "C GAUGE runner-up, not news-checked",
-          "result": null
+          "result": "loss",
+          "result_note": "DeMario Douglas recyds 3 vs over 19.5 (ESPN box score, event 401873151)"
         },
         {
           "leg": "Harrison Wallace III Over 50.5 receiving yards",
           "fd": -113,
           "game": "Arizona Cardinals @ New Orleans Saints (12:00 PM CT)",
           "dual_grade": "C GAUGE runner-up, not news-checked",
-          "result": null
+          "result": "loss",
+          "result_note": "Harrison Wallace III recyds 42 vs over 50.5 (ESPN box score, event 401873148)"
         }
       ],
       "fd_parlay_price": 201,
@@ -1359,8 +1376,10 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": "less is more: 2-leg player-prop parlays, legs -210 or better, after the 10:30 AM CT NFL inactives",
       "boost": null,
       "played": false,
-      "result": null,
-      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json"
+      "result": "loss",
+      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json",
+      "graded_at": "2026-12-28T14:18:13-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     },
     {
       "id": "P035",
@@ -1371,14 +1390,16 @@ window.PARLAY_LOG_DATA = {
           "fd": -122,
           "game": "Tampa Bay Buccaneers @ Atlanta Falcons (12:00 PM CT)",
           "dual_grade": "B/C GAUGE",
-          "result": null
+          "result": "loss",
+          "result_note": "Tez Johnson recyds 0 vs over 4.5 (ESPN box score, event 401873146)"
         },
         {
           "leg": "Donovan Clingan Under 10.5 rebounds",
           "fd": 112,
           "game": "Portland Trail Blazers @ Detroit Pistons (6:00 PM CT)",
           "dual_grade": "D WATCH info only (price grade D), not news-checked",
-          "result": null
+          "result": "win",
+          "result_note": "Donovan Clingan reb 10 vs under 10.5 (ESPN box score, event 401910201)"
         }
       ],
       "fd_parlay_price": 286,
@@ -1394,8 +1415,10 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": "less is more: 2-leg player-prop parlays, legs -210 or better, after the 10:30 AM CT NFL inactives",
       "boost": null,
       "played": false,
-      "result": null,
-      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json"
+      "result": "loss",
+      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json",
+      "graded_at": "2026-12-28T14:18:13-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     },
     {
       "id": "P036",
@@ -1406,14 +1429,16 @@ window.PARLAY_LOG_DATA = {
           "fd": -120,
           "game": "Minnesota Timberwolves @ Golden State Warriors (7:30 PM CT)",
           "dual_grade": "D WATCH info only (price grade D), not news-checked",
-          "result": null
+          "result": "win",
+          "result_note": "Gui Santos pts 14 vs over 8.5 (ESPN box score, event 401910204)"
         },
         {
           "leg": "Nikola Jokic Under 24.5 points",
           "fd": 100,
           "game": "Indiana Pacers @ Denver Nuggets (7:00 PM CT)",
           "dual_grade": "D WATCH info only (price grade D), not news-checked",
-          "result": null
+          "result": "win",
+          "result_note": "Nikola Jokic pts 24 vs under 24.5 (ESPN box score, event 401910203)"
         }
       ],
       "fd_parlay_price": 267,
@@ -1429,8 +1454,10 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": "less is more: 2-leg player-prop parlays, legs -210 or better, after the 10:30 AM CT NFL inactives",
       "boost": null,
       "played": false,
-      "result": null,
-      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json"
+      "result": "win",
+      "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json",
+      "graded_at": "2026-12-28T14:18:13-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     }
   ],
   "dec25_unlogged_alternatives": [

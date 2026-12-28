@@ -1123,6 +1123,8 @@
     n3Bound=true;
     renderPassLedger(data);renderParlay(data);
     n3Update();
+    /* ADDITION Dec 28 2026 (Phase 2): the normalized board returns early, so mount the Active Slate Board explorer (filters, rule tooltips, steam + U1-U3 badges) here too. */
+    if (window.bbMountBoardEnhancements) window.bbMountBoardEnhancements(data);
   }
   function n3ScorecardPublic(data){window.n3Scorecard=data&&data.source_scorecard||null;}
   function renderPassLedger(data){

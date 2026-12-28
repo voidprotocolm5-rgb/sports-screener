@@ -428,3 +428,24 @@ a{color:var(--accent-ink)}
   .bb-filter-bar{padding:12px}
   .rule-tip{left:0;transform:none;width:220px}
 }
+
+/* ADDITION (Dec 28, 2026, Phase 2): steam badges, U1-U3 gate badges, boost + SGP builder controls */
+.bb-badge-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.steam-badge,.ugate-badge{display:inline-flex;align-items:center;font-size:11px;font-weight:600;letter-spacing:.01em;padding:3px 9px;border-radius:var(--pill);border:1px solid var(--hair);background:var(--surface);color:var(--muted);cursor:help;white-space:nowrap}
+.steam-with{background:rgba(52,199,89,.16);color:#1d7a36;border-color:rgba(52,199,89,.45)}
+.steam-against{background:rgba(255,59,48,.14);color:var(--down);border-color:rgba(255,59,48,.45)}
+.steam-against-minor{background:rgba(255,149,0,.14);color:#a35a00;border-color:rgba(255,149,0,.45)}
+.steam-flat{background:var(--surface);color:var(--muted)}
+.steam-none{background:var(--surface);color:var(--muted);border-style:dashed}
+.ug-pass{color:#1d7a36;border-color:rgba(52,199,89,.4)}
+.ug-fail{background:rgba(255,59,48,.12);color:var(--down);border-color:rgba(255,59,48,.4)}
+.ug-cap{background:rgba(255,149,0,.12);color:#a35a00;border-color:rgba(255,149,0,.4)}
+.ug-na{border-style:dashed}
+[data-theme="dark"] .steam-with,[data-theme="dark"] .ug-pass{color:#5ee07f}
+[data-theme="dark"] .steam-against-minor,[data-theme="dark"] .ug-cap{color:#ffb340}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .steam-with,:root:not([data-theme="light"]) .ug-pass{color:#5ee07f}:root:not([data-theme="light"]) .steam-against-minor,:root:not([data-theme="light"]) .ug-cap{color:#ffb340}}
+.pb-controls{display:flex;flex-wrap:wrap;gap:14px 22px;margin:10px 0 4px;padding:12px 14px;border:1px solid var(--hair);border-radius:var(--r);background:var(--surface)}
+.pb-custom-boost{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.pb-custom-boost input{width:64px;padding:6px 8px;border:1px solid var(--hair);border-radius:10px;background:var(--card);color:var(--text);font:500 13px/1 var(--font)}
+.pb-slip-stats-boost{margin-top:10px;padding-top:10px;border-top:1px dashed var(--hair)}
+.pb-corr-note{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--muted)}
