@@ -656,8 +656,9 @@
   var PRIVATE_PAGES_ENABLED = false; // Disclaimer stays private
   var PERFORMANCE_PAGE_ENABLED = true; // public Performance approved by Atlas 10/15 12:53 PM CT
   function pageRoute() {
-    var m = (location.hash || "").match(/^#\/(methodology|performance|disclaimer|props)/);
+    var m = (location.hash || "").match(/^#\/(methodology|performance|disclaimer|props|parlays)/);
     if (!m) return null;
+    if (m[1] === "parlays") return "parlays";
     if (m[1] === "props") return propsEnabled(lastPayload) ? "props" : null;
     if (m[1] === "performance" && PERFORMANCE_PAGE_ENABLED) return m[1];
     if (m[1] !== "methodology" && !PRIVATE_PAGES_ENABLED) return null;
@@ -1189,8 +1190,10 @@
     if (!pv || !bv) return false;
     document.querySelectorAll(".navlink").forEach(function (a) { a.setAttribute("aria-current", a.getAttribute("href") === "#/" + r ? "page" : "false"); });
     if (!r) { pv.hidden = true; bv.hidden = false; return false; }
-    pv.innerHTML = '<article class="page">' + (r === "props" ? pageProps(data) : r === "performance" ? pagePerformance(data) : r === "methodology" ? pageMethodology() : pageDisclaimer()) +
+    pv.innerHTML = '<article class="page">' + (r === "parlays" ? (window.bbRenderParlaysPage ? window.bbRenderParlaysPage(data) : "<p class='muted'>Loading parlays…</p>") : r === "props" ? pageProps(data) : r === "performance" ? pagePerformance(data) : r === "methodology" ? pageMethodology() : pageDisclaimer()) +
       '<p><a class="back-link" href="#">← Back to the board</a></p></article>';
+    if (r === "parlays" && window.bbMountParlaysPage) window.bbMountParlaysPage(pv, data);
+    if (r === "props" && window.bbMountPropsEnhancements) window.bbMountPropsEnhancements(pv, data);
     pv.hidden = false; bv.hidden = true; window.scrollTo(0, 0);
     return true;
   }
@@ -1740,6 +1743,7 @@
         skipped.textContent = "";
       }
     }
+    if (window.bbMountBoardEnhancements) window.bbMountBoardEnhancements(data);
   }
 
   function onNavClick(e) {
