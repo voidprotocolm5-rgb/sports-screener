@@ -98,7 +98,7 @@
     if (v == null) return null;
     if (typeof v === "number" && isFinite(v)) return Math.abs(v) >= 100 ? Math.round(v) : null;
     var s = String(v).replace(/[−–]/g, "-").trim();
-    var m = s.match(/([+-]?\d{3,4})/);
+    var m = s.match(/([+-]?\d{3,})/);
     if (!m) return null;
     var n = parseInt(m[1], 10);
     return Math.abs(n) >= 100 ? n : null;
@@ -235,6 +235,7 @@
           lineType: detectLineType(c),
           rationale: c.rationale || "",
           groupLabel: gName,
+          market: c.market || null,
           rules: extractRuleCodes(c),
           steam: c.steam || null,
           steamDir: c.steamDir || null,
@@ -366,6 +367,18 @@
         }
         return true;
       });
+
+      if (data.date === "2026-12-29") {
+        var marketOrder = function (it) {
+          if (it.market === "ML" || it.market === "ML3") return 0;
+          if (it.market === "PROP") return 2;
+          if (it.market === "SPREAD" || it.market === "TOTAL") return 1;
+          return 3;
+        };
+        filtered = filtered.map(function (it, i) { return { it: it, i: i }; })
+          .sort(function (a, b) { return marketOrder(a.it) - marketOrder(b.it) || a.i - b.i; })
+          .map(function (x) { return x.it; });
+      }
 
       var sportPills = sports.map(function (sp) {
         var active = boardFilterState.sport === sp ? " is-active" : "";

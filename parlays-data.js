@@ -1800,5 +1800,150 @@ window.PARLAY_LOG_DATA = {
       "reason": "Excluded: Sports Scout news D veto on Brian Robinson Jr. Under 65.5 rushing yards (Bijan Robinson officially inactive; Atlanta says Brian Robinson Jr. handles the bulk of the workload).",
       "played": false
     }
+  ],
+  "dec29_excluded": [
+    {
+      "id": "T1",
+      "legs": [
+        {
+          "pick": "UT Rio Grande Valley +23.5",
+          "game": "UT Rio Grande Valley @ Arkansas",
+          "tip_ct": "7:00 PM CT",
+          "fd": -102,
+          "fair": 51.32,
+          "price_grade": "B"
+        },
+        {
+          "pick": "Over 145.5",
+          "game": "Long Island University @ Florida",
+          "tip_ct": "5:00 PM CT",
+          "fd": -105,
+          "fair": 52.0,
+          "price_grade": "B"
+        }
+      ],
+      "cross_game": true,
+      "combined_decimal": 3.8665,
+      "combined_american": 287,
+      "independent_fair_pct": 26.69,
+      "correlated_fair_pct": 26.77,
+      "rho": 0.0,
+      "mc_draws": 50000,
+      "ev_pct": 3.18,
+      "breakeven_decimal": 3.7472,
+      "skip_below_american": 275,
+      "skip_below_decimal": 3.7472,
+      "date": "2026-12-29",
+      "reason": "news C, not recommended",
+      "status": "excluded",
+      "played": false
+    },
+    {
+      "id": "T2",
+      "legs": [
+        {
+          "pick": "Jalen Suggs 6+ reb",
+          "game": "Orlando Magic @ Charlotte Hornets",
+          "tip_ct": "6:00 PM CT",
+          "fd": 164,
+          "fair": 39.32,
+          "price_grade": "B"
+        },
+        {
+          "pick": "UT Rio Grande Valley +23.5",
+          "game": "UT Rio Grande Valley @ Arkansas",
+          "tip_ct": "7:00 PM CT",
+          "fd": -102,
+          "fair": 51.32,
+          "price_grade": "B"
+        }
+      ],
+      "cross_game": true,
+      "combined_decimal": 5.2282,
+      "combined_american": 423,
+      "independent_fair_pct": 20.18,
+      "correlated_fair_pct": 20.28,
+      "rho": 0.0,
+      "mc_draws": 50000,
+      "ev_pct": 5.5,
+      "breakeven_decimal": 4.9556,
+      "skip_below_american": 396,
+      "skip_below_decimal": 4.9556,
+      "date": "2026-12-29",
+      "reason": "news C, not recommended",
+      "status": "excluded",
+      "played": false
+    },
+    {
+      "id": "T3",
+      "legs": [
+        {
+          "pick": "Ja Morant 8+ ast",
+          "game": "Brooklyn Nets @ Portland Trail Blazers",
+          "tip_ct": "9:00 PM CT",
+          "fd": 265,
+          "fair": 28.71,
+          "price_grade": "B"
+        },
+        {
+          "pick": "Over 145.5",
+          "game": "Long Island University @ Florida",
+          "tip_ct": "5:00 PM CT",
+          "fd": -105,
+          "fair": 52.0,
+          "price_grade": "B"
+        }
+      ],
+      "cross_game": true,
+      "combined_decimal": 7.1262,
+      "combined_american": 613,
+      "independent_fair_pct": 14.93,
+      "correlated_fair_pct": 15.05,
+      "rho": 0.0,
+      "mc_draws": 50000,
+      "ev_pct": 6.39,
+      "breakeven_decimal": 6.6983,
+      "skip_below_american": 570,
+      "skip_below_decimal": 6.6983,
+      "date": "2026-12-29",
+      "reason": "news C, not recommended",
+      "status": "excluded",
+      "played": false
+    },
+    {
+      "id": "T2-alt (no shared leg with T1)",
+      "legs": [
+        {
+          "pick": "Jalen Suggs 6+ reb",
+          "game": "Orlando Magic @ Charlotte Hornets",
+          "tip_ct": "6:00 PM CT",
+          "fd": 164,
+          "fair": 39.32,
+          "price_grade": "B"
+        },
+        {
+          "pick": "Ja Morant 8+ ast",
+          "game": "Brooklyn Nets @ Portland Trail Blazers",
+          "tip_ct": "9:00 PM CT",
+          "fd": 265,
+          "fair": 28.71,
+          "price_grade": "B"
+        }
+      ],
+      "cross_game": true,
+      "combined_decimal": 9.636,
+      "combined_american": 864,
+      "independent_fair_pct": 11.29,
+      "correlated_fair_pct": 11.27,
+      "rho": 0.0,
+      "mc_draws": 50000,
+      "ev_pct": 8.78,
+      "skip_below_american": 786,
+      "skip_below_decimal": 8.8584,
+      "date": "2026-12-29",
+      "reason": "news C, not recommended",
+      "status": "excluded",
+      "played": false
+    }
   ]
 };
