@@ -1,26 +1,26 @@
 /* Auto-generated companion to data.json for file:// fallback.
    Publishers must update BOTH data.json and this file together. */
 window.BET_BOARD_DATA = {
-  "updatedAt": "2026-12-29T16:47:07-06:00",
-  "updatedAtLabel": "Tue Dec 29, 4:47 PM CT",
-  "nearMiss": 130,
-  "slate": "Tue Dec 29 2026: ESPN schedule lists 9 NBA, 11 NHL and 77 NCAAB games. NBA (ESPN times): Chicago Bulls @ Atlanta Hawks 6:00 PM CT; Orlando Magic @ Charlotte Hornets 6:00 PM CT; LA Clippers @ Indiana Pacers 6:00 PM CT; Miami Heat @ Dallas Mavericks 7:00 PM CT; San Antonio Spurs @ Memphis Grizzlies 7:00 PM CT; Milwaukee Bucks @ Oklahoma City Thunder 7:00 PM CT; Brooklyn Nets @ Portland Trail Blazers 9:00 PM CT; Philadelphia 76ers @ Sacramento Kings 9:00 PM CT; Houston Rockets @ Los Angeles Lakers 9:30 PM CT.",
+  "updatedAt": "2026-12-30T10:18:23-06:00",
+  "updatedAtLabel": "Wed Dec 30, 10:18 AM CT",
+  "nearMiss": 51,
+  "slate": "Wed Dec 30 2026: ESPN schedule lists 6 NBA, 5 NHL and 51 NCAAB games. NBA (ESPN times): New Orleans Pelicans @ Detroit Pistons 6:00 PM CT; Washington Wizards @ Toronto Raptors 6:30 PM CT; Boston Celtics @ Chicago Bulls 7:00 PM CT; Philadelphia 76ers @ Phoenix Suns 8:00 PM CT; New York Knicks @ Utah Jazz 8:00 PM CT; Houston Rockets @ Golden State Warriors 9:00 PM CT.",
   "sport": "NCAAB",
   "defaultSport": "NCAAB",
   "status": "published",
-  "summary": "Dec 29: 0 CLEARED, 4 GAUGE, 7 GAUGE runners-up, 130 WATCH info only. All four Price B picks received Sports Scout news C (no vetoes). Draft parlays were excluded: news C, not recommended. Prices as of 4:35 PM CT. Track record excl. WATCH 199-192-0 (+7.66u); CLEARED 11-4-0 (+7.63u); GAUGE 92-91-0 (-0.43u). Principles: FanDuel +EV vs Pinnacle no-vig (B1, a pick must be +EV at the price you can actually bet), sharp Pinnacle benchmark (B2, fair chance comes from Pinnacle with the vig removed), Pinnacle hold above 5% drops one grade (B3), prop hold limit 6% (B6), a prop line move is not market evidence (B10), same-game bets share an outcome (B32), no hot hand (R9), one side per market (R15), no straight bets worse than -200 (R16). U1 usage floor (NBA last-5 average at least 18 minutes or 4 of 5 games at least 15), U2 alt-line model fair capped at market fair +3.0 pp, U3 NFL props need +3.0% EV. Dual grade = price grade / news grade; CLEARED needs both A or B. Research only; no bets placed.",
+  "summary": "Dec 30: 0 CLEARED, 1 GAUGE, 5 GAUGE runners-up, 51 WATCH info only. Cam Thomas 10+ pts is Price B / News C, so GAUGE. Philadelphia 76ers +4.5 dropped C to D after the line moved against it. Two Dec 30 parlays are logged as LEAN only. Prices as of 10:15 AM CT. Track record excl. WATCH 200-195-0 (+5.64u); CLEARED 11-4-0 (+7.63u); GAUGE 93-94-0 (-2.45u). CLV caveat: Dec 29 closing-line capture only ran at 5:55 PM CT; later slots (6:55, 7:55, 8:55, 9:25 PM CT) were skipped. Picks in >=7:00 PM CT games are labeled early_snapshot and excluded from headline CLV. Principles: FanDuel +EV vs Pinnacle no-vig (B1, a pick must be +EV at the price you can actually bet), sharp Pinnacle benchmark (B2, fair chance comes from Pinnacle with the vig removed), Pinnacle hold above 5% drops one grade (B3), prop hold limit 6% (B6), a prop line move is not market evidence (B10), same-game bets share an outcome (B32), no hot hand (R9), one side per market (R15), no straight bets worse than -200 (R16). U1 usage floor (NBA last-5 average at least 18 minutes or 4 of 5 games at least 15), U2 alt-line model fair capped at market fair +3.0 pp, U3 NFL props need +3.0% EV. Dual grade = price grade / news grade; CLEARED needs both A or B. U4 lineup context (hit rate with tonight's lineup situation), R-SC sharp consensus (second low-margin source when Pinnacle hold is high). Research only; no bets placed.",
   "clearedCount": 0,
-  "gaugeCount": 4,
+  "gaugeCount": 1,
   "sports": [
     {
       "id": "NBA",
-      "label": "Basketball (NBA) · Tue Dec 29 · price-led",
+      "label": "Basketball (NBA) · Wed Dec 30 · price-led",
       "nav": "NBA",
       "short": "NBA"
     },
     {
       "id": "NFL",
-      "label": "Football (NFL) · Tue Dec 29 · price-led",
+      "label": "Football (NFL) · Wed Dec 30 · price-led",
       "nav": "NFL",
       "short": "NFL"
     },
@@ -32,19 +32,19 @@ window.BET_BOARD_DATA = {
     },
     {
       "id": "NHL",
-      "label": "Hockey (NHL) · Tue Dec 29 · price-led",
+      "label": "Hockey (NHL) · Wed Dec 30 · price-led",
       "nav": "NHL",
       "short": "NHL"
     },
     {
       "id": "NCAAB",
-      "label": "College basketball (NCAAB) · Tue Dec 29 · price-led",
+      "label": "College basketball (NCAAB) · Wed Dec 30 · price-led",
       "nav": "NCAAB",
       "short": "NCAAB"
     },
     {
       "id": "Soccer",
-      "label": "Soccer · Tue Dec 29 · price-led",
+      "label": "Soccer · Wed Dec 30 · price-led",
       "nav": "Soccer",
       "short": "Soccer"
     }
@@ -632,7 +632,7 @@ window.BET_BOARD_DATA = {
     "note": "Flat 1u per card at the published price. Small sample; not predictive. Near misses tracked separately and excluded from totals."
   },
   "xNote": "Not used for clearing (price-led since Dec 15). Downgrade/veto only.",
-  "oddsApiNote": "FanDuel is the only clearing book. FanDuel + Pinnacle, 4:35 PM CT; EV vs Pinnacle no-vig under 5 de-vig methods. DraftKings/Kalshi reference only.",
+  "oddsApiNote": "FanDuel is the only clearing book. FanDuel + Pinnacle, 10:15 AM CT; EV vs Pinnacle no-vig under 5 de-vig methods. DraftKings/Kalshi reference only.",
   "youtubeNote": "Not used for clearing (price-led since Dec 15). Downgrade/veto only.",
   "provisional": {
     "show": false
@@ -640,20 +640,25 @@ window.BET_BOARD_DATA = {
   "tierSpec": "CLEARED / Highest likelihood / Near miss (SCHEMA v3.0.0)",
   "tierCounts": {
     "CLEARED": 0,
-    "GAUGE": 4,
-    "GAUGE runners-up (price grade C, not news-checked)": 7,
-    "WATCH · info only (not picks)": 130
+    "GAUGE": 1,
+    "GAUGE runners-up (price grade C)": 5,
+    "WATCH · info only (not picks)": 51
   },
   "playerProps": {
     "enabled": true,
     "order": [
-      "Dec 29 · CLEARED (0)",
-      "Dec 29 · MONEYLINE (0 passed price clearing)",
-      "Dec 29 · SPREADS / TOTALS · GAUGE (Price A/B, news C, close calls, not CLEARED)",
-      "Dec 29 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not news-checked, not CLEARED)",
-      "Dec 29 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED)",
-      "Dec 29 · PROPS · GAUGE runners-up (price grade C, not news-checked, not CLEARED)",
-      "Dec 29 · WATCH · info only (not picks, not counted)",
+      "Dec 30 · CLEARED (0)",
+      "Dec 30 · MONEYLINE · GAUGE runners-up (price grade C, not CLEARED)",
+      "Dec 30 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not CLEARED)",
+      "Dec 30 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED)",
+      "Dec 30 · WATCH · info only (not picks, not counted)",
+      "Archived · Dec 29 · CLEARED (0) · Dec 29, no longer active",
+      "Archived · Dec 29 · MONEYLINE (0 passed price clearing) · Dec 29, no longer active",
+      "Archived · Dec 29 · SPREADS / TOTALS · GAUGE (Price A/B, news C, close calls, not CLEARED) · Dec 29, no longer active",
+      "Archived · Dec 29 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not news-checked, not CLEARED) · Dec 29, no longer active",
+      "Archived · Dec 29 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED) · Dec 29, no longer active",
+      "Archived · Dec 29 · PROPS · GAUGE runners-up (price grade C, not news-checked, not CLEARED) · Dec 29, no longer active",
+      "Archived · Dec 29 · WATCH · info only (not picks, not counted) · Dec 29, no longer active",
       "Archived · Dec 27 · MONEYLINE (0 +EV) · Dec 27, no longer active",
       "Archived · Dec 27 · CLEARED (1) · Cam Ward Over 229.5 passing yards (Price B / News B) · Dec 27, no longer active",
       "Archived · Dec 27 · SPREADS / TOTALS · GAUGE runner-up (price grade C, not news-checked) · Dec 27, no longer active",
@@ -20803,12 +20808,12 @@ window.BET_BOARD_DATA = {
           "gameState": "archived"
         }
       ],
-      "Dec 29 · CLEARED (0)": [],
-      "Dec 29 · MONEYLINE (0 passed price clearing)": [
+      "Archived · Dec 29 · CLEARED (0) · Dec 29, no longer active": [],
+      "Archived · Dec 29 · MONEYLINE (0 passed price clearing) · Dec 29, no longer active": [
         {
           "rank": 1,
-          "tier": "NO +EV MONEYLINE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · NO +EV MONEYLINE",
+          "gameState": "archived",
           "sport": "All",
           "player": "",
           "prop": "No moneyline passed price clearing at FanDuel",
@@ -20825,17 +20830,17 @@ window.BET_BOARD_DATA = {
           "rules": [],
           "passCount": null,
           "failCount": null,
-          "rationale": "No moneyline had price grade A, B or C at 4:35 PM CT. 2 price-grade D moneylines are listed under WATCH · info only. Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. No moneyline had price grade A, B or C at 4:35 PM CT. 2 price-grade D moneylines are listed under WATCH · info only. Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [],
           "dualGrade": null
         }
       ],
-      "Dec 29 · SPREADS / TOTALS · GAUGE (Price A/B, news C, close calls, not CLEARED)": [
+      "Archived · Dec 29 · SPREADS / TOTALS · GAUGE (Price A/B, news C, close calls, not CLEARED) · Dec 29, no longer active": [
         {
           "rank": 1,
-          "tier": "GAUGE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE",
+          "gameState": "archived",
           "sport": "NCAAB",
           "player": "UT Rio Grande Valley",
           "prop": "UT Rio Grande Valley +23.5",
@@ -20846,7 +20851,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.63,
           "game": "UT Rio Grande Valley @ Arkansas · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401925111",
           "market": "SPREAD",
           "slateDate": "2026-12-29",
@@ -20882,7 +20886,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "Sports Scout news C: The extra point versus DraftKings helps, but unbeaten-at-home Arkansas has won its last three home games by 27-31 and expects leading scorer Jordan Smith Jr. back, while UTRGV has lost three of four. GAUGE close call, dual grade B/C, not CLEARED. FanDuel -102. Pinnacle home -23.5 -103 / away +23.5 -115; fair chance 51.3%; FD EV +1.63%. De-vig: ALL_METHODS_+EV. Model normal_margin 51.7%. FD previous price -110 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. Sports Scout news C: The extra point versus DraftKings helps, but unbeaten-at-home Arkansas has won its last three home games by 27-31 and expects leading scorer Jordan Smith Jr. back, while UTRGV has lost three of four. GAUGE close call, dual grade B/C, not CLEARED. FanDuel -102. Pinnacle home -23.5 -103 / away +23.5 -115; fair chance 51.3%; FD EV +1.63%. De-vig: ALL_METHODS_+EV. Model normal_margin 51.7%. FD previous price -110 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade B, but Sports Scout news C: not CLEARED"
@@ -20979,12 +20983,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 2,
-          "tier": "GAUGE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE",
+          "gameState": "archived",
           "sport": "NCAAB",
           "player": "",
           "prop": "Over 145.5",
@@ -20995,7 +21000,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.52,
           "game": "Long Island University @ Florida · 5:00 PM CT",
           "timeCT": "5:00 PM CT",
-          "startCT": "2026-12-29T17:00:00-06:00",
           "espnEventId": "401906778",
           "market": "TOTAL",
           "slateDate": "2026-12-29",
@@ -21031,7 +21035,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "Sports Scout news C: LIU was without four key players last game, including leading scorer Daquan Davis, and their status is uncertain; Florida went over 145.5 in only 1 of 5 games against comparable low-major teams, but FanDuel's 145.5 is below other posted totals and two models lean over. GAUGE close call, dual grade B/C, not CLEARED. FanDuel -105. Pinnacle 146 o-114/u-107; fair chance 52.0%; FD EV +1.52%. De-vig: ALL_METHODS_+EV. Model normal_total 52.0%. FD previous price -110 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. Sports Scout news C: LIU was without four key players last game, including leading scorer Daquan Davis, and their status is uncertain; Florida went over 145.5 in only 1 of 5 games against comparable low-major teams, but FanDuel's 145.5 is below other posted totals and two models lean over. GAUGE close call, dual grade B/C, not CLEARED. FanDuel -105. Pinnacle 146 o-114/u-107; fair chance 52.0%; FD EV +1.52%. De-vig: ALL_METHODS_+EV. Model normal_total 52.0%. FD previous price -110 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade B, but Sports Scout news C: not CLEARED"
@@ -21127,14 +21131,15 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         }
       ],
-      "Dec 29 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not news-checked, not CLEARED)": [
+      "Archived · Dec 29 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not news-checked, not CLEARED) · Dec 29, no longer active": [
         {
           "rank": 1,
-          "tier": "GAUGE runner-up",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE runner-up",
+          "gameState": "archived",
           "sport": "NCAAB",
           "player": "",
           "prop": "Over 155.5",
@@ -21145,7 +21150,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.54,
           "game": "Morgan State @ Auburn · 7:30 PM CT",
           "timeCT": "7:30 PM CT",
-          "startCT": "2026-12-29T19:30:00-06:00",
           "espnEventId": "401920805",
           "market": "TOTAL",
           "slateDate": "2026-12-29",
@@ -21181,7 +21185,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -106. Pinnacle 155.5 o-118/u-102; fair chance 51.7%; FD EV +0.54%. De-vig: ALL_METHODS_+EV. Model normal_total 51.7%. FD previous price -110 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -106. Pinnacle 155.5 o-118/u-102; fair chance 51.7%; FD EV +0.54%. De-vig: ALL_METHODS_+EV. Model normal_total 51.7%. FD previous price -110 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade C (GAUGE runner-up)",
@@ -21279,14 +21283,15 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         }
       ],
-      "Dec 29 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED)": [
+      "Archived · Dec 29 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED) · Dec 29, no longer active": [
         {
           "rank": 3,
-          "tier": "GAUGE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Ja Morant",
           "prop": "Ja Morant 8+ ast",
@@ -21297,7 +21302,6 @@ window.BET_BOARD_DATA = {
           "evPct": 4.81,
           "game": "Brooklyn Nets @ Portland Trail Blazers · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910217",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -21341,7 +21345,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "Sports Scout news C: Morant is healthy and expected to start for Portland, but Damian Lillard plans to return after 14 missed games and Clingan is questionable, adding uncertainty to a thin season hit rate. GAUGE close call, dual grade B/C, not CLEARED. FanDuel +265. Pinnacle 5.5 o-149/u+112 (pinn hold 7.0%); fair chance 28.7%; FD EV +4.81%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 30.5%. U1 usage: last-5 minutes [36.0, 39.0, 17.0, 36.0, 39.0], stat [13.0, 7.0, 5.0, 9.0, 6.0] (pass). FD previous price +260 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. Sports Scout news C: Morant is healthy and expected to start for Portland, but Damian Lillard plans to return after 14 missed games and Clingan is questionable, adding uncertainty to a thin season hit rate. GAUGE close call, dual grade B/C, not CLEARED. FanDuel +265. Pinnacle 5.5 o-149/u+112 (pinn hold 7.0%); fair chance 28.7%; FD EV +4.81%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 30.5%. U1 usage: last-5 minutes [36.0, 39.0, 17.0, 36.0, 39.0], stat [13.0, 7.0, 5.0, 9.0, 6.0] (pass). FD previous price +260 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade B, but Sports Scout news C: not CLEARED"
@@ -21465,12 +21469,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 4,
-          "tier": "GAUGE",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Jalen Suggs",
           "prop": "Jalen Suggs 6+ reb",
@@ -21481,7 +21486,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.8,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -21525,7 +21529,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "Sports Scout news C: Healthy expected starter with a strong season hit rate, but only 2, 7, 7 and 2 rebounds in the four games without Banchero, Wagner and Bitadze, with Orlando now using two bigs, against a Charlotte team that limits opponent rebounding. GAUGE close call, dual grade B/C, not CLEARED. FanDuel +164. Pinnacle 4.5 o-142/u+107 (pinn hold 7.0%); fair chance 39.3%; FD EV +3.80%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 45.6%, U2-capped at 42.3%. U1 usage: last-5 minutes [32.0, 25.0, 35.0, 33.0, 31.0], stat [9.0, 2.0, 7.0, 7.0, 2.0] (pass). FD previous price +162 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. Sports Scout news C: Healthy expected starter with a strong season hit rate, but only 2, 7, 7 and 2 rebounds in the four games without Banchero, Wagner and Bitadze, with Orlando now using two bigs, against a Charlotte team that limits opponent rebounding. GAUGE close call, dual grade B/C, not CLEARED. FanDuel +164. Pinnacle 4.5 o-142/u+107 (pinn hold 7.0%); fair chance 39.3%; FD EV +3.80%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 45.6%, U2-capped at 42.3%. U1 usage: last-5 minutes [32.0, 25.0, 35.0, 33.0, 31.0], stat [9.0, 2.0, 7.0, 7.0, 2.0] (pass). FD previous price +162 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade B, but Sports Scout news C: not CLEARED"
@@ -21651,14 +21655,15 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         }
       ],
-      "Dec 29 · PROPS · GAUGE runners-up (price grade C, not news-checked, not CLEARED)": [
+      "Archived · Dec 29 · PROPS · GAUGE runners-up (price grade C, not news-checked, not CLEARED) · Dec 29, no longer active": [
         {
           "rank": 2,
-          "tier": "GAUGE runner-up",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE runner-up",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Matisse Thybulle",
           "prop": "Matisse Thybulle 5+ pts",
@@ -21669,7 +21674,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.54,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -21713,7 +21717,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -168. Pinnacle 5.5 o-110/u-120 (pinn hold 6.9%); fair chance 64.9%; FD EV +3.54% (conservative +3.38%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 61.4%. U1 usage: last-5 minutes [6.0, 23.0, 16.0, 27.0, 29.0], stat [0.0, 3.0, 0.0, 13.0, 4.0] (pass). FD previous price -174 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -168. Pinnacle 5.5 o-110/u-120 (pinn hold 6.9%); fair chance 64.9%; FD EV +3.54% (conservative +3.38%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 61.4%. U1 usage: last-5 minutes [6.0, 23.0, 16.0, 27.0, 29.0], stat [0.0, 3.0, 0.0, 13.0, 4.0] (pass). FD previous price -174 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade C (GAUGE runner-up)",
@@ -21839,12 +21843,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 3,
-          "tier": "GAUGE runner-up",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE runner-up",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Nic Claxton",
           "prop": "Nic Claxton Over 9.5 pts",
@@ -21855,7 +21860,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.18,
           "game": "Chicago Bulls @ Atlanta Hawks · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910211",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -21899,7 +21903,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -120. Pinnacle 9.5 o-151/u+114 (pinn hold 6.9%); fair chance 56.3%; FD EV +3.18%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 52.3%. U1 usage: last-5 minutes [20.0, 22.0, 32.0, 20.0, 35.0], stat [8.0, 6.0, 17.0, 9.0, 18.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -120. Pinnacle 9.5 o-151/u+114 (pinn hold 6.9%); fair chance 56.3%; FD EV +3.18%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 52.3%. U1 usage: last-5 minutes [20.0, 22.0, 32.0, 20.0, 35.0], stat [8.0, 6.0, 17.0, 9.0, 18.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade C (GAUGE runner-up)",
@@ -22018,12 +22022,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 4,
-          "tier": "GAUGE runner-up",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE runner-up",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Nic Claxton",
           "prop": "Nic Claxton 10+ pts",
@@ -22034,7 +22039,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.18,
           "game": "Chicago Bulls @ Atlanta Hawks · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910211",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -22078,7 +22082,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -120. Pinnacle 9.5 o-151/u+114 (pinn hold 6.9%); fair chance 56.3%; FD EV +3.18%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 52.3%. U1 usage: last-5 minutes [20.0, 22.0, 32.0, 20.0, 35.0], stat [8.0, 6.0, 17.0, 9.0, 18.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -120. Pinnacle 9.5 o-151/u+114 (pinn hold 6.9%); fair chance 56.3%; FD EV +3.18%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 52.3%. U1 usage: last-5 minutes [20.0, 22.0, 32.0, 20.0, 35.0], stat [8.0, 6.0, 17.0, 9.0, 18.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade C (GAUGE runner-up)",
@@ -22204,12 +22208,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 5,
-          "tier": "GAUGE runner-up",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE runner-up",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Anthony Black",
           "prop": "Anthony Black 6+ ast",
@@ -22220,7 +22225,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.76,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -22264,7 +22268,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel +210. Pinnacle 4.5 o-107/u-124 (pinn hold 7.0%); fair chance 33.1%; FD EV +2.76% (conservative +2.24%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 40.9%, U2-capped at 36.1%. U1 usage: last-5 minutes [26.0, 28.0, 34.0, 37.0, 36.0], stat [4.0, 4.0, 3.0, 6.0, 5.0] (pass). FD previous price +200 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel +210. Pinnacle 4.5 o-107/u-124 (pinn hold 7.0%); fair chance 33.1%; FD EV +2.76% (conservative +2.24%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 40.9%, U2-capped at 36.1%. U1 usage: last-5 minutes [26.0, 28.0, 34.0, 37.0, 36.0], stat [4.0, 4.0, 3.0, 6.0, 5.0] (pass). FD previous price +200 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade C (GAUGE runner-up)",
@@ -22392,12 +22396,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 6,
-          "tier": "GAUGE runner-up",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE runner-up",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Wendell Carter Jr.",
           "prop": "Wendell Carter Jr. 10+ pts",
@@ -22408,7 +22413,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.17,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -22452,7 +22456,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -148. Pinnacle 10.5 o-120/u-110 (pinn hold 6.9%); fair chance 61.0%; FD EV +2.17%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 64.5%, U2-capped at 64.0%. U1 usage: last-5 minutes [35.0, 26.0, 35.0, 36.0, 28.0], stat [7.0, 15.0, 10.0, 7.0, 13.0] (pass). FD previous price -150 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -148. Pinnacle 10.5 o-120/u-110 (pinn hold 6.9%); fair chance 61.0%; FD EV +2.17%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 64.5%, U2-capped at 64.0%. U1 usage: last-5 minutes [35.0, 26.0, 35.0, 36.0, 28.0], stat [7.0, 15.0, 10.0, 7.0, 13.0] (pass). FD previous price -150 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade C (GAUGE runner-up)",
@@ -22580,12 +22584,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 7,
-          "tier": "GAUGE runner-up",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · GAUGE runner-up",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Brandon Miller",
           "prop": "Brandon Miller 6+ reb",
@@ -22596,7 +22601,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.3,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -22640,7 +22644,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel +176. Pinnacle 4.5 o-126/u-105 (pinn hold 7.0%); fair chance 36.7%; FD EV +1.30%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.2%. U1 usage: last-5 minutes [38.0, 31.0, 39.0, 36.0, 36.0], stat [2.0, 5.0, 3.0, 5.0, 5.0] (pass). FD previous price +172 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel +176. Pinnacle 4.5 o-126/u-105 (pinn hold 7.0%); fair chance 36.7%; FD EV +1.30%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.2%. U1 usage: last-5 minutes [38.0, 31.0, 39.0, 36.0, 36.0], stat [2.0, 5.0, 3.0, 5.0, 5.0] (pass). FD previous price +172 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade C (GAUGE runner-up)",
@@ -22766,14 +22770,15 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         }
       ],
-      "Dec 29 · WATCH · info only (not picks, not counted)": [
+      "Archived · Dec 29 · WATCH · info only (not picks, not counted) · Dec 29, no longer active": [
         {
           "rank": 1,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Brooklyn Nets",
           "prop": "Brooklyn Nets ML",
@@ -22784,7 +22789,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.3,
           "game": "Brooklyn Nets @ Portland Trail Blazers · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910217",
           "market": "ML",
           "slateDate": "2026-12-29",
@@ -22820,7 +22824,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +310. Pinnacle -341/+289; fair chance 24.9%; FD EV +2.30% (conservative -2.43%). De-vig: DEVIG_DISAGREE. Model normal_margin 25.5%. FD previous price +295 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +310. Pinnacle -341/+289; fair chance 24.9%; FD EV +2.30% (conservative -2.43%). De-vig: DEVIG_DISAGREE. Model normal_margin 25.5%. FD previous price +295 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -22919,12 +22923,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 2,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Milwaukee Bucks",
           "prop": "Milwaukee Bucks ML",
@@ -22935,7 +22940,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.1,
           "game": "Milwaukee Bucks @ Oklahoma City Thunder · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910216",
           "market": "ML",
           "slateDate": "2026-12-29",
@@ -22971,7 +22975,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +490. Pinnacle -582/+460; fair chance 17.3%; FD EV +2.10% (conservative -7.50%). De-vig: DEVIG_DISAGREE. Model normal_margin 17.7%. FD previous price +480 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +490. Pinnacle -582/+460; fair chance 17.3%; FD EV +2.10% (conservative -7.50%). De-vig: DEVIG_DISAGREE. Model normal_margin 17.7%. FD previous price +480 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -23070,12 +23074,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 3,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Memphis Grizzlies",
           "prop": "Memphis Grizzlies +4.5",
@@ -23086,7 +23091,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.11,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "SPREAD",
           "slateDate": "2026-12-29",
@@ -23122,7 +23126,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle home +4.5 -125 / away -4.5 +107; fair chance 53.5%; FD EV +2.11%. De-vig: ALL_METHODS_+EV. Model normal_margin 53.7%. FD previous price -108 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle home +4.5 -125 / away -4.5 +107; fair chance 53.5%; FD EV +2.11%. De-vig: ALL_METHODS_+EV. Model normal_margin 53.7%. FD previous price -108 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -23221,12 +23225,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 4,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NCAAB",
           "player": "Alcorn State",
           "prop": "Alcorn State +49.5",
@@ -23237,7 +23242,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.05,
           "game": "Alcorn State @ Vanderbilt · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401921830",
           "market": "SPREAD",
           "slateDate": "2026-12-29",
@@ -23273,7 +23277,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle home -49.5 +106 / away +49.5 -126; fair chance 53.5%; FD EV +2.05%. De-vig: ALL_METHODS_+EV. Model normal_margin 53.5%. FD previous price -104 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle home -49.5 +106 / away +49.5 -126; fair chance 53.5%; FD EV +2.05%. De-vig: ALL_METHODS_+EV. Model normal_margin 53.5%. FD previous price -104 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -23372,12 +23376,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 5,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Memphis Grizzlies",
           "prop": "Memphis Grizzlies +3.5 (alt)",
@@ -23388,7 +23393,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.07,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "SPREAD",
           "slateDate": "2026-12-29",
@@ -23420,7 +23424,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 5,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +104. Pinnacle home +3.5 -104 / away -3.5 -108; fair chance 49.5%; FD EV +1.07% (conservative +1.03%). De-vig: ALL_METHODS_+EV. Model normal_margin 50.5%. FD previous price +106 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +104. Pinnacle home +3.5 -104 / away -3.5 -108; fair chance 49.5%; FD EV +1.07% (conservative +1.03%). De-vig: ALL_METHODS_+EV. Model normal_margin 50.5%. FD previous price +106 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -23530,8 +23534,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 6,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NCAAB",
           "player": "",
           "prop": "Over 148.5",
@@ -23542,7 +23546,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.86,
           "game": "Delaware State @ Rutgers · 5:00 PM CT",
           "timeCT": "5:00 PM CT",
-          "startCT": "2026-12-29T17:00:00-06:00",
           "espnEventId": "401926137",
           "market": "TOTAL",
           "slateDate": "2026-12-29",
@@ -23578,7 +23581,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 150 o-111/u-109; fair chance 54.0%; FD EV +0.86%. De-vig: ALL_METHODS_+EV. Model normal_total 54.0%. FD previous price -110 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 150 o-111/u-109; fair chance 54.0%; FD EV +0.86%. De-vig: ALL_METHODS_+EV. Model normal_total 54.0%. FD previous price -110 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -23676,12 +23679,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 7,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Houston Rockets",
           "prop": "Houston Rockets +2.5 (alt)",
@@ -23692,7 +23696,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.68,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "SPREAD",
           "slateDate": "2026-12-29",
@@ -23724,7 +23727,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 5,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -146. Pinnacle home -2.5 +139 / away +2.5 -164; fair chance 59.8%; FD EV +0.68%. De-vig: ALL_METHODS_+EV. Model normal_margin 65.4%, U2-capped at 62.8%. FD previous price -142 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -146. Pinnacle home -2.5 +139 / away +2.5 -164; fair chance 59.8%; FD EV +0.68%. De-vig: ALL_METHODS_+EV. Model normal_margin 65.4%, U2-capped at 62.8%. FD previous price -142 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -23836,8 +23839,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 8,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Memphis Grizzlies",
           "prop": "Memphis Grizzlies +5.5 (alt)",
@@ -23848,7 +23851,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.53,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "SPREAD",
           "slateDate": "2026-12-29",
@@ -23880,7 +23882,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 5,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -130. Pinnacle home +5.5 -144 / away -5.5 +123; fair chance 56.8%; FD EV +0.53%. De-vig: ALL_METHODS_+EV. Model normal_margin 57.2%. FD previous price -128 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -130. Pinnacle home +5.5 -144 / away -5.5 +123; fair chance 56.8%; FD EV +0.53%. De-vig: ALL_METHODS_+EV. Model normal_margin 57.2%. FD previous price -128 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -23990,8 +23992,8 @@ window.BET_BOARD_DATA = {
         },
         {
           "rank": 9,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NCAAB",
           "player": "",
           "prop": "Over 168.5",
@@ -24002,7 +24004,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.35,
           "game": "Lamar @ Boise State · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401925019",
           "market": "TOTAL",
           "slateDate": "2026-12-29",
@@ -24038,7 +24039,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 6,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 168.5 o-130/u+105; fair chance 53.7%; FD EV +0.35%. De-vig: ALL_METHODS_+EV. Model normal_total 53.5%. FD previous price -110 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 168.5 o-130/u+105; fair chance 53.7%; FD EV +0.35%. De-vig: ALL_METHODS_+EV. Model normal_total 53.5%. FD previous price -110 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -24136,12 +24137,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 10,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Connor Brown",
           "prop": "Connor Brown 2+ goals",
@@ -24152,7 +24154,6 @@ window.BET_BOARD_DATA = {
           "evPct": 22.08,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -24192,7 +24193,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2700. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 4.4%; FD EV +22.08% (conservative -77.78%). De-vig: ALL_METHODS_-EV. FD previous price +3000 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +2700. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 4.4%; FD EV +22.08% (conservative -77.78%). De-vig: ALL_METHODS_-EV. FD previous price +3000 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -24293,12 +24294,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 11,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jesper Bratt",
           "prop": "Jesper Bratt 2+ goals",
@@ -24309,7 +24311,6 @@ window.BET_BOARD_DATA = {
           "evPct": 16.7,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -24349,7 +24350,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +3300. Pinnacle 0.5 o+270/u-425 (pinn hold 8.0%); fair chance 3.4%; FD EV +16.70% (conservative -85.98%). De-vig: ALL_METHODS_-EV. FD previous price +3500 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +3300. Pinnacle 0.5 o+270/u-425 (pinn hold 8.0%); fair chance 3.4%; FD EV +16.70% (conservative -85.98%). De-vig: ALL_METHODS_-EV. FD previous price +3500 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -24450,12 +24451,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 12,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Connor Brown",
           "prop": "Connor Brown 3+ goals",
@@ -24466,7 +24468,6 @@ window.BET_BOARD_DATA = {
           "evPct": 16.66,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -24506,7 +24507,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +25000. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 0.5%; FD EV +16.66% (conservative -99.59%). De-vig: ALL_METHODS_-EV. FD previous price +30000 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +25000. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 0.5%; FD EV +16.66% (conservative -99.59%). De-vig: ALL_METHODS_-EV. FD previous price +30000 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -24607,12 +24608,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 13,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Chris Kreider",
           "prop": "Chris Kreider 2+ goals",
@@ -24623,7 +24625,6 @@ window.BET_BOARD_DATA = {
           "evPct": 15.69,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -24663,7 +24664,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +3300. Pinnacle 0.5 o+275/u-408 (pinn hold 7.0%); fair chance 3.4%; FD EV +15.69% (conservative -85.71%). De-vig: ALL_METHODS_-EV. FD previous price +3000 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +3300. Pinnacle 0.5 o+275/u-408 (pinn hold 7.0%); fair chance 3.4%; FD EV +15.69% (conservative -85.71%). De-vig: ALL_METHODS_-EV. FD previous price +3000 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -24764,12 +24765,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 14,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Shai Gilgeous-Alexander",
           "prop": "Shai Gilgeous-Alexander 8+ ast",
@@ -24780,7 +24782,6 @@ window.BET_BOARD_DATA = {
           "evPct": 11.37,
           "game": "Milwaukee Bucks @ Oklahoma City Thunder · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910216",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -24824,7 +24825,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +290. Pinnacle 5.5 o-148/u+111 (pinn hold 7.1%); fair chance 28.6%; FD EV +11.37%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 16.0%. U1 usage: last-5 minutes [35.0, 38.0, 36.0, 35.0, 38.0], stat [4.0, 6.0, 4.0, 4.0, 7.0] (pass). FD previous price +285 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +290. Pinnacle 5.5 o-148/u+111 (pinn hold 7.1%); fair chance 28.6%; FD EV +11.37%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 16.0%. U1 usage: last-5 minutes [35.0, 38.0, 36.0, 35.0, 38.0], stat [4.0, 6.0, 4.0, 4.0, 7.0] (pass). FD previous price +285 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -24950,12 +24951,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 15,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Tim Stützle",
           "prop": "Tim Stützle 2+ goals",
@@ -24966,7 +24968,6 @@ window.BET_BOARD_DATA = {
           "evPct": 11.3,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -25006,7 +25007,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1300. Pinnacle 0.5 o+150/u-210 (pinn hold 7.7%); fair chance 8.0%; FD EV +11.30% (conservative -53.78%). De-vig: ALL_METHODS_-EV. FD previous price +1200 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +1300. Pinnacle 0.5 o+150/u-210 (pinn hold 7.7%); fair chance 8.0%; FD EV +11.30% (conservative -53.78%). De-vig: ALL_METHODS_-EV. FD previous price +1200 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -25107,12 +25108,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 16,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Emmitt Finnie",
           "prop": "Emmitt Finnie 2+ goals",
@@ -25123,7 +25125,6 @@ window.BET_BOARD_DATA = {
           "evPct": 10.18,
           "game": "Detroit Red Wings @ New York Rangers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893022",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -25163,7 +25164,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2700. Pinnacle 0.5 o+250/u-363 (pinn hold 7.0%); fair chance 3.9%; FD EV +10.18% (conservative -82.42%). De-vig: ALL_METHODS_-EV. FD previous price +2500 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +2700. Pinnacle 0.5 o+250/u-363 (pinn hold 7.0%); fair chance 3.9%; FD EV +10.18% (conservative -82.42%). De-vig: ALL_METHODS_-EV. FD previous price +2500 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -25264,12 +25265,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 17,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Cooper Flagg",
           "prop": "Cooper Flagg 14+ ast",
@@ -25280,7 +25282,6 @@ window.BET_BOARD_DATA = {
           "evPct": 9.94,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -25324,7 +25325,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +750. Pinnacle 9.5 o-106/u-125 (pinn hold 7.0%); fair chance 12.9%; FD EV +9.94% (conservative +9.01%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 7.5%. U1 usage: last-5 minutes [39.0, 33.0, 37.0, 38.0, 40.0], stat [13.0, 8.0, 7.0, 15.0, 15.0] (pass). FD previous price +800 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +750. Pinnacle 9.5 o-106/u-125 (pinn hold 7.0%); fair chance 12.9%; FD EV +9.94% (conservative +9.01%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 7.5%. U1 usage: last-5 minutes [39.0, 33.0, 37.0, 38.0, 40.0], stat [13.0, 8.0, 7.0, 15.0, 15.0] (pass). FD previous price +800 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -25450,12 +25451,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 18,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Artturi Lehkonen",
           "prop": "Artturi Lehkonen 2+ goals",
@@ -25466,7 +25468,6 @@ window.BET_BOARD_DATA = {
           "evPct": 9.93,
           "game": "St. Louis Blues @ Colorado Avalanche · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893026",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -25506,7 +25507,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1600. Pinnacle 0.5 o+175/u-250 (pinn hold 7.8%); fair chance 6.5%; FD EV +9.93% (conservative -64.34%). De-vig: ALL_METHODS_-EV. FD previous price +1700 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +1600. Pinnacle 0.5 o+175/u-250 (pinn hold 7.8%); fair chance 6.5%; FD EV +9.93% (conservative -64.34%). De-vig: ALL_METHODS_-EV. FD previous price +1700 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -25607,12 +25608,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 19,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "AJ Green",
           "prop": "AJ Green Under 10.5 pts",
@@ -25623,7 +25625,6 @@ window.BET_BOARD_DATA = {
           "evPct": 9.21,
           "game": "Milwaukee Bucks @ Oklahoma City Thunder · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910216",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -25667,7 +25668,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -113. Pinnacle 9.5 o-130/u-101 (pinn hold 6.8%); fair chance 57.9%; FD EV +9.21% (conservative +8.64%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 55.7%. U1 usage: last-5 minutes [21.0, 19.0, 31.0, 32.0, 29.0], stat [6.0, 1.0, 15.0, 12.0, 6.0] (pass). FD previous price -104 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -113. Pinnacle 9.5 o-130/u-101 (pinn hold 6.8%); fair chance 57.9%; FD EV +9.21% (conservative +8.64%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 55.7%. U1 usage: last-5 minutes [21.0, 19.0, 31.0, 32.0, 29.0], stat [6.0, 1.0, 15.0, 12.0, 6.0] (pass). FD previous price -104 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -25786,12 +25787,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 20,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Giannis Antetokounmpo",
           "prop": "Giannis Antetokounmpo 8+ ast",
@@ -25802,7 +25804,6 @@ window.BET_BOARD_DATA = {
           "evPct": 8.66,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -25846,7 +25847,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +400. Pinnacle 5.5 o-102/u-130 (pinn hold 7.0%); fair chance 21.7%; FD EV +8.66% (conservative +7.53%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 16.5%. U1 usage: last-5 minutes [33.0, 29.0, 25.0, 28.0, 35.0], stat [6.0, 4.0, 3.0, 1.0, 5.0] (pass). FD previous price +390 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +400. Pinnacle 5.5 o-102/u-130 (pinn hold 7.0%); fair chance 21.7%; FD EV +8.66% (conservative +7.53%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 16.5%. U1 usage: last-5 minutes [33.0, 29.0, 25.0, 28.0, 35.0], stat [6.0, 4.0, 3.0, 1.0, 5.0] (pass). FD previous price +390 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -25972,12 +25973,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 21,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Michael Amadio",
           "prop": "Michael Amadio 2+ goals",
@@ -25988,7 +25990,6 @@ window.BET_BOARD_DATA = {
           "evPct": 7.26,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -26028,7 +26029,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +5000. Pinnacle 0.5 o+370/u-625 (pinn hold 7.5%); fair chance 2.1%; FD EV +7.26% (conservative -95.39%). De-vig: ALL_METHODS_-EV. FD previous price +5500 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +5000. Pinnacle 0.5 o+370/u-625 (pinn hold 7.5%); fair chance 2.1%; FD EV +7.26% (conservative -95.39%). De-vig: ALL_METHODS_-EV. FD previous price +5500 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -26129,12 +26130,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 22,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Cooper Flagg",
           "prop": "Cooper Flagg 12+ ast",
@@ -26145,7 +26147,6 @@ window.BET_BOARD_DATA = {
           "evPct": 7.03,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -26189,7 +26190,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +285. Pinnacle 9.5 o-106/u-125 (pinn hold 7.0%); fair chance 27.8%; FD EV +7.03% (conservative +6.36%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 17.0%. U1 usage: last-5 minutes [39.0, 33.0, 37.0, 38.0, 40.0], stat [13.0, 8.0, 7.0, 15.0, 15.0] (pass). FD previous price +280 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +285. Pinnacle 9.5 o-106/u-125 (pinn hold 7.0%); fair chance 27.8%; FD EV +7.03% (conservative +6.36%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 17.0%. U1 usage: last-5 minutes [39.0, 33.0, 37.0, 38.0, 40.0], stat [13.0, 8.0, 7.0, 15.0, 15.0] (pass). FD previous price +280 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -26315,12 +26316,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 23,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Austin Reaves",
           "prop": "Austin Reaves 6+ reb",
@@ -26331,7 +26333,6 @@ window.BET_BOARD_DATA = {
           "evPct": 6.85,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -26375,7 +26376,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +320. Pinnacle 4.5 o+137/u-184 (pinn hold 7.0%); fair chance 25.4%; FD EV +6.85% (conservative +2.86%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 21.9%. U1 usage: last-5 minutes [36.0, 37.0, 27.0, 34.0, 36.0], stat [4.0, 2.0, 3.0, 7.0, 3.0] (pass). FD previous price +330 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +320. Pinnacle 4.5 o+137/u-184 (pinn hold 7.0%); fair chance 25.4%; FD EV +6.85% (conservative +2.86%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 21.9%. U1 usage: last-5 minutes [36.0, 37.0, 27.0, 34.0, 36.0], stat [4.0, 2.0, 3.0, 7.0, 3.0] (pass). FD previous price +330 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -26501,12 +26502,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 24,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Tre Jones",
           "prop": "Tre Jones 10+ pts",
@@ -26517,7 +26519,6 @@ window.BET_BOARD_DATA = {
           "evPct": 5.61,
           "game": "Chicago Bulls @ Atlanta Hawks · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910211",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -26561,7 +26562,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -200. Pinnacle 11.5 o-129/u-103 (pinn hold 7.1%); fair chance 70.4%; FD EV +5.61%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.7%. U1 usage: last-5 minutes [19.0, 21.0, 20.0, 22.0, 24.0], stat [15.0, 23.0, 12.0, 15.0, 15.0] (pass). FD previous price -194 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -200. Pinnacle 11.5 o-129/u-103 (pinn hold 7.1%); fair chance 70.4%; FD EV +5.61%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.7%. U1 usage: last-5 minutes [19.0, 21.0, 20.0, 22.0, 24.0], stat [15.0, 23.0, 12.0, 15.0, 15.0] (pass). FD previous price -194 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -26687,12 +26688,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 25,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "John Carlson",
           "prop": "John Carlson 2+ goals",
@@ -26703,7 +26705,6 @@ window.BET_BOARD_DATA = {
           "evPct": 5.07,
           "game": "Nashville Predators @ Tampa Bay Lightning · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893021",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -26743,7 +26744,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +6000. Pinnacle 0.5 o+420/u-716 (pinn hold 7.0%); fair chance 1.7%; FD EV +5.07% (conservative -97.19%). De-vig: ALL_METHODS_-EV. FD previous price +5500 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +6000. Pinnacle 0.5 o+420/u-716 (pinn hold 7.0%); fair chance 1.7%; FD EV +5.07% (conservative -97.19%). De-vig: ALL_METHODS_-EV. FD previous price +5500 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -26844,12 +26845,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 26,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Frank Nazar",
           "prop": "Frank Nazar 3+ sog",
@@ -26860,7 +26862,6 @@ window.BET_BOARD_DATA = {
           "evPct": 4.93,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -26900,7 +26901,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +165. Pinnacle 2.5 o+135/u-185 (pinn hold 7.5%); fair chance 39.6%; FD EV +4.93% (conservative +1.72%). De-vig: ALL_METHODS_+EV. FD previous price +162 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +165. Pinnacle 2.5 o+135/u-185 (pinn hold 7.5%); fair chance 39.6%; FD EV +4.93% (conservative +1.72%). De-vig: ALL_METHODS_+EV. FD previous price +162 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -27001,12 +27002,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 27,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Artturi Lehkonen",
           "prop": "Artturi Lehkonen Over 0.5 goals",
@@ -27017,7 +27019,6 @@ window.BET_BOARD_DATA = {
           "evPct": 4.58,
           "game": "St. Louis Blues @ Colorado Avalanche · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893026",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -27057,7 +27058,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +210. Pinnacle 0.5 o+175/u-250 (pinn hold 7.8%); fair chance 33.7%; FD EV +4.58% (conservative -1.62%). De-vig: DEVIG_DISAGREE. FD previous price +200 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +210. Pinnacle 0.5 o+175/u-250 (pinn hold 7.8%); fair chance 33.7%; FD EV +4.58% (conservative -1.62%). De-vig: DEVIG_DISAGREE. FD previous price +200 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -27154,12 +27155,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 28,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Brook Lopez",
           "prop": "Brook Lopez 10+ pts",
@@ -27170,7 +27172,6 @@ window.BET_BOARD_DATA = {
           "evPct": 4.23,
           "game": "Los Angeles Clippers @ Indiana Pacers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910213",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -27214,7 +27215,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -178. Pinnacle 11.5 o-108/u-123 (pinn hold 7.1%); fair chance 66.7%; FD EV +4.23% (conservative +4.00%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 75.5%, U2-capped at 69.7%. U1 usage: last-5 minutes [28.0, 20.0, 22.0, 22.0, 35.0], stat [21.0, 12.0, 18.0, 14.0, 21.0] (pass). FD previous price -180 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -178. Pinnacle 11.5 o-108/u-123 (pinn hold 7.1%); fair chance 66.7%; FD EV +4.23% (conservative +4.00%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 75.5%, U2-capped at 69.7%. U1 usage: last-5 minutes [28.0, 20.0, 22.0, 22.0, 35.0], stat [21.0, 12.0, 18.0, 14.0, 21.0] (pass). FD previous price -180 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -27342,12 +27343,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 29,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Julian Champagnie",
           "prop": "Julian Champagnie 10+ pts",
@@ -27358,7 +27360,6 @@ window.BET_BOARD_DATA = {
           "evPct": 4.23,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -27402,7 +27403,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -162. Pinnacle 11.5 o+103/u-137 (pinn hold 7.1%); fair chance 64.5%; FD EV +4.23% (conservative +3.56%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 49.0%. U1 usage: last-5 minutes [33.0, 35.0, 32.0, 35.0, 23.0], stat [24.0, 8.0, 11.0, 7.0, 11.0] (pass). FD previous price -160 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -162. Pinnacle 11.5 o+103/u-137 (pinn hold 7.1%); fair chance 64.5%; FD EV +4.23% (conservative +3.56%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 49.0%. U1 usage: last-5 minutes [33.0, 35.0, 32.0, 35.0, 23.0], stat [24.0, 8.0, 11.0, 7.0, 11.0] (pass). FD previous price -160 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -27528,12 +27529,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 30,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Luca Del Bel Belluz",
           "prop": "Luca Del Bel Belluz 2+ goals",
@@ -27544,7 +27546,6 @@ window.BET_BOARD_DATA = {
           "evPct": 4.21,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -27584,7 +27585,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +4000. Pinnacle 0.5 o+330/u-525 (pinn hold 7.3%); fair chance 2.5%; FD EV +4.21% (conservative -92.94%). De-vig: ALL_METHODS_-EV. FD previous price +3500 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +4000. Pinnacle 0.5 o+330/u-525 (pinn hold 7.3%); fair chance 2.5%; FD EV +4.21% (conservative -92.94%). De-vig: ALL_METHODS_-EV. FD previous price +3500 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -27685,12 +27686,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 31,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Will Smith",
           "prop": "Will Smith Over 0.5 goals",
@@ -27701,7 +27703,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.98,
           "game": "San Jose Sharks @ Calgary Flames · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893025",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -27741,7 +27742,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +230. Pinnacle 0.5 o+195/u-280 (pinn hold 7.6%); fair chance 31.5%; FD EV +3.98% (conservative -3.34%). De-vig: DEVIG_DISAGREE. FD previous price +210 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +230. Pinnacle 0.5 o+195/u-280 (pinn hold 7.6%); fair chance 31.5%; FD EV +3.98% (conservative -3.34%). De-vig: DEVIG_DISAGREE. FD previous price +210 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -27838,12 +27839,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 32,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Tim Stützle",
           "prop": "Tim Stützle Over 0.5 goals",
@@ -27854,7 +27856,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.95,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -27894,7 +27895,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +180. Pinnacle 0.5 o+150/u-210 (pinn hold 7.7%); fair chance 37.1%; FD EV +3.95% (conservative -0.43%). De-vig: DEVIG_DISAGREE. FD previous price +170 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +180. Pinnacle 0.5 o+150/u-210 (pinn hold 7.7%); fair chance 37.1%; FD EV +3.95% (conservative -0.43%). De-vig: DEVIG_DISAGREE. FD previous price +170 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -27991,12 +27992,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 33,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Thomas Harley",
           "prop": "Thomas Harley 1+ ast",
@@ -28007,7 +28009,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.84,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -28047,7 +28048,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +200. Pinnacle 0.5 o+170/u-233 (pinn hold 7.0%); fair chance 34.6%; FD EV +3.84% (conservative -1.22%). De-vig: DEVIG_DISAGREE. FD previous price +196 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +200. Pinnacle 0.5 o+170/u-233 (pinn hold 7.0%); fair chance 34.6%; FD EV +3.84% (conservative -1.22%). De-vig: DEVIG_DISAGREE. FD previous price +196 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -28148,12 +28149,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 34,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Joel Embiid",
           "prop": "Joel Embiid Under 23.5 pts",
@@ -28164,7 +28166,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.75,
           "game": "Philadelphia 76ers @ Sacramento Kings · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910218",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -28208,7 +28209,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 22.5 o-115/u-115 (pinn hold 7.0%); fair chance 55.3%; FD EV +3.75%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 72.6%, U2-capped at 58.3%. U1 usage: last-5 minutes [27.0, 35.0, 29.0, 31.0, 31.0], stat [14.0, 14.0, 26.0, 30.0, 16.0] (pass). FD previous price -118 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 22.5 o-115/u-115 (pinn hold 7.0%); fair chance 55.3%; FD EV +3.75%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 72.6%, U2-capped at 58.3%. U1 usage: last-5 minutes [27.0, 35.0, 29.0, 31.0, 31.0], stat [14.0, 14.0, 26.0, 30.0, 16.0] (pass). FD previous price -118 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -28327,12 +28328,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 35,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Nick Suzuki",
           "prop": "Nick Suzuki 2+ pts",
@@ -28343,7 +28345,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.66,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -28383,7 +28384,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +200. Pinnacle 1.5 o+170/u-235 (pinn hold 7.2%); fair chance 34.5%; FD EV +3.66% (conservative -1.55%). De-vig: DEVIG_DISAGREE. FD previous price +196 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +200. Pinnacle 1.5 o+170/u-235 (pinn hold 7.2%); fair chance 34.5%; FD EV +3.66% (conservative -1.55%). De-vig: DEVIG_DISAGREE. FD previous price +196 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -28484,12 +28485,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 36,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jack Eichel",
           "prop": "Jack Eichel 2+ pts",
@@ -28500,7 +28502,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.62,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -28540,7 +28541,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +154. Pinnacle 1.5 o+129/u-173 (pinn hold 7.0%); fair chance 40.8%; FD EV +3.62% (conservative +1.07%). De-vig: ALL_METHODS_+EV. FD previous price +152 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +154. Pinnacle 1.5 o+129/u-173 (pinn hold 7.0%); fair chance 40.8%; FD EV +3.62% (conservative +1.07%). De-vig: ALL_METHODS_+EV. FD previous price +152 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -28641,12 +28642,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 37,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Morgan Frost",
           "prop": "Morgan Frost 1+ ast",
@@ -28657,7 +28659,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.33,
           "game": "San Jose Sharks @ Calgary Flames · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893025",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -28697,7 +28698,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +162. Pinnacle 0.5 o+137/u-184 (pinn hold 7.0%); fair chance 39.4%; FD EV +3.33% (conservative +0.33%). De-vig: ALL_METHODS_+EV. FD previous price +158 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +162. Pinnacle 0.5 o+137/u-184 (pinn hold 7.0%); fair chance 39.4%; FD EV +3.33% (conservative +0.33%). De-vig: ALL_METHODS_+EV. FD previous price +158 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -28798,12 +28799,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 38,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jack Eichel",
           "prop": "Jack Eichel 3+ pts",
@@ -28814,7 +28816,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.14,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -28854,7 +28855,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +520. Pinnacle 1.5 o+129/u-173 (pinn hold 7.0%); fair chance 16.6%; FD EV +3.14% (conservative -16.44%). De-vig: ALL_METHODS_-EV. FD previous price +500 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +520. Pinnacle 1.5 o+129/u-173 (pinn hold 7.0%); fair chance 16.6%; FD EV +3.14% (conservative -16.44%). De-vig: ALL_METHODS_-EV. FD previous price +500 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -28955,12 +28956,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 39,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Kevin Durant",
           "prop": "Kevin Durant 6+ reb",
@@ -28971,7 +28973,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.04,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -29015,7 +29016,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +255. Pinnacle 4.5 o+114/u-152 (pinn hold 7.0%); fair chance 29.0%; FD EV +3.04% (conservative +0.91%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 32.9%, U2-capped at 32.0%. U1 usage: last-5 minutes [30.0, 29.0, 35.0, 30.0, 36.0], stat [1.0, 1.0, 1.0, 6.0, 4.0] (pass). FD previous price +250 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +255. Pinnacle 4.5 o+114/u-152 (pinn hold 7.0%); fair chance 29.0%; FD EV +3.04% (conservative +0.91%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 32.9%, U2-capped at 32.0%. U1 usage: last-5 minutes [30.0, 29.0, 35.0, 30.0, 36.0], stat [1.0, 1.0, 1.0, 6.0, 4.0] (pass). FD previous price +250 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -29143,12 +29144,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 40,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Cutter Gauthier",
           "prop": "Cutter Gauthier 2+ pts",
@@ -29159,7 +29161,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.02,
           "game": "Toronto Maple Leafs @ Anaheim Ducks · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401893029",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -29199,7 +29200,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +180. Pinnacle 1.5 o+154/u-209 (pinn hold 7.0%); fair chance 36.8%; FD EV +3.02% (conservative -1.02%). De-vig: DEVIG_DISAGREE. FD previous price +176 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +180. Pinnacle 1.5 o+154/u-209 (pinn hold 7.0%); fair chance 36.8%; FD EV +3.02% (conservative -1.02%). De-vig: DEVIG_DISAGREE. FD previous price +176 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -29300,12 +29301,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 41,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "AJ Green",
           "prop": "AJ Green Under 3.5 3pm",
@@ -29316,7 +29318,6 @@ window.BET_BOARD_DATA = {
           "evPct": 3.0,
           "game": "Milwaukee Bucks @ Oklahoma City Thunder · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910216",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -29360,7 +29361,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -174. Pinnacle 2.5 o-150/u+113 (pinn hold 6.9%); fair chance 65.4%; FD EV +3.00% (conservative +2.03%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 66.6%. U1 usage: last-5 minutes [21.0, 19.0, 31.0, 32.0, 29.0], stat [2.0, 0.0, 5.0, 3.0, 2.0] (pass). FD previous price -172 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -174. Pinnacle 2.5 o-150/u+113 (pinn hold 6.9%); fair chance 65.4%; FD EV +3.00% (conservative +2.03%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 66.6%. U1 usage: last-5 minutes [21.0, 19.0, 31.0, 32.0, 29.0], stat [2.0, 0.0, 5.0, 3.0, 2.0] (pass). FD previous price -172 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -29479,12 +29480,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 42,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Victor Wembanyama",
           "prop": "Victor Wembanyama 4+ ast",
@@ -29495,7 +29497,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.84,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -29539,7 +29540,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +250. Pinnacle 2.5 o-112/u-118 (pinn hold 7.0%); fair chance 29.4%; FD EV +2.84% (conservative +2.64%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 31.4%. U1 usage: last-5 minutes [27.0, 34.0, 35.0, 34.0, 35.0], stat [3.0, 3.0, 1.0, 0.0, 0.0] (pass). FD previous price +255 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +250. Pinnacle 2.5 o-112/u-118 (pinn hold 7.0%); fair chance 29.4%; FD EV +2.84% (conservative +2.64%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 31.4%. U1 usage: last-5 minutes [27.0, 34.0, 35.0, 34.0, 35.0], stat [3.0, 3.0, 1.0, 0.0, 0.0] (pass). FD previous price +255 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -29665,12 +29666,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 43,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Leo Carlsson",
           "prop": "Leo Carlsson 1+ ast",
@@ -29681,7 +29683,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.84,
           "game": "Toronto Maple Leafs @ Anaheim Ducks · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401893029",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -29721,7 +29722,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +100. Pinnacle 0.5 o-122/u-108 (pinn hold 6.9%); fair chance 51.4%; FD EV +2.84%. De-vig: ALL_METHODS_+EV. FD previous price -102 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +100. Pinnacle 0.5 o-122/u-108 (pinn hold 6.9%); fair chance 51.4%; FD EV +2.84%. De-vig: ALL_METHODS_+EV. FD previous price -102 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -29822,12 +29823,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 44,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Andrew Nembhard",
           "prop": "Andrew Nembhard Over 13.5 pts",
@@ -29838,7 +29840,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.64,
           "game": "Los Angeles Clippers @ Indiana Pacers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910213",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -29882,7 +29883,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -106. Pinnacle 13.5 o-130/u-102 (pinn hold 7.0%); fair chance 52.8%; FD EV +2.64%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 35.3%. U1 usage: last-5 minutes [33.0, 37.0, 27.0, 31.0, 26.0], stat [21.0, 12.0, 4.0, 10.0, 2.0] (pass). FD previous price -102 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -106. Pinnacle 13.5 o-130/u-102 (pinn hold 7.0%); fair chance 52.8%; FD EV +2.64%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 35.3%. U1 usage: last-5 minutes [33.0, 37.0, 27.0, 31.0, 26.0], stat [21.0, 12.0, 4.0, 10.0, 2.0] (pass). FD previous price -102 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -30001,12 +30002,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 45,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Roope Hintz",
           "prop": "Roope Hintz Over 0.5 goals",
@@ -30017,7 +30019,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.5,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -30057,7 +30058,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +240. Pinnacle 0.5 o+210/u-296 (pinn hold 7.0%); fair chance 30.1%; FD EV +2.50% (conservative -4.95%). De-vig: DEVIG_DISAGREE. FD previous price +235 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +240. Pinnacle 0.5 o+210/u-296 (pinn hold 7.0%); fair chance 30.1%; FD EV +2.50% (conservative -4.95%). De-vig: DEVIG_DISAGREE. FD previous price +235 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -30154,12 +30155,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 46,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jared McCann",
           "prop": "Jared McCann 3+ sog",
@@ -30170,7 +30172,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.46,
           "game": "Philadelphia Flyers @ Seattle Kraken · 8:40 PM CT",
           "timeCT": "8:40 PM CT",
-          "startCT": "2026-12-29T20:40:00-06:00",
           "espnEventId": "401893028",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -30210,7 +30211,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +165. Pinnacle 2.5 o+140/u-195 (pinn hold 7.8%); fair chance 38.7%; FD EV +2.46% (conservative -1.20%). De-vig: DEVIG_DISAGREE. FD previous price +162 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +165. Pinnacle 2.5 o+140/u-195 (pinn hold 7.8%); fair chance 38.7%; FD EV +2.46% (conservative -1.20%). De-vig: DEVIG_DISAGREE. FD previous price +162 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -30311,12 +30312,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 47,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Bryan Rust",
           "prop": "Bryan Rust 1+ ast",
@@ -30327,7 +30329,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.45,
           "game": "Carolina Hurricanes @ Pittsburgh Penguins · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893023",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -30367,7 +30368,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +196. Pinnacle 0.5 o+170/u-233 (pinn hold 7.0%); fair chance 34.6%; FD EV +2.45% (conservative -2.54%). De-vig: DEVIG_DISAGREE. FD previous price +190 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +196. Pinnacle 0.5 o+170/u-233 (pinn hold 7.0%); fair chance 34.6%; FD EV +2.45% (conservative -2.54%). De-vig: DEVIG_DISAGREE. FD previous price +190 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -30468,12 +30469,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 48,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Dylan Harper",
           "prop": "Dylan Harper Under 4.5 reb",
@@ -30484,7 +30486,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.44,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -30528,7 +30529,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +120. Pinnacle 5.5 o+137/u-185 (pinn hold 7.1%); fair chance 46.6%; FD EV +2.44%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 53.4%, U2-capped at 49.6%. U1 usage: last-5 minutes [34.0, 32.0, 35.0, 35.0, 28.0], stat [7.0, 5.0, 8.0, 3.0, 4.0] (pass). FD previous price +126 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +120. Pinnacle 5.5 o+137/u-185 (pinn hold 7.1%); fair chance 46.6%; FD EV +2.44%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 53.4%, U2-capped at 49.6%. U1 usage: last-5 minutes [34.0, 32.0, 35.0, 35.0, 28.0], stat [7.0, 5.0, 8.0, 3.0, 4.0] (pass). FD previous price +126 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -30647,12 +30648,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 49,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Jalen Suggs",
           "prop": "Jalen Suggs 15+ pts",
@@ -30663,7 +30665,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.41,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -30707,7 +30708,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -148. Pinnacle 16.5 o-103/u-129 (pinn hold 7.1%); fair chance 61.1%; FD EV +2.41% (conservative +1.95%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 44.3%. U1 usage: last-5 minutes [32.0, 25.0, 35.0, 33.0, 31.0], stat [21.0, 22.0, 15.0, 8.0, 9.0] (pass). FD previous price -150 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -148. Pinnacle 16.5 o-103/u-129 (pinn hold 7.1%); fair chance 61.1%; FD EV +2.41% (conservative +1.95%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 44.3%. U1 usage: last-5 minutes [32.0, 25.0, 35.0, 33.0, 31.0], stat [21.0, 22.0, 15.0, 8.0, 9.0] (pass). FD previous price -150 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -30833,12 +30834,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 50,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Jalen Suggs",
           "prop": "Jalen Suggs Over 15.5 pts",
@@ -30849,7 +30851,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.38,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -30893,7 +30894,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -113. Pinnacle 16.5 o-103/u-129 (pinn hold 7.1%); fair chance 54.3%; FD EV +2.38% (conservative +1.85%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.8%. U1 usage: last-5 minutes [32.0, 25.0, 35.0, 33.0, 31.0], stat [21.0, 22.0, 15.0, 8.0, 9.0] (pass). FD previous price -115 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -113. Pinnacle 16.5 o-103/u-129 (pinn hold 7.1%); fair chance 54.3%; FD EV +2.38% (conservative +1.85%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.8%. U1 usage: last-5 minutes [32.0, 25.0, 35.0, 33.0, 31.0], stat [21.0, 22.0, 15.0, 8.0, 9.0] (pass). FD previous price -115 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -31012,12 +31013,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 51,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Linus Ullmark",
           "prop": "Linus Ullmark Under 21.5 saves",
@@ -31028,7 +31030,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.38,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -31068,7 +31069,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -132. Pinnacle 20.5 o-117/u-113 (pinn hold 7.0%); fair chance 58.2%; FD EV +2.38% (conservative +2.39%). De-vig: ALL_METHODS_+EV. FD previous price +102 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -132. Pinnacle 20.5 o-117/u-113 (pinn hold 7.0%); fair chance 58.2%; FD EV +2.38% (conservative +2.39%). De-vig: ALL_METHODS_+EV. FD previous price +102 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -31169,12 +31170,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 52,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Walker Kessler",
           "prop": "Walker Kessler 10+ pts",
@@ -31185,7 +31187,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.33,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -31229,7 +31230,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -172. Pinnacle 11.5 o+102/u-135 (pinn hold 7.0%); fair chance 64.7%; FD EV +2.33% (conservative +1.73%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.4%. U1 usage: last-5 minutes [35.0, 34.0, 25.0, 28.0, 34.0], stat [12.0, 17.0, 5.0, 7.0, 5.0] (pass). FD previous price -180 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -172. Pinnacle 11.5 o+102/u-135 (pinn hold 7.0%); fair chance 64.7%; FD EV +2.33% (conservative +1.73%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.4%. U1 usage: last-5 minutes [35.0, 34.0, 25.0, 28.0, 34.0], stat [12.0, 17.0, 5.0, 7.0, 5.0] (pass). FD previous price -180 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -31355,12 +31356,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 53,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Kent Johnson",
           "prop": "Kent Johnson 2+ goals",
@@ -31371,7 +31373,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.31,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -31411,7 +31412,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2500. Pinnacle 0.5 o+250/u-363 (pinn hold 7.0%); fair chance 3.9%; FD EV +2.31% (conservative -83.68%). De-vig: ALL_METHODS_-EV. FD previous price +2200 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +2500. Pinnacle 0.5 o+250/u-363 (pinn hold 7.0%); fair chance 3.9%; FD EV +2.31% (conservative -83.68%). De-vig: ALL_METHODS_-EV. FD previous price +2200 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -31512,12 +31513,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 54,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Dennis Schroder",
           "prop": "Dennis Schroder Under 4.5 ast",
@@ -31528,7 +31530,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.28,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -31572,7 +31573,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +120. Pinnacle 4.5 o-134/u+101 (pinn hold 7.0%); fair chance 46.5%; FD EV +2.28% (conservative +1.44%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 45.0%. U1 usage: last-5 minutes [16.0, 18.0, 26.0, 33.0, 34.0], stat [4.0, 3.0, 4.0, 5.0, 7.0] (pass). FD previous price +124 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +120. Pinnacle 4.5 o-134/u+101 (pinn hold 7.0%); fair chance 46.5%; FD EV +2.28% (conservative +1.44%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 45.0%. U1 usage: last-5 minutes [16.0, 18.0, 26.0, 33.0, 34.0], stat [4.0, 3.0, 4.0, 5.0, 7.0] (pass). FD previous price +124 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -31691,12 +31692,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 55,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Zachary Bolduc",
           "prop": "Zachary Bolduc 2+ goals",
@@ -31707,7 +31709,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.21,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -31747,7 +31748,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2700. Pinnacle 0.5 o+260/u-400 (pinn hold 7.8%); fair chance 3.6%; FD EV +2.21% (conservative -86.13%). De-vig: ALL_METHODS_-EV. FD previous price +2500 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +2700. Pinnacle 0.5 o+260/u-400 (pinn hold 7.8%); fair chance 3.6%; FD EV +2.21% (conservative -86.13%). De-vig: ALL_METHODS_-EV. FD previous price +2500 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -31848,12 +31849,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "unsettled"
         },
         {
           "rank": 56,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Ilya Mikheyev",
           "prop": "Ilya Mikheyev 2+ goals",
@@ -31864,7 +31866,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.18,
           "game": "Nashville Predators @ Tampa Bay Lightning · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893021",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -31904,7 +31905,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +4500. Pinnacle 0.5 o+360/u-577 (pinn hold 7.0%); fair chance 2.2%; FD EV +2.18% (conservative -94.80%). De-vig: ALL_METHODS_-EV. FD previous price +4000 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +4500. Pinnacle 0.5 o+360/u-577 (pinn hold 7.0%); fair chance 2.2%; FD EV +2.18% (conservative -94.80%). De-vig: ALL_METHODS_-EV. FD previous price +4000 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -32005,12 +32006,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 57,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Roope Hintz",
           "prop": "Roope Hintz 1+ ast",
@@ -32021,7 +32023,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.14,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -32061,7 +32062,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +182. Pinnacle 0.5 o+158/u-215 (pinn hold 7.0%); fair chance 36.2%; FD EV +2.14% (conservative -2.11%). De-vig: DEVIG_DISAGREE. FD previous price +180 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +182. Pinnacle 0.5 o+158/u-215 (pinn hold 7.0%); fair chance 36.2%; FD EV +2.14% (conservative -2.11%). De-vig: DEVIG_DISAGREE. FD previous price +180 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -32162,12 +32163,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 58,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Ben Kindel",
           "prop": "Ben Kindel 3+ sog",
@@ -32178,7 +32180,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.11,
           "game": "Carolina Hurricanes @ Pittsburgh Penguins · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893023",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -32218,7 +32219,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +235. Pinnacle 1.5 o-160/u+120 (pinn hold 7.0%); fair chance 30.5%; FD EV +2.11% (conservative -0.15%). De-vig: DEVIG_DISAGREE. FD previous price +245 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +235. Pinnacle 1.5 o-160/u+120 (pinn hold 7.0%); fair chance 30.5%; FD EV +2.11% (conservative -0.15%). De-vig: DEVIG_DISAGREE. FD previous price +245 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -32319,12 +32320,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 59,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "VJ Edgecombe",
           "prop": "VJ Edgecombe 15+ pts",
@@ -32335,7 +32337,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.03,
           "game": "Philadelphia 76ers @ Sacramento Kings · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910218",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -32379,7 +32380,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -128. Pinnacle 15.5 o-115/u-115 (pinn hold 7.0%); fair chance 57.3%; FD EV +2.03%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 35.5%. U1 usage: last-5 minutes [40.0, 37.0, 29.0, 31.0, 37.0], stat [16.0, 9.0, 7.0, 21.0, 16.0] (pass). FD previous price -130 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -128. Pinnacle 15.5 o-115/u-115 (pinn hold 7.0%); fair chance 57.3%; FD EV +2.03%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 35.5%. U1 usage: last-5 minutes [40.0, 37.0, 29.0, 31.0, 37.0], stat [16.0, 9.0, 7.0, 21.0, 16.0] (pass). FD previous price -130 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -32505,12 +32506,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 60,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Brayden Point",
           "prop": "Brayden Point 1+ ast",
@@ -32521,7 +32523,6 @@ window.BET_BOARD_DATA = {
           "evPct": 2.01,
           "game": "Nashville Predators @ Tampa Bay Lightning · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893021",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -32561,7 +32562,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +124. Pinnacle 0.5 o+105/u-140 (pinn hold 7.1%); fair chance 45.5%; FD EV +2.01% (conservative +0.91%). De-vig: ALL_METHODS_+EV. FD previous price +120 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +124. Pinnacle 0.5 o+105/u-140 (pinn hold 7.1%); fair chance 45.5%; FD EV +2.01% (conservative +0.91%). De-vig: ALL_METHODS_+EV. FD previous price +120 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -32662,12 +32663,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 61,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Devon Toews",
           "prop": "Devon Toews 1+ ast",
@@ -32678,7 +32680,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.88,
           "game": "St. Louis Blues @ Colorado Avalanche · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893026",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -32718,7 +32719,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +164. Pinnacle 0.5 o+142/u-192 (pinn hold 7.1%); fair chance 38.6%; FD EV +1.88% (conservative -1.43%). De-vig: DEVIG_DISAGREE. FD previous price +158 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +164. Pinnacle 0.5 o+142/u-192 (pinn hold 7.1%); fair chance 38.6%; FD EV +1.88% (conservative -1.43%). De-vig: DEVIG_DISAGREE. FD previous price +158 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -32819,12 +32820,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 62,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Fred VanVleet",
           "prop": "Fred VanVleet 10+ pts",
@@ -32835,7 +32837,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.86,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -32879,7 +32880,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -164. Pinnacle 10.5 o-133/u+101 (pinn hold 6.8%); fair chance 63.3%; FD EV +1.86%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.5%. U1 usage: last-5 minutes [24.0, 27.0, 34.0, 24.0, 31.0], stat [11.0, 9.0, 22.0, 2.0, 8.0] (pass). FD previous price -166 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -164. Pinnacle 10.5 o-133/u+101 (pinn hold 6.8%); fair chance 63.3%; FD EV +1.86%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.5%. U1 usage: last-5 minutes [24.0, 27.0, 34.0, 24.0, 31.0], stat [11.0, 9.0, 22.0, 2.0, 8.0] (pass). FD previous price -166 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -33005,12 +33006,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 63,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Tristan da Silva",
           "prop": "Tristan da Silva Under 18.5 pra",
@@ -33021,7 +33023,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.83,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -33065,7 +33066,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -104. Pinnacle 18.5 o-106/u-125 (pinn hold 7.0%); fair chance 51.9%; FD EV +1.83%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 41.3%. U1 usage: last-5 minutes [36.0, 31.0, 39.0, 35.0, 28.0], stat [23.0, 19.0, 19.0, 20.0, 21.0] (pass). FD previous price -102 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -104. Pinnacle 18.5 o-106/u-125 (pinn hold 7.0%); fair chance 51.9%; FD EV +1.83%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 41.3%. U1 usage: last-5 minutes [36.0, 31.0, 39.0, 35.0, 28.0], stat [23.0, 19.0, 19.0, 20.0, 21.0] (pass). FD previous price -102 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -33184,12 +33185,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 64,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Bobby Portis",
           "prop": "Bobby Portis Over 6.5 pts",
@@ -33200,7 +33202,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.83,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -33244,7 +33245,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -128. Pinnacle 7.5 o+112/u-148 (pinn hold 6.8%); fair chance 57.2%; FD EV +1.83% (conservative +0.73%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 47.4%. U1 usage: last-5 minutes [19.0, 19.0, 16.0, 20.0, 12.0], stat [6.0, 8.0, 2.0, 8.0, 11.0] (pass). FD previous price -130 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -128. Pinnacle 7.5 o+112/u-148 (pinn hold 6.8%); fair chance 57.2%; FD EV +1.83% (conservative +0.73%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 47.4%. U1 usage: last-5 minutes [19.0, 19.0, 16.0, 20.0, 12.0], stat [6.0, 8.0, 2.0, 8.0, 11.0] (pass). FD previous price -130 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -33363,12 +33364,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 65,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Aaron Nesmith",
           "prop": "Aaron Nesmith 15+ pts",
@@ -33379,7 +33381,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.82,
           "game": "Los Angeles Clippers @ Indiana Pacers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910213",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -33423,7 +33424,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -146. Pinnacle 15.5 o-132/u-100 (pinn hold 6.9%); fair chance 60.4%; FD EV +1.82%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 43.7%. U1 usage: last-5 minutes [33.0, 31.0, 33.0, 26.0, 34.0], stat [22.0, 16.0, 23.0, 24.0, 18.0] (pass). FD previous price -142 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -146. Pinnacle 15.5 o-132/u-100 (pinn hold 6.9%); fair chance 60.4%; FD EV +1.82%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 43.7%. U1 usage: last-5 minutes [33.0, 31.0, 33.0, 26.0, 34.0], stat [22.0, 16.0, 23.0, 24.0, 18.0] (pass). FD previous price -142 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -33549,12 +33550,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 66,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "J.T. Miller",
           "prop": "J.T. Miller 3+ sog",
@@ -33565,7 +33567,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.79,
           "game": "Detroit Red Wings @ New York Rangers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893022",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -33605,7 +33606,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +146. Pinnacle 2.5 o+125/u-170 (pinn hold 7.4%); fair chance 41.4%; FD EV +1.79% (conservative -0.65%). De-vig: DEVIG_DISAGREE. FD previous price +144 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +146. Pinnacle 2.5 o+125/u-170 (pinn hold 7.4%); fair chance 41.4%; FD EV +1.79% (conservative -0.65%). De-vig: DEVIG_DISAGREE. FD previous price +144 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -33706,12 +33707,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 67,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Mikhail Sergachev",
           "prop": "Mikhail Sergachev 3+ sog",
@@ -33722,7 +33724,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.74,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -33762,7 +33763,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +185. Pinnacle 2.5 o+162/u-220 (pinn hold 6.9%); fair chance 35.7%; FD EV +1.74% (conservative -2.65%). De-vig: DEVIG_DISAGREE. FD previous price +188 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +185. Pinnacle 2.5 o+162/u-220 (pinn hold 6.9%); fair chance 35.7%; FD EV +1.74% (conservative -2.65%). De-vig: DEVIG_DISAGREE. FD previous price +188 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -33863,12 +33864,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 68,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "J.T. Miller",
           "prop": "J.T. Miller 2+ goals",
@@ -33879,7 +33881,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.7,
           "game": "Detroit Red Wings @ New York Rangers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893022",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -33919,7 +33920,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1900. Pinnacle 0.5 o+210/u-296 (pinn hold 7.0%); fair chance 5.1%; FD EV +1.70% (conservative -75.79%). De-vig: ALL_METHODS_-EV. FD previous price +1800 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +1900. Pinnacle 0.5 o+210/u-296 (pinn hold 7.0%); fair chance 5.1%; FD EV +1.70% (conservative -75.79%). De-vig: ALL_METHODS_-EV. FD previous price +1800 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -34020,12 +34021,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 69,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Dylan Cozens",
           "prop": "Dylan Cozens 3+ sog",
@@ -34036,7 +34038,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.59,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -34076,7 +34077,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +162. Pinnacle 2.5 o+141/u-190 (pinn hold 7.0%); fair chance 38.8%; FD EV +1.59% (conservative -1.61%). De-vig: DEVIG_DISAGREE. FD previous price +158 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +162. Pinnacle 2.5 o+141/u-190 (pinn hold 7.0%); fair chance 38.8%; FD EV +1.59% (conservative -1.61%). De-vig: DEVIG_DISAGREE. FD previous price +158 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -34177,12 +34178,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 70,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Nikita Kucherov",
           "prop": "Nikita Kucherov 2+ goals",
@@ -34193,7 +34195,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.57,
           "game": "Nashville Predators @ Tampa Bay Lightning · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893021",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -34233,7 +34234,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +900. Pinnacle 0.5 o+125/u-167 (pinn hold 7.0%); fair chance 10.2%; FD EV +1.57% (conservative -45.43%). De-vig: ALL_METHODS_-EV. FD previous price +850 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +900. Pinnacle 0.5 o+125/u-167 (pinn hold 7.0%); fair chance 10.2%; FD EV +1.57% (conservative -45.43%). De-vig: ALL_METHODS_-EV. FD previous price +850 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -34334,12 +34335,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 71,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jack Hughes",
           "prop": "Jack Hughes 3+ sog",
@@ -34350,7 +34352,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.57,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -34390,7 +34391,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -178. Pinnacle 3.5 o+115/u-160 (pinn hold 8.1%); fair chance 65.0%; FD EV +1.57% (conservative -0.60%). De-vig: DEVIG_DISAGREE. FD previous price -182 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -178. Pinnacle 3.5 o+115/u-160 (pinn hold 8.1%); fair chance 65.0%; FD EV +1.57% (conservative -0.60%). De-vig: DEVIG_DISAGREE. FD previous price -182 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -34491,12 +34492,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 72,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Thomas Chabot",
           "prop": "Thomas Chabot 1+ ast",
@@ -34507,7 +34509,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.43,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -34547,7 +34548,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +220. Pinnacle 0.5 o+195/u-271 (pinn hold 6.9%); fair chance 31.7%; FD EV +1.43% (conservative -4.95%). De-vig: DEVIG_DISAGREE. FD previous price +215 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +220. Pinnacle 0.5 o+195/u-271 (pinn hold 6.9%); fair chance 31.7%; FD EV +1.43% (conservative -4.95%). De-vig: DEVIG_DISAGREE. FD previous price +215 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -34648,12 +34649,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 73,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Taylor Hall",
           "prop": "Taylor Hall 1+ pts",
@@ -34664,7 +34666,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.41,
           "game": "Carolina Hurricanes @ Pittsburgh Penguins · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893023",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -34704,7 +34705,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +114. Pinnacle 0.5 o-103/u-129 (pinn hold 7.1%); fair chance 47.4%; FD EV +1.41% (conservative +0.80%). De-vig: ALL_METHODS_+EV. FD previous price +112 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +114. Pinnacle 0.5 o-103/u-129 (pinn hold 7.1%); fair chance 47.4%; FD EV +1.41% (conservative +0.80%). De-vig: ALL_METHODS_+EV. FD previous price +112 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -34805,12 +34806,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 74,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Tyler Herro",
           "prop": "Tyler Herro Under 20.5 pts",
@@ -34821,7 +34823,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.39,
           "game": "Milwaukee Bucks @ Oklahoma City Thunder · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910216",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -34865,7 +34866,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -118. Pinnacle 19.5 o-121/u-110 (pinn hold 7.1%); fair chance 54.9%; FD EV +1.39% (conservative +1.17%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 46.5%. U1 usage: last-5 minutes [38.0, 32.0, 27.0, 28.0, 30.0], stat [25.0, 17.0, 8.0, 15.0, 13.0] (pass). FD previous price -115 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -118. Pinnacle 19.5 o-121/u-110 (pinn hold 7.1%); fair chance 54.9%; FD EV +1.39% (conservative +1.17%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 46.5%. U1 usage: last-5 minutes [38.0, 32.0, 27.0, 28.0, 30.0], stat [25.0, 17.0, 8.0, 15.0, 13.0] (pass). FD previous price -115 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -34984,12 +34985,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 75,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "LeBron James",
           "prop": "LeBron James Under 6.5 ast",
@@ -35000,7 +35002,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.38,
           "game": "Philadelphia 76ers @ Sacramento Kings · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910218",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -35044,7 +35045,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -120. Pinnacle 6.5 o+109/u-145 (pinn hold 7.0%); fair chance 55.3%; FD EV +1.38%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 57.7%. U1 usage: last-5 minutes [33.0, 29.0, 38.0, 34.0, 32.0], stat [5.0, 6.0, 6.0, 9.0, 6.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -120. Pinnacle 6.5 o+109/u-145 (pinn hold 7.0%); fair chance 55.3%; FD EV +1.38%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 57.7%. U1 usage: last-5 minutes [33.0, 29.0, 38.0, 34.0, 32.0], stat [5.0, 6.0, 6.0, 9.0, 6.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -35163,12 +35164,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 76,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Leo Carlsson",
           "prop": "Leo Carlsson 2+ ast",
@@ -35179,7 +35181,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.35,
           "game": "Toronto Maple Leafs @ Anaheim Ducks · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401893029",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -35219,7 +35220,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +520. Pinnacle 0.5 o-122/u-108 (pinn hold 6.9%); fair chance 16.4%; FD EV +1.35% (conservative -21.35%). De-vig: ALL_METHODS_-EV. FD previous price +500 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +520. Pinnacle 0.5 o-122/u-108 (pinn hold 6.9%); fair chance 16.4%; FD EV +1.35% (conservative -21.35%). De-vig: ALL_METHODS_-EV. FD previous price +500 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -35320,12 +35321,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 77,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Amen Thompson",
           "prop": "Amen Thompson Under 25.5 pra",
@@ -35336,7 +35338,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.35,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -35380,7 +35381,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 24.5 o-122/u-108 (pinn hold 6.9%); fair chance 54.0%; FD EV +1.35% (conservative +1.06%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 56.3%. U1 usage: last-5 minutes [21.0, 32.0, 31.0, 30.0, 32.0], stat [19.0, 25.0, 13.0, 27.0, 23.0] (pass). FD previous price -112 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 24.5 o-122/u-108 (pinn hold 6.9%); fair chance 54.0%; FD EV +1.35% (conservative +1.06%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 56.3%. U1 usage: last-5 minutes [21.0, 32.0, 31.0, 30.0, 32.0], stat [19.0, 25.0, 13.0, 27.0, 23.0] (pass). FD previous price -112 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -35499,12 +35500,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 78,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jackson Blake",
           "prop": "Jackson Blake 1+ ast",
@@ -35515,7 +35517,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.27,
           "game": "Carolina Hurricanes @ Pittsburgh Penguins · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893023",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -35555,7 +35556,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +122. Pinnacle 0.5 o+105/u-139 (pinn hold 6.9%); fair chance 45.6%; FD EV +1.27% (conservative +0.22%). De-vig: ALL_METHODS_+EV. FD previous price +124 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +122. Pinnacle 0.5 o+105/u-139 (pinn hold 6.9%); fair chance 45.6%; FD EV +1.27% (conservative +0.22%). De-vig: ALL_METHODS_+EV. FD previous price +124 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -35656,12 +35657,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 79,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Cole Caufield",
           "prop": "Cole Caufield Over 0.5 goals",
@@ -35672,7 +35674,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.23,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -35712,7 +35713,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +155. Pinnacle 0.5 o+134/u-185 (pinn hold 7.6%); fair chance 39.7%; FD EV +1.23% (conservative -1.91%). De-vig: DEVIG_DISAGREE. FD previous price +150 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +155. Pinnacle 0.5 o+134/u-185 (pinn hold 7.6%); fair chance 39.7%; FD EV +1.23% (conservative -1.91%). De-vig: DEVIG_DISAGREE. FD previous price +150 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -35809,12 +35810,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 80,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Mikael Granlund",
           "prop": "Mikael Granlund 3+ sog",
@@ -35825,7 +35827,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.18,
           "game": "Toronto Maple Leafs @ Anaheim Ducks · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401893029",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -35865,7 +35866,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +175. Pinnacle 2.5 o+154/u-209 (pinn hold 7.0%); fair chance 36.8%; FD EV +1.18% (conservative -2.79%). De-vig: DEVIG_DISAGREE. FD previous price +178 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +175. Pinnacle 2.5 o+154/u-209 (pinn hold 7.0%); fair chance 36.8%; FD EV +1.18% (conservative -2.79%). De-vig: DEVIG_DISAGREE. FD previous price +178 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -35966,12 +35967,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 81,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Aaron Nesmith",
           "prop": "Aaron Nesmith Over 15.5 pts",
@@ -35982,7 +35984,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.18,
           "game": "Los Angeles Clippers @ Indiana Pacers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910213",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -36026,7 +36027,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -111. Pinnacle 15.5 o-132/u-100 (pinn hold 6.9%); fair chance 53.2%; FD EV +1.18%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.2%. U1 usage: last-5 minutes [33.0, 31.0, 33.0, 26.0, 34.0], stat [22.0, 16.0, 23.0, 24.0, 18.0] (pass). FD previous price -113 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -111. Pinnacle 15.5 o-132/u-100 (pinn hold 6.9%); fair chance 53.2%; FD EV +1.18%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.2%. U1 usage: last-5 minutes [33.0, 31.0, 33.0, 26.0, 34.0], stat [22.0, 16.0, 23.0, 24.0, 18.0] (pass). FD previous price -113 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -36145,12 +36146,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 82,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Cole Caufield",
           "prop": "Cole Caufield 2+ goals",
@@ -36161,7 +36163,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.17,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -36201,7 +36202,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1000. Pinnacle 0.5 o+134/u-185 (pinn hold 7.6%); fair chance 9.2%; FD EV +1.17% (conservative -50.90%). De-vig: ALL_METHODS_-EV. FD previous price +950 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +1000. Pinnacle 0.5 o+134/u-185 (pinn hold 7.6%); fair chance 9.2%; FD EV +1.17% (conservative -50.90%). De-vig: ALL_METHODS_-EV. FD previous price +950 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -36302,12 +36303,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 83,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Nick Suzuki",
           "prop": "Nick Suzuki 2+ goals",
@@ -36318,7 +36320,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.17,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -36358,7 +36359,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1500. Pinnacle 0.5 o+180/u-248 (pinn hold 7.0%); fair chance 6.3%; FD EV +1.17% (conservative -67.61%). De-vig: ALL_METHODS_-EV. FD previous price +1400 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +1500. Pinnacle 0.5 o+180/u-248 (pinn hold 7.0%); fair chance 6.3%; FD EV +1.17% (conservative -67.61%). De-vig: ALL_METHODS_-EV. FD previous price +1400 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -36459,12 +36460,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 84,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Ben Kindel",
           "prop": "Ben Kindel 2+ sog",
@@ -36475,7 +36477,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.09,
           "game": "Carolina Hurricanes @ Pittsburgh Penguins · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893023",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -36515,7 +36516,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -132. Pinnacle 1.5 o-160/u+120 (pinn hold 7.0%); fair chance 57.5%; FD EV +1.09%. De-vig: ALL_METHODS_+EV. FD previous price -135 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -132. Pinnacle 1.5 o-160/u+120 (pinn hold 7.0%); fair chance 57.5%; FD EV +1.09%. De-vig: ALL_METHODS_+EV. FD previous price -135 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -36616,12 +36617,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 85,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Frank Nazar",
           "prop": "Frank Nazar Over 1.5 sog",
@@ -36632,7 +36634,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.07,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -36672,7 +36673,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -190. Pinnacle 2.5 o+135/u-185 (pinn hold 7.5%); fair chance 66.2%; FD EV +1.07% (conservative -1.75%). De-vig: DEVIG_DISAGREE. FD previous price -192 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -190. Pinnacle 2.5 o+135/u-185 (pinn hold 7.5%); fair chance 66.2%; FD EV +1.07% (conservative -1.75%). De-vig: DEVIG_DISAGREE. FD previous price -192 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -36773,12 +36774,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 86,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Frank Nazar",
           "prop": "Frank Nazar 2+ sog",
@@ -36789,7 +36791,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.07,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -36829,7 +36830,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -190. Pinnacle 2.5 o+135/u-185 (pinn hold 7.5%); fair chance 66.2%; FD EV +1.07% (conservative -1.75%). De-vig: DEVIG_DISAGREE. FD previous price -192 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -190. Pinnacle 2.5 o+135/u-185 (pinn hold 7.5%); fair chance 66.2%; FD EV +1.07% (conservative -1.75%). De-vig: DEVIG_DISAGREE. FD previous price -192 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -36930,12 +36931,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 87,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Dylan Guenther",
           "prop": "Dylan Guenther 1+ ast",
@@ -36946,7 +36948,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.05,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -36986,7 +36987,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +154. Pinnacle 0.5 o+135/u-181 (pinn hold 7.0%); fair chance 39.8%; FD EV +1.05% (conservative -1.76%). De-vig: DEVIG_DISAGREE. FD previous price +152 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +154. Pinnacle 0.5 o+135/u-181 (pinn hold 7.0%); fair chance 39.8%; FD EV +1.05% (conservative -1.76%). De-vig: DEVIG_DISAGREE. FD previous price +152 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -37087,12 +37088,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 88,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Martin Necas",
           "prop": "Martin Necas 1+ ast",
@@ -37103,7 +37105,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.02,
           "game": "St. Louis Blues @ Colorado Avalanche · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893026",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -37143,7 +37144,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -102. Pinnacle 0.5 o-120/u-110 (pinn hold 6.9%); fair chance 51.0%; FD EV +1.02%. De-vig: ALL_METHODS_+EV. FD previous price -106 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -102. Pinnacle 0.5 o-120/u-110 (pinn hold 6.9%); fair chance 51.0%; FD EV +1.02%. De-vig: ALL_METHODS_+EV. FD previous price -106 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -37244,12 +37245,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 89,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Nikita Kucherov",
           "prop": "Nikita Kucherov 2+ pts",
@@ -37260,7 +37262,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.01,
           "game": "Nashville Predators @ Tampa Bay Lightning · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893021",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -37300,7 +37301,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +132. Pinnacle 1.5 o+115/u-152 (pinn hold 6.8%); fair chance 43.5%; FD EV +1.01% (conservative -0.57%). De-vig: DEVIG_DISAGREE. FD previous price +130 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +132. Pinnacle 1.5 o+115/u-152 (pinn hold 6.8%); fair chance 43.5%; FD EV +1.01% (conservative -0.57%). De-vig: DEVIG_DISAGREE. FD previous price +130 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -37401,12 +37402,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 90,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Brandon Montour",
           "prop": "Brandon Montour 3+ sog",
@@ -37417,7 +37419,6 @@ window.BET_BOARD_DATA = {
           "evPct": 1.0,
           "game": "Philadelphia Flyers @ Seattle Kraken · 8:40 PM CT",
           "timeCT": "8:40 PM CT",
-          "startCT": "2026-12-29T20:40:00-06:00",
           "espnEventId": "401893028",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -37457,7 +37458,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +158. Pinnacle 2.5 o+139/u-186 (pinn hold 6.9%); fair chance 39.1%; FD EV +1.00% (conservative -1.98%). De-vig: DEVIG_DISAGREE. FD previous price +154 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +158. Pinnacle 2.5 o+139/u-186 (pinn hold 6.9%); fair chance 39.1%; FD EV +1.00% (conservative -1.98%). De-vig: DEVIG_DISAGREE. FD previous price +154 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -37558,12 +37559,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 91,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Brayden Burries",
           "prop": "Brayden Burries Under 16.5 pts",
@@ -37574,7 +37576,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.96,
           "game": "Milwaukee Bucks @ Oklahoma City Thunder · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910216",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -37618,7 +37619,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -128. Pinnacle 15.5 o-118/u-112 (pinn hold 7.0%); fair chance 56.7%; FD EV +0.96% (conservative +0.85%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 63.7%, U2-capped at 59.7%. U1 usage: last-5 minutes [38.0, 33.0, 33.0, 36.0, 24.0], stat [16.0, 4.0, 18.0, 15.0, 16.0] (pass). FD previous price -130 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -128. Pinnacle 15.5 o-118/u-112 (pinn hold 7.0%); fair chance 56.7%; FD EV +0.96% (conservative +0.85%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 63.7%, U2-capped at 59.7%. U1 usage: last-5 minutes [38.0, 33.0, 33.0, 36.0, 24.0], stat [16.0, 4.0, 18.0, 15.0, 16.0] (pass). FD previous price -130 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -37737,12 +37738,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 92,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Zaccharie Risacher",
           "prop": "Zaccharie Risacher Over 11.5 pts",
@@ -37753,7 +37755,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.91,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -37797,7 +37798,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 12.5 o+107/u-141 (pinn hold 6.8%); fair chance 54.0%; FD EV +0.91% (conservative -0.03%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 39.4%. U1 usage: last-5 minutes [22.0, 33.0, 29.0, 35.0, 20.0], stat [12.0, 15.0, 20.0, 14.0, 3.0] (pass). FD previous price -118 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 12.5 o+107/u-141 (pinn hold 6.8%); fair chance 54.0%; FD EV +0.91% (conservative -0.03%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 39.4%. U1 usage: last-5 minutes [22.0, 33.0, 29.0, 35.0, 20.0], stat [12.0, 15.0, 20.0, 14.0, 3.0] (pass). FD previous price -118 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -37916,12 +37917,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 93,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Darius Acuff Jr.",
           "prop": "Darius Acuff Jr. Under 34.5 pra",
@@ -37932,7 +37934,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.91,
           "game": "Philadelphia 76ers @ Sacramento Kings · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910218",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -37976,7 +37977,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -108. Pinnacle 33.5 o-124/u-107 (pinn hold 7.0%); fair chance 52.4%; FD EV +0.91% (conservative +0.55%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 59.9%, U2-capped at 55.4%. U1 usage: last-5 minutes [37.0, 33.0, 29.0, 42.0, 36.0], stat [34.0, 40.0, 24.0, 42.0, 42.0] (pass). FD previous price -112 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -108. Pinnacle 33.5 o-124/u-107 (pinn hold 7.0%); fair chance 52.4%; FD EV +0.91% (conservative +0.55%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 59.9%, U2-capped at 55.4%. U1 usage: last-5 minutes [37.0, 33.0, 29.0, 42.0, 36.0], stat [34.0, 40.0, 24.0, 42.0, 42.0] (pass). FD previous price -112 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -38095,12 +38096,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 94,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Luka Doncic",
           "prop": "Luka Doncic Under 6.5 ast",
@@ -38111,7 +38113,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.86,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -38155,7 +38156,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +108. Pinnacle 6.5 o-123/u-108 (pinn hold 7.1%); fair chance 48.5%; FD EV +0.86% (conservative +0.52%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 50.2%. U1 usage: last-5 minutes [37.0, 35.0, 37.0, 36.0, 24.0], stat [8.0, 4.0, 11.0, 7.0, 8.0] (pass). FD previous price +104 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +108. Pinnacle 6.5 o-123/u-108 (pinn hold 7.1%); fair chance 48.5%; FD EV +0.86% (conservative +0.52%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 50.2%. U1 usage: last-5 minutes [37.0, 35.0, 37.0, 36.0, 24.0], stat [8.0, 4.0, 11.0, 7.0, 8.0] (pass). FD previous price +104 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -38274,12 +38275,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 95,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Leo Carlsson",
           "prop": "Leo Carlsson 3+ sog",
@@ -38290,7 +38292,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.86,
           "game": "Toronto Maple Leafs @ Anaheim Ducks · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401893029",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -38330,7 +38331,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +116. Pinnacle 2.5 o+100/u-133 (pinn hold 7.1%); fair chance 46.7%; FD EV +0.86% (conservative +0.08%). De-vig: ALL_METHODS_+EV. FD previous price +114 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +116. Pinnacle 2.5 o+100/u-133 (pinn hold 7.1%); fair chance 46.7%; FD EV +0.86% (conservative +0.08%). De-vig: ALL_METHODS_+EV. FD previous price +114 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -38431,12 +38432,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 96,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Leo Carlsson",
           "prop": "Leo Carlsson Over 2.5 sog",
@@ -38447,7 +38449,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.86,
           "game": "Toronto Maple Leafs @ Anaheim Ducks · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401893029",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -38487,7 +38488,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +116. Pinnacle 2.5 o+100/u-133 (pinn hold 7.1%); fair chance 46.7%; FD EV +0.86% (conservative +0.08%). De-vig: ALL_METHODS_+EV. FD previous price +114 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +116. Pinnacle 2.5 o+100/u-133 (pinn hold 7.1%); fair chance 46.7%; FD EV +0.86% (conservative +0.08%). De-vig: ALL_METHODS_+EV. FD previous price +114 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -38588,12 +38589,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 97,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Luka Doncic",
           "prop": "Luka Doncic Under 32.5 pts",
@@ -38604,7 +38606,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.83,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -38648,7 +38649,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle 32.5 o-102/u-130 (pinn hold 7.0%); fair chance 52.8%; FD EV +0.83%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.4%, U2-capped at 55.8%. U1 usage: last-5 minutes [37.0, 35.0, 37.0, 36.0, 24.0], stat [27.0, 42.0, 42.0, 39.0, 24.0] (pass). FD previous price -118 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle 32.5 o-102/u-130 (pinn hold 7.0%); fair chance 52.8%; FD EV +0.83%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 60.4%, U2-capped at 55.8%. U1 usage: last-5 minutes [37.0, 35.0, 37.0, 36.0, 24.0], stat [27.0, 42.0, 42.0, 39.0, 24.0] (pass). FD previous price -118 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -38767,12 +38768,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 98,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Julius Randle",
           "prop": "Julius Randle Under 21.5 pts",
@@ -38783,7 +38785,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.83,
           "game": "Brooklyn Nets @ Portland Trail Blazers · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910217",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -38827,7 +38828,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 21.5 o+102/u-135 (pinn hold 7.0%); fair chance 53.7%; FD EV +0.83%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 57.9%, U2-capped at 56.7%. U1 usage: last-5 minutes [38.0, 22.0, 39.0, 39.0, 30.0], stat [15.0, 10.0, 19.0, 33.0, 23.0] (pass). FD previous price -120 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 21.5 o+102/u-135 (pinn hold 7.0%); fair chance 53.7%; FD EV +0.83%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 57.9%, U2-capped at 56.7%. U1 usage: last-5 minutes [38.0, 22.0, 39.0, 39.0, 30.0], stat [15.0, 10.0, 19.0, 33.0, 23.0] (pass). FD previous price -120 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -38946,12 +38947,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 99,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Stephon Castle",
           "prop": "Stephon Castle 6+ reb",
@@ -38962,7 +38964,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.75,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -39006,7 +39007,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +146. Pinnacle 5.5 o+128/u-172 (pinn hold 7.1%); fair chance 41.0%; FD EV +0.75% (conservative -1.70%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 34.7%. U1 usage: last-5 minutes [32.0, 31.0, 33.0, 35.0, 28.0], stat [4.0, 3.0, 1.0, 3.0, 4.0] (pass). FD previous price +144 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +146. Pinnacle 5.5 o+128/u-172 (pinn hold 7.1%); fair chance 41.0%; FD EV +0.75% (conservative -1.70%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 34.7%. U1 usage: last-5 minutes [32.0, 31.0, 33.0, 35.0, 28.0], stat [4.0, 3.0, 1.0, 3.0, 4.0] (pass). FD previous price +144 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -39132,12 +39133,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 100,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Desmond Bane",
           "prop": "Desmond Bane Over 26.5 pra",
@@ -39148,7 +39150,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.73,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -39192,7 +39193,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 27.5 o-110/u-120 (pinn hold 6.9%); fair chance 53.9%; FD EV +0.73% (conservative +0.52%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 42.1%. U1 usage: last-5 minutes [35.0, 27.0, 39.0, 38.0, 29.0], stat [28.0, 34.0, 35.0, 37.0, 25.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 27.5 o-110/u-120 (pinn hold 6.9%); fair chance 53.9%; FD EV +0.73% (conservative +0.52%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 42.1%. U1 usage: last-5 minutes [35.0, 27.0, 39.0, 38.0, 29.0], stat [28.0, 34.0, 35.0, 37.0, 25.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -39311,12 +39312,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 101,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Victor Wembanyama",
           "prop": "Victor Wembanyama Under 1.5 3pm",
@@ -39327,7 +39329,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.71,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -39371,7 +39372,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +138. Pinnacle 1.5 o-161/u+121 (pinn hold 6.9%); fair chance 42.3%; FD EV +0.71% (conservative -1.26%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 42.9%. U1 usage: last-5 minutes [27.0, 34.0, 35.0, 34.0, 35.0], stat [2.0, 3.0, 0.0, 1.0, 2.0] (pass). FD previous price +140 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +138. Pinnacle 1.5 o-161/u+121 (pinn hold 6.9%); fair chance 42.3%; FD EV +0.71% (conservative -1.26%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 42.9%. U1 usage: last-5 minutes [27.0, 34.0, 35.0, 34.0, 35.0], stat [2.0, 3.0, 0.0, 1.0, 2.0] (pass). FD previous price +140 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -39490,12 +39491,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 102,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Alperen Sengun",
           "prop": "Alperen Sengun 8+ ast",
@@ -39506,7 +39508,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.67,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -39550,7 +39551,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +158. Pinnacle 6.5 o-125/u-106 (pinn hold 7.0%); fair chance 39.0%; FD EV +0.67%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 39.1%. U1 usage: last-5 minutes [26.0, 34.0, 36.0, 32.0, 40.0], stat [5.0, 7.0, 7.0, 7.0, 4.0] (pass). FD previous price +148 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +158. Pinnacle 6.5 o-125/u-106 (pinn hold 7.0%); fair chance 39.0%; FD EV +0.67%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 39.1%. U1 usage: last-5 minutes [26.0, 34.0, 36.0, 32.0, 40.0], stat [5.0, 7.0, 7.0, 7.0, 4.0] (pass). FD previous price +148 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -39676,12 +39677,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 103,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Anton Frondell",
           "prop": "Anton Frondell Under 1.5 sog",
@@ -39692,7 +39694,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.66,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -39732,7 +39733,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +148. Pinnacle 1.5 o-175/u+130 (pinn hold 7.1%); fair chance 40.6%; FD EV +0.66% (conservative -1.91%). De-vig: DEVIG_DISAGREE. FD previous price +150 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +148. Pinnacle 1.5 o-175/u+130 (pinn hold 7.1%); fair chance 40.6%; FD EV +0.66% (conservative -1.91%). De-vig: DEVIG_DISAGREE. FD previous price +150 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -39833,12 +39834,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 104,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Amen Thompson",
           "prop": "Amen Thompson Under 15.5 pts",
@@ -39849,7 +39851,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.66,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -39893,7 +39894,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 14.5 o-137/u+104 (pinn hold 6.8%); fair chance 53.6%; FD EV +0.66% (conservative -0.16%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 55.7%. U1 usage: last-5 minutes [21.0, 32.0, 31.0, 30.0, 32.0], stat [10.0, 16.0, 4.0, 20.0, 11.0] (pass). FD previous price -112 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 14.5 o-137/u+104 (pinn hold 6.8%); fair chance 53.6%; FD EV +0.66% (conservative -0.16%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 55.7%. U1 usage: last-5 minutes [21.0, 32.0, 31.0, 30.0, 32.0], stat [10.0, 16.0, 4.0, 20.0, 11.0] (pass). FD previous price -112 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -40012,12 +40013,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 105,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Mikhail Sergachev",
           "prop": "Mikhail Sergachev 2+ sog",
@@ -40028,7 +40030,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.64,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -40068,7 +40069,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -165. Pinnacle 2.5 o+162/u-220 (pinn hold 6.9%); fair chance 62.7%; FD EV +0.64% (conservative -2.12%). De-vig: DEVIG_DISAGREE. FD previous price -168 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -165. Pinnacle 2.5 o+162/u-220 (pinn hold 6.9%); fair chance 62.7%; FD EV +0.64% (conservative -2.12%). De-vig: DEVIG_DISAGREE. FD previous price -168 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -40169,12 +40170,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 106,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Tomas Hertl",
           "prop": "Tomas Hertl Under 2.5 sog",
@@ -40185,7 +40187,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.64,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -40225,7 +40226,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -188. Pinnacle 1.5 o-195/u+140 (pinn hold 7.8%); fair chance 65.7%; FD EV +0.64% (conservative -1.29%). De-vig: DEVIG_DISAGREE. FD previous price -190 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -188. Pinnacle 1.5 o-195/u+140 (pinn hold 7.8%); fair chance 65.7%; FD EV +0.64% (conservative -1.29%). De-vig: DEVIG_DISAGREE. FD previous price -190 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -40326,12 +40327,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 107,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Austin Reaves",
           "prop": "Austin Reaves Over 34.5 pra",
@@ -40342,7 +40344,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.63,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -40386,7 +40387,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -106. Pinnacle 35.5 o-105/u-126 (pinn hold 7.0%); fair chance 51.8%; FD EV +0.63% (conservative +0.18%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.5%. U1 usage: last-5 minutes [36.0, 37.0, 27.0, 34.0, 36.0], stat [39.0, 24.0, 25.0, 38.0, 52.0] (pass). FD previous price -110 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -106. Pinnacle 35.5 o-105/u-126 (pinn hold 7.0%); fair chance 51.8%; FD EV +0.63% (conservative +0.18%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.5%. U1 usage: last-5 minutes [36.0, 37.0, 27.0, 34.0, 36.0], stat [39.0, 24.0, 25.0, 38.0, 52.0] (pass). FD previous price -110 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -40505,12 +40506,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 108,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Devin Vassell",
           "prop": "Devin Vassell 6+ reb",
@@ -40521,7 +40523,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.61,
           "game": "San Antonio Spurs @ Memphis Grizzlies · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910215",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -40565,7 +40566,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +330. Pinnacle 4.5 o+153/u-207 (pinn hold 7.0%); fair chance 23.4%; FD EV +0.61% (conservative -4.29%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 20.0%. U1 usage: last-5 minutes [35.0, 31.0, 32.0, 37.0, 27.0], stat [3.0, 6.0, 2.0, 7.0, 7.0] (pass). FD previous price +320 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +330. Pinnacle 4.5 o+153/u-207 (pinn hold 7.0%); fair chance 23.4%; FD EV +0.61% (conservative -4.29%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 20.0%. U1 usage: last-5 minutes [35.0, 31.0, 32.0, 37.0, 27.0], stat [3.0, 6.0, 2.0, 7.0, 7.0] (pass). FD previous price +320 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -40691,12 +40692,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 109,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Will Smith",
           "prop": "Will Smith 2+ goals",
@@ -40707,7 +40709,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.57,
           "game": "San Jose Sharks @ Calgary Flames · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893025",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -40747,7 +40748,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1700. Pinnacle 0.5 o+195/u-280 (pinn hold 7.6%); fair chance 5.6%; FD EV +0.57% (conservative -73.02%). De-vig: ALL_METHODS_-EV. FD previous price +1600 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +1700. Pinnacle 0.5 o+195/u-280 (pinn hold 7.6%); fair chance 5.6%; FD EV +0.57% (conservative -73.02%). De-vig: ALL_METHODS_-EV. FD previous price +1600 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -40848,12 +40849,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 110,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Shane Pinto",
           "prop": "Shane Pinto 1+ ast",
@@ -40864,7 +40866,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.54,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -40904,7 +40905,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +255. Pinnacle 0.5 o+230/u-329 (pinn hold 7.0%); fair chance 28.3%; FD EV +0.54% (conservative -7.97%). De-vig: DEVIG_DISAGREE. FD previous price +260 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +255. Pinnacle 0.5 o+230/u-329 (pinn hold 7.0%); fair chance 28.3%; FD EV +0.54% (conservative -7.97%). De-vig: DEVIG_DISAGREE. FD previous price +260 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -41005,12 +41006,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 111,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jake Sanderson",
           "prop": "Jake Sanderson 1+ ast",
@@ -41021,7 +41023,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.42,
           "game": "Dallas Stars @ Ottawa Senators · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893020",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -41061,7 +41062,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +116. Pinnacle 0.5 o+101/u-134 (pinn hold 7.0%); fair chance 46.5%; FD EV +0.42% (conservative -0.41%). De-vig: DEVIG_DISAGREE. FD previous price +114 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +116. Pinnacle 0.5 o+101/u-134 (pinn hold 7.0%); fair chance 46.5%; FD EV +0.42% (conservative -0.41%). De-vig: DEVIG_DISAGREE. FD previous price +114 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -41162,12 +41163,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 112,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Austin Reaves",
           "prop": "Austin Reaves 25+ pts",
@@ -41178,7 +41180,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.4,
           "game": "Houston Rockets @ Los Angeles Lakers · 9:30 PM CT",
           "timeCT": "9:30 PM CT",
-          "startCT": "2026-12-29T21:30:00-06:00",
           "espnEventId": "401910219",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -41222,7 +41223,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 25.5 o-110/u-120 (pinn hold 6.9%); fair chance 53.7%; FD EV +0.40% (conservative +0.20%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 41.3%. U1 usage: last-5 minutes [36.0, 37.0, 27.0, 34.0, 36.0], stat [27.0, 16.0, 18.0, 25.0, 40.0] (pass). FD previous price -113 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -115. Pinnacle 25.5 o-110/u-120 (pinn hold 6.9%); fair chance 53.7%; FD EV +0.40% (conservative +0.20%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 41.3%. U1 usage: last-5 minutes [36.0, 37.0, 27.0, 34.0, 36.0], stat [27.0, 16.0, 18.0, 25.0, 40.0] (pass). FD previous price -113 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -41348,12 +41349,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 113,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Brandon Ingram",
           "prop": "Brandon Ingram 6+ reb",
@@ -41364,7 +41366,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.38,
           "game": "Los Angeles Clippers @ Indiana Pacers · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910213",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -41408,7 +41409,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +186. Pinnacle 4.5 o-117/u-113 (pinn hold 7.0%); fair chance 35.1%; FD EV +0.38%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 28.9%. U1 usage: last-5 minutes [9.0, 30.0, 24.0, 36.0, 29.0], stat [4.0, 3.0, 3.0, 3.0, 1.0] (pass). FD previous price +190 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +186. Pinnacle 4.5 o-117/u-113 (pinn hold 7.0%); fair chance 35.1%; FD EV +0.38%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 28.9%. U1 usage: last-5 minutes [9.0, 30.0, 24.0, 36.0, 29.0], stat [4.0, 3.0, 3.0, 3.0, 1.0] (pass). FD previous price +190 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -41534,12 +41535,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 114,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Tomas Hertl",
           "prop": "Tomas Hertl 1+ ast",
@@ -41550,7 +41552,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.37,
           "game": "Vegas Golden Knights @ Chicago Blackhawks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401893024",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -41590,7 +41591,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +190. Pinnacle 0.5 o+170/u-233 (pinn hold 7.0%); fair chance 34.6%; FD EV +0.37% (conservative -4.51%). De-vig: DEVIG_DISAGREE. FD previous price +196 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +190. Pinnacle 0.5 o+170/u-233 (pinn hold 7.0%); fair chance 34.6%; FD EV +0.37% (conservative -4.51%). De-vig: DEVIG_DISAGREE. FD previous price +196 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -41691,12 +41692,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 115,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jesper Bratt",
           "prop": "Jesper Bratt 1+ ast",
@@ -41707,7 +41709,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.35,
           "game": "New Jersey Devils @ Utah Mammoth · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893027",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -41747,7 +41748,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +134. Pinnacle 0.5 o+118/u-157 (pinn hold 7.0%); fair chance 42.9%; FD EV +0.35% (conservative -1.44%). De-vig: DEVIG_DISAGREE. FD previous price +136 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +134. Pinnacle 0.5 o+118/u-157 (pinn hold 7.0%); fair chance 42.9%; FD EV +0.35% (conservative -1.44%). De-vig: DEVIG_DISAGREE. FD previous price +136 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -41848,12 +41849,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 116,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Gabriel Landeskog",
           "prop": "Gabriel Landeskog 2+ goals",
@@ -41864,7 +41866,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.28,
           "game": "St. Louis Blues @ Colorado Avalanche · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893026",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -41904,7 +41905,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2200. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 4.4%; FD EV +0.28% (conservative -81.75%). De-vig: ALL_METHODS_-EV. FD previous price +2000 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +2200. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 4.4%; FD EV +0.28% (conservative -81.75%). De-vig: ALL_METHODS_-EV. FD previous price +2000 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -42005,12 +42006,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 117,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Jared McCann",
           "prop": "Jared McCann 2+ goals",
@@ -42021,7 +42023,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.28,
           "game": "Philadelphia Flyers @ Seattle Kraken · 8:40 PM CT",
           "timeCT": "8:40 PM CT",
-          "startCT": "2026-12-29T20:40:00-06:00",
           "espnEventId": "401893028",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -42061,7 +42062,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2200. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 4.4%; FD EV +0.28% (conservative -81.75%). De-vig: ALL_METHODS_-EV. FD previous price +2000 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +2200. Pinnacle 0.5 o+230/u-350 (pinn hold 8.1%); fair chance 4.4%; FD EV +0.28% (conservative -81.75%). De-vig: ALL_METHODS_-EV. FD previous price +2000 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -42162,12 +42163,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 118,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Bobby Portis",
           "prop": "Bobby Portis Over 1.5 3pm",
@@ -42178,7 +42180,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.26,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -42222,7 +42223,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +136. Pinnacle 1.5 o+120/u-160 (pinn hold 7.0%); fair chance 42.5%; FD EV +0.26% (conservative -1.66%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 36.4%. U1 usage: last-5 minutes [19.0, 19.0, 16.0, 20.0, 12.0], stat [1.0, 2.0, 0.0, 2.0, 3.0] (pass). FD previous price +140 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +136. Pinnacle 1.5 o+120/u-160 (pinn hold 7.0%); fair chance 42.5%; FD EV +0.26% (conservative -1.66%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 36.4%. U1 usage: last-5 minutes [19.0, 19.0, 16.0, 20.0, 12.0], stat [1.0, 2.0, 0.0, 2.0, 3.0] (pass). FD previous price +140 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -42341,12 +42342,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 119,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Bam Adebayo",
           "prop": "Bam Adebayo Over 17.5 pts",
@@ -42357,7 +42359,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.24,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -42401,7 +42402,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -130. Pinnacle 19.5 o+109/u-145 (pinn hold 7.0%); fair chance 56.7%; FD EV +0.24% (conservative -0.78%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 52.4%. U1 usage: last-5 minutes [34.0, 36.0, 28.0, 22.0, 36.0], stat [30.0, 24.0, 4.0, 10.0, 26.0] (pass). FD previous price -128 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -130. Pinnacle 19.5 o+109/u-145 (pinn hold 7.0%); fair chance 56.7%; FD EV +0.24% (conservative -0.78%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 52.4%. U1 usage: last-5 minutes [34.0, 36.0, 28.0, 22.0, 36.0], stat [30.0, 24.0, 4.0, 10.0, 26.0] (pass). FD previous price -128 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -42520,12 +42521,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 120,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Kingston Flemings",
           "prop": "Kingston Flemings 10+ pts",
@@ -42536,7 +42538,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.23,
           "game": "Chicago Bulls @ Atlanta Hawks · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910211",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -42580,7 +42581,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -196. Pinnacle 11.5 o-106/u-125 (pinn hold 7.0%); fair chance 66.4%; FD EV +0.23% (conservative -0.06%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 56.9%. U1 usage: last-5 minutes [33.0, 36.0, 26.0, 35.0, 30.0], stat [12.0, 14.0, 11.0, 12.0, 13.0] (pass). FD previous price -188 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -196. Pinnacle 11.5 o-106/u-125 (pinn hold 7.0%); fair chance 66.4%; FD EV +0.23% (conservative -0.06%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 56.9%. U1 usage: last-5 minutes [33.0, 36.0, 26.0, 35.0, 30.0], stat [12.0, 14.0, 11.0, 12.0, 13.0] (pass). FD previous price -188 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -42706,12 +42707,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 121,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Mason McTavish",
           "prop": "Mason McTavish Over 0.5 goals",
@@ -42722,7 +42724,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.22,
           "game": "St. Louis Blues @ Colorado Avalanche · 8:00 PM CT",
           "timeCT": "8:00 PM CT",
-          "startCT": "2026-12-29T20:00:00-06:00",
           "espnEventId": "401893026",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -42762,7 +42763,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +320. Pinnacle 0.5 o+290/u-450 (pinn hold 7.5%); fair chance 23.9%; FD EV +0.22% (conservative -13.00%). De-vig: DEVIG_DISAGREE. FD previous price +310 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +320. Pinnacle 0.5 o+290/u-450 (pinn hold 7.5%); fair chance 23.9%; FD EV +0.22% (conservative -13.00%). De-vig: DEVIG_DISAGREE. FD previous price +310 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -42859,12 +42860,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 122,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Deni Avdija",
           "prop": "Deni Avdija 8+ ast",
@@ -42875,7 +42877,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.22,
           "game": "Brooklyn Nets @ Portland Trail Blazers · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910217",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -42919,7 +42920,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +340. Pinnacle 5.5 o-108/u-122 (pinn hold 6.9%); fair chance 22.8%; FD EV +0.22% (conservative -0.28%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 30.4%, U2-capped at 25.8%. U1 usage: last-5 minutes [40.0, 32.0, 44.0, 34.0, 35.0], stat [9.0, 6.0, 9.0, 4.0, 5.0] (pass). FD previous price +350 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +340. Pinnacle 5.5 o-108/u-122 (pinn hold 6.9%); fair chance 22.8%; FD EV +0.22% (conservative -0.28%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 30.4%, U2-capped at 25.8%. U1 usage: last-5 minutes [40.0, 32.0, 44.0, 34.0, 35.0], stat [9.0, 6.0, 9.0, 4.0, 5.0] (pass). FD previous price +350 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -43047,12 +43048,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 123,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Tyrese Maxey",
           "prop": "Tyrese Maxey 8+ ast",
@@ -43063,7 +43065,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.22,
           "game": "Philadelphia 76ers @ Sacramento Kings · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910218",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -43107,7 +43108,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +340. Pinnacle 5.5 o-108/u-122 (pinn hold 6.9%); fair chance 22.8%; FD EV +0.22% (conservative -0.28%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 15.6%. U1 usage: last-5 minutes [33.0, 36.0, 31.0, 37.0, 39.0], stat [4.0, 3.0, 2.0, 4.0, 8.0] (pass). FD previous price +330 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +340. Pinnacle 5.5 o-108/u-122 (pinn hold 6.9%); fair chance 22.8%; FD EV +0.22% (conservative -0.28%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 15.6%. U1 usage: last-5 minutes [33.0, 36.0, 31.0, 37.0, 39.0], stat [4.0, 3.0, 2.0, 4.0, 8.0] (pass). FD previous price +330 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -43233,12 +43234,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 124,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Nick Suzuki",
           "prop": "Nick Suzuki Over 0.5 goals",
@@ -43249,7 +43251,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.15,
           "game": "Columbus Blue Jackets @ Montreal Canadiens · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893019",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -43289,7 +43290,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +200. Pinnacle 0.5 o+180/u-248 (pinn hold 7.0%); fair chance 33.4%; FD EV +0.15% (conservative -5.29%). De-vig: DEVIG_DISAGREE. FD previous price +195 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +200. Pinnacle 0.5 o+180/u-248 (pinn hold 7.0%); fair chance 33.4%; FD EV +0.15% (conservative -5.29%). De-vig: DEVIG_DISAGREE. FD previous price +195 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -43386,12 +43387,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 125,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NHL",
           "player": "Erik Karlsson",
           "prop": "Erik Karlsson 3+ sog",
@@ -43402,7 +43404,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.13,
           "game": "Carolina Hurricanes @ Pittsburgh Penguins · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401893023",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -43442,7 +43443,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 7,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +225. Pinnacle 1.5 o-162/u+122 (pinn hold 6.9%); fair chance 30.8%; FD EV +0.13% (conservative -1.90%). De-vig: DEVIG_DISAGREE. FD previous price +220 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +225. Pinnacle 1.5 o-162/u+122 (pinn hold 6.9%); fair chance 30.8%; FD EV +0.13% (conservative -1.90%). De-vig: DEVIG_DISAGREE. FD previous price +220 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -43543,12 +43544,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 126,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Tyrese Maxey",
           "prop": "Tyrese Maxey 6+ ast",
@@ -43559,7 +43561,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.08,
           "game": "Philadelphia 76ers @ Sacramento Kings · 9:00 PM CT",
           "timeCT": "9:00 PM CT",
-          "startCT": "2026-12-29T21:00:00-06:00",
           "espnEventId": "401910218",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -43603,7 +43604,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +106. Pinnacle 5.5 o-108/u-122 (pinn hold 6.9%); fair chance 48.6%; FD EV +0.08% (conservative -0.23%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 38.0%. U1 usage: last-5 minutes [33.0, 36.0, 31.0, 37.0, 39.0], stat [4.0, 3.0, 2.0, 4.0, 8.0] (pass). FD previous price +108 (move against). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +106. Pinnacle 5.5 o-108/u-122 (pinn hold 6.9%); fair chance 48.6%; FD EV +0.08% (conservative -0.23%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 38.0%. U1 usage: last-5 minutes [33.0, 36.0, 31.0, 37.0, 39.0], stat [4.0, 3.0, 2.0, 4.0, 8.0] (pass). FD previous price +108 (move against). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -43729,12 +43730,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "win"
         },
         {
           "rank": 127,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Wendell Carter Jr.",
           "prop": "Wendell Carter Jr. Over 10.5 pts",
@@ -43745,7 +43747,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.06,
           "game": "Orlando Magic @ Charlotte Hornets · 6:00 PM CT",
           "timeCT": "6:00 PM CT",
-          "startCT": "2026-12-29T18:00:00-06:00",
           "espnEventId": "401910212",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -43789,7 +43790,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -104. Pinnacle 10.5 o-120/u-110 (pinn hold 6.9%); fair chance 51.0%; FD EV +0.06%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 57.7%, U2-capped at 54.0%. U1 usage: last-5 minutes [35.0, 26.0, 35.0, 36.0, 28.0], stat [7.0, 15.0, 10.0, 7.0, 13.0] (pass). FD previous price -108 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -104. Pinnacle 10.5 o-120/u-110 (pinn hold 6.9%); fair chance 51.0%; FD EV +0.06%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 57.7%, U2-capped at 54.0%. U1 usage: last-5 minutes [35.0, 26.0, 35.0, 36.0, 28.0], stat [7.0, 15.0, 10.0, 7.0, 13.0] (pass). FD previous price -108 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -43908,12 +43909,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 128,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Tyler Herro",
           "prop": "Tyler Herro Under 28.5 pra",
@@ -43924,7 +43926,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.06,
           "game": "Milwaukee Bucks @ Oklahoma City Thunder · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910216",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -43968,7 +43969,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -104. Pinnacle 28.5 o-110/u-120 (pinn hold 6.9%); fair chance 51.0%; FD EV +0.06%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 41.8%. U1 usage: last-5 minutes [38.0, 32.0, 27.0, 28.0, 30.0], stat [37.0, 22.0, 15.0, 18.0, 24.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel -104. Pinnacle 28.5 o-110/u-120 (pinn hold 6.9%); fair chance 51.0%; FD EV +0.06%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 41.8%. U1 usage: last-5 minutes [38.0, 32.0, 27.0, 28.0, 30.0], stat [37.0, 22.0, 15.0, 18.0, 24.0] (pass). FD previous price -122 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -44087,12 +44088,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 129,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Giannis Antetokounmpo",
           "prop": "Giannis Antetokounmpo Over 5.5 ast",
@@ -44103,7 +44105,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.03,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -44147,7 +44148,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +112. Pinnacle 5.5 o-102/u-130 (pinn hold 7.0%); fair chance 47.2%; FD EV +0.03% (conservative -0.62%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 39.2%. U1 usage: last-5 minutes [33.0, 29.0, 25.0, 28.0, 35.0], stat [6.0, 4.0, 3.0, 1.0, 5.0] (pass). FD previous price +110 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +112. Pinnacle 5.5 o-102/u-130 (pinn hold 7.0%); fair chance 47.2%; FD EV +0.03% (conservative -0.62%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 39.2%. U1 usage: last-5 minutes [33.0, 29.0, 25.0, 28.0, 35.0], stat [6.0, 4.0, 3.0, 1.0, 5.0] (pass). FD previous price +110 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -44266,12 +44267,13 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "settledResult": "loss"
         },
         {
           "rank": 130,
-          "tier": "WATCH · info only",
-          "gameState": "pre",
+          "tier": "ARCHIVED · Dec 29 · WATCH · info only",
+          "gameState": "archived",
           "sport": "NBA",
           "player": "Giannis Antetokounmpo",
           "prop": "Giannis Antetokounmpo 6+ ast",
@@ -44282,7 +44284,6 @@ window.BET_BOARD_DATA = {
           "evPct": 0.03,
           "game": "Miami Heat @ Dallas Mavericks · 7:00 PM CT",
           "timeCT": "7:00 PM CT",
-          "startCT": "2026-12-29T19:00:00-06:00",
           "espnEventId": "401910214",
           "market": "PROP",
           "slateDate": "2026-12-29",
@@ -44326,7 +44327,7 @@ window.BET_BOARD_DATA = {
           ],
           "passCount": 8,
           "failCount": null,
-          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +112. Pinnacle 5.5 o-102/u-130 (pinn hold 7.0%); fair chance 47.2%; FD EV +0.03% (conservative -0.62%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 39.2%. U1 usage: last-5 minutes [33.0, 29.0, 25.0, 28.0, 35.0], stat [6.0, 4.0, 3.0, 1.0, 5.0] (pass). FD previous price +110 (move for). Research only; no bets placed.",
+          "rationale": "ARCHIVED Dec 29 board; no longer active. WATCH info only, price grade D, not a pick. FanDuel +112. Pinnacle 5.5 o-102/u-130 (pinn hold 7.0%); fair chance 47.2%; FD EV +0.03% (conservative -0.62%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 39.2%. U1 usage: last-5 minutes [33.0, 29.0, 25.0, 28.0, 35.0], stat [6.0, 4.0, 3.0, 1.0, 5.0] (pass). FD previous price +110 (move for). Research only; no bets placed.",
           "booksAlign": true,
           "blockers": [
             "Price grade D (WATCH tier)",
@@ -44452,13 +44453,13162 @@ window.BET_BOARD_DATA = {
             "currentSeenAt": "2026-12-29T16:48:33-06:00",
             "reasons": []
           },
+          "steamDir": "flat",
+          "settledResult": "loss"
+        }
+      ],
+      "Dec 30 · CLEARED (0)": [],
+      "Dec 30 · MONEYLINE · GAUGE runners-up (price grade C, not CLEARED)": [
+        {
+          "rank": 1,
+          "tier": "GAUGE runner-up",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "Davidson",
+          "prop": "Davidson ML",
+          "odds": "-160",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "62.4%",
+          "evPct": 1.38,
+          "game": "Davidson @ Duquesne · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401927334",
+          "market": "ML",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "GAUGE runner-up, price grade C, not news-checked, not CLEARED. FanDuel -160. Pinnacle +156/-184; fair chance 62.4%; FD EV +1.38%. De-vig: ALL_METHODS_+EV. Model normal_margin 63.2%. FD previous price -150 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade C (GAUGE runner-up)",
+            "No Sports Scout news check"
+          ],
+          "dualGrade": "C/-",
+          "priceGrade": "C",
+          "newsGrade": null,
+          "team": "Davidson",
+          "modelFair": "63.23%",
+          "priceAsOf": "10:15 AM CT",
+          "monteCarlo": {
+            "trials": 50000,
+            "basis": "Pinnacle no-vig fair",
+            "winPct": 62.73,
+            "expectedProfitPer100": 1.38,
+            "threeLossStreakPct": 5.32
+          },
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · MONEYLINE · GAUGE runners-up (price grade C, not CLEARED)",
+            "market": "moneyline",
+            "altLine": false,
+            "fdEvPct": 1.38,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB moneyline uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/-",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up)",
+              "No Sports Scout news check"
+            ],
+            "downgraded": false,
+            "tierAfter": "GAUGE runner-up"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "GAUGE runner-up",
+            "dualGradeBeforeU4": "C/-",
+            "tierAfterU4": "GAUGE runner-up",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|davidsonduquesne|davidson|moneyline|ml",
+            "lineKey": "2026-12-30|NCAAB|davidsonduquesne|davidson|moneyline|ml|",
+            "side": "ml",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": null,
+              "currentLine": null,
+              "lineDelta": null,
+              "openPrice": -160.0,
+              "currentPrice": -160.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 62.4,
+              "currentFairPct": 62.4,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/-",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up)",
+              "No Sports Scout news check"
+            ],
+            "tierAfter": "GAUGE runner-up",
+            "dualGradeAfter": "C/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": null,
+            "currentLine": null,
+            "lineDelta": null,
+            "openPrice": -160.0,
+            "currentPrice": -160.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 62.4,
+            "currentFairPct": 62.4,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        }
+      ],
+      "Dec 30 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not CLEARED)": [
+        {
+          "rank": 2,
+          "tier": "GAUGE runner-up",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "",
+          "prop": "Under 150.5",
+          "odds": "-105",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "52.5%",
+          "evPct": 2.41,
+          "game": "Tulane @ UAB · 6:30 PM CT",
+          "timeCT": "6:30 PM CT",
+          "startCT": "2026-12-30T18:30:00-06:00",
+          "espnEventId": "401927748",
+          "market": "TOTAL",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "Sports Scout news C: UAB games finished at 150 or fewer in only 5 of 14, Tulane's last game totaled 181, and some listings show 151.5 with an over pick against it. GAUGE runner-up, price grade C, news-checked, not CLEARED. FanDuel -105. Pinnacle 150.5 o-100/u-123; fair chance 52.5%; FD EV +2.41%. De-vig: ALL_METHODS_+EV. Model normal_total 51.8%. FD previous price -110 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade C (GAUGE runner-up), not CLEARED"
+          ],
+          "dualGrade": "C/C",
+          "priceGrade": "C",
+          "newsGrade": "C",
+          "newsReason": "UAB games finished at 150 or fewer in only 5 of 14, Tulane's last game totaled 181, and some listings show 151.5 with an over pick against it.",
+          "modelFair": "51.84%",
+          "priceAsOf": "10:15 AM CT",
+          "monteCarlo": {
+            "trials": 50000,
+            "basis": "Pinnacle no-vig fair",
+            "winPct": 52.28,
+            "expectedProfitPer100": 2.4,
+            "threeLossStreakPct": 10.75
+          },
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not CLEARED)",
+            "market": "total",
+            "altLine": false,
+            "fdEvPct": 2.41,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/C",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED"
+            ],
+            "downgraded": false,
+            "tierAfter": "GAUGE runner-up"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "GAUGE runner-up",
+            "dualGradeBeforeU4": "C/C",
+            "tierAfterU4": "GAUGE runner-up",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|tulaneuab||total|under",
+            "lineKey": "2026-12-30|NCAAB|tulaneuab||total|under|150.5",
+            "side": "under",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 150.5,
+              "currentLine": 150.5,
+              "lineDelta": 0.0,
+              "openPrice": -105.0,
+              "currentPrice": -105.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 52.5,
+              "currentFairPct": 52.5,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/C",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED"
+            ],
+            "tierAfter": "GAUGE runner-up",
+            "dualGradeAfter": "C/C",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 150.5,
+            "currentLine": 150.5,
+            "lineDelta": 0.0,
+            "openPrice": -105.0,
+            "currentPrice": -105.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 52.5,
+            "currentFairPct": 52.5,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 3,
+          "tier": "GAUGE runner-up",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "Ohio State",
+          "prop": "Ohio State -8.5",
+          "odds": "-118",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "55.0%",
+          "evPct": 1.66,
+          "game": "Oregon @ Ohio State · 3:00 PM CT",
+          "timeCT": "3:00 PM CT",
+          "startCT": "2026-12-30T15:00:00-06:00",
+          "espnEventId": "401921891",
+          "market": "SPREAD",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "Sports Scout news C: Men's college basketball: Ohio State guard Myles Herro is questionable and several models project a smaller Ohio State margin, though -8.5 is better than DraftKings' -9.5 and Oregon is without two rotation players. GAUGE runner-up, price grade C, news-checked, not CLEARED. FanDuel -118. Pinnacle home -8.5 -135 / away +8.5 +113; fair chance 55.0%; FD EV +1.66%. De-vig: ALL_METHODS_+EV. Model normal_margin 54.6%. FD previous price -110 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade C (GAUGE runner-up), not CLEARED",
+            "Myles Herro is questionable; cannot be CLEARED"
+          ],
+          "dualGrade": "C/C",
+          "priceGrade": "C",
+          "newsGrade": "C",
+          "team": "Ohio State",
+          "newsReason": "Men's college basketball: Ohio State guard Myles Herro is questionable and several models project a smaller Ohio State margin, though -8.5 is better than DraftKings' -9.5 and Oregon is without two rotation players.",
+          "modelFair": "54.64%",
+          "priceAsOf": "10:15 AM CT",
+          "monteCarlo": {
+            "trials": 50000,
+            "basis": "Pinnacle no-vig fair",
+            "winPct": 54.98,
+            "expectedProfitPer100": 1.67,
+            "threeLossStreakPct": 9.09
+          },
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not CLEARED)",
+            "market": "spread",
+            "altLine": false,
+            "fdEvPct": 1.66,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB spread uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/C",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED",
+              "Myles Herro is questionable; cannot be CLEARED"
+            ],
+            "downgraded": false,
+            "tierAfter": "GAUGE runner-up"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "GAUGE runner-up",
+            "dualGradeBeforeU4": "C/C",
+            "tierAfterU4": "GAUGE runner-up",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|oregonohiostate|ohiostate|spread|spread",
+            "lineKey": "2026-12-30|NCAAB|oregonohiostate|ohiostate|spread|spread|-8.5",
+            "side": "spread",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": -8.5,
+              "currentLine": -8.5,
+              "lineDelta": 0.0,
+              "openPrice": -118.0,
+              "currentPrice": -118.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 55.0,
+              "currentFairPct": 55.0,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/C",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED",
+              "Myles Herro is questionable; cannot be CLEARED"
+            ],
+            "tierAfter": "GAUGE runner-up",
+            "dualGradeAfter": "C/C",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": -8.5,
+            "currentLine": -8.5,
+            "lineDelta": 0.0,
+            "openPrice": -118.0,
+            "currentPrice": -118.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 55.0,
+            "currentFairPct": 55.0,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 4,
+          "tier": "GAUGE runner-up",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "George Mason",
+          "prop": "George Mason -8.5",
+          "odds": "-110",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "52.8%",
+          "evPct": 0.84,
+          "game": "Richmond @ George Mason · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401927338",
+          "market": "SPREAD",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "Sports Scout news B: No new red flags: George Mason's Emmanuel Kanga has been known to be out for the season since Dec 19, George Mason is 10-0 at home, and the spread is unchanged from DraftKings' open. GAUGE runner-up, price grade C, news-checked, not CLEARED. FanDuel -110. Pinnacle home -8.5 -123 / away +8.5 +103; fair chance 52.8%; FD EV +0.84%. De-vig: ALL_METHODS_+EV. Model normal_margin 52.6%. FD previous price n/a (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade C (GAUGE runner-up), not CLEARED"
+          ],
+          "dualGrade": "C/B",
+          "priceGrade": "C",
+          "newsGrade": "B",
+          "team": "George Mason",
+          "newsReason": "No new red flags: George Mason's Emmanuel Kanga has been known to be out for the season since Dec 19, George Mason is 10-0 at home, and the spread is unchanged from DraftKings' open.",
+          "modelFair": "52.57%",
+          "priceAsOf": "10:15 AM CT",
+          "monteCarlo": {
+            "trials": 50000,
+            "basis": "Pinnacle no-vig fair",
+            "winPct": 52.97,
+            "expectedProfitPer100": 0.84,
+            "threeLossStreakPct": 10.5
+          },
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not CLEARED)",
+            "market": "spread",
+            "altLine": false,
+            "fdEvPct": 0.84,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB spread uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/B",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED"
+            ],
+            "downgraded": false,
+            "tierAfter": "GAUGE runner-up"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "GAUGE runner-up",
+            "dualGradeBeforeU4": "C/B",
+            "tierAfterU4": "GAUGE runner-up",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|richmondgeorgemason|georgemason|spread|spread",
+            "lineKey": "2026-12-30|NCAAB|richmondgeorgemason|georgemason|spread|spread|-8.5",
+            "side": "spread",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": -8.5,
+              "currentLine": -8.5,
+              "lineDelta": 0.0,
+              "openPrice": -110.0,
+              "currentPrice": -110.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 52.8,
+              "currentFairPct": 52.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/B",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED"
+            ],
+            "tierAfter": "GAUGE runner-up",
+            "dualGradeAfter": "C/B",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": -8.5,
+            "currentLine": -8.5,
+            "lineDelta": 0.0,
+            "openPrice": -110.0,
+            "currentPrice": -110.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 52.8,
+            "currentFairPct": 52.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 5,
+          "tier": "GAUGE runner-up",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "Davidson",
+          "prop": "Davidson -3.5",
+          "odds": "-110",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "52.7%",
+          "evPct": 0.67,
+          "game": "Davidson @ Duquesne · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401927334",
+          "market": "SPREAD",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "Sports Scout news B: No red flags found: no injuries reported for either team, and DraftKings moved from Davidson -2.5 to -3.5, toward Davidson. GAUGE runner-up, price grade C, news-checked, not CLEARED. FanDuel -110. Pinnacle home +3.5 +103 / away -3.5 -122; fair chance 52.7%; FD EV +0.67%. De-vig: ALL_METHODS_+EV. Model normal_margin 52.8%. FD previous price -102 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade C (GAUGE runner-up), not CLEARED"
+          ],
+          "dualGrade": "C/B",
+          "priceGrade": "C",
+          "newsGrade": "B",
+          "team": "Davidson",
+          "newsReason": "No red flags found: no injuries reported for either team, and DraftKings moved from Davidson -2.5 to -3.5, toward Davidson.",
+          "modelFair": "52.79%",
+          "priceAsOf": "10:15 AM CT",
+          "monteCarlo": {
+            "trials": 50000,
+            "basis": "Pinnacle no-vig fair",
+            "winPct": 52.73,
+            "expectedProfitPer100": 0.67,
+            "threeLossStreakPct": 10.56
+          },
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not CLEARED)",
+            "market": "spread",
+            "altLine": false,
+            "fdEvPct": 0.67,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB spread uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/B",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED"
+            ],
+            "downgraded": false,
+            "tierAfter": "GAUGE runner-up"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "GAUGE runner-up",
+            "dualGradeBeforeU4": "C/B",
+            "tierAfterU4": "GAUGE runner-up",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|davidsonduquesne|davidson|spread|spread",
+            "lineKey": "2026-12-30|NCAAB|davidsonduquesne|davidson|spread|spread|-3.5",
+            "side": "spread",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": -3.5,
+              "currentLine": -3.5,
+              "lineDelta": 0.0,
+              "openPrice": -110.0,
+              "currentPrice": -110.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 52.7,
+              "currentFairPct": 52.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "GAUGE runner-up",
+            "dualGradeBefore": "C/B",
+            "blockersBefore": [
+              "Price grade C (GAUGE runner-up), not CLEARED"
+            ],
+            "tierAfter": "GAUGE runner-up",
+            "dualGradeAfter": "C/B",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": -3.5,
+            "currentLine": -3.5,
+            "lineDelta": 0.0,
+            "openPrice": -110.0,
+            "currentPrice": -110.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 52.7,
+            "currentFairPct": 52.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        }
+      ],
+      "Dec 30 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED)": [
+        {
+          "rank": 1,
+          "tier": "GAUGE",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Cam Thomas",
+          "prop": "Cam Thomas 10+ pts",
+          "odds": "-186",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "68.1%",
+          "evPct": 4.72,
+          "game": "New York Knicks @ Utah Jazz · 8:00 PM CT",
+          "timeCT": "8:00 PM CT",
+          "startCT": "2026-12-30T20:00:00-06:00",
+          "espnEventId": "401910224",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "Sports Scout news C: Healthy Utah bench scorer who hit 10+ in his last three games, but he is still coming off the bench with volatile minutes and has cleared 10 only 6 of 12 times this season, below the 64.8% break-even at -184. Without Nurkic, Josh Green and Peterson, he scored 18 points in each of his last two games; all three are out tonight. GAUGE close call, dual grade B/C, not CLEARED. FanDuel -186. Pinnacle 11.5 o-114/u-114 (pinn hold 6.5%); fair chance 68.1%; FD EV +4.72%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 64.9%. U1 usage: last-5 minutes [23.0, 12.0, 13.0, 24.0, 24.0], stat [19.0, 5.0, 16.0, 18.0, 18.0] (pass). FD previous price -184 (move against). U4 (lineup context): PASS, 2/2 without Green, Nurkic and Peterson, average 18.0 points (small sample). R-SC (sharp consensus for high-hold props): Kalshi 61.5%; conservative fair keeps the high-hold downgrade. Last 10 points (oldest to newest): 4, 8, 7, 10, 7, 19, 5, 16, 18, 18; 10+ in 5/10, 4/5 last five, 6/12 this season. Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade B, but Sports Scout news C: not CLEARED"
+          ],
+          "dualGrade": "B/C",
+          "priceGrade": "B",
+          "newsGrade": "C",
+          "newsReason": "Healthy Utah bench scorer who hit 10+ in his last three games, but he is still coming off the bench with volatile minutes and has cleared 10 only 6 of 12 times this season, below the 64.8% break-even at -184. Without Nurkic, Josh Green and Peterson, he scored 18 points in each of his last two games; all three are out tonight.",
+          "l5_stats": {
+            "minutes": [
+              23.0,
+              12.0,
+              13.0,
+              24.0,
+              24.0
+            ]
+          },
+          "modelFair": "64.92%",
+          "priceAsOf": "10:15 AM CT",
+          "recentForm": "Last 10 points (oldest to newest): 4, 8, 7, 10, 7, 19, 5, 16, 18, 18; 10+ in 5/10, 4/5 last five, 6/12 this season.",
+          "monteCarlo": {
+            "trials": 50000,
+            "basis": "Pinnacle no-vig fair",
+            "winPct": 67.89,
+            "expectedProfitPer100": 4.71,
+            "threeLossStreakPct": 3.25
+          },
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED)",
+            "market": "10+ pts",
+            "altLine": true,
+            "fdEvPct": 4.72,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 19.2 min (3/5 >= 15m)",
+              "metrics": {
+                "avg_min": 19.2,
+                "games_ge_15m": 3,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  23.0,
+                  12.0,
+                  13.0,
+                  24.0,
+                  24.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.6492,
+              "raw_model_fair": 0.6492,
+              "market_fair": 0.6809999999999999,
+              "divergence_pp": -3.18,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -0.18,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 10_pts uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "GAUGE",
+            "dualGradeBefore": "B/C",
+            "blockersBefore": [
+              "Price grade B, but Sports Scout news C: not CLEARED"
+            ],
+            "downgraded": false,
+            "tierAfter": "GAUGE"
+          },
+          "u4": {
+            "tag": "U4_PASS",
+            "downgrade": false,
+            "reason": "without Josh Green+Jusuf Nurkic+Darryn Peterson: hit 2/2 (100.0%) vs FanDuel break-even 65.0% -> U4_PASS",
+            "lineupContext": "without Josh Green+Jusuf Nurkic+Darryn Peterson",
+            "matched": {
+              "n": 2,
+              "hits": 2,
+              "hitRatePct": 100.0,
+              "avg": 18.0,
+              "values": [
+                18.0,
+                18.0
+              ],
+              "dates": [
+                "2026-12-26",
+                "2026-12-27"
+              ]
+            },
+            "season": {
+              "n": 12,
+              "hits": 6,
+              "hitRatePct": 50.0,
+              "avg": 11.17,
+              "values": [
+                5.0,
+                17.0,
+                4.0,
+                8.0,
+                7.0,
+                10.0,
+                7.0,
+                19.0,
+                5.0,
+                16.0,
+                18.0,
+                18.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 4,
+              "hitRatePct": 80.0,
+              "avg": 15.2,
+              "values": [
+                19.0,
+                5.0,
+                16.0,
+                18.0,
+                18.0
+              ]
+            },
+            "breakEvenPct": 65.03,
+            "teammates": {
+              "out": [
+                "Josh Green",
+                "Jusuf Nurkic",
+                "Darryn Peterson"
+              ],
+              "returning": [],
+              "questionable": [],
+              "ignored": [
+                {
+                  "player": "Jonas Aidoo",
+                  "status": "Out",
+                  "why": "G League two-way / assignment"
+                },
+                {
+                  "player": "Chucky Hepburn",
+                  "status": "Out",
+                  "why": "G League two-way / assignment"
+                },
+                {
+                  "player": "Harrison Ingram",
+                  "status": "Out",
+                  "why": "G League two-way / assignment"
+                }
+              ]
+            },
+            "perTeammate": [
+              {
+                "teammate": "Josh Green",
+                "status": "Out",
+                "without": {
+                  "n": 11,
+                  "hits": 6,
+                  "hitRatePct": 54.5,
+                  "avg": 11.73,
+                  "values": [
+                    17.0,
+                    4.0,
+                    8.0,
+                    7.0,
+                    10.0,
+                    7.0,
+                    19.0,
+                    5.0,
+                    16.0,
+                    18.0,
+                    18.0
+                  ]
+                },
+                "with_": {
+                  "n": 1,
+                  "hits": 0,
+                  "hitRatePct": 0.0,
+                  "avg": 5.0,
+                  "values": [
+                    5.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Jusuf Nurkic",
+                "status": "Out",
+                "without": {
+                  "n": 2,
+                  "hits": 2,
+                  "hitRatePct": 100.0,
+                  "avg": 18.0,
+                  "values": [
+                    18.0,
+                    18.0
+                  ]
+                },
+                "with_": {
+                  "n": 10,
+                  "hits": 4,
+                  "hitRatePct": 40.0,
+                  "avg": 9.8,
+                  "values": [
+                    5.0,
+                    17.0,
+                    4.0,
+                    8.0,
+                    7.0,
+                    10.0,
+                    7.0,
+                    19.0,
+                    5.0,
+                    16.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Darryn Peterson",
+                "status": "Out",
+                "without": {
+                  "n": 6,
+                  "hits": 4,
+                  "hitRatePct": 66.7,
+                  "avg": 13.83,
+                  "values": [
+                    7.0,
+                    19.0,
+                    5.0,
+                    16.0,
+                    18.0,
+                    18.0
+                  ]
+                },
+                "with_": {
+                  "n": 6,
+                  "hits": 2,
+                  "hitRatePct": 33.3,
+                  "avg": 8.5,
+                  "values": [
+                    5.0,
+                    17.0,
+                    4.0,
+                    8.0,
+                    7.0,
+                    10.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [
+              {
+                "player": "Svi Mykhailiuk",
+                "startedLastGame": true,
+                "startsInPrior5": 1,
+                "priorGames": 5
+              }
+            ],
+            "tierBeforeU4": "GAUGE",
+            "dualGradeBeforeU4": "B/C",
+            "tierAfterU4": "GAUGE",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 6.5,
+            "pinnacleFairPct": 68.1,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 68.1,
+              "kalshi": 61.5
+            },
+            "consensusFairPct": 64.8,
+            "conservativeFairPct": 61.5,
+            "fdEvVsPinnaclePct": 4.71,
+            "fdEvVsConsensusPct": -0.36,
+            "conservativeEvPct": -5.44,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAPTS-26DEC30NYKUTA-UTACTHOMAS24-10",
+              "yes_bid": 0.61,
+              "yes_ask": 0.62,
+              "no_ask": 0.39,
+              "status": "active",
+              "open_interest": 246.68,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 61.5,
+              "fairSidePct": 61.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|newyorkknicksutahjazz|camthomas|pts|over",
+            "lineKey": "2026-12-30|NBA|newyorkknicksutahjazz|camthomas|pts|over|9.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 9.5,
+              "currentLine": 9.5,
+              "lineDelta": 0.0,
+              "openPrice": -184.0,
+              "currentPrice": -186.0,
+              "priceWorseCents": 2.0,
+              "openFairPct": 68.1,
+              "currentFairPct": 68.1,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel -184 -> -186"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "GAUGE",
+            "dualGradeBefore": "B/C",
+            "blockersBefore": [
+              "Price grade B, but Sports Scout news C: not CLEARED"
+            ],
+            "tierAfter": "GAUGE",
+            "dualGradeAfter": "B/C",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 9.5,
+            "currentLine": 9.5,
+            "lineDelta": 0.0,
+            "openPrice": -184.0,
+            "currentPrice": -186.0,
+            "priceWorseCents": 2.0,
+            "openFairPct": 68.1,
+            "currentFairPct": 68.1,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel -184 -> -186"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        }
+      ],
+      "Dec 30 · WATCH · info only (not picks, not counted)": [
+        {
+          "rank": 1,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Philadelphia 76ers",
+          "prop": "Philadelphia 76ers +4.5 (alt)",
+          "odds": "-120",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "54.7%",
+          "evPct": 0.36,
+          "game": "Philadelphia 76ers @ Phoenix Suns · 8:00 PM CT",
+          "timeCT": "8:00 PM CT",
+          "startCT": "2026-12-30T20:00:00-06:00",
+          "espnEventId": "401910223",
+          "market": "SPREAD",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "Sports Scout news C: Philadelphia is on the second night of a back-to-back with Jaylen Brown questionable (hamstring) and had not submitted its official injury report, though Phoenix is also missing Dillon Brooks, Koa Peat and Mark Williams. WATCH info only, price grade D, not a pick. FanDuel -120. Pinnacle home -4.5 +114 / away +4.5 -130; fair chance 54.7%; FD EV +0.36%. De-vig: ALL_METHODS_+EV. Model normal_margin 54.9%. FD previous price -122 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "DraftKings (reference only) moved Philadelphia from +4.5 to +3.5: price grade C dropped to D (Dec 5 line-move rule)",
+            "Jaylen Brown is questionable (hamstring); Philadelphia report not filed; excluded from parlays",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/C",
+          "priceGrade": "D",
+          "newsGrade": "C",
+          "team": "Philadelphia 76ers",
+          "newsReason": "Philadelphia is on the second night of a back-to-back with Jaylen Brown questionable (hamstring) and had not submitted its official injury report, though Phoenix is also missing Dillon Brooks, Koa Peat and Mark Williams.",
+          "modelFair": "54.86%",
+          "lineMoveDowngrade": {
+            "from": "C",
+            "to": "D",
+            "source": "DraftKings via Sports Scout, reference only"
+          },
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "spread",
+            "altLine": true,
+            "fdEvPct": 0.36,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "capped_fair": 0.5486,
+              "raw_model_fair": 0.5486,
+              "market_fair": 0.547,
+              "divergence_pp": 0.16,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": 0.58,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA spread uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/C",
+            "blockersBefore": [
+              "Price grade B, but Sports Scout news C: not CLEARED",
+              "DraftKings (reference only) moved Philadelphia from +4.5 to +3.5: price grade C dropped to D (Dec 5 line-move rule)",
+              "Jaylen Brown is questionable (hamstring); Philadelphia report not filed; excluded from parlays",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "not a player prop",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/C",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "Pinnacle hold not saved on this board row: R-SC not evaluated"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|philadelphiaers|spread|spread",
+            "lineKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|philadelphiaers|spread|spread|4.5",
+            "side": "spread",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 4.5,
+              "currentLine": 4.5,
+              "lineDelta": 0.0,
+              "openPrice": -120.0,
+              "currentPrice": -120.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 54.7,
+              "currentFairPct": 54.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/C",
+            "blockersBefore": [
+              "DraftKings (reference only) moved Philadelphia from +4.5 to +3.5: price grade C dropped to D (Dec 5 line-move rule)",
+              "Jaylen Brown is questionable (hamstring); Philadelphia report not filed; excluded from parlays",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/C",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 4.5,
+            "currentLine": 4.5,
+            "lineDelta": 0.0,
+            "openPrice": -120.0,
+            "currentPrice": -120.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 54.7,
+            "currentFairPct": 54.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 2,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Josh Giddey",
+          "prop": "Josh Giddey 8+ ast",
+          "odds": "-102",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "50.6%",
+          "evPct": 0.22,
+          "game": "Boston Celtics @ Chicago Bulls · 7:00 PM CT",
+          "timeCT": "7:00 PM CT",
+          "startCT": "2026-12-30T19:00:00-06:00",
+          "espnEventId": "401910222",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -102. Pinnacle 7.5 o-118/u-112 (pinn hold 7.0%); fair chance 50.6%; FD EV +0.22%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 58.3%, U2-capped at 53.6%. U1 usage: last-5 minutes [24.0, 35.0, 23.0, 32.0, 30.0], stat [6.0, 14.0, 7.0, 9.0, 12.0] (pass). FD previous price +102 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              24.0,
+              35.0,
+              23.0,
+              32.0,
+              30.0
+            ]
+          },
+          "modelFair": "58.32%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "8+ ast",
+            "altLine": true,
+            "fdEvPct": 0.22,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 28.8 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 28.8,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  24.0,
+                  35.0,
+                  23.0,
+                  32.0,
+                  30.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.536,
+              "raw_model_fair": 0.5832,
+              "market_fair": 0.506,
+              "divergence_pp": 7.72,
+              "max_override_pp": 3.0,
+              "was_capped": true,
+              "rule": "U2_alt_model_cap",
+              "flag": "MODEL_ABOVE_MARKET_CAPPED",
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": 6.15,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 8_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U2_MODEL_CAPPED_STILL_CLEARS"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U4 lineup-context check failed: dropped from C to D"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_FAIL",
+            "downgrade": false,
+            "reason": "without Jalen Smith: hit 3/8 (37.5%) vs FanDuel break-even 50.5% -> U4_FAIL: drop one Price grade",
+            "lineupContext": "without Jalen Smith",
+            "matched": {
+              "n": 8,
+              "hits": 3,
+              "hitRatePct": 37.5,
+              "avg": 8.38,
+              "values": [
+                5.0,
+                7.0,
+                7.0,
+                6.0,
+                14.0,
+                7.0,
+                9.0,
+                12.0
+              ],
+              "dates": [
+                "2026-11-14",
+                "2026-11-20",
+                "2026-11-25",
+                "2026-12-19",
+                "2026-12-21",
+                "2026-12-23",
+                "2026-12-26",
+                "2026-12-29"
+              ]
+            },
+            "season": {
+              "n": 30,
+              "hits": 16,
+              "hitRatePct": 53.3,
+              "avg": 8.97,
+              "values": [
+                6.0,
+                9.0,
+                10.0,
+                4.0,
+                11.0,
+                5.0,
+                10.0,
+                6.0,
+                15.0,
+                7.0,
+                14.0,
+                5.0,
+                8.0,
+                9.0,
+                7.0,
+                22.0,
+                11.0,
+                7.0,
+                12.0,
+                5.0,
+                4.0,
+                11.0,
+                7.0,
+                6.0,
+                10.0,
+                6.0,
+                14.0,
+                7.0,
+                9.0,
+                12.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 3,
+              "hitRatePct": 60.0,
+              "avg": 9.6,
+              "values": [
+                6.0,
+                14.0,
+                7.0,
+                9.0,
+                12.0
+              ]
+            },
+            "breakEvenPct": 50.5,
+            "teammates": {
+              "out": [
+                "Jalen Smith"
+              ],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [
+              {
+                "teammate": "Jalen Smith",
+                "status": "Out",
+                "without": {
+                  "n": 8,
+                  "hits": 3,
+                  "hitRatePct": 37.5,
+                  "avg": 8.38,
+                  "values": [
+                    5.0,
+                    7.0,
+                    7.0,
+                    6.0,
+                    14.0,
+                    7.0,
+                    9.0,
+                    12.0
+                  ]
+                },
+                "with_": {
+                  "n": 22,
+                  "hits": 13,
+                  "hitRatePct": 59.1,
+                  "avg": 9.18,
+                  "values": [
+                    6.0,
+                    9.0,
+                    10.0,
+                    4.0,
+                    11.0,
+                    5.0,
+                    10.0,
+                    6.0,
+                    15.0,
+                    7.0,
+                    14.0,
+                    8.0,
+                    9.0,
+                    22.0,
+                    11.0,
+                    12.0,
+                    5.0,
+                    4.0,
+                    11.0,
+                    7.0,
+                    6.0,
+                    10.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.0,
+            "pinnacleFairPct": 50.6,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 50.6,
+              "kalshi": 48.5
+            },
+            "consensusFairPct": 49.55,
+            "conservativeFairPct": 48.5,
+            "fdEvVsPinnaclePct": 0.21,
+            "fdEvVsConsensusPct": -1.87,
+            "conservativeEvPct": -3.95,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAAST-26DEC30BOSCHI-CHIJGIDDEY3-8",
+              "yes_bid": 0.48,
+              "yes_ask": 0.49,
+              "no_ask": 0.52,
+              "status": "active",
+              "open_interest": 20.56,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 48.5,
+              "fairSidePct": 48.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|ast|over",
+            "lineKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|ast|over|7.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 7.5,
+              "currentLine": 7.5,
+              "lineDelta": 0.0,
+              "openPrice": 102.0,
+              "currentPrice": -102.0,
+              "priceWorseCents": 4.0,
+              "openFairPct": 50.6,
+              "currentFairPct": 50.6,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +102 -> -102"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 7.5,
+            "currentLine": 7.5,
+            "lineDelta": 0.0,
+            "openPrice": 102.0,
+            "currentPrice": -102.0,
+            "priceWorseCents": 4.0,
+            "openFairPct": 50.6,
+            "currentFairPct": 50.6,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +102 -> -102"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 3,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "La Salle",
+          "prop": "La Salle ML",
+          "odds": "+500",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "17.6%",
+          "evPct": 5.42,
+          "game": "La Salle @ Dayton · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401927336",
+          "market": "ML",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +500. Pinnacle -595/+448; fair chance 17.6%; FD EV +5.42% (conservative -6.38%). De-vig: DEVIG_DISAGREE. Model normal_margin 18.0%. FD previous price +470 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "team": "La Salle",
+          "modelFair": "18.01%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "moneyline",
+            "altLine": false,
+            "fdEvPct": 5.42,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB moneyline uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|lasalledayton|lasalle|moneyline|ml",
+            "lineKey": "2026-12-30|NCAAB|lasalledayton|lasalle|moneyline|ml|",
+            "side": "ml",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": null,
+              "currentLine": null,
+              "lineDelta": null,
+              "openPrice": 500.0,
+              "currentPrice": 500.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 17.6,
+              "currentFairPct": 17.6,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": null,
+            "currentLine": null,
+            "lineDelta": null,
+            "openPrice": 500.0,
+            "currentPrice": 500.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 17.6,
+            "currentFairPct": 17.6,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 4,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "Wofford",
+          "prop": "Wofford ML",
+          "odds": "+480",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "17.7%",
+          "evPct": 2.87,
+          "game": "Tennessee Tech @ Wofford · 5:00 PM CT",
+          "timeCT": "5:00 PM CT",
+          "startCT": "2026-12-30T17:00:00-06:00",
+          "espnEventId": "401911838",
+          "market": "ML",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +480. Pinnacle +443/-586; fair chance 17.7%; FD EV +2.87% (conservative -8.41%). De-vig: DEVIG_DISAGREE. Model normal_margin 18.2%. FD previous price +500 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "team": "Wofford",
+          "modelFair": "18.19%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "moneyline",
+            "altLine": false,
+            "fdEvPct": 2.87,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB moneyline uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|tennesseetechwofford|wofford|moneyline|ml",
+            "lineKey": "2026-12-30|NCAAB|tennesseetechwofford|wofford|moneyline|ml|",
+            "side": "ml",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": null,
+              "currentLine": null,
+              "lineDelta": null,
+              "openPrice": 480.0,
+              "currentPrice": 480.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 17.7,
+              "currentFairPct": 17.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": null,
+            "currentLine": null,
+            "lineDelta": null,
+            "openPrice": 480.0,
+            "currentPrice": 480.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 17.7,
+            "currentFairPct": 17.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 5,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "VMI",
+          "prop": "VMI ML",
+          "odds": "+230",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "30.8%",
+          "evPct": 1.51,
+          "game": "Furman @ VMI · 5:00 PM CT",
+          "timeCT": "5:00 PM CT",
+          "startCT": "2026-12-30T17:00:00-06:00",
+          "espnEventId": "401911836",
+          "market": "ML",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +230. Pinnacle +213/-256; fair chance 30.8%; FD EV +1.51% (conservative -2.20%). De-vig: DEVIG_DISAGREE. Model normal_margin 31.3%. FD previous price +225 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "team": "VMI",
+          "modelFair": "31.32%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "moneyline",
+            "altLine": false,
+            "fdEvPct": 1.51,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB moneyline uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|furmanvmi|vmi|moneyline|ml",
+            "lineKey": "2026-12-30|NCAAB|furmanvmi|vmi|moneyline|ml|",
+            "side": "ml",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": null,
+              "currentLine": null,
+              "lineDelta": null,
+              "openPrice": 230.0,
+              "currentPrice": 230.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 30.8,
+              "currentFairPct": 30.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": null,
+            "currentLine": null,
+            "lineDelta": null,
+            "openPrice": 230.0,
+            "currentPrice": 230.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 30.8,
+            "currentFairPct": 30.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 6,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Washington Wizards",
+          "prop": "Washington Wizards ML",
+          "odds": "+260",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "27.9%",
+          "evPct": 0.57,
+          "game": "Washington Wizards @ Toronto Raptors · 6:30 PM CT",
+          "timeCT": "6:30 PM CT",
+          "startCT": "2026-12-30T18:30:00-06:00",
+          "espnEventId": "401910221",
+          "market": "ML",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +260. Pinnacle -293/+246; fair chance 27.9%; FD EV +0.57% (conservative -3.60%). De-vig: DEVIG_DISAGREE. Model normal_margin 28.4%. FD previous price +250 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "team": "Washington Wizards",
+          "modelFair": "28.45%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "moneyline",
+            "altLine": false,
+            "fdEvPct": 0.57,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA moneyline uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "not a player prop",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "Pinnacle hold not saved on this board row: R-SC not evaluated"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|washingtonwizardstorontoraptors|washingtonwizards|moneyline|ml",
+            "lineKey": "2026-12-30|NBA|washingtonwizardstorontoraptors|washingtonwizards|moneyline|ml|",
+            "side": "ml",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": null,
+              "currentLine": null,
+              "lineDelta": null,
+              "openPrice": 260.0,
+              "currentPrice": 260.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 27.9,
+              "currentFairPct": 27.9,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": null,
+            "currentLine": null,
+            "lineDelta": null,
+            "openPrice": 260.0,
+            "currentPrice": 260.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 27.9,
+            "currentFairPct": 27.9,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 7,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "Lehigh",
+          "prop": "Lehigh ML",
+          "odds": "+112",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "47.2%",
+          "evPct": 0.15,
+          "game": "American @ Lehigh · 3:30 PM CT",
+          "timeCT": "3:30 PM CT",
+          "startCT": "2026-12-30T15:30:00-06:00",
+          "espnEventId": "401924926",
+          "market": "ML",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +112. Pinnacle +104/-121; fair chance 47.2%; FD EV +0.15% (conservative -0.19%). De-vig: DEVIG_DISAGREE. Model normal_margin 48.3%. FD previous price +110 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "team": "Lehigh",
+          "modelFair": "48.28%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "moneyline",
+            "altLine": false,
+            "fdEvPct": 0.15,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB moneyline uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|americanlehigh|lehigh|moneyline|ml",
+            "lineKey": "2026-12-30|NCAAB|americanlehigh|lehigh|moneyline|ml|",
+            "side": "ml",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": null,
+              "currentLine": null,
+              "lineDelta": null,
+              "openPrice": 112.0,
+              "currentPrice": 112.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 47.2,
+              "currentFairPct": 47.2,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": null,
+            "currentLine": null,
+            "lineDelta": null,
+            "openPrice": 112.0,
+            "currentPrice": 112.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 47.2,
+            "currentFairPct": 47.2,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 8,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "",
+          "prop": "Under 153.5",
+          "odds": "-105",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "51.8%",
+          "evPct": 1.15,
+          "game": "Saint Louis @ Fordham · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401927339",
+          "market": "TOTAL",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -105. Pinnacle 153.5 o-103/u-120; fair chance 51.8%; FD EV +1.15%. De-vig: ALL_METHODS_+EV. Model normal_total 51.7%. FD previous price -110 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "modelFair": "51.68%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "total",
+            "altLine": false,
+            "fdEvPct": 1.15,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|saintlouisfordham||total|under",
+            "lineKey": "2026-12-30|NCAAB|saintlouisfordham||total|under|153.5",
+            "side": "under",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 153.5,
+              "currentLine": 153.5,
+              "lineDelta": 0.0,
+              "openPrice": -105.0,
+              "currentPrice": -105.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 51.8,
+              "currentFairPct": 51.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 153.5,
+            "currentLine": 153.5,
+            "lineDelta": 0.0,
+            "openPrice": -105.0,
+            "currentPrice": -105.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 51.8,
+            "currentFairPct": 51.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 9,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "",
+          "prop": "Over 160.5",
+          "odds": "-110",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "52.9%",
+          "evPct": 0.95,
+          "game": "Oregon @ Ohio State · 3:00 PM CT",
+          "timeCT": "3:00 PM CT",
+          "startCT": "2026-12-30T15:00:00-06:00",
+          "espnEventId": "401921891",
+          "market": "TOTAL",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle 160.5 o-125/u+102; fair chance 52.9%; FD EV +0.95%. De-vig: ALL_METHODS_+EV. Model normal_total 52.7%. FD previous price -115 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "modelFair": "52.71%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "total",
+            "altLine": false,
+            "fdEvPct": 0.95,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|oregonohiostate||total|over",
+            "lineKey": "2026-12-30|NCAAB|oregonohiostate||total|over|160.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 160.5,
+              "currentLine": 160.5,
+              "lineDelta": 0.0,
+              "openPrice": -110.0,
+              "currentPrice": -110.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 52.9,
+              "currentFairPct": 52.9,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 160.5,
+            "currentLine": 160.5,
+            "lineDelta": 0.0,
+            "openPrice": -110.0,
+            "currentPrice": -110.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 52.9,
+            "currentFairPct": 52.9,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 10,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "",
+          "prop": "Under 147.5",
+          "odds": "-114",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "53.7%",
+          "evPct": 0.76,
+          "game": "VCU @ St. Bonaventure · 7:00 PM CT",
+          "timeCT": "7:00 PM CT",
+          "startCT": "2026-12-30T19:00:00-06:00",
+          "espnEventId": "401927340",
+          "market": "TOTAL",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 147.5 o+105/u-130; fair chance 53.7%; FD EV +0.76% (conservative +0.77%). De-vig: ALL_METHODS_+EV. Model normal_total 53.4%. FD previous price -110 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "modelFair": "53.37%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "total",
+            "altLine": false,
+            "fdEvPct": 0.76,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|vcustbonaventure||total|under",
+            "lineKey": "2026-12-30|NCAAB|vcustbonaventure||total|under|147.5",
+            "side": "under",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 147.5,
+              "currentLine": 147.5,
+              "lineDelta": 0.0,
+              "openPrice": -114.0,
+              "currentPrice": -114.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 53.9,
+              "currentFairPct": 53.7,
+              "fairDeltaPp": -0.2,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 147.5,
+            "currentLine": 147.5,
+            "lineDelta": 0.0,
+            "openPrice": -114.0,
+            "currentPrice": -114.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 53.9,
+            "currentFairPct": 53.7,
+            "fairDeltaPp": -0.2,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 11,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NCAAB",
+          "player": "",
+          "prop": "Over 143.5",
+          "odds": "-110",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "52.8%",
+          "evPct": 0.72,
+          "game": "Army @ Holy Cross · 1:00 PM CT",
+          "timeCT": "1:00 PM CT",
+          "startCT": "2026-12-30T13:00:00-06:00",
+          "espnEventId": "401921291",
+          "market": "TOTAL",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -110. Pinnacle 143.5 o-125/u+101; fair chance 52.8%; FD EV +0.72%. De-vig: ALL_METHODS_+EV. Model normal_total 52.5%. FD previous price n/a (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "modelFair": "52.49%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "total",
+            "altLine": false,
+            "fdEvPct": 0.72,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NCAAB total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NCAAB|armyholycross||total|over",
+            "lineKey": "2026-12-30|NCAAB|armyholycross||total|over|143.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 143.5,
+              "currentLine": 143.5,
+              "lineDelta": 0.0,
+              "openPrice": -110.0,
+              "currentPrice": -110.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 52.8,
+              "currentFairPct": 52.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 143.5,
+            "currentLine": 143.5,
+            "lineDelta": 0.0,
+            "openPrice": -110.0,
+            "currentPrice": -110.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 52.8,
+            "currentFairPct": 52.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 12,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "",
+          "prop": "Under 218.5 (alt)",
+          "odds": "+110",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "47.7%",
+          "evPct": 0.11,
+          "game": "New Orleans Pelicans @ Detroit Pistons · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401910220",
+          "market": "TOTAL",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            }
+          ],
+          "passCount": 5,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +110. Pinnacle 218.5 o-119/u+102; fair chance 47.7%; FD EV +0.11% (conservative -0.17%). De-vig: DEVIG_DISAGREE. Model normal_total 47.7%. FD previous price n/a (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "modelFair": "47.68%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "total",
+            "altLine": true,
+            "fdEvPct": 0.11,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "capped_fair": 0.4768,
+              "raw_model_fair": 0.4768,
+              "market_fair": 0.47700000000000004,
+              "divergence_pp": -0.02,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": 0.13,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "not a player prop",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "Pinnacle hold not saved on this board row: R-SC not evaluated"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|neworleanspelicansdetroitpistons||total|under",
+            "lineKey": "2026-12-30|NBA|neworleanspelicansdetroitpistons||total|under|218.5",
+            "side": "under",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 218.5,
+              "currentLine": 218.5,
+              "lineDelta": 0.0,
+              "openPrice": 110.0,
+              "currentPrice": 110.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 47.7,
+              "currentFairPct": 47.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 218.5,
+            "currentLine": 218.5,
+            "lineDelta": 0.0,
+            "openPrice": 110.0,
+            "currentPrice": 110.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 47.7,
+            "currentFairPct": 47.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 13,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Alex Laferriere",
+          "prop": "Alex Laferriere 2+ ast",
+          "odds": "+800",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "13.0%",
+          "evPct": 17.27,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +800. Pinnacle 0.5 o+101/u-134 (pinn hold 7.0%); fair chance 13.0%; FD EV +17.27% (conservative -22.15%). De-vig: ALL_METHODS_-EV. FD previous price +750 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "2+ ast",
+            "altLine": true,
+            "fdEvPct": 17.27,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 2_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|alexlaferriere|ast|over",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|alexlaferriere|ast|over|1.5",
+            "side": "over",
+            "steamDir": "with_us",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": 750.0,
+              "currentPrice": 800.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 13.0,
+              "currentFairPct": 13.0,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +750 -> +800"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": 750.0,
+            "currentPrice": 800.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 13.0,
+            "currentFairPct": 13.0,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +750 -> +800"
+            ]
+          },
+          "steamDir": "with_us"
+        },
+        {
+          "rank": 14,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Matthew Schaefer",
+          "prop": "Matthew Schaefer 2+ goals",
+          "odds": "+2200",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "4.9%",
+          "evPct": 13.67,
+          "game": "Washington Capitals @ New York Islanders · 3:00 PM CT",
+          "timeCT": "3:00 PM CT",
+          "startCT": "2026-12-30T15:00:00-06:00",
+          "espnEventId": "401893030",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2200. Pinnacle 0.5 o+210/u-320 (pinn hold 8.4%); fair chance 4.9%; FD EV +13.67% (conservative -75.06%). De-vig: ALL_METHODS_-EV. FD previous price +2000 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "2+ goals",
+            "altLine": true,
+            "fdEvPct": 13.67,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 2_goals uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|washingtoncapitalsnewyorkislanders|matthewschaefer|goals|over",
+            "lineKey": "2026-12-30|NHL|washingtoncapitalsnewyorkislanders|matthewschaefer|goals|over|1.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": 2200.0,
+              "currentPrice": 2200.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 4.9,
+              "currentFairPct": 4.9,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": 2200.0,
+            "currentPrice": 2200.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 4.9,
+            "currentFairPct": 4.9,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 15,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Alex Laferriere",
+          "prop": "Alex Laferriere 1+ ast",
+          "odds": "+134",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "46.5%",
+          "evPct": 8.79,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +134. Pinnacle 0.5 o+101/u-134 (pinn hold 7.0%); fair chance 46.5%; FD EV +8.79% (conservative +7.90%). De-vig: ALL_METHODS_+EV. FD previous price +128 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "1+ ast",
+            "altLine": true,
+            "fdEvPct": 8.79,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 1_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|alexlaferriere|ast|over|rung|0.5",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|alexlaferriere|ast|over|0.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 128.0,
+              "currentPrice": 134.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 46.5,
+              "currentFairPct": 46.5,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +128 -> +134"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 128.0,
+            "currentPrice": 134.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 46.5,
+            "currentFairPct": 46.5,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +128 -> +134"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 16,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Alperen Sengun",
+          "prop": "Alperen Sengun 14+ reb",
+          "odds": "+830",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "11.7%",
+          "evPct": 8.54,
+          "game": "Houston Rockets @ Golden State Warriors · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401910225",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +830. Pinnacle 9.5 o+105/u-139 (pinn hold 6.9%); fair chance 11.7%; FD EV +8.54% (conservative +6.39%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 10.9%. U1 usage: last-5 minutes [34.0, 36.0, 32.0, 40.0, 38.0], stat [5.0, 10.0, 11.0, 18.0, 8.0] (pass). FD previous price +800 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              34.0,
+              36.0,
+              32.0,
+              40.0,
+              38.0
+            ]
+          },
+          "modelFair": "10.87%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "14+ reb",
+            "altLine": true,
+            "fdEvPct": 8.54,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 36.0 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 36.0,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  34.0,
+                  36.0,
+                  32.0,
+                  40.0,
+                  38.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.1087,
+              "raw_model_fair": 0.10869999999999999,
+              "market_fair": 0.11699999999999999,
+              "divergence_pp": -0.83,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": 1.09,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 14_reb uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NO_CONTEXT",
+            "downgrade": false,
+            "reason": "no notable teammate status change tonight (no rotation teammate OUT or returning)",
+            "lineupContext": null,
+            "matched": null,
+            "season": {
+              "n": 29,
+              "hits": 1,
+              "hitRatePct": 3.4,
+              "avg": 9.17,
+              "values": [
+                10.0,
+                7.0,
+                10.0,
+                9.0,
+                9.0,
+                7.0,
+                12.0,
+                6.0,
+                11.0,
+                13.0,
+                12.0,
+                8.0,
+                7.0,
+                7.0,
+                11.0,
+                8.0,
+                11.0,
+                7.0,
+                3.0,
+                10.0,
+                12.0,
+                10.0,
+                8.0,
+                6.0,
+                5.0,
+                10.0,
+                11.0,
+                18.0,
+                8.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 1,
+              "hitRatePct": 20.0,
+              "avg": 10.4,
+              "values": [
+                5.0,
+                10.0,
+                11.0,
+                18.0,
+                8.0
+              ]
+            },
+            "breakEvenPct": 10.75,
+            "teammates": {
+              "out": [],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_CONSENSUS_ONLY",
+            "waived": false,
+            "reason": "FanDuel +EV vs Pinnacle and consensus, but not at the conservative (lower) fair used for grading: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 6.9,
+            "pinnacleFairPct": 11.7,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 11.7,
+              "kalshi": 10.5
+            },
+            "consensusFairPct": 11.1,
+            "conservativeFairPct": 10.5,
+            "fdEvVsPinnaclePct": 8.81,
+            "fdEvVsConsensusPct": 3.23,
+            "conservativeEvPct": -2.35,
+            "meetsBothFairs": true,
+            "kalshi": {
+              "ticker": "KXNBAREB-26DEC30HOUGSW-HOUASENGUN28-14",
+              "yes_bid": 0.1,
+              "yes_ask": 0.11,
+              "no_ask": 0.9,
+              "status": "active",
+              "open_interest": 0.0,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 10.5,
+              "fairSidePct": 10.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|alperensengun|reb|over",
+            "lineKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|alperensengun|reb|over|13.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 13.5,
+              "currentLine": 13.5,
+              "lineDelta": 0.0,
+              "openPrice": 830.0,
+              "currentPrice": 830.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 11.7,
+              "currentFairPct": 11.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 13.5,
+            "currentLine": 13.5,
+            "lineDelta": 0.0,
+            "openPrice": 830.0,
+            "currentPrice": 830.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 11.7,
+            "currentFairPct": 11.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 17,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Brandt Clarke",
+          "prop": "Brandt Clarke 3+ sog",
+          "odds": "+172",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "39.8%",
+          "evPct": 8.34,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +172. Pinnacle 2.5 o+135/u-180 (pinn hold 6.8%); fair chance 39.8%; FD EV +8.34% (conservative +5.40%). De-vig: ALL_METHODS_+EV. FD previous price +162 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "3+ sog",
+            "altLine": true,
+            "fdEvPct": 8.34,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 3_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over|2.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 2.5,
+              "currentLine": 2.5,
+              "lineDelta": 0.0,
+              "openPrice": 162.0,
+              "currentPrice": 172.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 39.8,
+              "currentFairPct": 39.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +162 -> +172"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 2.5,
+            "currentLine": 2.5,
+            "lineDelta": 0.0,
+            "openPrice": 162.0,
+            "currentPrice": 172.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 39.8,
+            "currentFairPct": 39.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +162 -> +172"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 18,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Artemi Panarin",
+          "prop": "Artemi Panarin 3+ pts",
+          "odds": "+560",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "16.3%",
+          "evPct": 7.73,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +560. Pinnacle 1.5 o+130/u-180 (pinn hold 7.8%); fair chance 16.3%; FD EV +7.73% (conservative -13.87%). De-vig: ALL_METHODS_-EV. FD previous price +520 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "3+ pts",
+            "altLine": true,
+            "fdEvPct": 7.73,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 3_pts uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|artemipanarin|pts|over",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|artemipanarin|pts|over|2.5",
+            "side": "over",
+            "steamDir": "with_us",
+            "lineMove": {
+              "openLine": 2.5,
+              "currentLine": 2.5,
+              "lineDelta": 0.0,
+              "openPrice": 520.0,
+              "currentPrice": 560.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 16.3,
+              "currentFairPct": 16.3,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +520 -> +560"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 2.5,
+            "currentLine": 2.5,
+            "lineDelta": 0.0,
+            "openPrice": 520.0,
+            "currentPrice": 560.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 16.3,
+            "currentFairPct": 16.3,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +520 -> +560"
+            ]
+          },
+          "steamDir": "with_us"
+        },
+        {
+          "rank": 19,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Brayden Schenn",
+          "prop": "Brayden Schenn Over 0.5 goals",
+          "odds": "+380",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "22.3%",
+          "evPct": 6.83,
+          "game": "Washington Capitals @ New York Islanders · 3:00 PM CT",
+          "timeCT": "3:00 PM CT",
+          "startCT": "2026-12-30T15:00:00-06:00",
+          "espnEventId": "401893030",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +380. Pinnacle 0.5 o+320/u-494 (pinn hold 7.0%); fair chance 22.3%; FD EV +6.83% (conservative -8.14%). De-vig: DEVIG_DISAGREE. FD previous price +370 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "total",
+            "altLine": false,
+            "fdEvPct": 6.83,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|washingtoncapitalsnewyorkislanders|braydenschenn|total|over",
+            "lineKey": "2026-12-30|NHL|washingtoncapitalsnewyorkislanders|braydenschenn|total|over|0.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 380.0,
+              "currentPrice": 380.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 22.3,
+              "currentFairPct": 22.3,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 380.0,
+            "currentPrice": 380.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 22.3,
+            "currentFairPct": 22.3,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 20,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Mats Zuccarello",
+          "prop": "Mats Zuccarello 1+ ast",
+          "odds": "+182",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "37.8%",
+          "evPct": 6.66,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +182. Pinnacle 0.5 o+147/u-199 (pinn hold 7.0%); fair chance 37.8%; FD EV +6.66% (conservative +2.90%). De-vig: ALL_METHODS_+EV. FD previous price +176 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "1+ ast",
+            "altLine": true,
+            "fdEvPct": 6.66,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 1_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|matszuccarello|ast|over",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|matszuccarello|ast|over|0.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 176.0,
+              "currentPrice": 182.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 37.8,
+              "currentFairPct": 37.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +176 -> +182"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 176.0,
+            "currentPrice": 182.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 37.8,
+            "currentFairPct": 37.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +176 -> +182"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 21,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "JJ Peterka",
+          "prop": "JJ Peterka Under 2.5 sog",
+          "odds": "-168",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "66.7%",
+          "evPct": 6.33,
+          "game": "Edmonton Oilers @ Boston Bruins · 6:30 PM CT",
+          "timeCT": "6:30 PM CT",
+          "startCT": "2026-12-30T18:30:00-06:00",
+          "espnEventId": "401893032",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -168. Pinnacle 1.5 o-185/u+135 (pinn hold 7.5%); fair chance 66.7%; FD EV +6.33% (conservative +4.86%). De-vig: ALL_METHODS_+EV. FD previous price -156 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "under 2.5 sog",
+            "altLine": false,
+            "fdEvPct": 6.33,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL under_2_5_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|edmontonoilersbostonbruins|jjpeterka|sog|under",
+            "lineKey": "2026-12-30|NHL|edmontonoilersbostonbruins|jjpeterka|sog|under|2.5",
+            "side": "under",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 2.5,
+              "currentLine": 2.5,
+              "lineDelta": 0.0,
+              "openPrice": -168.0,
+              "currentPrice": -168.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 66.7,
+              "currentFairPct": 66.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 2.5,
+            "currentLine": 2.5,
+            "lineDelta": 0.0,
+            "openPrice": -168.0,
+            "currentPrice": -168.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 66.7,
+            "currentFairPct": 66.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 22,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Alperen Sengun",
+          "prop": "Alperen Sengun 12+ reb",
+          "odds": "+310",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "25.8%",
+          "evPct": 5.6,
+          "game": "Houston Rockets @ Golden State Warriors · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401910225",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +310. Pinnacle 9.5 o+105/u-139 (pinn hold 6.9%); fair chance 25.8%; FD EV +5.60% (conservative +4.04%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 22.1%. U1 usage: last-5 minutes [34.0, 36.0, 32.0, 40.0, 38.0], stat [5.0, 10.0, 11.0, 18.0, 8.0] (pass). FD previous price +290 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              34.0,
+              36.0,
+              32.0,
+              40.0,
+              38.0
+            ]
+          },
+          "modelFair": "22.07%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "12+ reb",
+            "altLine": true,
+            "fdEvPct": 5.6,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 36.0 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 36.0,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  34.0,
+                  36.0,
+                  32.0,
+                  40.0,
+                  38.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.2207,
+              "raw_model_fair": 0.2207,
+              "market_fair": 0.258,
+              "divergence_pp": -3.73,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -9.51,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 12_reb uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NO_CONTEXT",
+            "downgrade": false,
+            "reason": "no notable teammate status change tonight (no rotation teammate OUT or returning)",
+            "lineupContext": null,
+            "matched": null,
+            "season": {
+              "n": 29,
+              "hits": 5,
+              "hitRatePct": 17.2,
+              "avg": 9.17,
+              "values": [
+                10.0,
+                7.0,
+                10.0,
+                9.0,
+                9.0,
+                7.0,
+                12.0,
+                6.0,
+                11.0,
+                13.0,
+                12.0,
+                8.0,
+                7.0,
+                7.0,
+                11.0,
+                8.0,
+                11.0,
+                7.0,
+                3.0,
+                10.0,
+                12.0,
+                10.0,
+                8.0,
+                6.0,
+                5.0,
+                10.0,
+                11.0,
+                18.0,
+                8.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 1,
+              "hitRatePct": 20.0,
+              "avg": 10.4,
+              "values": [
+                5.0,
+                10.0,
+                11.0,
+                18.0,
+                8.0
+              ]
+            },
+            "breakEvenPct": 24.39,
+            "teammates": {
+              "out": [],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_WAIVED",
+            "waived": true,
+            "reason": "FanDuel +EV vs Pinnacle fair, consensus fair and the conservative fair: high-hold downgrade waived; conservative fair used for EV/grading",
+            "pinnacleHoldPct": 6.9,
+            "pinnacleFairPct": 25.8,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 25.8,
+              "kalshi": 24.5
+            },
+            "consensusFairPct": 25.15,
+            "conservativeFairPct": 24.5,
+            "fdEvVsPinnaclePct": 5.78,
+            "fdEvVsConsensusPct": 3.12,
+            "conservativeEvPct": 0.45,
+            "meetsBothFairs": true,
+            "kalshi": {
+              "ticker": "KXNBAREB-26DEC30HOUGSW-HOUASENGUN28-12",
+              "yes_bid": 0.24,
+              "yes_ask": 0.25,
+              "no_ask": 0.76,
+              "status": "active",
+              "open_interest": 0.0,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 24.5,
+              "fairSidePct": 24.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|alperensengun|reb|over|rung|11.5",
+            "lineKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|alperensengun|reb|over|11.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 11.5,
+              "currentLine": 11.5,
+              "lineDelta": 0.0,
+              "openPrice": 310.0,
+              "currentPrice": 310.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 25.8,
+              "currentFairPct": 25.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 11.5,
+            "currentLine": 11.5,
+            "lineDelta": 0.0,
+            "openPrice": 310.0,
+            "currentPrice": 310.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 25.8,
+            "currentFairPct": 25.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 23,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Artemi Panarin",
+          "prop": "Artemi Panarin 2+ pts",
+          "odds": "+158",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "40.4%",
+          "evPct": 4.09,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +158. Pinnacle 1.5 o+130/u-180 (pinn hold 7.8%); fair chance 40.4%; FD EV +4.09% (conservative +1.06%). De-vig: ALL_METHODS_+EV. FD previous price +152 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "2+ pts",
+            "altLine": true,
+            "fdEvPct": 4.09,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 2_pts uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|artemipanarin|pts|over|rung|1.5",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|artemipanarin|pts|over|1.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": 152.0,
+              "currentPrice": 158.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 40.4,
+              "currentFairPct": 40.4,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +152 -> +158"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": 152.0,
+            "currentPrice": 158.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 40.4,
+            "currentFairPct": 40.4,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +152 -> +158"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 24,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Mitchell Robinson",
+          "prop": "Mitchell Robinson 5+ pts",
+          "odds": "-174",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "65.8%",
+          "evPct": 3.68,
+          "game": "Boston Celtics @ Chicago Bulls · 7:00 PM CT",
+          "timeCT": "7:00 PM CT",
+          "startCT": "2026-12-30T19:00:00-06:00",
+          "espnEventId": "401910222",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -174. Pinnacle 5.5 o-114/u-114 (pinn hold 6.5%); fair chance 65.8%; FD EV +3.68%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 49.1%. U1 usage: last-5 minutes [18.0, 26.0, 24.0, 14.0, 20.0], stat [4.0, 12.0, 4.0, 0.0, 10.0] (pass). FD previous price -168 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              18.0,
+              26.0,
+              24.0,
+              14.0,
+              20.0
+            ]
+          },
+          "modelFair": "49.13%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "5+ pts",
+            "altLine": true,
+            "fdEvPct": 3.68,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 20.4 min (4/5 >= 15m)",
+              "metrics": {
+                "avg_min": 20.4,
+                "games_ge_15m": 4,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  18.0,
+                  26.0,
+                  24.0,
+                  14.0,
+                  20.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.4913,
+              "raw_model_fair": 0.4913,
+              "market_fair": 0.6579999999999999,
+              "divergence_pp": -16.67,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -22.63,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 5_pts uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NO_CONTEXT",
+            "downgrade": false,
+            "reason": "no notable teammate status change tonight (no rotation teammate OUT or returning)",
+            "lineupContext": null,
+            "matched": null,
+            "season": {
+              "n": 26,
+              "hits": 13,
+              "hitRatePct": 50.0,
+              "avg": 5.46,
+              "values": [
+                4.0,
+                4.0,
+                7.0,
+                7.0,
+                11.0,
+                4.0,
+                3.0,
+                6.0,
+                12.0,
+                2.0,
+                2.0,
+                0.0,
+                4.0,
+                6.0,
+                5.0,
+                2.0,
+                4.0,
+                7.0,
+                6.0,
+                7.0,
+                9.0,
+                4.0,
+                12.0,
+                4.0,
+                0.0,
+                10.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 2,
+              "hitRatePct": 40.0,
+              "avg": 6.0,
+              "values": [
+                4.0,
+                12.0,
+                4.0,
+                0.0,
+                10.0
+              ]
+            },
+            "breakEvenPct": 63.5,
+            "teammates": {
+              "out": [],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 6.5,
+            "pinnacleFairPct": 65.8,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 65.8,
+              "kalshi": 56.5
+            },
+            "consensusFairPct": 61.15,
+            "conservativeFairPct": 56.5,
+            "fdEvVsPinnaclePct": 3.62,
+            "fdEvVsConsensusPct": -3.71,
+            "conservativeEvPct": -11.03,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAPTS-26DEC30BOSCHI-BOSMROBINSON4-5",
+              "yes_bid": 0.56,
+              "yes_ask": 0.57,
+              "no_ask": 0.44,
+              "status": "active",
+              "open_interest": 37.71,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 56.5,
+              "fairSidePct": 56.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|bostoncelticschicagobulls|mitchellrobinson|pts|over",
+            "lineKey": "2026-12-30|NBA|bostoncelticschicagobulls|mitchellrobinson|pts|over|4.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 4.5,
+              "currentLine": 4.5,
+              "lineDelta": 0.0,
+              "openPrice": -168.0,
+              "currentPrice": -174.0,
+              "priceWorseCents": 6.0,
+              "openFairPct": 65.8,
+              "currentFairPct": 65.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel -168 -> -174"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 4.5,
+            "currentLine": 4.5,
+            "lineDelta": 0.0,
+            "openPrice": -168.0,
+            "currentPrice": -174.0,
+            "priceWorseCents": 6.0,
+            "openFairPct": 65.8,
+            "currentFairPct": 65.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel -168 -> -174"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 25,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Bobby McMann",
+          "prop": "Bobby McMann Under 2.5 sog",
+          "odds": "-188",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "67.7%",
+          "evPct": 3.65,
+          "game": "Seattle Kraken @ Vancouver Canucks · 8:30 PM CT",
+          "timeCT": "8:30 PM CT",
+          "startCT": "2026-12-30T20:30:00-06:00",
+          "espnEventId": "401893033",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -188. Pinnacle 1.5 o-175/u+130 (pinn hold 7.1%); fair chance 67.7%; FD EV +3.65% (conservative +2.76%). De-vig: ALL_METHODS_+EV. FD previous price -192 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "under 2.5 sog",
+            "altLine": false,
+            "fdEvPct": 3.65,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL under_2_5_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|bobbymcmann|sog|under",
+            "lineKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|bobbymcmann|sog|under|2.5",
+            "side": "under",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 2.5,
+              "currentLine": 2.5,
+              "lineDelta": 0.0,
+              "openPrice": -188.0,
+              "currentPrice": -188.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 67.7,
+              "currentFairPct": 67.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 2.5,
+            "currentLine": 2.5,
+            "lineDelta": 0.0,
+            "openPrice": -188.0,
+            "currentPrice": -188.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 67.7,
+            "currentFairPct": 67.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 26,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Kevin Fiala",
+          "prop": "Kevin Fiala 2+ goals",
+          "odds": "+2000",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "4.9%",
+          "evPct": 3.24,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +2000. Pinnacle 0.5 o+215/u-304 (pinn hold 7.0%); fair chance 4.9%; FD EV +3.24% (conservative -76.60%). De-vig: ALL_METHODS_-EV. FD previous price +1900 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "2+ goals",
+            "altLine": true,
+            "fdEvPct": 3.24,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 2_goals uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|kevinfiala|goals|over",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|kevinfiala|goals|over|1.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": 2000.0,
+              "currentPrice": 2000.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 4.9,
+              "currentFairPct": 4.9,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": 2000.0,
+            "currentPrice": 2000.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 4.9,
+            "currentFairPct": 4.9,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 27,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Brandt Clarke",
+          "prop": "Brandt Clarke Over 1.5 sog",
+          "odds": "-182",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "66.4%",
+          "evPct": 2.91,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -182. Pinnacle 2.5 o+135/u-180 (pinn hold 6.8%); fair chance 66.4%; FD EV +2.91% (conservative +0.22%). De-vig: ALL_METHODS_+EV. FD previous price -192 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "over 1.5 sog",
+            "altLine": false,
+            "fdEvPct": 2.91,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL over_1_5_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over|rung|1.5",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over|1.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": -192.0,
+              "currentPrice": -182.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 66.4,
+              "currentFairPct": 66.4,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel -192 -> -182"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": -192.0,
+            "currentPrice": -182.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 66.4,
+            "currentFairPct": 66.4,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel -192 -> -182"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 28,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Brandt Clarke",
+          "prop": "Brandt Clarke 2+ sog",
+          "odds": "-182",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "66.4%",
+          "evPct": 2.91,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -182. Pinnacle 2.5 o+135/u-180 (pinn hold 6.8%); fair chance 66.4%; FD EV +2.91% (conservative +0.22%). De-vig: ALL_METHODS_+EV. FD previous price -192 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "2+ sog",
+            "altLine": true,
+            "fdEvPct": 2.91,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 2_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over|rung|1.5",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over|1.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": -192.0,
+              "currentPrice": -182.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 66.4,
+              "currentFairPct": 66.4,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel -192 -> -182"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": -192.0,
+            "currentPrice": -182.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 66.4,
+            "currentFairPct": 66.4,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel -192 -> -182"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 29,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Auston Matthews",
+          "prop": "Auston Matthews 1+ ast",
+          "odds": "+142",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "42.5%",
+          "evPct": 2.81,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +142. Pinnacle 0.5 o+120/u-160 (pinn hold 7.0%); fair chance 42.5%; FD EV +2.81% (conservative +0.84%). De-vig: ALL_METHODS_+EV. FD previous price +144 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "1+ ast",
+            "altLine": true,
+            "fdEvPct": 2.81,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 1_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|austonmatthews|ast|over",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|austonmatthews|ast|over|0.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 144.0,
+              "currentPrice": 142.0,
+              "priceWorseCents": 2.0,
+              "openFairPct": 42.5,
+              "currentFairPct": 42.5,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +144 -> +142"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 144.0,
+            "currentPrice": 142.0,
+            "priceWorseCents": 2.0,
+            "openFairPct": 42.5,
+            "currentFairPct": 42.5,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +144 -> +142"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 30,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Paul George",
+          "prop": "Paul George 6+ ast",
+          "odds": "+470",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "18.0%",
+          "evPct": 2.47,
+          "game": "Boston Celtics @ Chicago Bulls · 7:00 PM CT",
+          "timeCT": "7:00 PM CT",
+          "startCT": "2026-12-30T19:00:00-06:00",
+          "espnEventId": "401910222",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +470. Pinnacle 3.5 o-110/u-120 (pinn hold 6.9%); fair chance 18.0%; FD EV +2.47% (conservative +2.09%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 17.9%. U1 usage: last-5 minutes [22.0, 32.0, 43.0, 25.0, 35.0], stat [1.0, 2.0, 1.0, 2.0, 6.0] (pass). FD previous price +460 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              22.0,
+              32.0,
+              43.0,
+              25.0,
+              35.0
+            ]
+          },
+          "modelFair": "17.91%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "6+ ast",
+            "altLine": true,
+            "fdEvPct": 2.47,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 31.4 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 31.4,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  22.0,
+                  32.0,
+                  43.0,
+                  25.0,
+                  35.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.1791,
+              "raw_model_fair": 0.1791,
+              "market_fair": 0.18,
+              "divergence_pp": -0.09,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": 2.09,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 6_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NO_CONTEXT",
+            "downgrade": false,
+            "reason": "no notable teammate status change tonight (no rotation teammate OUT or returning)",
+            "lineupContext": null,
+            "matched": null,
+            "season": {
+              "n": 27,
+              "hits": 7,
+              "hitRatePct": 25.9,
+              "avg": 3.74,
+              "values": [
+                3.0,
+                2.0,
+                2.0,
+                7.0,
+                8.0,
+                8.0,
+                5.0,
+                1.0,
+                1.0,
+                1.0,
+                6.0,
+                3.0,
+                1.0,
+                5.0,
+                9.0,
+                1.0,
+                4.0,
+                5.0,
+                3.0,
+                3.0,
+                5.0,
+                6.0,
+                1.0,
+                2.0,
+                1.0,
+                2.0,
+                6.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 1,
+              "hitRatePct": 20.0,
+              "avg": 2.4,
+              "values": [
+                1.0,
+                2.0,
+                1.0,
+                2.0,
+                6.0
+              ]
+            },
+            "breakEvenPct": 17.54,
+            "teammates": {
+              "out": [],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_CONSENSUS_ONLY",
+            "waived": false,
+            "reason": "FanDuel +EV vs Pinnacle and consensus, but not at the conservative (lower) fair used for grading: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 6.9,
+            "pinnacleFairPct": 18.0,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 18.0,
+              "kalshi": 17.5
+            },
+            "consensusFairPct": 17.75,
+            "conservativeFairPct": 17.5,
+            "fdEvVsPinnaclePct": 2.6,
+            "fdEvVsConsensusPct": 1.17,
+            "conservativeEvPct": -0.25,
+            "meetsBothFairs": true,
+            "kalshi": {
+              "ticker": "KXNBAAST-26DEC30BOSCHI-BOSPGEORGE13-6",
+              "yes_bid": 0.16,
+              "yes_ask": 0.19,
+              "no_ask": 0.84,
+              "status": "active",
+              "open_interest": 0.0,
+              "usable": true,
+              "holdPct": 3.0,
+              "fairOverPct": 17.5,
+              "fairSidePct": 17.5,
+              "spreadPp": 3.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|bostoncelticschicagobulls|paulgeorge|ast|over",
+            "lineKey": "2026-12-30|NBA|bostoncelticschicagobulls|paulgeorge|ast|over|5.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 5.5,
+              "currentLine": 5.5,
+              "lineDelta": 0.0,
+              "openPrice": 460.0,
+              "currentPrice": 470.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 18.0,
+              "currentFairPct": 18.0,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +460 -> +470"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 5.5,
+            "currentLine": 5.5,
+            "lineDelta": 0.0,
+            "openPrice": 460.0,
+            "currentPrice": 470.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 18.0,
+            "currentFairPct": 18.0,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +460 -> +470"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 31,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Collin Gillespie",
+          "prop": "Collin Gillespie 10+ pts",
+          "odds": "-142",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "60.0%",
+          "evPct": 2.24,
+          "game": "Philadelphia 76ers @ Phoenix Suns · 8:00 PM CT",
+          "timeCT": "8:00 PM CT",
+          "startCT": "2026-12-30T20:00:00-06:00",
+          "espnEventId": "401910223",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -142. Pinnacle 10.5 o-115/u-115 (pinn hold 7.0%); fair chance 60.0%; FD EV +2.24%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 46.7%. U1 usage: last-5 minutes [27.0, 27.0, 32.0, 27.0, 17.0], stat [3.0, 6.0, 25.0, 14.0, 11.0] (pass). FD previous price -138 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              27.0,
+              27.0,
+              32.0,
+              27.0,
+              17.0
+            ]
+          },
+          "modelFair": "46.67%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "10+ pts",
+            "altLine": true,
+            "fdEvPct": 2.24,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 26.0 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 26.0,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  27.0,
+                  27.0,
+                  32.0,
+                  27.0,
+                  17.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.4667,
+              "raw_model_fair": 0.4667,
+              "market_fair": 0.6,
+              "divergence_pp": -13.33,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -20.46,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 10_pts uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_PASS",
+            "downgrade": false,
+            "reason": "without Dillon Brooks: hit 2/2 (100.0%) vs FanDuel break-even 58.7% -> U4_PASS",
+            "lineupContext": "without Dillon Brooks",
+            "matched": {
+              "n": 2,
+              "hits": 2,
+              "hitRatePct": 100.0,
+              "avg": 12.5,
+              "values": [
+                14.0,
+                11.0
+              ],
+              "dates": [
+                "2026-12-26",
+                "2026-12-28"
+              ]
+            },
+            "season": {
+              "n": 27,
+              "hits": 15,
+              "hitRatePct": 55.6,
+              "avg": 10.59,
+              "values": [
+                0.0,
+                11.0,
+                9.0,
+                16.0,
+                3.0,
+                2.0,
+                6.0,
+                7.0,
+                6.0,
+                12.0,
+                13.0,
+                26.0,
+                10.0,
+                9.0,
+                16.0,
+                18.0,
+                5.0,
+                14.0,
+                10.0,
+                5.0,
+                17.0,
+                12.0,
+                3.0,
+                6.0,
+                25.0,
+                14.0,
+                11.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 3,
+              "hitRatePct": 60.0,
+              "avg": 11.8,
+              "values": [
+                3.0,
+                6.0,
+                25.0,
+                14.0,
+                11.0
+              ]
+            },
+            "breakEvenPct": 58.68,
+            "teammates": {
+              "out": [
+                "Dillon Brooks"
+              ],
+              "returning": [],
+              "questionable": [],
+              "ignored": [
+                {
+                  "player": "Koa Peat",
+                  "status": "Out",
+                  "rotation": {
+                    "gamesPlayed": 2,
+                    "avgMin": 7.5,
+                    "starts": 0,
+                    "teamGames": 10,
+                    "window": "last 10 team games"
+                  },
+                  "source": "official NBA report",
+                  "why": "out, but not a rotation player in the last 10 team games (long-term absence or fringe)"
+                },
+                {
+                  "player": "Mark Williams",
+                  "status": "Out",
+                  "rotation": {
+                    "gamesPlayed": 0,
+                    "avgMin": null,
+                    "starts": 0,
+                    "teamGames": 32,
+                    "window": "season"
+                  },
+                  "source": "official NBA report",
+                  "why": "out, but not a rotation player in the last 10 team games (long-term absence or fringe)"
+                }
+              ]
+            },
+            "perTeammate": [
+              {
+                "teammate": "Dillon Brooks",
+                "status": "Out",
+                "without": {
+                  "n": 2,
+                  "hits": 2,
+                  "hitRatePct": 100.0,
+                  "avg": 12.5,
+                  "values": [
+                    14.0,
+                    11.0
+                  ]
+                },
+                "with_": {
+                  "n": 25,
+                  "hits": 13,
+                  "hitRatePct": 52.0,
+                  "avg": 10.44,
+                  "values": [
+                    0.0,
+                    11.0,
+                    9.0,
+                    16.0,
+                    3.0,
+                    2.0,
+                    6.0,
+                    7.0,
+                    6.0,
+                    12.0,
+                    13.0,
+                    26.0,
+                    10.0,
+                    9.0,
+                    16.0,
+                    18.0,
+                    5.0,
+                    14.0,
+                    10.0,
+                    5.0,
+                    17.0,
+                    12.0,
+                    3.0,
+                    6.0,
+                    25.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.0,
+            "pinnacleFairPct": 60.0,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 60.0,
+              "kalshi": 55.0
+            },
+            "consensusFairPct": 57.5,
+            "conservativeFairPct": 55.0,
+            "fdEvVsPinnaclePct": 2.25,
+            "fdEvVsConsensusPct": -2.01,
+            "conservativeEvPct": -6.27,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAPTS-26DEC30PHIPHX-PHXCGILLESPIE12-10",
+              "yes_bid": 0.54,
+              "yes_ask": 0.56,
+              "no_ask": 0.46,
+              "status": "active",
+              "open_interest": 2.0,
+              "usable": true,
+              "holdPct": 2.0,
+              "fairOverPct": 55.0,
+              "fairSidePct": 55.0,
+              "spreadPp": 2.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|collingillespie|pts|over",
+            "lineKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|collingillespie|pts|over|9.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 9.5,
+              "currentLine": 9.5,
+              "lineDelta": 0.0,
+              "openPrice": -138.0,
+              "currentPrice": -142.0,
+              "priceWorseCents": 4.0,
+              "openFairPct": 60.0,
+              "currentFairPct": 60.0,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel -138 -> -142"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 9.5,
+            "currentLine": 9.5,
+            "lineDelta": 0.0,
+            "openPrice": -138.0,
+            "currentPrice": -142.0,
+            "priceWorseCents": 4.0,
+            "openFairPct": 60.0,
+            "currentFairPct": 60.0,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel -138 -> -142"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 32,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Daniss Jenkins",
+          "prop": "Daniss Jenkins 8+ ast",
+          "odds": "+470",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "17.9%",
+          "evPct": 2.1,
+          "game": "New Orleans Pelicans @ Detroit Pistons · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401910220",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +470. Pinnacle 5.5 o+124/u-165 (pinn hold 6.9%); fair chance 17.9%; FD EV +2.10% (conservative -1.24%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 13.8%. U1 usage: last-5 minutes [31.0, 36.0, 21.0, 37.0, 29.0], stat [4.0, 6.0, 4.0, 13.0, 5.0] (pass). FD previous price +500 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U4_THIN: without John Collins+Cade Cunningham: only 1 matching game(s); n < 2 so U4 does not downgrade (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              31.0,
+              36.0,
+              21.0,
+              37.0,
+              29.0
+            ]
+          },
+          "modelFair": "13.76%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "8+ ast",
+            "altLine": true,
+            "fdEvPct": 2.1,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 30.8 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 30.8,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  31.0,
+                  36.0,
+                  21.0,
+                  37.0,
+                  29.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.1376,
+              "raw_model_fair": 0.1376,
+              "market_fair": 0.179,
+              "divergence_pp": -4.14,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -21.57,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 8_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_THIN",
+            "downgrade": false,
+            "reason": "without John Collins+Cade Cunningham: only 1 matching game(s); n < 2 so U4 does not downgrade",
+            "lineupContext": "without John Collins+Cade Cunningham",
+            "matched": {
+              "n": 1,
+              "hits": 0,
+              "hitRatePct": 0.0,
+              "avg": 5.0,
+              "values": [
+                5.0
+              ],
+              "dates": [
+                "2026-12-27"
+              ]
+            },
+            "season": {
+              "n": 32,
+              "hits": 4,
+              "hitRatePct": 12.5,
+              "avg": 4.72,
+              "values": [
+                3.0,
+                5.0,
+                6.0,
+                2.0,
+                3.0,
+                5.0,
+                7.0,
+                4.0,
+                4.0,
+                8.0,
+                0.0,
+                5.0,
+                5.0,
+                9.0,
+                1.0,
+                3.0,
+                10.0,
+                3.0,
+                4.0,
+                2.0,
+                4.0,
+                3.0,
+                6.0,
+                4.0,
+                3.0,
+                5.0,
+                5.0,
+                4.0,
+                6.0,
+                4.0,
+                13.0,
+                5.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 1,
+              "hitRatePct": 20.0,
+              "avg": 6.4,
+              "values": [
+                4.0,
+                6.0,
+                4.0,
+                13.0,
+                5.0
+              ]
+            },
+            "breakEvenPct": 17.54,
+            "teammates": {
+              "out": [
+                "John Collins",
+                "Cade Cunningham"
+              ],
+              "returning": [],
+              "questionable": [
+                "Jalen Duren",
+                "Tolu Smith"
+              ],
+              "ignored": [
+                {
+                  "player": "Ugonna Onyenso",
+                  "status": "Out",
+                  "why": "G League two-way / assignment"
+                },
+                {
+                  "player": "Taurean Prince",
+                  "status": "Out",
+                  "rotation": {
+                    "gamesPlayed": 3,
+                    "avgMin": 7.0,
+                    "starts": 0,
+                    "teamGames": 32,
+                    "window": "season"
+                  },
+                  "source": "official NBA report",
+                  "why": "out, but not a rotation player in the last 10 team games (long-term absence or fringe)"
+                }
+              ]
+            },
+            "perTeammate": [
+              {
+                "teammate": "John Collins",
+                "status": "Out",
+                "without": {
+                  "n": 1,
+                  "hits": 0,
+                  "hitRatePct": 0.0,
+                  "avg": 5.0,
+                  "values": [
+                    5.0
+                  ]
+                },
+                "with_": {
+                  "n": 31,
+                  "hits": 4,
+                  "hitRatePct": 12.9,
+                  "avg": 4.71,
+                  "values": [
+                    3.0,
+                    5.0,
+                    6.0,
+                    2.0,
+                    3.0,
+                    5.0,
+                    7.0,
+                    4.0,
+                    4.0,
+                    8.0,
+                    0.0,
+                    5.0,
+                    5.0,
+                    9.0,
+                    1.0,
+                    3.0,
+                    10.0,
+                    3.0,
+                    4.0,
+                    2.0,
+                    4.0,
+                    3.0,
+                    6.0,
+                    4.0,
+                    3.0,
+                    5.0,
+                    5.0,
+                    4.0,
+                    6.0,
+                    4.0,
+                    13.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Cade Cunningham",
+                "status": "Out",
+                "without": {
+                  "n": 17,
+                  "hits": 3,
+                  "hitRatePct": 17.6,
+                  "avg": 5.29,
+                  "values": [
+                    9.0,
+                    10.0,
+                    3.0,
+                    4.0,
+                    2.0,
+                    4.0,
+                    3.0,
+                    6.0,
+                    4.0,
+                    3.0,
+                    5.0,
+                    5.0,
+                    4.0,
+                    6.0,
+                    4.0,
+                    13.0,
+                    5.0
+                  ]
+                },
+                "with_": {
+                  "n": 15,
+                  "hits": 1,
+                  "hitRatePct": 6.7,
+                  "avg": 4.07,
+                  "values": [
+                    3.0,
+                    5.0,
+                    6.0,
+                    2.0,
+                    3.0,
+                    5.0,
+                    7.0,
+                    4.0,
+                    4.0,
+                    8.0,
+                    0.0,
+                    5.0,
+                    5.0,
+                    1.0,
+                    3.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Jalen Duren",
+                "status": "Questionable",
+                "without": {
+                  "n": 29,
+                  "hits": 4,
+                  "hitRatePct": 13.8,
+                  "avg": 4.76,
+                  "values": [
+                    6.0,
+                    2.0,
+                    3.0,
+                    5.0,
+                    7.0,
+                    4.0,
+                    4.0,
+                    8.0,
+                    0.0,
+                    5.0,
+                    5.0,
+                    9.0,
+                    1.0,
+                    3.0,
+                    10.0,
+                    3.0,
+                    4.0,
+                    2.0,
+                    4.0,
+                    3.0,
+                    6.0,
+                    4.0,
+                    3.0,
+                    5.0,
+                    4.0,
+                    6.0,
+                    4.0,
+                    13.0,
+                    5.0
+                  ]
+                },
+                "with_": {
+                  "n": 3,
+                  "hits": 0,
+                  "hitRatePct": 0.0,
+                  "avg": 4.33,
+                  "values": [
+                    3.0,
+                    5.0,
+                    5.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Tolu Smith",
+                "status": "Questionable",
+                "without": {
+                  "n": 13,
+                  "hits": 2,
+                  "hitRatePct": 15.4,
+                  "avg": 4.31,
+                  "values": [
+                    3.0,
+                    4.0,
+                    8.0,
+                    0.0,
+                    5.0,
+                    1.0,
+                    3.0,
+                    10.0,
+                    3.0,
+                    4.0,
+                    4.0,
+                    6.0,
+                    5.0
+                  ]
+                },
+                "with_": {
+                  "n": 19,
+                  "hits": 2,
+                  "hitRatePct": 10.5,
+                  "avg": 5.0,
+                  "values": [
+                    5.0,
+                    6.0,
+                    2.0,
+                    3.0,
+                    5.0,
+                    7.0,
+                    4.0,
+                    5.0,
+                    9.0,
+                    4.0,
+                    2.0,
+                    3.0,
+                    6.0,
+                    4.0,
+                    3.0,
+                    5.0,
+                    5.0,
+                    4.0,
+                    13.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [
+              {
+                "player": "Paul Reed",
+                "startedLastGame": true,
+                "startsInPrior5": 0,
+                "priorGames": 5
+              }
+            ],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_WAIVED",
+            "waived": true,
+            "reason": "FanDuel +EV vs Pinnacle fair, consensus fair and the conservative fair: high-hold downgrade waived; conservative fair used for EV/grading",
+            "pinnacleHoldPct": 6.9,
+            "pinnacleFairPct": 17.9,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 17.9,
+              "kalshi": 18.5
+            },
+            "consensusFairPct": 18.2,
+            "conservativeFairPct": 17.9,
+            "fdEvVsPinnaclePct": 2.03,
+            "fdEvVsConsensusPct": 3.74,
+            "conservativeEvPct": 2.03,
+            "meetsBothFairs": true,
+            "kalshi": {
+              "ticker": "KXNBAAST-26DEC30NOPDET-DETDJENKINS24-8",
+              "yes_bid": 0.18,
+              "yes_ask": 0.19,
+              "no_ask": 0.82,
+              "status": "active",
+              "open_interest": 0.0,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 18.5,
+              "fairSidePct": 18.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|neworleanspelicansdetroitpistons|danissjenkins|ast|over",
+            "lineKey": "2026-12-30|NBA|neworleanspelicansdetroitpistons|danissjenkins|ast|over|7.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 7.5,
+              "currentLine": 7.5,
+              "lineDelta": 0.0,
+              "openPrice": 470.0,
+              "currentPrice": 470.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 17.9,
+              "currentFairPct": 17.9,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U4_THIN: without John Collins+Cade Cunningham: only 1 matching game(s); n < 2 so U4 does not downgrade (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 7.5,
+            "currentLine": 7.5,
+            "lineDelta": 0.0,
+            "openPrice": 470.0,
+            "currentPrice": 470.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 17.9,
+            "currentFairPct": 17.9,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 33,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Liam Ohgren",
+          "prop": "Liam Ohgren 2+ goals",
+          "odds": "+1900",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "5.1%",
+          "evPct": 1.7,
+          "game": "Seattle Kraken @ Vancouver Canucks · 8:30 PM CT",
+          "timeCT": "8:30 PM CT",
+          "startCT": "2026-12-30T20:30:00-06:00",
+          "espnEventId": "401893033",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1900. Pinnacle 0.5 o+210/u-296 (pinn hold 7.0%); fair chance 5.1%; FD EV +1.70% (conservative -75.79%). De-vig: ALL_METHODS_-EV. FD previous price +1800 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "2+ goals",
+            "altLine": true,
+            "fdEvPct": 1.7,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 2_goals uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|liamohgren|goals|over",
+            "lineKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|liamohgren|goals|over|1.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": 1900.0,
+              "currentPrice": 1900.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 5.1,
+              "currentFairPct": 5.1,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": 1900.0,
+            "currentPrice": 1900.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 5.1,
+            "currentFairPct": 5.1,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 34,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Vasily Podkolzin",
+          "prop": "Vasily Podkolzin 3+ sog",
+          "odds": "+162",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "38.8%",
+          "evPct": 1.59,
+          "game": "Edmonton Oilers @ Boston Bruins · 6:30 PM CT",
+          "timeCT": "6:30 PM CT",
+          "startCT": "2026-12-30T18:30:00-06:00",
+          "espnEventId": "401893032",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +162. Pinnacle 2.5 o+141/u-190 (pinn hold 7.0%); fair chance 38.8%; FD EV +1.59% (conservative -1.61%). De-vig: DEVIG_DISAGREE. FD previous price +165 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "3+ sog",
+            "altLine": true,
+            "fdEvPct": 1.59,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 3_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|edmontonoilersbostonbruins|vasilypodkolzin|sog|over",
+            "lineKey": "2026-12-30|NHL|edmontonoilersbostonbruins|vasilypodkolzin|sog|over|2.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 2.5,
+              "currentLine": 2.5,
+              "lineDelta": 0.0,
+              "openPrice": 162.0,
+              "currentPrice": 162.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 38.8,
+              "currentFairPct": 38.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 2.5,
+            "currentLine": 2.5,
+            "lineDelta": 0.0,
+            "openPrice": 162.0,
+            "currentPrice": 162.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 38.8,
+            "currentFairPct": 38.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 35,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Tyrese Maxey",
+          "prop": "Tyrese Maxey 8+ ast",
+          "odds": "+390",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "20.7%",
+          "evPct": 1.57,
+          "game": "Philadelphia 76ers @ Phoenix Suns · 8:00 PM CT",
+          "timeCT": "8:00 PM CT",
+          "startCT": "2026-12-30T20:00:00-06:00",
+          "espnEventId": "401910223",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +390. Pinnacle 5.5 o+104/u-138 (pinn hold 7.0%); fair chance 20.7%; FD EV +1.57% (conservative -0.02%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 11.4%. U1 usage: last-5 minutes [36.0, 31.0, 37.0, 39.0, 23.0], stat [3.0, 2.0, 4.0, 8.0, 9.0] (pass). FD previous price +370 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              36.0,
+              31.0,
+              37.0,
+              39.0,
+              23.0
+            ]
+          },
+          "modelFair": "11.4%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "8+ ast",
+            "altLine": true,
+            "fdEvPct": 1.57,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 33.2 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 33.2,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  36.0,
+                  31.0,
+                  37.0,
+                  39.0,
+                  23.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.114,
+              "raw_model_fair": 0.114,
+              "market_fair": 0.207,
+              "divergence_pp": -9.3,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -44.14,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 8_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NO_CONTEXT",
+            "downgrade": false,
+            "reason": "no notable teammate status change tonight (no rotation teammate OUT or returning)",
+            "lineupContext": null,
+            "matched": null,
+            "season": {
+              "n": 32,
+              "hits": 5,
+              "hitRatePct": 15.6,
+              "avg": 5.25,
+              "values": [
+                5.0,
+                6.0,
+                4.0,
+                4.0,
+                4.0,
+                4.0,
+                4.0,
+                11.0,
+                7.0,
+                4.0,
+                7.0,
+                4.0,
+                8.0,
+                6.0,
+                9.0,
+                4.0,
+                5.0,
+                6.0,
+                6.0,
+                7.0,
+                4.0,
+                7.0,
+                4.0,
+                4.0,
+                2.0,
+                2.0,
+                4.0,
+                3.0,
+                2.0,
+                4.0,
+                8.0,
+                9.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 2,
+              "hitRatePct": 40.0,
+              "avg": 5.2,
+              "values": [
+                3.0,
+                2.0,
+                4.0,
+                8.0,
+                9.0
+              ]
+            },
+            "breakEvenPct": 20.41,
+            "teammates": {
+              "out": [],
+              "returning": [],
+              "questionable": [],
+              "ignored": [
+                {
+                  "player": "Ariel Hukporti",
+                  "status": "Out",
+                  "rotation": {
+                    "gamesPlayed": 0,
+                    "avgMin": null,
+                    "starts": 0,
+                    "teamGames": 33,
+                    "window": "season"
+                  },
+                  "source": "ESPN injuries",
+                  "why": "out, but not a rotation player in the last 10 team games (long-term absence or fringe)"
+                }
+              ]
+            },
+            "perTeammate": [],
+            "recentStarterChanges": [
+              {
+                "player": "Dominick Barlow",
+                "startedLastGame": true,
+                "startsInPrior5": 1,
+                "priorGames": 5
+              }
+            ],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_WAIVED",
+            "waived": true,
+            "reason": "FanDuel +EV vs Pinnacle fair, consensus fair and the conservative fair: high-hold downgrade waived; conservative fair used for EV/grading",
+            "pinnacleHoldPct": 7.0,
+            "pinnacleFairPct": 20.7,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 20.7,
+              "kalshi": 20.5
+            },
+            "consensusFairPct": 20.6,
+            "conservativeFairPct": 20.5,
+            "fdEvVsPinnaclePct": 1.43,
+            "fdEvVsConsensusPct": 0.94,
+            "conservativeEvPct": 0.45,
+            "meetsBothFairs": true,
+            "kalshi": {
+              "ticker": "KXNBAAST-26DEC30PHIPHX-PHITMAXEY0-8",
+              "yes_bid": 0.2,
+              "yes_ask": 0.21,
+              "no_ask": 0.8,
+              "status": "active",
+              "open_interest": 644.56,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 20.5,
+              "fairSidePct": 20.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|tyresemaxey|ast|over",
+            "lineKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|tyresemaxey|ast|over|7.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 7.5,
+              "currentLine": 7.5,
+              "lineDelta": 0.0,
+              "openPrice": 390.0,
+              "currentPrice": 390.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 20.7,
+              "currentFairPct": 20.7,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 7.5,
+            "currentLine": 7.5,
+            "lineDelta": 0.0,
+            "openPrice": 390.0,
+            "currentPrice": 390.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 20.7,
+            "currentFairPct": 20.7,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 36,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Mathew Barzal",
+          "prop": "Mathew Barzal 1+ ast",
+          "odds": "+134",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "43.3%",
+          "evPct": 1.32,
+          "game": "Washington Capitals @ New York Islanders · 3:00 PM CT",
+          "timeCT": "3:00 PM CT",
+          "startCT": "2026-12-30T15:00:00-06:00",
+          "espnEventId": "401893030",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +134. Pinnacle 0.5 o+116/u-154 (pinn hold 6.9%); fair chance 43.3%; FD EV +1.32% (conservative -0.36%). De-vig: DEVIG_DISAGREE. FD previous price +136 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "1+ ast",
+            "altLine": true,
+            "fdEvPct": 1.32,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 1_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|washingtoncapitalsnewyorkislanders|mathewbarzal|ast|over",
+            "lineKey": "2026-12-30|NHL|washingtoncapitalsnewyorkislanders|mathewbarzal|ast|over|0.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 134.0,
+              "currentPrice": 134.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 43.3,
+              "currentFairPct": 43.3,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 134.0,
+            "currentPrice": 134.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 43.3,
+            "currentFairPct": 43.3,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 37,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Kevin Huerter",
+          "prop": "Kevin Huerter 10+ pts",
+          "odds": "-174",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "64.3%",
+          "evPct": 1.19,
+          "game": "New Orleans Pelicans @ Detroit Pistons · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401910220",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -174. Pinnacle 11.5 o+104/u-138 (pinn hold 7.0%); fair chance 64.3%; FD EV +1.19% (conservative +0.51%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 54.4%. U1 usage: last-5 minutes [29.0, 25.0, 25.0, 29.0, 32.0], stat [15.0, 8.0, 12.0, 7.0, 19.0] (pass). FD previous price -172 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U4_THIN: without John Collins+Cade Cunningham: only 1 matching game(s); n < 2 so U4 does not downgrade (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              29.0,
+              25.0,
+              25.0,
+              29.0,
+              32.0
+            ]
+          },
+          "modelFair": "54.39%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "10+ pts",
+            "altLine": true,
+            "fdEvPct": 1.19,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 28.0 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 28.0,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  29.0,
+                  25.0,
+                  25.0,
+                  29.0,
+                  32.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.5439,
+              "raw_model_fair": 0.5439,
+              "market_fair": 0.643,
+              "divergence_pp": -9.91,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -14.35,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 10_pts uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_THIN",
+            "downgrade": false,
+            "reason": "without John Collins+Cade Cunningham: only 1 matching game(s); n < 2 so U4 does not downgrade",
+            "lineupContext": "without John Collins+Cade Cunningham",
+            "matched": {
+              "n": 1,
+              "hits": 1,
+              "hitRatePct": 100.0,
+              "avg": 19.0,
+              "values": [
+                19.0
+              ],
+              "dates": [
+                "2026-12-27"
+              ]
+            },
+            "season": {
+              "n": 31,
+              "hits": 14,
+              "hitRatePct": 45.2,
+              "avg": 10.39,
+              "values": [
+                3.0,
+                5.0,
+                9.0,
+                7.0,
+                3.0,
+                8.0,
+                9.0,
+                8.0,
+                24.0,
+                12.0,
+                11.0,
+                20.0,
+                9.0,
+                11.0,
+                20.0,
+                2.0,
+                13.0,
+                6.0,
+                12.0,
+                6.0,
+                9.0,
+                9.0,
+                10.0,
+                8.0,
+                10.0,
+                17.0,
+                15.0,
+                8.0,
+                12.0,
+                7.0,
+                19.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 3,
+              "hitRatePct": 60.0,
+              "avg": 12.2,
+              "values": [
+                15.0,
+                8.0,
+                12.0,
+                7.0,
+                19.0
+              ]
+            },
+            "breakEvenPct": 63.5,
+            "teammates": {
+              "out": [
+                "John Collins",
+                "Cade Cunningham"
+              ],
+              "returning": [],
+              "questionable": [
+                "Jalen Duren",
+                "Tolu Smith"
+              ],
+              "ignored": [
+                {
+                  "player": "Ugonna Onyenso",
+                  "status": "Out",
+                  "why": "G League two-way / assignment"
+                },
+                {
+                  "player": "Taurean Prince",
+                  "status": "Out",
+                  "rotation": {
+                    "gamesPlayed": 3,
+                    "avgMin": 7.0,
+                    "starts": 0,
+                    "teamGames": 32,
+                    "window": "season"
+                  },
+                  "source": "official NBA report",
+                  "why": "out, but not a rotation player in the last 10 team games (long-term absence or fringe)"
+                }
+              ]
+            },
+            "perTeammate": [
+              {
+                "teammate": "John Collins",
+                "status": "Out",
+                "without": {
+                  "n": 1,
+                  "hits": 1,
+                  "hitRatePct": 100.0,
+                  "avg": 19.0,
+                  "values": [
+                    19.0
+                  ]
+                },
+                "with_": {
+                  "n": 30,
+                  "hits": 13,
+                  "hitRatePct": 43.3,
+                  "avg": 10.1,
+                  "values": [
+                    3.0,
+                    5.0,
+                    9.0,
+                    7.0,
+                    3.0,
+                    8.0,
+                    9.0,
+                    8.0,
+                    24.0,
+                    12.0,
+                    11.0,
+                    20.0,
+                    9.0,
+                    11.0,
+                    20.0,
+                    2.0,
+                    13.0,
+                    6.0,
+                    12.0,
+                    6.0,
+                    9.0,
+                    9.0,
+                    10.0,
+                    8.0,
+                    10.0,
+                    17.0,
+                    15.0,
+                    8.0,
+                    12.0,
+                    7.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Cade Cunningham",
+                "status": "Out",
+                "without": {
+                  "n": 16,
+                  "hits": 9,
+                  "hitRatePct": 56.2,
+                  "avg": 10.75,
+                  "values": [
+                    11.0,
+                    13.0,
+                    6.0,
+                    12.0,
+                    6.0,
+                    9.0,
+                    9.0,
+                    10.0,
+                    8.0,
+                    10.0,
+                    17.0,
+                    15.0,
+                    8.0,
+                    12.0,
+                    7.0,
+                    19.0
+                  ]
+                },
+                "with_": {
+                  "n": 15,
+                  "hits": 5,
+                  "hitRatePct": 33.3,
+                  "avg": 10.0,
+                  "values": [
+                    3.0,
+                    5.0,
+                    9.0,
+                    7.0,
+                    3.0,
+                    8.0,
+                    9.0,
+                    8.0,
+                    24.0,
+                    12.0,
+                    11.0,
+                    20.0,
+                    9.0,
+                    20.0,
+                    2.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Jalen Duren",
+                "status": "Questionable",
+                "without": {
+                  "n": 28,
+                  "hits": 13,
+                  "hitRatePct": 46.4,
+                  "avg": 10.86,
+                  "values": [
+                    9.0,
+                    7.0,
+                    3.0,
+                    8.0,
+                    9.0,
+                    8.0,
+                    24.0,
+                    12.0,
+                    11.0,
+                    20.0,
+                    9.0,
+                    11.0,
+                    20.0,
+                    2.0,
+                    13.0,
+                    6.0,
+                    12.0,
+                    6.0,
+                    9.0,
+                    9.0,
+                    10.0,
+                    8.0,
+                    17.0,
+                    15.0,
+                    8.0,
+                    12.0,
+                    7.0,
+                    19.0
+                  ]
+                },
+                "with_": {
+                  "n": 3,
+                  "hits": 1,
+                  "hitRatePct": 33.3,
+                  "avg": 6.0,
+                  "values": [
+                    3.0,
+                    5.0,
+                    10.0
+                  ]
+                }
+              },
+              {
+                "teammate": "Tolu Smith",
+                "status": "Questionable",
+                "without": {
+                  "n": 13,
+                  "hits": 7,
+                  "hitRatePct": 53.8,
+                  "avg": 11.38,
+                  "values": [
+                    3.0,
+                    24.0,
+                    12.0,
+                    11.0,
+                    9.0,
+                    20.0,
+                    2.0,
+                    13.0,
+                    6.0,
+                    6.0,
+                    15.0,
+                    8.0,
+                    19.0
+                  ]
+                },
+                "with_": {
+                  "n": 18,
+                  "hits": 7,
+                  "hitRatePct": 38.9,
+                  "avg": 9.67,
+                  "values": [
+                    5.0,
+                    9.0,
+                    7.0,
+                    3.0,
+                    8.0,
+                    9.0,
+                    8.0,
+                    20.0,
+                    11.0,
+                    12.0,
+                    9.0,
+                    9.0,
+                    10.0,
+                    8.0,
+                    10.0,
+                    17.0,
+                    12.0,
+                    7.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [
+              {
+                "player": "Paul Reed",
+                "startedLastGame": true,
+                "startsInPrior5": 0,
+                "priorGames": 5
+              }
+            ],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.0,
+            "pinnacleFairPct": 64.3,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 64.3,
+              "kalshi": 57.5
+            },
+            "consensusFairPct": 60.9,
+            "conservativeFairPct": 57.5,
+            "fdEvVsPinnaclePct": 1.25,
+            "fdEvVsConsensusPct": -4.1,
+            "conservativeEvPct": -9.45,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAPTS-26DEC30NOPDET-DETKHUERTERSF-10",
+              "yes_bid": 0.57,
+              "yes_ask": 0.58,
+              "no_ask": 0.43,
+              "status": "active",
+              "open_interest": 97.0,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 57.5,
+              "fairSidePct": 57.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|neworleanspelicansdetroitpistons|kevinhuerter|pts|over",
+            "lineKey": "2026-12-30|NBA|neworleanspelicansdetroitpistons|kevinhuerter|pts|over|9.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 9.5,
+              "currentLine": 9.5,
+              "lineDelta": 0.0,
+              "openPrice": -172.0,
+              "currentPrice": -174.0,
+              "priceWorseCents": 2.0,
+              "openFairPct": 64.3,
+              "currentFairPct": 64.3,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel -172 -> -174"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U4_THIN: without John Collins+Cade Cunningham: only 1 matching game(s); n < 2 so U4 does not downgrade (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 9.5,
+            "currentLine": 9.5,
+            "lineDelta": 0.0,
+            "openPrice": -172.0,
+            "currentPrice": -174.0,
+            "priceWorseCents": 2.0,
+            "openFairPct": 64.3,
+            "currentFairPct": 64.3,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel -172 -> -174"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 38,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Devin Booker",
+          "prop": "Devin Booker 6+ ast",
+          "odds": "+148",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "40.8%",
+          "evPct": 1.15,
+          "game": "Philadelphia 76ers @ Phoenix Suns · 8:00 PM CT",
+          "timeCT": "8:00 PM CT",
+          "startCT": "2026-12-30T20:00:00-06:00",
+          "espnEventId": "401910223",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +148. Pinnacle 4.5 o-152/u+114 (pinn hold 7.0%); fair chance 40.8%; FD EV +1.15%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 36.0%. U1 usage: last-5 minutes [39.0, 37.0, 28.0, 38.0, 39.0], stat [5.0, 7.0, 1.0, 4.0, 4.0] (pass). FD previous price +154 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              39.0,
+              37.0,
+              28.0,
+              38.0,
+              39.0
+            ]
+          },
+          "modelFair": "35.98%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "6+ ast",
+            "altLine": true,
+            "fdEvPct": 1.15,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 36.2 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 36.2,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  39.0,
+                  37.0,
+                  28.0,
+                  38.0,
+                  39.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.3598,
+              "raw_model_fair": 0.35979999999999995,
+              "market_fair": 0.408,
+              "divergence_pp": -4.82,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -10.77,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 6_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_FAIL",
+            "downgrade": false,
+            "reason": "without Dillon Brooks: hit 1/5 (20.0%) vs FanDuel break-even 40.3% -> U4_FAIL: drop one Price grade",
+            "lineupContext": "without Dillon Brooks",
+            "matched": {
+              "n": 5,
+              "hits": 1,
+              "hitRatePct": 20.0,
+              "avg": 4.2,
+              "values": [
+                5.0,
+                7.0,
+                1.0,
+                4.0,
+                4.0
+              ],
+              "dates": [
+                "2026-12-20",
+                "2026-12-21",
+                "2026-12-23",
+                "2026-12-26",
+                "2026-12-28"
+              ]
+            },
+            "season": {
+              "n": 32,
+              "hits": 12,
+              "hitRatePct": 37.5,
+              "avg": 4.91,
+              "values": [
+                2.0,
+                7.0,
+                7.0,
+                5.0,
+                5.0,
+                2.0,
+                8.0,
+                3.0,
+                4.0,
+                5.0,
+                7.0,
+                7.0,
+                8.0,
+                6.0,
+                3.0,
+                8.0,
+                5.0,
+                5.0,
+                2.0,
+                6.0,
+                4.0,
+                5.0,
+                7.0,
+                3.0,
+                2.0,
+                4.0,
+                6.0,
+                5.0,
+                7.0,
+                1.0,
+                4.0,
+                4.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 1,
+              "hitRatePct": 20.0,
+              "avg": 4.2,
+              "values": [
+                5.0,
+                7.0,
+                1.0,
+                4.0,
+                4.0
+              ]
+            },
+            "breakEvenPct": 40.32,
+            "teammates": {
+              "out": [
+                "Dillon Brooks"
+              ],
+              "returning": [],
+              "questionable": [],
+              "ignored": [
+                {
+                  "player": "Koa Peat",
+                  "status": "Out",
+                  "rotation": {
+                    "gamesPlayed": 2,
+                    "avgMin": 7.5,
+                    "starts": 0,
+                    "teamGames": 10,
+                    "window": "last 10 team games"
+                  },
+                  "source": "official NBA report",
+                  "why": "out, but not a rotation player in the last 10 team games (long-term absence or fringe)"
+                },
+                {
+                  "player": "Mark Williams",
+                  "status": "Out",
+                  "rotation": {
+                    "gamesPlayed": 0,
+                    "avgMin": null,
+                    "starts": 0,
+                    "teamGames": 32,
+                    "window": "season"
+                  },
+                  "source": "official NBA report",
+                  "why": "out, but not a rotation player in the last 10 team games (long-term absence or fringe)"
+                }
+              ]
+            },
+            "perTeammate": [
+              {
+                "teammate": "Dillon Brooks",
+                "status": "Out",
+                "without": {
+                  "n": 5,
+                  "hits": 1,
+                  "hitRatePct": 20.0,
+                  "avg": 4.2,
+                  "values": [
+                    5.0,
+                    7.0,
+                    1.0,
+                    4.0,
+                    4.0
+                  ]
+                },
+                "with_": {
+                  "n": 27,
+                  "hits": 11,
+                  "hitRatePct": 40.7,
+                  "avg": 5.04,
+                  "values": [
+                    2.0,
+                    7.0,
+                    7.0,
+                    5.0,
+                    5.0,
+                    2.0,
+                    8.0,
+                    3.0,
+                    4.0,
+                    5.0,
+                    7.0,
+                    7.0,
+                    8.0,
+                    6.0,
+                    3.0,
+                    8.0,
+                    5.0,
+                    5.0,
+                    2.0,
+                    6.0,
+                    4.0,
+                    5.0,
+                    7.0,
+                    3.0,
+                    2.0,
+                    4.0,
+                    6.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.0,
+            "pinnacleFairPct": 40.8,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 40.8,
+              "kalshi": 39.5
+            },
+            "consensusFairPct": 40.15,
+            "conservativeFairPct": 39.5,
+            "fdEvVsPinnaclePct": 1.18,
+            "fdEvVsConsensusPct": -0.43,
+            "conservativeEvPct": -2.04,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAAST-26DEC30PHIPHX-PHXDBOOKER15-6",
+              "yes_bid": 0.39,
+              "yes_ask": 0.4,
+              "no_ask": 0.61,
+              "status": "active",
+              "open_interest": 0.0,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 39.5,
+              "fairSidePct": 39.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|devinbooker|ast|over",
+            "lineKey": "2026-12-30|NBA|philadelphiaersphoenixsuns|devinbooker|ast|over|5.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 5.5,
+              "currentLine": 5.5,
+              "lineDelta": 0.0,
+              "openPrice": 148.0,
+              "currentPrice": 148.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 40.8,
+              "currentFairPct": 40.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 5.5,
+            "currentLine": 5.5,
+            "lineDelta": 0.0,
+            "openPrice": 148.0,
+            "currentPrice": 148.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 40.8,
+            "currentFairPct": 40.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 39,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Brandt Clarke",
+          "prop": "Brandt Clarke 4+ sog",
+          "odds": "+415",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "19.6%",
+          "evPct": 1.11,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +415. Pinnacle 2.5 o+135/u-180 (pinn hold 6.8%); fair chance 19.6%; FD EV +1.11% (conservative -11.68%). De-vig: ALL_METHODS_-EV. FD previous price +410 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "4+ sog",
+            "altLine": true,
+            "fdEvPct": 1.11,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 4_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over|rung|3.5",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|brandtclarke|sog|over|3.5",
+            "side": "over",
+            "steamDir": "with_us_minor",
+            "lineMove": {
+              "openLine": 3.5,
+              "currentLine": 3.5,
+              "lineDelta": 0.0,
+              "openPrice": 410.0,
+              "currentPrice": 415.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 19.6,
+              "currentFairPct": 19.6,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +410 -> +415"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 3.5,
+            "currentLine": 3.5,
+            "lineDelta": 0.0,
+            "openPrice": 410.0,
+            "currentPrice": 415.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 19.6,
+            "currentFairPct": 19.6,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +410 -> +415"
+            ]
+          },
+          "steamDir": "with_us_minor"
+        },
+        {
+          "rank": 40,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Amen Thompson",
+          "prop": "Amen Thompson 8+ reb",
+          "odds": "+136",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "42.8%",
+          "evPct": 0.91,
+          "game": "Houston Rockets @ Golden State Warriors · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401910225",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +136. Pinnacle 6.5 o-148/u+111 (pinn hold 7.1%); fair chance 42.8%; FD EV +0.91%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 38.7%. U1 usage: last-5 minutes [32.0, 31.0, 30.0, 32.0, 37.0], stat [5.0, 8.0, 4.0, 10.0, 8.0] (pass). FD previous price +138 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              32.0,
+              31.0,
+              30.0,
+              32.0,
+              37.0
+            ]
+          },
+          "modelFair": "38.68%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "8+ reb",
+            "altLine": true,
+            "fdEvPct": 0.91,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 32.4 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 32.4,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  32.0,
+                  31.0,
+                  30.0,
+                  32.0,
+                  37.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.3868,
+              "raw_model_fair": 0.3868,
+              "market_fair": 0.428,
+              "divergence_pp": -4.12,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -8.72,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 8_reb uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NO_CONTEXT",
+            "downgrade": false,
+            "reason": "no notable teammate status change tonight (no rotation teammate OUT or returning)",
+            "lineupContext": null,
+            "matched": null,
+            "season": {
+              "n": 31,
+              "hits": 14,
+              "hitRatePct": 45.2,
+              "avg": 7.03,
+              "values": [
+                10.0,
+                10.0,
+                11.0,
+                5.0,
+                4.0,
+                3.0,
+                3.0,
+                3.0,
+                8.0,
+                8.0,
+                9.0,
+                7.0,
+                10.0,
+                7.0,
+                9.0,
+                6.0,
+                4.0,
+                10.0,
+                5.0,
+                6.0,
+                2.0,
+                7.0,
+                8.0,
+                7.0,
+                17.0,
+                4.0,
+                5.0,
+                8.0,
+                4.0,
+                10.0,
+                8.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 3,
+              "hitRatePct": 60.0,
+              "avg": 7.0,
+              "values": [
+                5.0,
+                8.0,
+                4.0,
+                10.0,
+                8.0
+              ]
+            },
+            "breakEvenPct": 42.37,
+            "teammates": {
+              "out": [],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.1,
+            "pinnacleFairPct": 42.8,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 42.8,
+              "kalshi": 39.5
+            },
+            "consensusFairPct": 41.15,
+            "conservativeFairPct": 39.5,
+            "fdEvVsPinnaclePct": 1.01,
+            "fdEvVsConsensusPct": -2.89,
+            "conservativeEvPct": -6.78,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAREB-26DEC30HOUGSW-HOUATHOMPSON1-8",
+              "yes_bid": 0.39,
+              "yes_ask": 0.4,
+              "no_ask": 0.61,
+              "status": "active",
+              "open_interest": 0.0,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 39.5,
+              "fairSidePct": 39.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|amenthompson|reb|over",
+            "lineKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|amenthompson|reb|over|7.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 7.5,
+              "currentLine": 7.5,
+              "lineDelta": 0.0,
+              "openPrice": 136.0,
+              "currentPrice": 136.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 42.8,
+              "currentFairPct": 42.8,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 7.5,
+            "currentLine": 7.5,
+            "lineDelta": 0.0,
+            "openPrice": 136.0,
+            "currentPrice": 136.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 42.8,
+            "currentFairPct": 42.8,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 41,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Aleksander Barkov",
+          "prop": "Aleksander Barkov Over 0.5 goals",
+          "odds": "+220",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "31.5%",
+          "evPct": 0.83,
+          "game": "Buffalo Sabres @ Florida Panthers · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401893031",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +220. Pinnacle 0.5 o+195/u-280 (pinn hold 7.6%); fair chance 31.5%; FD EV +0.83% (conservative -6.27%). De-vig: DEVIG_DISAGREE. FD previous price +230 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "total",
+            "altLine": false,
+            "fdEvPct": 0.83,
+            "u1": {
+              "passed": true,
+              "applicable": false,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "Game-line market; player usage floor not applicable.",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL total uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|buffalosabresfloridapanthers|aleksanderbarkov|total|over",
+            "lineKey": "2026-12-30|NHL|buffalosabresfloridapanthers|aleksanderbarkov|total|over|0.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 230.0,
+              "currentPrice": 220.0,
+              "priceWorseCents": 10.0,
+              "openFairPct": 31.5,
+              "currentFairPct": 31.5,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +230 -> +220"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 230.0,
+            "currentPrice": 220.0,
+            "priceWorseCents": 10.0,
+            "openFairPct": 31.5,
+            "currentFairPct": 31.5,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +230 -> +220"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 42,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Kevin Durant",
+          "prop": "Kevin Durant 6+ reb",
+          "odds": "+210",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "32.5%",
+          "evPct": 0.81,
+          "game": "Houston Rockets @ Golden State Warriors · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401910225",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +210. Pinnacle 4.5 o-104/u-128 (pinn hold 7.1%); fair chance 32.5%; FD EV +0.81% (conservative +0.06%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 31.0%. U1 usage: last-5 minutes [29.0, 35.0, 30.0, 36.0, 33.0], stat [1.0, 1.0, 6.0, 4.0, 3.0] (pass). FD previous price +200 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              29.0,
+              35.0,
+              30.0,
+              36.0,
+              33.0
+            ]
+          },
+          "modelFair": "31.0%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "6+ reb",
+            "altLine": true,
+            "fdEvPct": 0.81,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 32.6 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 32.6,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  29.0,
+                  35.0,
+                  30.0,
+                  36.0,
+                  33.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.31,
+              "raw_model_fair": 0.31,
+              "market_fair": 0.325,
+              "divergence_pp": -1.5,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -3.9,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 6_reb uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NO_CONTEXT",
+            "downgrade": false,
+            "reason": "no notable teammate status change tonight (no rotation teammate OUT or returning)",
+            "lineupContext": null,
+            "matched": null,
+            "season": {
+              "n": 32,
+              "hits": 10,
+              "hitRatePct": 31.2,
+              "avg": 4.72,
+              "values": [
+                6.0,
+                7.0,
+                4.0,
+                9.0,
+                5.0,
+                5.0,
+                3.0,
+                3.0,
+                5.0,
+                10.0,
+                12.0,
+                4.0,
+                3.0,
+                4.0,
+                2.0,
+                2.0,
+                4.0,
+                9.0,
+                10.0,
+                2.0,
+                4.0,
+                6.0,
+                1.0,
+                3.0,
+                3.0,
+                9.0,
+                1.0,
+                1.0,
+                1.0,
+                6.0,
+                4.0,
+                3.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 1,
+              "hitRatePct": 20.0,
+              "avg": 3.0,
+              "values": [
+                1.0,
+                1.0,
+                6.0,
+                4.0,
+                3.0
+              ]
+            },
+            "breakEvenPct": 32.26,
+            "teammates": {
+              "out": [],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.1,
+            "pinnacleFairPct": 32.5,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 32.5,
+              "kalshi": 31.0
+            },
+            "consensusFairPct": 31.75,
+            "conservativeFairPct": 31.0,
+            "fdEvVsPinnaclePct": 0.75,
+            "fdEvVsConsensusPct": -1.57,
+            "conservativeEvPct": -3.9,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAREB-26DEC30HOUGSW-HOUKDURANT7-6",
+              "yes_bid": 0.3,
+              "yes_ask": 0.32,
+              "no_ask": 0.7,
+              "status": "active",
+              "open_interest": 0.0,
+              "usable": true,
+              "holdPct": 2.0,
+              "fairOverPct": 31.0,
+              "fairSidePct": 31.0,
+              "spreadPp": 2.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|kevindurant|reb|over",
+            "lineKey": "2026-12-30|NBA|houstonrocketsgoldenstatewarriors|kevindurant|reb|over|5.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 5.5,
+              "currentLine": 5.5,
+              "lineDelta": 0.0,
+              "openPrice": 210.0,
+              "currentPrice": 210.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 32.5,
+              "currentFairPct": 32.5,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 5.5,
+            "currentLine": 5.5,
+            "lineDelta": 0.0,
+            "openPrice": 210.0,
+            "currentPrice": 210.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 32.5,
+            "currentFairPct": 32.5,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 43,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Aleksander Barkov",
+          "prop": "Aleksander Barkov 2+ goals",
+          "odds": "+1700",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "5.6%",
+          "evPct": 0.57,
+          "game": "Buffalo Sabres @ Florida Panthers · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401893031",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +1700. Pinnacle 0.5 o+195/u-280 (pinn hold 7.6%); fair chance 5.6%; FD EV +0.57% (conservative -73.00%). De-vig: ALL_METHODS_-EV. FD previous price +1800 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)",
+            "Line move against the pick (FanDuel +1800 -> +1700) -> one letter grade dropped (Dec 5 rule)"
+          ],
+          "dualGrade": "F/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "2+ goals",
+            "altLine": true,
+            "fdEvPct": 0.57,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 2_goals uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|buffalosabresfloridapanthers|aleksanderbarkov|goals|over",
+            "lineKey": "2026-12-30|NHL|buffalosabresfloridapanthers|aleksanderbarkov|goals|over|1.5",
+            "side": "over",
+            "steamDir": "against_us",
+            "lineMove": {
+              "openLine": 1.5,
+              "currentLine": 1.5,
+              "lineDelta": 0.0,
+              "openPrice": 1800.0,
+              "currentPrice": 1700.0,
+              "priceWorseCents": 100.0,
+              "openFairPct": 5.6,
+              "currentFairPct": 5.6,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +1800 -> +1700"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": true,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "F/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 1.5,
+            "currentLine": 1.5,
+            "lineDelta": 0.0,
+            "openPrice": 1800.0,
+            "currentPrice": 1700.0,
+            "priceWorseCents": 100.0,
+            "openFairPct": 5.6,
+            "currentFairPct": 5.6,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +1800 -> +1700"
+            ]
+          },
+          "steamDir": "against_us"
+        },
+        {
+          "rank": 44,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Jack Roslovic",
+          "prop": "Jack Roslovic 1+ ast",
+          "odds": "+255",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "28.3%",
+          "evPct": 0.54,
+          "game": "Toronto Maple Leafs @ Los Angeles Kings · 9:00 PM CT",
+          "timeCT": "9:00 PM CT",
+          "startCT": "2026-12-30T21:00:00-06:00",
+          "espnEventId": "401893034",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +255. Pinnacle 0.5 o+230/u-329 (pinn hold 7.0%); fair chance 28.3%; FD EV +0.54% (conservative -7.98%). De-vig: DEVIG_DISAGREE. FD previous price +265 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "1+ ast",
+            "altLine": true,
+            "fdEvPct": 0.54,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 1_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|jackroslovic|ast|over",
+            "lineKey": "2026-12-30|NHL|torontomapleleafslosangeleskings|jackroslovic|ast|over|0.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 265.0,
+              "currentPrice": 255.0,
+              "priceWorseCents": 10.0,
+              "openFairPct": 28.3,
+              "currentFairPct": 28.3,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +265 -> +255"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 265.0,
+            "currentPrice": 255.0,
+            "priceWorseCents": 10.0,
+            "openFairPct": 28.3,
+            "currentFairPct": 28.3,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +265 -> +255"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 45,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Josh Giddey",
+          "prop": "Josh Giddey 10+ pts",
+          "odds": "-146",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "59.6%",
+          "evPct": 0.42,
+          "game": "Boston Celtics @ Chicago Bulls · 7:00 PM CT",
+          "timeCT": "7:00 PM CT",
+          "startCT": "2026-12-30T19:00:00-06:00",
+          "espnEventId": "401910222",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -146. Pinnacle 10.5 o-113/u-117 (pinn hold 7.0%); fair chance 59.6%; FD EV +0.42% (conservative +0.35%). De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 51.7%. U1 usage: last-5 minutes [24.0, 35.0, 23.0, 32.0, 30.0], stat [2.0, 14.0, 5.0, 11.0, 15.0] (pass). FD previous price -142 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              24.0,
+              35.0,
+              23.0,
+              32.0,
+              30.0
+            ]
+          },
+          "modelFair": "51.69%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "10+ pts",
+            "altLine": true,
+            "fdEvPct": 0.42,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 28.8 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 28.8,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  24.0,
+                  35.0,
+                  23.0,
+                  32.0,
+                  30.0
+                ]
+              }
+            },
+            "u2": {
+              "capped_fair": 0.5169,
+              "raw_model_fair": 0.5169,
+              "market_fair": 0.596,
+              "divergence_pp": -7.91,
+              "max_override_pp": 3.0,
+              "was_capped": false,
+              "rule": "U2_alt_model_cap",
+              "flag": null,
+              "applicable": true,
+              "modelSource": "modelFair",
+              "cappedEvPct": -12.91,
+              "passed": true
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA 10_pts uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_FAIL",
+            "downgrade": false,
+            "reason": "without Jalen Smith: hit 4/8 (50.0%) vs FanDuel break-even 59.3% -> U4_FAIL: drop one Price grade",
+            "lineupContext": "without Jalen Smith",
+            "matched": {
+              "n": 8,
+              "hits": 4,
+              "hitRatePct": 50.0,
+              "avg": 8.62,
+              "values": [
+                8.0,
+                2.0,
+                12.0,
+                2.0,
+                14.0,
+                5.0,
+                11.0,
+                15.0
+              ],
+              "dates": [
+                "2026-11-14",
+                "2026-11-20",
+                "2026-11-25",
+                "2026-12-19",
+                "2026-12-21",
+                "2026-12-23",
+                "2026-12-26",
+                "2026-12-29"
+              ]
+            },
+            "season": {
+              "n": 30,
+              "hits": 17,
+              "hitRatePct": 56.7,
+              "avg": 10.53,
+              "values": [
+                2.0,
+                6.0,
+                9.0,
+                11.0,
+                10.0,
+                13.0,
+                13.0,
+                10.0,
+                19.0,
+                9.0,
+                15.0,
+                8.0,
+                4.0,
+                18.0,
+                2.0,
+                23.0,
+                4.0,
+                12.0,
+                6.0,
+                12.0,
+                18.0,
+                9.0,
+                14.0,
+                9.0,
+                13.0,
+                2.0,
+                14.0,
+                5.0,
+                11.0,
+                15.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 3,
+              "hitRatePct": 60.0,
+              "avg": 9.4,
+              "values": [
+                2.0,
+                14.0,
+                5.0,
+                11.0,
+                15.0
+              ]
+            },
+            "breakEvenPct": 59.35,
+            "teammates": {
+              "out": [
+                "Jalen Smith"
+              ],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [
+              {
+                "teammate": "Jalen Smith",
+                "status": "Out",
+                "without": {
+                  "n": 8,
+                  "hits": 4,
+                  "hitRatePct": 50.0,
+                  "avg": 8.62,
+                  "values": [
+                    8.0,
+                    2.0,
+                    12.0,
+                    2.0,
+                    14.0,
+                    5.0,
+                    11.0,
+                    15.0
+                  ]
+                },
+                "with_": {
+                  "n": 22,
+                  "hits": 13,
+                  "hitRatePct": 59.1,
+                  "avg": 11.23,
+                  "values": [
+                    2.0,
+                    6.0,
+                    9.0,
+                    11.0,
+                    10.0,
+                    13.0,
+                    13.0,
+                    10.0,
+                    19.0,
+                    9.0,
+                    15.0,
+                    4.0,
+                    18.0,
+                    23.0,
+                    4.0,
+                    6.0,
+                    12.0,
+                    18.0,
+                    9.0,
+                    14.0,
+                    9.0,
+                    13.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.0,
+            "pinnacleFairPct": 59.599999999999994,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 59.599999999999994,
+              "kalshi": 57.0
+            },
+            "consensusFairPct": 58.3,
+            "conservativeFairPct": 57.0,
+            "fdEvVsPinnaclePct": 0.42,
+            "fdEvVsConsensusPct": -1.77,
+            "conservativeEvPct": -3.96,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAPTS-26DEC30BOSCHI-CHIJGIDDEY3-10",
+              "yes_bid": 0.56,
+              "yes_ask": 0.58,
+              "no_ask": 0.44,
+              "status": "active",
+              "open_interest": 52.27,
+              "usable": true,
+              "holdPct": 2.0,
+              "fairOverPct": 57.0,
+              "fairSidePct": 57.0,
+              "spreadPp": 2.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|pts|over",
+            "lineKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|pts|over|9.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 9.5,
+              "currentLine": 9.5,
+              "lineDelta": 0.0,
+              "openPrice": -146.0,
+              "currentPrice": -146.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 59.6,
+              "currentFairPct": 59.6,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 9.5,
+            "currentLine": 9.5,
+            "lineDelta": 0.0,
+            "openPrice": -146.0,
+            "currentPrice": -146.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 59.6,
+            "currentFairPct": 59.6,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 46,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Jared McCann",
+          "prop": "Jared McCann 3+ sog",
+          "odds": "+136",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "42.5%",
+          "evPct": 0.26,
+          "game": "Seattle Kraken @ Vancouver Canucks · 8:30 PM CT",
+          "timeCT": "8:30 PM CT",
+          "startCT": "2026-12-30T20:30:00-06:00",
+          "espnEventId": "401893033",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +136. Pinnacle 2.5 o+120/u-160 (pinn hold 7.0%); fair chance 42.5%; FD EV +0.26% (conservative -1.66%). De-vig: DEVIG_DISAGREE. FD previous price +138 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "3+ sog",
+            "altLine": true,
+            "fdEvPct": 0.26,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 3_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|jaredmccann|sog|over",
+            "lineKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|jaredmccann|sog|over|2.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 2.5,
+              "currentLine": 2.5,
+              "lineDelta": 0.0,
+              "openPrice": 136.0,
+              "currentPrice": 136.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 42.5,
+              "currentFairPct": 42.5,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 2.5,
+            "currentLine": 2.5,
+            "lineDelta": 0.0,
+            "openPrice": 136.0,
+            "currentPrice": 136.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 42.5,
+            "currentFairPct": 42.5,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 47,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Jared McCann",
+          "prop": "Jared McCann Over 2.5 sog",
+          "odds": "+136",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "42.5%",
+          "evPct": 0.26,
+          "game": "Seattle Kraken @ Vancouver Canucks · 8:30 PM CT",
+          "timeCT": "8:30 PM CT",
+          "startCT": "2026-12-30T20:30:00-06:00",
+          "espnEventId": "401893033",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +136. Pinnacle 2.5 o+120/u-160 (pinn hold 7.0%); fair chance 42.5%; FD EV +0.26% (conservative -1.66%). De-vig: DEVIG_DISAGREE. FD previous price +138 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "over 2.5 sog",
+            "altLine": false,
+            "fdEvPct": 0.26,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL over_2_5_sog uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|jaredmccann|sog|over",
+            "lineKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|jaredmccann|sog|over|2.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 2.5,
+              "currentLine": 2.5,
+              "lineDelta": 0.0,
+              "openPrice": 136.0,
+              "currentPrice": 136.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 42.5,
+              "currentFairPct": 42.5,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 2.5,
+            "currentLine": 2.5,
+            "lineDelta": 0.0,
+            "openPrice": 136.0,
+            "currentPrice": 136.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 42.5,
+            "currentFairPct": 42.5,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 48,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Josh Giddey",
+          "prop": "Josh Giddey Over 7.5 ast",
+          "odds": "-102",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "50.6%",
+          "evPct": 0.22,
+          "game": "Boston Celtics @ Chicago Bulls · 7:00 PM CT",
+          "timeCT": "7:00 PM CT",
+          "startCT": "2026-12-30T19:00:00-06:00",
+          "espnEventId": "401910222",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -102. Pinnacle 7.5 o-118/u-112 (pinn hold 7.0%); fair chance 50.6%; FD EV +0.22%. De-vig: ALL_METHODS_+EV. Model nba_minutes_v2 58.3%, U2-capped at 53.6%. U1 usage: last-5 minutes [24.0, 35.0, 23.0, 32.0, 30.0], stat [6.0, 14.0, 7.0, 9.0, 12.0] (pass). FD previous price +100 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              24.0,
+              35.0,
+              23.0,
+              32.0,
+              30.0
+            ]
+          },
+          "modelFair": "58.32%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "over 7.5 ast",
+            "altLine": false,
+            "fdEvPct": 0.22,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 28.8 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 28.8,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  24.0,
+                  35.0,
+                  23.0,
+                  32.0,
+                  30.0
+                ]
+              }
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA over_7_5_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_FAIL",
+            "downgrade": false,
+            "reason": "without Jalen Smith: hit 3/8 (37.5%) vs FanDuel break-even 50.5% -> U4_FAIL: drop one Price grade",
+            "lineupContext": "without Jalen Smith",
+            "matched": {
+              "n": 8,
+              "hits": 3,
+              "hitRatePct": 37.5,
+              "avg": 8.38,
+              "values": [
+                5.0,
+                7.0,
+                7.0,
+                6.0,
+                14.0,
+                7.0,
+                9.0,
+                12.0
+              ],
+              "dates": [
+                "2026-11-14",
+                "2026-11-20",
+                "2026-11-25",
+                "2026-12-19",
+                "2026-12-21",
+                "2026-12-23",
+                "2026-12-26",
+                "2026-12-29"
+              ]
+            },
+            "season": {
+              "n": 30,
+              "hits": 16,
+              "hitRatePct": 53.3,
+              "avg": 8.97,
+              "values": [
+                6.0,
+                9.0,
+                10.0,
+                4.0,
+                11.0,
+                5.0,
+                10.0,
+                6.0,
+                15.0,
+                7.0,
+                14.0,
+                5.0,
+                8.0,
+                9.0,
+                7.0,
+                22.0,
+                11.0,
+                7.0,
+                12.0,
+                5.0,
+                4.0,
+                11.0,
+                7.0,
+                6.0,
+                10.0,
+                6.0,
+                14.0,
+                7.0,
+                9.0,
+                12.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 3,
+              "hitRatePct": 60.0,
+              "avg": 9.6,
+              "values": [
+                6.0,
+                14.0,
+                7.0,
+                9.0,
+                12.0
+              ]
+            },
+            "breakEvenPct": 50.5,
+            "teammates": {
+              "out": [
+                "Jalen Smith"
+              ],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [
+              {
+                "teammate": "Jalen Smith",
+                "status": "Out",
+                "without": {
+                  "n": 8,
+                  "hits": 3,
+                  "hitRatePct": 37.5,
+                  "avg": 8.38,
+                  "values": [
+                    5.0,
+                    7.0,
+                    7.0,
+                    6.0,
+                    14.0,
+                    7.0,
+                    9.0,
+                    12.0
+                  ]
+                },
+                "with_": {
+                  "n": 22,
+                  "hits": 13,
+                  "hitRatePct": 59.1,
+                  "avg": 9.18,
+                  "values": [
+                    6.0,
+                    9.0,
+                    10.0,
+                    4.0,
+                    11.0,
+                    5.0,
+                    10.0,
+                    6.0,
+                    15.0,
+                    7.0,
+                    14.0,
+                    8.0,
+                    9.0,
+                    22.0,
+                    11.0,
+                    12.0,
+                    5.0,
+                    4.0,
+                    11.0,
+                    7.0,
+                    6.0,
+                    10.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": true,
+            "tag": "R-SC_KEPT",
+            "waived": false,
+            "reason": "FanDuel not +EV against both Pinnacle fair and consensus fair: existing high-hold downgrade stays",
+            "pinnacleHoldPct": 7.0,
+            "pinnacleFairPct": 50.6,
+            "sources": [
+              "pinnacle",
+              "kalshi"
+            ],
+            "sourceFairsPct": {
+              "pinnacle": 50.6,
+              "kalshi": 48.5
+            },
+            "consensusFairPct": 49.55,
+            "conservativeFairPct": 48.5,
+            "fdEvVsPinnaclePct": 0.21,
+            "fdEvVsConsensusPct": -1.87,
+            "conservativeEvPct": -3.95,
+            "meetsBothFairs": false,
+            "kalshi": {
+              "ticker": "KXNBAAST-26DEC30BOSCHI-CHIJGIDDEY3-8",
+              "yes_bid": 0.48,
+              "yes_ask": 0.49,
+              "no_ask": 0.52,
+              "status": "active",
+              "open_interest": 20.56,
+              "usable": true,
+              "holdPct": 1.0,
+              "fairOverPct": 48.5,
+              "fairSidePct": 48.5,
+              "spreadPp": 1.0
+            }
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|ast|over",
+            "lineKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|ast|over|7.5",
+            "side": "over",
+            "steamDir": "against_us_minor",
+            "lineMove": {
+              "openLine": 7.5,
+              "currentLine": 7.5,
+              "lineDelta": 0.0,
+              "openPrice": 102.0,
+              "currentPrice": -102.0,
+              "priceWorseCents": 4.0,
+              "openFairPct": 50.6,
+              "currentFairPct": 50.6,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": [
+                "FanDuel +102 -> -102"
+              ]
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 7.5,
+            "currentLine": 7.5,
+            "lineDelta": 0.0,
+            "openPrice": 102.0,
+            "currentPrice": -102.0,
+            "priceWorseCents": 4.0,
+            "openFairPct": 50.6,
+            "currentFairPct": 50.6,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": [
+              "FanDuel +102 -> -102"
+            ]
+          },
+          "steamDir": "against_us_minor"
+        },
+        {
+          "rank": 49,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Liam Ohgren",
+          "prop": "Liam Ohgren 1+ ast",
+          "odds": "+168",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "37.4%",
+          "evPct": 0.19,
+          "game": "Seattle Kraken @ Vancouver Canucks · 8:30 PM CT",
+          "timeCT": "8:30 PM CT",
+          "startCT": "2026-12-30T20:30:00-06:00",
+          "espnEventId": "401893033",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel +168. Pinnacle 0.5 o+150/u-203 (pinn hold 7.0%); fair chance 37.4%; FD EV +0.19% (conservative -3.49%). De-vig: DEVIG_DISAGREE. FD previous price +180 (move against). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "1+ ast",
+            "altLine": true,
+            "fdEvPct": 0.19,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 1_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|liamohgren|ast|over",
+            "lineKey": "2026-12-30|NHL|seattlekrakenvancouvercanucks|liamohgren|ast|over|0.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": 168.0,
+              "currentPrice": 168.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 37.4,
+              "currentFairPct": 37.4,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": 168.0,
+            "currentPrice": 168.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 37.4,
+            "currentFairPct": 37.4,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 50,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NBA",
+          "player": "Josh Giddey",
+          "prop": "Josh Giddey Over 24.5 pra",
+          "odds": "-114",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "53.3%",
+          "evPct": 0.07,
+          "game": "Boston Celtics @ Chicago Bulls · 7:00 PM CT",
+          "timeCT": "7:00 PM CT",
+          "startCT": "2026-12-30T19:00:00-06:00",
+          "espnEventId": "401910222",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "B6 prop hold limit: a prop market with 6%+ hold fails unless a model probability exists",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 8,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -114. Pinnacle 25.5 o-106/u-125 (pinn hold 7.0%); fair chance 53.3%; FD EV +0.07% (conservative -0.32%). De-vig: DEVIG_DISAGREE. Model nba_minutes_v2 51.5%. U1 usage: last-5 minutes [24.0, 35.0, 23.0, 32.0, 30.0], stat [12.0, 38.0, 19.0, 27.0, 38.0] (pass). FD previous price -125 (move n/a). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "l5_stats": {
+            "minutes": [
+              24.0,
+              35.0,
+              23.0,
+              32.0,
+              30.0
+            ]
+          },
+          "modelFair": "51.53%",
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "over 24.5 pra",
+            "altLine": false,
+            "fdEvPct": 0.07,
+            "u1": {
+              "passed": true,
+              "applicable": true,
+              "needs_data": false,
+              "rule": "U1_usage_floor",
+              "reason": "PASS: L5 avg 28.8 min (5/5 >= 15m)",
+              "metrics": {
+                "avg_min": 28.8,
+                "games_ge_15m": 5,
+                "sample": 5
+              },
+              "usageSource": "row field",
+              "usageStats": {
+                "minutes": [
+                  24.0,
+                  35.0,
+                  23.0,
+                  32.0,
+                  30.0
+                ]
+              }
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "main line; alt-line model cap not applicable"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NBA over_24_5_pra uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_FAIL",
+            "downgrade": false,
+            "reason": "without Jalen Smith: hit 4/8 (50.0%) vs FanDuel break-even 53.3% -> U4_FAIL: drop one Price grade",
+            "lineupContext": "without Jalen Smith",
+            "matched": {
+              "n": 8,
+              "hits": 4,
+              "hitRatePct": 50.0,
+              "avg": 25.0,
+              "values": [
+                21.0,
+                15.0,
+                30.0,
+                12.0,
+                38.0,
+                19.0,
+                27.0,
+                38.0
+              ],
+              "dates": [
+                "2026-11-14",
+                "2026-11-20",
+                "2026-11-25",
+                "2026-12-19",
+                "2026-12-21",
+                "2026-12-23",
+                "2026-12-26",
+                "2026-12-29"
+              ]
+            },
+            "season": {
+              "n": 30,
+              "hits": 15,
+              "hitRatePct": 50.0,
+              "avg": 26.3,
+              "values": [
+                15.0,
+                19.0,
+                27.0,
+                16.0,
+                29.0,
+                22.0,
+                27.0,
+                17.0,
+                41.0,
+                18.0,
+                39.0,
+                21.0,
+                16.0,
+                41.0,
+                15.0,
+                59.0,
+                17.0,
+                30.0,
+                22.0,
+                24.0,
+                30.0,
+                23.0,
+                29.0,
+                25.0,
+                33.0,
+                12.0,
+                38.0,
+                19.0,
+                27.0,
+                38.0
+              ]
+            },
+            "last5": {
+              "n": 5,
+              "hits": 3,
+              "hitRatePct": 60.0,
+              "avg": 26.8,
+              "values": [
+                12.0,
+                38.0,
+                19.0,
+                27.0,
+                38.0
+              ]
+            },
+            "breakEvenPct": 53.27,
+            "teammates": {
+              "out": [
+                "Jalen Smith"
+              ],
+              "returning": [],
+              "questionable": [],
+              "ignored": []
+            },
+            "perTeammate": [
+              {
+                "teammate": "Jalen Smith",
+                "status": "Out",
+                "without": {
+                  "n": 8,
+                  "hits": 4,
+                  "hitRatePct": 50.0,
+                  "avg": 25.0,
+                  "values": [
+                    21.0,
+                    15.0,
+                    30.0,
+                    12.0,
+                    38.0,
+                    19.0,
+                    27.0,
+                    38.0
+                  ]
+                },
+                "with_": {
+                  "n": 22,
+                  "hits": 11,
+                  "hitRatePct": 50.0,
+                  "avg": 26.77,
+                  "values": [
+                    15.0,
+                    19.0,
+                    27.0,
+                    16.0,
+                    29.0,
+                    22.0,
+                    27.0,
+                    17.0,
+                    41.0,
+                    18.0,
+                    39.0,
+                    16.0,
+                    41.0,
+                    59.0,
+                    17.0,
+                    22.0,
+                    24.0,
+                    30.0,
+                    23.0,
+                    29.0,
+                    25.0,
+                    33.0
+                  ]
+                }
+              }
+            ],
+            "recentStarterChanges": [],
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|pra|over",
+            "lineKey": "2026-12-30|NBA|bostoncelticschicagobulls|joshgiddey|pra|over|24.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 24.5,
+              "currentLine": 24.5,
+              "lineDelta": 0.0,
+              "openPrice": -114.0,
+              "currentPrice": -114.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 53.3,
+              "currentFairPct": 53.3,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 24.5,
+            "currentLine": 24.5,
+            "lineDelta": 0.0,
+            "openPrice": -114.0,
+            "currentPrice": -114.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 53.3,
+            "currentFairPct": 53.3,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
+          "steamDir": "flat"
+        },
+        {
+          "rank": 51,
+          "tier": "WATCH · info only",
+          "gameState": "pre",
+          "sport": "NHL",
+          "player": "Matthew Tkachuk",
+          "prop": "Matthew Tkachuk 1+ ast",
+          "odds": "-111",
+          "book": "FanDuel",
+          "fairLabel": "Pinnacle no-vig",
+          "fair": "52.6%",
+          "evPct": 0.01,
+          "game": "Buffalo Sabres @ Florida Panthers · 6:00 PM CT",
+          "timeCT": "6:00 PM CT",
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "espnEventId": "401893031",
+          "market": "PROP",
+          "slateDate": "2026-12-30",
+          "yt": 0,
+          "ytWho": [],
+          "xList": [],
+          "xOutside": [],
+          "rules": [
+            {
+              "rule": "B1 price edge: the pick must be +EV at the FanDuel price you can actually bet",
+              "result": "pass"
+            },
+            {
+              "rule": "B2 sharp benchmark: fair chance comes from Pinnacle with the vig removed",
+              "result": "pass"
+            },
+            {
+              "rule": "R16 no straight bet worse than -200",
+              "result": "pass"
+            },
+            {
+              "rule": "R15 one side per market/game",
+              "result": "pass"
+            },
+            {
+              "rule": "R9 no hot hand: recent streaks are not an edge",
+              "result": "pass"
+            },
+            {
+              "rule": "U1 usage floor: NBA last-5 average at least 18 minutes, or 4 of 5 games at least 15 minutes",
+              "result": "pass"
+            },
+            {
+              "rule": "U2 alt-line model fair capped at Pinnacle market fair + 3.0 percentage points",
+              "result": "pass"
+            }
+          ],
+          "passCount": 7,
+          "failCount": null,
+          "rationale": "WATCH info only, price grade D, not a pick. FanDuel -111. Pinnacle 0.5 o-129/u-103 (pinn hold 7.1%); fair chance 52.6%; FD EV +0.01%. De-vig: ALL_METHODS_+EV. FD previous price -113 (move for). Research only; no bets placed.",
+          "booksAlign": true,
+          "blockers": [
+            "Price grade D (WATCH tier)",
+            "info only, not a pick",
+            "U1 usage floor: usage data not saved (tagged, not downgraded)"
+          ],
+          "dualGrade": "D/-",
+          "priceGrade": "D",
+          "newsGrade": null,
+          "priceAsOf": "10:15 AM CT",
+          "uGates": {
+            "version": "U1-U3 v1 (Dec 28 2026)",
+            "checkedAt": "2026-12-30T10:18:34-06:00",
+            "group": "Dec 30 · WATCH · info only (not picks, not counted)",
+            "market": "1+ ast",
+            "altLine": true,
+            "fdEvPct": 0.01,
+            "u1": {
+              "passed": false,
+              "applicable": true,
+              "needs_data": true,
+              "rule": "U1_usage_floor",
+              "reason": "Missing L5 NHL TOI (need >= 13.0 avg min).",
+              "metrics": {},
+              "usageSource": null,
+              "usageStats": null
+            },
+            "u2": {
+              "rule": "U2_alt_model_cap",
+              "applicable": false,
+              "passed": true,
+              "was_capped": false,
+              "reason": "no model/supplemental fair saved for this alt line"
+            },
+            "u3": {
+              "floor_pct": 0.0,
+              "is_nfl_prop": false,
+              "passed": true,
+              "rule": "U3_nfl_prop_ev_floor",
+              "reason": "NHL 1_ast uses standard FanDuel EV > 0.0% gate"
+            },
+            "failed": [],
+            "tags": [
+              "U1_NEEDS_DATA"
+            ],
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick"
+            ],
+            "downgraded": false,
+            "tierAfter": "WATCH · info only"
+          },
+          "u4": {
+            "tag": "U4_NA",
+            "downgrade": false,
+            "reason": "U4 covers NBA player props only",
+            "lineupContext": null,
+            "matched": null,
+            "season": null,
+            "last5": null,
+            "breakEvenPct": null,
+            "teammates": {},
+            "perTeammate": null,
+            "recentStarterChanges": null,
+            "tierBeforeU4": "WATCH · info only",
+            "dualGradeBeforeU4": "D/-",
+            "tierAfterU4": "WATCH · info only",
+            "checkedAt": "2026-12-30T10:18:34-06:00"
+          },
+          "rsc": {
+            "applicable": false,
+            "waived": false,
+            "reason": "R-SC evaluated for NBA player points/rebounds/assists/threes props only"
+          },
+          "steam": {
+            "version": "steam v1 (Dec 28 2026)",
+            "marketKey": "2026-12-30|NHL|buffalosabresfloridapanthers|matthewtkachuk|ast|over",
+            "lineKey": "2026-12-30|NHL|buffalosabresfloridapanthers|matthewtkachuk|ast|over|0.5",
+            "side": "over",
+            "steamDir": "flat",
+            "lineMove": {
+              "openLine": 0.5,
+              "currentLine": 0.5,
+              "lineDelta": 0.0,
+              "openPrice": -111.0,
+              "currentPrice": -111.0,
+              "priceWorseCents": 0.0,
+              "openFairPct": 52.6,
+              "currentFairPct": 52.6,
+              "fairDeltaPp": 0.0,
+              "openSeenAt": "2026-12-30T10:03:15-06:00",
+              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "reasons": []
+            },
+            "pinnacleTag": null,
+            "gradeDropped": false,
+            "tierBefore": "WATCH · info only",
+            "dualGradeBefore": "D/-",
+            "blockersBefore": [
+              "Price grade D (WATCH tier)",
+              "info only, not a pick",
+              "U1 usage floor: usage data not saved (tagged, not downgraded)"
+            ],
+            "tierAfter": "WATCH · info only",
+            "dualGradeAfter": "D/-",
+            "rule": "Dec 5 rule: line/price move materially against the pick (>= 1.0 line or >= 15 cents worse) = -1 letter grade."
+          },
+          "lineMove": {
+            "openLine": 0.5,
+            "currentLine": 0.5,
+            "lineDelta": 0.0,
+            "openPrice": -111.0,
+            "currentPrice": -111.0,
+            "priceWorseCents": 0.0,
+            "openFairPct": 52.6,
+            "currentFairPct": 52.6,
+            "fairDeltaPp": 0.0,
+            "openSeenAt": "2026-12-30T10:03:15-06:00",
+            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "reasons": []
+          },
           "steamDir": "flat"
         }
       ]
     },
-    "updatedAtLabel": "Tue Dec 29, 4:47 PM CT",
+    "updatedAtLabel": "Wed Dec 30, 10:18 AM CT",
     "engine": "Pin-cal 50k MC + form/matchup 50k MC + Kalshi after-fee + safest 80% rungs + 10-book gates (BOOKS-RULES-v2)",
-    "note": "Dec 29: 0 CLEARED, 4 GAUGE, 7 GAUGE runners-up, 130 WATCH info only. All four Price B picks received Sports Scout news C (no vetoes). Draft parlays were excluded: news C, not recommended. Prices as of 4:35 PM CT. Track record excl. WATCH 199-192-0 (+7.66u); CLEARED 11-4-0 (+7.63u); GAUGE 92-91-0 (-0.43u). Principles: FanDuel +EV vs Pinnacle no-vig (B1, a pick must be +EV at the price you can actually bet), sharp Pinnacle benchmark (B2, fair chance comes from Pinnacle with the vig removed), Pinnacle hold above 5% drops one grade (B3), prop hold limit 6% (B6), a prop line move is not market evidence (B10), same-game bets share an outcome (B32), no hot hand (R9), one side per market (R15), no straight bets worse than -200 (R16). U1 usage floor (NBA last-5 average at least 18 minutes or 4 of 5 games at least 15), U2 alt-line model fair capped at market fair +3.0 pp, U3 NFL props need +3.0% EV. Dual grade = price grade / news grade; CLEARED needs both A or B. Research only; no bets placed. Older groups (Dec 27 and earlier) are archived below for reference.",
+    "note": "Dec 30: 0 CLEARED, 1 GAUGE, 5 GAUGE runners-up, 51 WATCH info only. Cam Thomas 10+ pts is Price B / News C, so GAUGE. Philadelphia 76ers +4.5 dropped C to D after the line moved against it. Two Dec 30 parlays are logged as LEAN only. Prices as of 10:15 AM CT. Track record excl. WATCH 200-195-0 (+5.64u); CLEARED 11-4-0 (+7.63u); GAUGE 93-94-0 (-2.45u). CLV caveat: Dec 29 closing-line capture only ran at 5:55 PM CT; later slots (6:55, 7:55, 8:55, 9:25 PM CT) were skipped. Picks in >=7:00 PM CT games are labeled early_snapshot and excluded from headline CLV. Principles: FanDuel +EV vs Pinnacle no-vig (B1, a pick must be +EV at the price you can actually bet), sharp Pinnacle benchmark (B2, fair chance comes from Pinnacle with the vig removed), Pinnacle hold above 5% drops one grade (B3), prop hold limit 6% (B6), a prop line move is not market evidence (B10), same-game bets share an outcome (B32), no hot hand (R9), one side per market (R15), no straight bets worse than -200 (R16). U1 usage floor (NBA last-5 average at least 18 minutes or 4 of 5 games at least 15), U2 alt-line model fair capped at market fair +3.0 pp, U3 NFL props need +3.0% EV. Dual grade = price grade / news grade; CLEARED needs both A or B. U4 lineup context (hit rate with tonight's lineup situation), R-SC sharp consensus (second low-margin source when Pinnacle hold is high). Research only; no bets placed. Older groups (Dec 29 and earlier) are archived below for reference.",
     "noEdgeNote": "0 CLEARED if no card beat both the source floors and the 10-book price gates at the observed FanDuel / Kalshi prices.",
     "emptyText": {
       "CFB": "No CFB player-prop board yet.",
@@ -44640,83 +57790,41 @@ window.BET_BOARD_DATA = {
     ]
   },
   "lastResults": {
-    "title": "Last slate (Dec 27): 2-8, -4.76u",
-    "sub": "Dec 27 CLEARED and GAUGE picks · research only",
+    "title": "Last slate (Dec 29): 1-3, -2.02u",
+    "sub": "Dec 29 CLEARED and GAUGE picks · research only",
     "items": [
       {
-        "label": "CLEARED · Cam Ward Over 229.5 passing yards -113",
-        "result": "loss",
-        "units": -1.0,
-        "meta": "Cam Ward passyds 225 vs over 229.5 (ESPN box score, event 401873152)"
-      },
-      {
-        "label": "GAUGE · Tez Johnson 5+ receiving yards -122",
-        "result": "loss",
-        "units": -1.0,
-        "meta": "Tez Johnson recyds 0 vs over 4.5 (ESPN box score, event 401873146)"
-      },
-      {
-        "label": "GAUGE · Jonathon Brooks Under 18.5 rushing yards -113",
-        "result": "loss",
-        "units": -1.0,
-        "meta": "Jonathon Brooks rushyds 25 vs under 18.5 (ESPN box score, event 401873144)"
-      },
-      {
-        "label": "GAUGE · Jordan Watkins 4+ receptions +270",
-        "result": "loss",
-        "units": -1.0,
-        "meta": "Jordan Watkins rec 0 vs over 3.5 (ESPN box score, event 401873153)"
-      },
-      {
-        "label": "GAUGE · Deni Avdija 8+ assists +250",
-        "result": "loss",
-        "units": -1.0,
-        "meta": "Deni Avdija ast 5 vs over 7.5 (ESPN box score, event 401910201)"
-      },
-      {
-        "label": "GAUGE · Tre Tucker 4+ receptions +205",
-        "result": "loss",
-        "units": -1.0,
-        "meta": "Tre Tucker rec 1 vs over 3.5 (ESPN box score, event 401873152)"
-      },
-      {
-        "label": "GAUGE · Charlie Kolar 3+ receptions +235",
+        "label": "GAUGE · UT Rio Grande Valley +23.5 -102",
         "result": "win",
-        "units": 2.35,
-        "meta": "Charlie Kolar rec 3 vs over 2.5 (ESPN box score, event 401873150)"
+        "units": 0.98,
+        "meta": "ARK/RGV 67-84 (ESPN final, event 401925111)"
       },
       {
-        "label": "GAUGE · Mark Andrews Over 22.5 receiving yards -113",
-        "result": "win",
-        "units": 0.885,
-        "meta": "Mark Andrews recyds 39 vs over 22.5 (ESPN box score, event 401873149)"
-      },
-      {
-        "label": "GAUGE · Jalen McMillan Under 28.5 receiving yards -113",
-        "result": "none",
-        "units": null,
-        "meta": "Jalen McMillan not listed in ESPN box score (DNP or name mismatch; not assumed)"
-      },
-      {
-        "label": "GAUGE · Tre Tucker 30+ receiving yards -168",
+        "label": "GAUGE · Over 145.5 -105",
         "result": "loss",
         "units": -1.0,
-        "meta": "Tre Tucker recyds 8 vs over 29.5 (ESPN box score, event 401873152)"
+        "meta": "total 125 vs over 145.5 (ESPN)"
       },
       {
-        "label": "GAUGE · Josh Cameron 3+ receptions +260",
+        "label": "GAUGE · Ja Morant 8+ ast +265",
         "result": "loss",
         "units": -1.0,
-        "meta": "Josh Cameron rec 0 vs over 2.5 (ESPN box score, event 401873154)"
+        "meta": "Ja Morant ast 7 vs over 7.5 (ESPN box score, event 401910217)"
       },
       {
-        "label": "Dec 27 WATCH (info only) (not counted) · 5-6, +0.24u",
+        "label": "GAUGE · Jalen Suggs 6+ reb +164",
+        "result": "loss",
+        "units": -1.0,
+        "meta": "Jalen Suggs reb 3 vs over 5.5 (ESPN box score, event 401910212)"
+      },
+      {
+        "label": "Dec 29 WATCH (info only) (not counted) · 33-96, -51.07u",
         "result": "none",
         "units": null,
         "meta": "info only"
       },
       {
-        "label": "Dec 27 runners-up (info only) (not counted) · 5-9, -5.30u",
+        "label": "Dec 29 runners-up (info only) (not counted) · 5-2, +4.47u",
         "result": "none",
         "units": null,
         "meta": "info only"
@@ -45455,7 +58563,7 @@ window.BET_BOARD_DATA = {
     },
     "noMc": true
   },
-  "earlyLookNote": "Prices are from the 4:35 PM CT pull; FanDuel lines can move before tipoff. Verify the FanDuel price before betting. Game times are ESPN listed times. Dec 27 groups are archived and no longer active.",
+  "earlyLookNote": "Prices are from the fresh 10:15 AM CT pull; FanDuel lines can move before tipoff. Verify the FanDuel price before betting. Game times are ESPN listed times. Dec 29 groups are archived and no longer active.",
   "normalized_rows": [
     {
       "game_id": "nfl-2026-11-22-minsf",
@@ -242007,30 +255115,144 @@ window.BET_BOARD_DATA = {
       }
     }
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "uGatesSummary": {
-    "slateDate": "2026-12-29",
-    "rowsChecked": 141,
+    "slateDate": "2026-12-30",
+    "rowsChecked": 57,
     "downgraded": 0,
-    "needsData": 61,
-    "rules": "U1 usage floor, U2 alt-line model cap (+3.0 pp), U3 NFL prop EV floor (+3.0%). Additive; FanDuel-vs-Pinnacle EV gate unchanged.",
-    "updatedAt": "2026-12-29T16:48:32-06:00"
+    "needsData": 23,
+    "rules": "U1 usage floor, U2 alt-line model cap (+3.0 pp), U3 NFL prop EV floor (+3.0%). Additive; FanDuel-vs-Pinnacle EV gate unchanged. + U4 lineup context (Dec 29) + R-SC sharp consensus for high-hold props (Dec 29, record/waiver only).",
+    "updatedAt": "2026-12-30T10:18:34-06:00",
+    "u4Downgraded": 0,
+    "rscWaived": 3
   },
   "steamSummary": {
-    "slateDate": "2026-12-29",
-    "rowsChecked": 141,
+    "slateDate": "2026-12-30",
+    "rowsChecked": 57,
     "opensRecordedThisRun": 0,
-    "withUs": 0,
-    "againstUs": 0,
-    "flat": 141,
+    "withUs": 10,
+    "againstUs": 10,
+    "flat": 37,
     "noOpen": 0,
-    "gradeDrops": 0,
-    "updatedAt": "2026-12-29T16:48:33-06:00",
+    "gradeDrops": 1,
+    "updatedAt": "2026-12-30T10:18:35-06:00",
     "note": "Open = first-seen FanDuel line/price on this slate. Movement is only shown when an earlier open exists."
   },
   "dec29DraftParlays": {
     "status": "excluded",
     "reason": "news C, not recommended",
     "count": 4
-  }
-}
+  },
+  "dec30Parlays": {
+    "status": "LEAN",
+    "ids": [
+      "P037",
+      "P038"
+    ],
+    "parlays": [
+      {
+        "id": "P037",
+        "title": "Davidson -3.5 + George Mason -8.5",
+        "legs": [
+          {
+            "leg": "Davidson -3.5",
+            "fd": -110,
+            "game": "Davidson @ Duquesne (6:00 PM CT)",
+            "dual_grade": "C/B GAUGE runner-up",
+            "result": null,
+            "fair_pct": 52.73,
+            "ev_pct": 0.67,
+            "worst_acceptable_fd": -112,
+            "explanation": "Davidson visits Duquesne with no injuries reported for either team; Sports Scout gave it a B news grade, and FanDuel -110 is still slightly better than Pinnacle's fair price.",
+            "startCT": "2026-12-30T18:00:00-06:00"
+          },
+          {
+            "leg": "George Mason -8.5",
+            "fd": -110,
+            "game": "Richmond @ George Mason (6:00 PM CT)",
+            "dual_grade": "C/B GAUGE runner-up",
+            "result": null,
+            "fair_pct": 52.82,
+            "ev_pct": 0.84,
+            "worst_acceptable_fd": -112,
+            "explanation": "George Mason is 10-0 at home and its only major absence has been known since Dec 19, so Sports Scout gave this news B.",
+            "startCT": "2026-12-30T18:00:00-06:00"
+          }
+        ],
+        "fd_parlay_price": 264,
+        "estimated_chance_pct": 27.85,
+        "ev_pct": 1.51,
+        "label": "LEAN, not cleared",
+        "notes": "Fresh pull 10:15 AM CT. Different games, correlation 0 (B32: legs in different games do not share an outcome). Break-even 27.44%. Skip below +259. Cleanest news pair: both legs Sports Scout news B; both are price grade C with thin edges.",
+        "date": "2026-12-30",
+        "time_ct": "10:15 AM CT",
+        "price_basis": "multiplied_legs",
+        "closing_price": null,
+        "idea_by": "bot, from Atlas request",
+        "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
+        "boost": null,
+        "played": false,
+        "result": null,
+        "source": "slate-2026-12-30/final_parlays.json; slate-2026-12-30/scrape/veto_dec30.json",
+        "correlation_rho": 0,
+        "monteCarlo": {
+          "trials": 50000,
+          "jointWinPct": 27.57,
+          "independentWinPct": 27.85
+        }
+      },
+      {
+        "id": "P038",
+        "title": "Tulane @ UAB Under 150.5 + Cam Thomas 10+ pts",
+        "legs": [
+          {
+            "leg": "Tulane @ UAB Under 150.5",
+            "fd": -105,
+            "game": "Tulane @ UAB (6:30 PM CT)",
+            "dual_grade": "C/C GAUGE runner-up",
+            "result": null,
+            "fair_pct": 52.45,
+            "ev_pct": 2.41,
+            "worst_acceptable_fd": -110,
+            "explanation": "Tulane at UAB Under 150.5 is still +EV against Pinnacle, but it is the weaker leg because UAB stayed at 150 or fewer in only 5 of 14 games.",
+            "startCT": "2026-12-30T18:30:00-06:00"
+          },
+          {
+            "leg": "Cam Thomas 10+ pts",
+            "fd": -186,
+            "game": "New York Knicks @ Utah Jazz (8:00 PM CT)",
+            "dual_grade": "B/C GAUGE",
+            "result": null,
+            "fair_pct": 68.1,
+            "ev_pct": 4.72,
+            "worst_acceptable_fd": -213,
+            "explanation": "Cam Thomas scored 18 points in each of his last two games without Nurkic, Josh Green and Peterson, who are all out tonight, though his bench minutes vary.",
+            "startCT": "2026-12-30T20:00:00-06:00"
+          }
+        ],
+        "fd_parlay_price": 200,
+        "estimated_chance_pct": 35.72,
+        "ev_pct": 7.23,
+        "label": "LEAN, not cleared (weaker: both legs news C)",
+        "notes": "Fresh pull 10:15 AM CT. Different games, correlation 0 (B32: legs in different games do not share an outcome). Break-even 33.31%. Skip below +180. Higher estimated EV, but both legs are Sports Scout news C; Tulane/UAB under is especially weak on recent scoring.",
+        "date": "2026-12-30",
+        "time_ct": "10:15 AM CT",
+        "price_basis": "multiplied_legs",
+        "closing_price": null,
+        "idea_by": "bot, from Atlas request",
+        "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
+        "boost": null,
+        "played": false,
+        "result": null,
+        "source": "slate-2026-12-30/final_parlays.json; slate-2026-12-30/scrape/veto_dec30.json",
+        "correlation_rho": 0,
+        "monteCarlo": {
+          "trials": 50000,
+          "jointWinPct": 36.12,
+          "independentWinPct": 35.72
+        }
+      }
+    ]
+  },
+  "clvCaveat": "Dec 29 closing-line capture only ran at 5:55 PM CT; later slots (6:55, 7:55, 8:55, 9:25 PM CT) were skipped. Picks in >=7:00 PM CT games are labeled early_snapshot and excluded from headline CLV."
+};

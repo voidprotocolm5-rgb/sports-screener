@@ -1456,6 +1456,108 @@
       "source": "slate-2026-12-27/phase1_summary.json; slate-2026-12-27/scrape/veto_dec27_noon.json; slate-2026-12-27/scrape/veto_dec27_late.json",
       "graded_at": "2026-12-28T14:18:13-06:00",
       "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
+    },
+    {
+      "id": "P037",
+      "title": "Davidson -3.5 + George Mason -8.5",
+      "legs": [
+        {
+          "leg": "Davidson -3.5",
+          "fd": -110,
+          "game": "Davidson @ Duquesne (6:00 PM CT)",
+          "dual_grade": "C/B GAUGE runner-up",
+          "result": null,
+          "fair_pct": 52.73,
+          "ev_pct": 0.67,
+          "worst_acceptable_fd": -112,
+          "explanation": "Davidson visits Duquesne with no injuries reported for either team; Sports Scout gave it a B news grade, and FanDuel -110 is still slightly better than Pinnacle's fair price.",
+          "startCT": "2026-12-30T18:00:00-06:00"
+        },
+        {
+          "leg": "George Mason -8.5",
+          "fd": -110,
+          "game": "Richmond @ George Mason (6:00 PM CT)",
+          "dual_grade": "C/B GAUGE runner-up",
+          "result": null,
+          "fair_pct": 52.82,
+          "ev_pct": 0.84,
+          "worst_acceptable_fd": -112,
+          "explanation": "George Mason is 10-0 at home and its only major absence has been known since Dec 19, so Sports Scout gave this news B.",
+          "startCT": "2026-12-30T18:00:00-06:00"
+        }
+      ],
+      "fd_parlay_price": 264,
+      "estimated_chance_pct": 27.85,
+      "ev_pct": 1.51,
+      "label": "LEAN, not cleared",
+      "notes": "Fresh pull 10:15 AM CT. Different games, correlation 0 (B32: legs in different games do not share an outcome). Break-even 27.44%. Skip below +259. Cleanest news pair: both legs Sports Scout news B; both are price grade C with thin edges.",
+      "date": "2026-12-30",
+      "time_ct": "10:15 AM CT",
+      "price_basis": "multiplied_legs",
+      "closing_price": null,
+      "idea_by": "bot, from Atlas request",
+      "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
+      "boost": null,
+      "played": false,
+      "result": null,
+      "source": "slate-2026-12-30/final_parlays.json; slate-2026-12-30/scrape/veto_dec30.json",
+      "correlation_rho": 0,
+      "monteCarlo": {
+        "trials": 50000,
+        "jointWinPct": 27.57,
+        "independentWinPct": 27.85
+      }
+    },
+    {
+      "id": "P038",
+      "title": "Tulane @ UAB Under 150.5 + Cam Thomas 10+ pts",
+      "legs": [
+        {
+          "leg": "Tulane @ UAB Under 150.5",
+          "fd": -105,
+          "game": "Tulane @ UAB (6:30 PM CT)",
+          "dual_grade": "C/C GAUGE runner-up",
+          "result": null,
+          "fair_pct": 52.45,
+          "ev_pct": 2.41,
+          "worst_acceptable_fd": -110,
+          "explanation": "Tulane at UAB Under 150.5 is still +EV against Pinnacle, but it is the weaker leg because UAB stayed at 150 or fewer in only 5 of 14 games.",
+          "startCT": "2026-12-30T18:30:00-06:00"
+        },
+        {
+          "leg": "Cam Thomas 10+ pts",
+          "fd": -186,
+          "game": "New York Knicks @ Utah Jazz (8:00 PM CT)",
+          "dual_grade": "B/C GAUGE",
+          "result": null,
+          "fair_pct": 68.1,
+          "ev_pct": 4.72,
+          "worst_acceptable_fd": -213,
+          "explanation": "Cam Thomas scored 18 points in each of his last two games without Nurkic, Josh Green and Peterson, who are all out tonight, though his bench minutes vary.",
+          "startCT": "2026-12-30T20:00:00-06:00"
+        }
+      ],
+      "fd_parlay_price": 200,
+      "estimated_chance_pct": 35.72,
+      "ev_pct": 7.23,
+      "label": "LEAN, not cleared (weaker: both legs news C)",
+      "notes": "Fresh pull 10:15 AM CT. Different games, correlation 0 (B32: legs in different games do not share an outcome). Break-even 33.31%. Skip below +180. Higher estimated EV, but both legs are Sports Scout news C; Tulane/UAB under is especially weak on recent scoring.",
+      "date": "2026-12-30",
+      "time_ct": "10:15 AM CT",
+      "price_basis": "multiplied_legs",
+      "closing_price": null,
+      "idea_by": "bot, from Atlas request",
+      "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
+      "boost": null,
+      "played": false,
+      "result": null,
+      "source": "slate-2026-12-30/final_parlays.json; slate-2026-12-30/scrape/veto_dec30.json",
+      "correlation_rho": 0,
+      "monteCarlo": {
+        "trials": 50000,
+        "jointWinPct": 36.12,
+        "independentWinPct": 35.72
+      }
     }
   ],
   "dec25_unlogged_alternatives": [

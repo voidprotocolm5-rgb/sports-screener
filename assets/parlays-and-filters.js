@@ -72,7 +72,9 @@
     R23: "Zero stake without edge: research only; never places bets.",
     U1: "Usage floor (Dec 28): requires minimum recent L5 usage (NBA >=18 avg min or 4/5 >=15m; NFL WR/TE >=3 targets or 45% snaps; RB >=8 touches or 40% snaps; NHL >=13m TOI).",
     U2: "Alt-line model cap (Dec 28): caps shifted alt-line model fair probability at market fair + 3.0 pp to prevent overconfidence.",
-    U3: "NFL prop EV floor (Dec 28): NFL player props require >= +3.0% FanDuel EV (vs > 0% for NBA/NHL and game lines)."
+    U3: "NFL prop EV floor (Dec 28): NFL player props require >= +3.0% FanDuel EV (vs > 0% for NBA/NHL and game lines).",
+    U4: "Lineup context (Dec 29): checks the player's hit rate in past games matching tonight's lineup (rotation teammates out or returning). Below the FanDuel break-even with 3+ such games, or more than 10 points below with 2, drops one grade; fewer than 2 matching games is tagged thin and not downgraded.",
+    "R-SC": "Sharp consensus for high-hold props (Dec 29): when Pinnacle's prop hold is above 5%, the one-grade drop is waived only if a second low-hold source (Kalshi) gives a consensus fair and FanDuel is +EV against Pinnacle's fair, the consensus fair and the more conservative of the two. Otherwise the drop stays."
   };
   window.BB_RULE_DICTIONARY = RULE_DICT;
 
@@ -86,7 +88,7 @@
 
   function decorateRuleText(rawText) {
     var safe = esc(rawText);
-    return safe.replace(/\b((?:B04|B[1-9]|B[12]\d|B3[0-4]|R[1-9]|R1\d|R2[0-3]|U[1-3]))\b/g, function (m) {
+    return safe.replace(/\b((?:B04|B[1-9]|B[12]\d|B3[0-4]|R[1-9]|R1\d|R2[0-3]|U[1-4]|R-SC))\b/g, function (m) {
       return RULE_DICT[m] ? renderRuleChip(m) : m;
     });
   }
@@ -368,7 +370,7 @@
         return true;
       });
 
-      if (data.date === "2026-12-29") {
+      if (data.date === "2026-12-29" || data.date === "2026-12-30") {
         var marketOrder = function (it) {
           if (it.market === "ML" || it.market === "ML3") return 0;
           if (it.market === "PROP") return 2;
@@ -451,7 +453,7 @@
       if (el.getAttribute("data-bb-ruled")) return;
       el.setAttribute("data-bb-ruled", "1");
       var html = el.innerHTML;
-      var updated = html.replace(/\b((?:B04|B[1-9]|B[12]\d|B3[0-4]|R[1-9]|R1\d|R2[0-3]|U[1-3]))\b/g, function (m) {
+      var updated = html.replace(/\b((?:B04|B[1-9]|B[12]\d|B3[0-4]|R[1-9]|R1\d|R2[0-3]|U[1-4]|R-SC))\b/g, function (m) {
         return RULE_DICT[m] ? renderRuleChip(m) : m;
       });
       if (updated !== html) el.innerHTML = updated;
