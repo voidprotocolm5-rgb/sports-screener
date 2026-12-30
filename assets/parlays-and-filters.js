@@ -72,9 +72,13 @@
     R23: "Zero stake without edge: research only; never places bets.",
     U1: "Usage floor (Dec 28): requires minimum recent L5 usage (NBA >=18 avg min or 4/5 >=15m; NFL WR/TE >=3 targets or 45% snaps; RB >=8 touches or 40% snaps; NHL >=13m TOI).",
     U2: "Alt-line model cap (Dec 28): caps shifted alt-line model fair probability at market fair + 3.0 pp to prevent overconfidence.",
-    U3: "NFL prop EV floor (Dec 28): NFL player props require >= +3.0% FanDuel EV (vs > 0% for NBA/NHL and game lines).",
+    U3: "NFL prop EV floor (Dec 28, superseded for Price A/B by U5 on Dec 30): legacy >= +3.0% FanDuel EV floor for NFL player props.",
     U4: "Lineup context (Dec 29): checks the player's hit rate in past games matching tonight's lineup (rotation teammates out or returning). Below the FanDuel break-even with 3+ such games, or more than 10 points below with 2, drops one grade; fewer than 2 matching games is tagged thin and not downgraded.",
-    "R-SC": "Sharp consensus for high-hold props (Dec 29): when Pinnacle's prop hold is above 5%, the one-grade drop is waived only if a second low-hold source (Kalshi) gives a consensus fair and FanDuel is +EV against Pinnacle's fair, the consensus fair and the more conservative of the two. Otherwise the drop stays."
+    "R-SC": "Sharp consensus for high-hold props (Dec 29): when Pinnacle's prop hold is above 5%, the one-grade drop is waived only if a second low-hold source (Kalshi) gives a consensus fair and FanDuel is +EV against Pinnacle's fair, the consensus fair and the more conservative of the two. Otherwise the drop stays.",
+    U5: "Losing-market EV floor (Dec 30, supersedes U3 for Price A/B): moneylines (all sports) and NFL player props (main and alt) require at least +4.5% FanDuel EV at the conservative fair to reach Price A/B; otherwise Price grade is capped at C (cannot clear).",
+    U6: "High-hold prop discount (Dec 30): when Pinnacle's hold on a player prop exceeds 6.0%, the conservative fair probability is discounted by 0.5x the excess hold (e.g. -0.50 pp at 7.0% hold) and must still show at least +4.0% FanDuel EV to reach Price A/B; otherwise Price grade is capped at C.",
+    "R-CAL": "Empirical calibration shrink (Dec 30): applies a downward-only Empirical-Bayes shrink fitted from our settled non-WATCH track record (only buckets with n >= 25 and actual hit rate below predicted, capped at -2.5 pp; hot buckets are never inflated). Calibrated FanDuel EV must stay above 0% to reach Price A/B.",
+    "R-BET": "Bettable-only policy (Dec 30): only CLEARED picks (Price A/B and Sports Scout News A/B) are bettable. GAUGE is not a bet / info only (tracked separately). When nothing clears, the default answer is pass; any parlay using non-CLEARED legs is explicitly labeled a lean."
   };
   window.BB_RULE_DICTIONARY = RULE_DICT;
 
@@ -88,7 +92,7 @@
 
   function decorateRuleText(rawText) {
     var safe = esc(rawText);
-    return safe.replace(/\b((?:B04|B[1-9]|B[12]\d|B3[0-4]|R[1-9]|R1\d|R2[0-3]|U[1-4]|R-SC))\b/g, function (m) {
+    return safe.replace(/\b((?:B04|B[1-9]|B[12]\d|B3[0-4]|R[1-9]|R1\d|R2[0-3]|U[1-6]|R-SC|R-CAL|R-BET))\b/g, function (m) {
       return RULE_DICT[m] ? renderRuleChip(m) : m;
     });
   }

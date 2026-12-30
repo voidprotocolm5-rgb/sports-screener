@@ -108,6 +108,14 @@
     } else {
       h += '<p class="tr-note">No calibration data saved yet.</p>';
     }
+    if (C.empirical && C.empirical.nonWatch && C.empirical.nonWatch.metricsBefore) {
+      var eb = C.empirical.nonWatch.metricsBefore;
+      var ec = C.empirical.nonWatch.metricsAfterLodoCv || C.empirical.nonWatch.metricsAfterInSample || {};
+      h += '<p class="tr-note"><strong>R-CAL empirical calibration (n=' + esc(eb.n) + ' settled non-WATCH):</strong> ' +
+        'Before ECE ' + esc(eb.ecePp) + 'pp (bias ' + esc(eb.biasPp) + 'pp, Brier ' + esc(eb.brier) + ') &rarr; ' +
+        'After LODO-CV ECE ' + esc(ec.ecePp) + 'pp (bias ' + esc(ec.biasPp) + 'pp, Brier ' + esc(ec.brier) + '). ' +
+        'Downward-only Empirical-Bayes shrink (only buckets with n &ge; 25 and negative bias; capped at -2.5pp).</p>';
+    }
     var bt = (C.backtest_model_vs_market || {}).model_above_market_3pp;
     if (bt) {
       h += '<div class="cal-callout"><b>Why U2 (alt-line model cap) was added:</b> when the shifted alt-line model rated a pick more than 3 points above the market, it claimed <b>' + pct1(bt.modelPct) + '</b> fair but those picks actually hit <b>' + pct1(bt.hitPct) + '</b> (market fair ' + pct1(bt.marketPct) + ', n = ' + bt.n + '). U2 caps the model\'s fair chance at market fair + 3.0 pp so that overconfidence cannot promote an alt line.</div>';
@@ -132,7 +140,7 @@
     var tiers = d.byTier || {};
     /* SUPERSEDED Dec 15 2026 (kept below, unused): the W-L cards led the scoreboard.
     //     var h = '<div class="tr-head"><h2 id="tr-title">Track record</h2><p class="tr-note">' + esc(d.method) + '</p></div><div class="tr-cards">' +
-    //       card('All delivered picks', d.overall) + card('CLEARED', tiers.CLEARED || { record: '0-0-0', settled: 0, unsettled: 0 }) + card('GAUGE', tiers.GAUGE) +
+    //       card('All delivered picks', d.overall) + card('CLEARED', tiers.CLEARED || { record: '0-0-0', settled: 0, unsettled: 0 }) + card('GAUGE · not a bet / info only', tiers.GAUGE) +
     //       card('Near-miss', tiers['NEAR-MISS']) + card('Watch', tiers.WATCH) + card('Parlays', d.parlaysTally) + '</div>' +
     //       '<p class="tr-note">Units: flat 1u at the saved FanDuel price (' + (d.overall.unitsN) + ' priced picks). CLV: ' + esc((d.clv || {}).status || '') + ' — ' + esc((d.clv || {}).note || '') + '</p>';
     */
@@ -149,8 +157,8 @@
       '<div class="tr-clv-item"><div class="tr-card-label">CLV sample</div><div class="tr-clv-val">' + n + '</div><div class="tr-card-sub">' + esc(c.status || 'building') + (n && n < 30 ? ' · small sample' : '') + '</div></div>' +
       '</div><p class="tr-note">' + esc(c.note || (d.clv || {}).note || '') + ' ' + esc(c.definition || '') + '</p>' +
       '<h3 class="tr-sub">Results (secondary)</h3>';
-    if (px) h += '<div class="tr-cards">' + card('Picks (WATCH excluded)', px) + card('CLEARED', tiers.CLEARED || { record: '0-0-0', settled: 0, unsettled: 0 }) + card('GAUGE', tiers.GAUGE) + card('Near-miss', tiers['NEAR-MISS']) + (d.parlayLedger ? ledgerCard('All logged parlays', d.parlayLedger.all) : card('Parlays', d.parlaysTally)) + '</div>';
-    h += '<div class="tr-cards tr-cards-info">' + card('All delivered rows, incl. WATCH (history)', d.overall) + card('WATCH · info only, not picks', tiers.WATCH) + (px ? '' : card('CLEARED', tiers.CLEARED || { record: '0-0-0', settled: 0, unsettled: 0 }) + card('GAUGE', tiers.GAUGE) + card('Near-miss', tiers['NEAR-MISS']) + (d.parlayLedger ? ledgerCard('All logged parlays', d.parlayLedger.all) : card('Parlays', d.parlaysTally))) + '</div>' +
+    if (px) h += '<div class="tr-cards">' + card('Picks (WATCH excluded)', px) + card('CLEARED', tiers.CLEARED || { record: '0-0-0', settled: 0, unsettled: 0 }) + card('GAUGE · not a bet / info only', tiers.GAUGE) + card('Near-miss', tiers['NEAR-MISS']) + (d.parlayLedger ? ledgerCard('All logged parlays', d.parlayLedger.all) : card('Parlays', d.parlaysTally)) + '</div>';
+    h += '<div class="tr-cards tr-cards-info">' + card('All delivered rows, incl. WATCH (history)', d.overall) + card('WATCH · info only, not picks', tiers.WATCH) + (px ? '' : card('CLEARED', tiers.CLEARED || { record: '0-0-0', settled: 0, unsettled: 0 }) + card('GAUGE · not a bet / info only', tiers.GAUGE) + card('Near-miss', tiers['NEAR-MISS']) + (d.parlayLedger ? ledgerCard('All logged parlays', d.parlayLedger.all) : card('Parlays', d.parlaysTally))) + '</div>' +
       '<p class="tr-note">From Dec 15, 2026, WATCH-tier bets are not published as picks and are left out of pick counts; they stay visible here as info. Units: flat 1u at the saved FanDuel price (' + (d.overall.unitsN) + ' priced rows). CLV: ' + esc((d.clv || {}).status || '') + ' — ' + esc((d.clv || {}).note || '') + '</p>';
     h += '<details class="tr-details"><summary>Show every delivered row (' + d.rows.length + ', incl. WATCH info)</summary><div class="tr-scroll"><table class="tr-table"><thead><tr><th>Date</th><th>Sport</th><th>Tier</th><th>Pick</th><th>FD</th><th>Fair %</th><th>Result</th><th>Units</th><th>CLV (pp)</th></tr></thead><tbody>';
     d.rows.forEach(function (r) {

@@ -8,7 +8,7 @@ window.BET_BOARD_DATA = {
   "sport": "NCAAB",
   "defaultSport": "NCAAB",
   "status": "published",
-  "summary": "Dec 30: 0 CLEARED, 1 GAUGE, 5 GAUGE runners-up, 51 WATCH info only. Cam Thomas 10+ pts is Price B / News C, so GAUGE. Philadelphia 76ers +4.5 dropped C to D after the line moved against it. Two Dec 30 parlays are logged as LEAN only. Prices as of 10:15 AM CT. Track record excl. WATCH 200-195-0 (+5.64u); CLEARED 11-4-0 (+7.63u); GAUGE 93-94-0 (-2.45u). CLV caveat: Dec 29 closing-line capture only ran at 5:55 PM CT; later slots (6:55, 7:55, 8:55, 9:25 PM CT) were skipped. Picks in >=7:00 PM CT games are labeled early_snapshot and excluded from headline CLV. Principles: FanDuel +EV vs Pinnacle no-vig (B1, a pick must be +EV at the price you can actually bet), sharp Pinnacle benchmark (B2, fair chance comes from Pinnacle with the vig removed), Pinnacle hold above 5% drops one grade (B3), prop hold limit 6% (B6), a prop line move is not market evidence (B10), same-game bets share an outcome (B32), no hot hand (R9), one side per market (R15), no straight bets worse than -200 (R16). U1 usage floor (NBA last-5 average at least 18 minutes or 4 of 5 games at least 15), U2 alt-line model fair capped at market fair +3.0 pp, U3 NFL props need +3.0% EV. Dual grade = price grade / news grade; CLEARED needs both A or B. U4 lineup context (hit rate with tonight's lineup situation), R-SC sharp consensus (second low-margin source when Pinnacle hold is high). Research only; no bets placed.",
+  "summary": "Dec 30 re-graded under new rules (R-BET, U5, U6, R-CAL): 0 CLEARED (PASS is default). Cam Thomas 10+ pts (Knicks @ Jazz, 8:00 PM CT) dropped from Price B GAUGE to Price C GAUGE runner-up under U6 (6.5% Pinnacle hold, conservative Kalshi fair 61.5% -> discounted EV -5.82%; Pinnacle-only discounted EV +4.33%). GAUGE is not a bet / info only. Parlays P037/P038 remain explicitly labeled LEAN (not cleared).",
   "clearedCount": 0,
   "gaugeCount": 1,
   "sports": [
@@ -639,9 +639,9 @@ window.BET_BOARD_DATA = {
   },
   "tierSpec": "CLEARED / Highest likelihood / Near miss (SCHEMA v3.0.0)",
   "tierCounts": {
-    "CLEARED": 0,
-    "GAUGE": 1,
-    "GAUGE runners-up (price grade C)": 5,
+    "CLEARED (bettable)": 0,
+    "GAUGE · not a bet / info only": 0,
+    "GAUGE runners-up · not a bet / info only (price grade C)": 6,
     "WATCH · info only (not picks)": 51
   },
   "playerProps": {
@@ -44605,7 +44605,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 62.4,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -44631,10 +44631,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 62.4,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": true,
+            "is_moneyline": true,
+            "is_nfl_prop": false,
+            "floor_pct": 4.5,
+            "conservative_ev_pct": 1.38,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U5_FAIL",
+            "reason": "moneyline requires conservative FanDuel EV >= +4.5% for Price A/B (got +1.38%)"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 62.4,
+            "calibratedFairPct": 62.4,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 1.4,
+            "calibratedEvPct": 1.4,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +1.40% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U5"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "GAUGE runner-up",
+            "tierAfterDec30": "GAUGE runner-up",
+            "priceGradeBeforeDec30": "C",
+            "priceGradeAfterDec30": "C",
+            "dualGradeBeforeDec30": "C/-",
+            "dualGradeAfterDec30": "C/-",
+            "calibratedFairPct": 62.4,
+            "calibratedEvPct": 1.4
+          }
         }
       ],
       "Dec 30 · SPREADS / TOTALS · GAUGE runners-up (price grade C, not CLEARED)": [
@@ -44782,7 +44836,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 52.5,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -44807,10 +44861,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 52.5,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 2.41,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 52.5,
+            "calibratedFairPct": 50.0,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 2.5,
+            "calibratedEvPct": -2.38,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -2.38% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +2.50%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "GAUGE runner-up",
+            "tierAfterDec30": "GAUGE runner-up",
+            "priceGradeBeforeDec30": "C",
+            "priceGradeAfterDec30": "C",
+            "dualGradeBeforeDec30": "C/C",
+            "dualGradeAfterDec30": "C/C",
+            "calibratedFairPct": 50.0,
+            "calibratedEvPct": -2.38
+          }
         },
         {
           "rank": 3,
@@ -44959,7 +45067,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 55.0,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -44985,10 +45093,62 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 55.0,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 1.66,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB spread"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 55.0,
+            "calibratedFairPct": 55.0,
+            "adjPp": 0.0,
+            "bucket": "55-60%",
+            "bucketN": 41,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 55-60% bucket (n=41)",
+            "rawEvPct": 1.61,
+            "calibratedEvPct": 1.61,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +1.61% > 0% (R-CAL no shrink in 55-60% bucket (n=41))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "GAUGE runner-up",
+            "tierAfterDec30": "GAUGE runner-up",
+            "priceGradeBeforeDec30": "C",
+            "priceGradeAfterDec30": "C",
+            "dualGradeBeforeDec30": "C/C",
+            "dualGradeAfterDec30": "C/C",
+            "calibratedFairPct": 55.0,
+            "calibratedEvPct": 1.61
+          }
         },
         {
           "rank": 4,
@@ -45135,7 +45295,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 52.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -45160,10 +45320,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 52.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.84,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB spread"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 52.8,
+            "calibratedFairPct": 50.3,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.8,
+            "calibratedEvPct": -3.97,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -3.97% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.80%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "GAUGE runner-up",
+            "tierAfterDec30": "GAUGE runner-up",
+            "priceGradeBeforeDec30": "C",
+            "priceGradeAfterDec30": "C",
+            "dualGradeBeforeDec30": "C/B",
+            "dualGradeAfterDec30": "C/B",
+            "calibratedFairPct": 50.3,
+            "calibratedEvPct": -3.97
+          }
         },
         {
           "rank": 5,
@@ -45310,7 +45524,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 52.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -45335,10 +45549,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 52.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.67,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB spread"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 52.7,
+            "calibratedFairPct": 50.2,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.61,
+            "calibratedEvPct": -4.16,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -4.16% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.61%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "GAUGE runner-up",
+            "tierAfterDec30": "GAUGE runner-up",
+            "priceGradeBeforeDec30": "C",
+            "priceGradeAfterDec30": "C",
+            "dualGradeBeforeDec30": "C/B",
+            "dualGradeAfterDec30": "C/B",
+            "calibratedFairPct": 50.2,
+            "calibratedEvPct": -4.16
+          }
         }
       ],
       "Dec 30 · PROPS · GAUGE (Price A/B, news C, close calls, not CLEARED)": [
@@ -45406,7 +45674,7 @@ window.BET_BOARD_DATA = {
             "Price grade B, but Sports Scout news C: not CLEARED"
           ],
           "dualGrade": "B/C",
-          "priceGrade": "B",
+          "priceGrade": "C",
           "newsGrade": "C",
           "newsReason": "Healthy Utah bench scorer who hit 10+ in his last three games, but he is still coming off the bench with volatile minutes and has cleared 10 only 6 of 12 times this season, below the 64.8% break-even at -184. Without Nurkic, Josh Green and Peterson, he scored 18 points in each of his last two games; all three are out tonight.",
           "l5_stats": {
@@ -45730,7 +45998,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 68.1,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel -184 -> -186"
               ]
@@ -45757,12 +46025,76 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 68.1,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel -184 -> -186"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -5.44,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 10_pts"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.5,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.5,
+            "discount_pp": 0.25,
+            "raw_fair_pct": 61.5,
+            "discounted_fair_pct": 61.25,
+            "raw_ev_pct": -5.44,
+            "discounted_ev_pct": -5.82,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.5% > 6.0%: discounted fair by -0.25pp (61.50% -> 61.25%), discounted EV -5.82% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": 4.33,
+            "pinnacleOnlyPassed": true
+          },
+          "rcal": {
+            "rawFairPct": 68.1,
+            "calibratedFairPct": 68.1,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 4.71,
+            "calibratedEvPct": 4.71,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +4.71% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": true,
+            "tierDowngraded": true,
+            "tierBeforeDec30": "GAUGE",
+            "tierAfterDec30": "GAUGE runner-up",
+            "priceGradeBeforeDec30": "B",
+            "priceGradeAfterDec30": "C",
+            "dualGradeBeforeDec30": "B/C",
+            "dualGradeAfterDec30": "C/C",
+            "calibratedFairPct": 68.1,
+            "calibratedEvPct": 4.71
+          }
         }
       ],
       "Dec 30 · WATCH · info only (not picks, not counted)": [
@@ -45921,7 +46253,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 54.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -45948,10 +46280,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 54.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.36,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA spread"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 54.7,
+            "calibratedFairPct": 52.2,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.28,
+            "calibratedEvPct": -4.3,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -4.30% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.28%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/C",
+            "dualGradeAfterDec30": "D/C",
+            "calibratedFairPct": 52.2,
+            "calibratedEvPct": -4.3
+          }
         },
         {
           "rank": 2,
@@ -46296,7 +46682,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 50.6,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +102 -> -102"
               ]
@@ -46324,12 +46710,77 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 50.6,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +102 -> -102"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -3.95,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 8_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 48.5,
+            "discounted_fair_pct": 48.0,
+            "raw_ev_pct": -3.95,
+            "discounted_ev_pct": -4.94,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (48.50% -> 48.00%), discounted EV -4.94% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": -0.78,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 50.6,
+            "calibratedFairPct": 48.1,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.21,
+            "calibratedEvPct": -4.74,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -4.74% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.21%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 48.1,
+            "calibratedEvPct": -4.74
+          }
         },
         {
           "rank": 3,
@@ -46470,7 +46921,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 17.6,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -46496,10 +46947,62 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 17.6,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": true,
+            "is_moneyline": true,
+            "is_nfl_prop": false,
+            "floor_pct": 4.5,
+            "conservative_ev_pct": 5.42,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_PASS",
+            "reason": "moneyline requires conservative FanDuel EV >= +4.5% for Price A/B (got +5.42%)"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 17.6,
+            "calibratedFairPct": 17.6,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 5.6,
+            "calibratedEvPct": 5.6,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +5.60% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 17.6,
+            "calibratedEvPct": 5.6
+          }
         },
         {
           "rank": 4,
@@ -46640,7 +47143,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 17.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -46666,10 +47169,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 17.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": true,
+            "is_moneyline": true,
+            "is_nfl_prop": false,
+            "floor_pct": 4.5,
+            "conservative_ev_pct": 2.87,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U5_FAIL",
+            "reason": "moneyline requires conservative FanDuel EV >= +4.5% for Price A/B (got +2.87%)"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 17.7,
+            "calibratedFairPct": 17.7,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 2.66,
+            "calibratedEvPct": 2.66,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.66% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U5"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 17.7,
+            "calibratedEvPct": 2.66
+          }
         },
         {
           "rank": 5,
@@ -46810,7 +47367,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 30.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -46836,10 +47393,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 30.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": true,
+            "is_moneyline": true,
+            "is_nfl_prop": false,
+            "floor_pct": 4.5,
+            "conservative_ev_pct": 1.51,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U5_FAIL",
+            "reason": "moneyline requires conservative FanDuel EV >= +4.5% for Price A/B (got +1.51%)"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 30.8,
+            "calibratedFairPct": 30.8,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 1.64,
+            "calibratedEvPct": 1.64,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +1.64% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U5"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 30.8,
+            "calibratedEvPct": 1.64
+          }
         },
         {
           "rank": 6,
@@ -46980,7 +47591,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 27.9,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -47006,10 +47617,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 27.9,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": true,
+            "is_moneyline": true,
+            "is_nfl_prop": false,
+            "floor_pct": 4.5,
+            "conservative_ev_pct": 0.57,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U5_FAIL",
+            "reason": "moneyline requires conservative FanDuel EV >= +4.5% for Price A/B (got +0.57%)"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 27.9,
+            "calibratedFairPct": 27.9,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 0.44,
+            "calibratedEvPct": 0.44,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.44% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U5"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 27.9,
+            "calibratedEvPct": 0.44
+          }
         },
         {
           "rank": 7,
@@ -47150,7 +47815,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 47.2,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -47176,10 +47841,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 47.2,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": true,
+            "is_moneyline": true,
+            "is_nfl_prop": false,
+            "floor_pct": 4.5,
+            "conservative_ev_pct": 0.15,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U5_FAIL",
+            "reason": "moneyline requires conservative FanDuel EV >= +4.5% for Price A/B (got +0.15%)"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 47.2,
+            "calibratedFairPct": 47.2,
+            "adjPp": 0.0,
+            "bucket": "45-50%",
+            "bucketN": 44,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 45-50% bucket (n=44)",
+            "rawEvPct": 0.06,
+            "calibratedEvPct": 0.06,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.06% > 0% (R-CAL no shrink in 45-50% bucket (n=44))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U5"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 47.2,
+            "calibratedEvPct": 0.06
+          }
         },
         {
           "rank": 8,
@@ -47319,7 +48038,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 51.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -47345,10 +48064,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 51.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 1.15,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 51.8,
+            "calibratedFairPct": 49.3,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 1.13,
+            "calibratedEvPct": -3.75,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -3.75% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +1.13%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 49.3,
+            "calibratedEvPct": -3.75
+          }
         },
         {
           "rank": 9,
@@ -47488,7 +48261,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 52.9,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -47514,10 +48287,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 52.9,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.95,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 52.9,
+            "calibratedFairPct": 50.4,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.99,
+            "calibratedEvPct": -3.78,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -3.78% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.99%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 50.4,
+            "calibratedEvPct": -3.78
+          }
         },
         {
           "rank": 10,
@@ -47657,7 +48484,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 53.7,
               "fairDeltaPp": -0.2,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -47683,10 +48510,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 53.7,
             "fairDeltaPp": -0.2,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.76,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 53.7,
+            "calibratedFairPct": 51.2,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.81,
+            "calibratedEvPct": -3.89,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -3.89% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.81%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 51.2,
+            "calibratedEvPct": -3.89
+          }
         },
         {
           "rank": 11,
@@ -47826,7 +48707,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 52.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -47852,10 +48733,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 52.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.72,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NCAAB total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 52.8,
+            "calibratedFairPct": 50.3,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.8,
+            "calibratedEvPct": -3.97,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -3.97% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.80%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 50.3,
+            "calibratedEvPct": -3.97
+          }
         },
         {
           "rank": 12,
@@ -48002,7 +48937,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 47.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -48028,10 +48963,62 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 47.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.11,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": null,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 47.7,
+            "calibratedFairPct": 47.7,
+            "adjPp": 0.0,
+            "bucket": "45-50%",
+            "bucketN": 44,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 45-50% bucket (n=44)",
+            "rawEvPct": 0.17,
+            "calibratedEvPct": 0.17,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.17% > 0% (R-CAL no shrink in 45-50% bucket (n=44))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 47.7,
+            "calibratedEvPct": 0.17
+          }
         },
         {
           "rank": 13,
@@ -48181,7 +49168,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 13.0,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +750 -> +800"
               ]
@@ -48210,12 +49197,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 13.0,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +750 -> +800"
             ]
           },
-          "steamDir": "with_us"
+          "steamDir": "with_us",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 17.27,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 2_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 13.0,
+            "discounted_fair_pct": 12.5,
+            "raw_ev_pct": 17.0,
+            "discounted_ev_pct": 12.5,
+            "min_ev_pct": 4.0,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_PASS",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (13.00% -> 12.50%), discounted EV +12.50% >= +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 13.0,
+            "calibratedFairPct": 13.0,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 17.0,
+            "calibratedEvPct": 17.0,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +17.00% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 13.0,
+            "calibratedEvPct": 17.0
+          }
         },
         {
           "rank": 14,
@@ -48365,7 +49412,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 4.9,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -48392,10 +49439,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 4.9,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 13.67,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 2_goals"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 8.4,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 2.4,
+            "discount_pp": 1.2,
+            "raw_fair_pct": 4.9,
+            "discounted_fair_pct": 3.7,
+            "raw_ev_pct": 12.7,
+            "discounted_ev_pct": -14.9,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 8.4% > 6.0%: discounted fair by -1.20pp (4.90% -> 3.70%), discounted EV -14.90% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 4.9,
+            "calibratedFairPct": 4.9,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 12.7,
+            "calibratedEvPct": 12.7,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +12.70% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 4.9,
+            "calibratedEvPct": 12.7
+          }
         },
         {
           "rank": 15,
@@ -48545,7 +49654,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 46.5,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +128 -> +134"
               ]
@@ -48574,12 +49683,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 46.5,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +128 -> +134"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 8.79,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 1_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 46.5,
+            "discounted_fair_pct": 46.0,
+            "raw_ev_pct": 8.81,
+            "discounted_ev_pct": 7.64,
+            "min_ev_pct": 4.0,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_PASS",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (46.50% -> 46.00%), discounted EV +7.64% >= +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 46.5,
+            "calibratedFairPct": 46.5,
+            "adjPp": 0.0,
+            "bucket": "45-50%",
+            "bucketN": 44,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 45-50% bucket (n=44)",
+            "rawEvPct": 8.81,
+            "calibratedEvPct": 8.81,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +8.81% > 0% (R-CAL no shrink in 45-50% bucket (n=44))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 46.5,
+            "calibratedEvPct": 8.81
+          }
         },
         {
           "rank": 16,
@@ -48842,7 +50011,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 11.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -48868,10 +50037,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 11.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -2.35,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 14_reb"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.9,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.9,
+            "discount_pp": 0.45,
+            "raw_fair_pct": 10.5,
+            "discounted_fair_pct": 10.05,
+            "raw_ev_pct": -2.35,
+            "discounted_ev_pct": -6.54,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.9% > 6.0%: discounted fair by -0.45pp (10.50% -> 10.05%), discounted EV -6.54% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": 4.62,
+            "pinnacleOnlyPassed": true
+          },
+          "rcal": {
+            "rawFairPct": 11.7,
+            "calibratedFairPct": 11.7,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 8.81,
+            "calibratedEvPct": 8.81,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +8.81% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 11.7,
+            "calibratedEvPct": 8.81
+          }
         },
         {
           "rank": 17,
@@ -49021,7 +50254,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 39.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +162 -> +172"
               ]
@@ -49050,12 +50283,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 39.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +162 -> +172"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 8.34,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 3_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.8,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.8,
+            "discount_pp": 0.4,
+            "raw_fair_pct": 39.8,
+            "discounted_fair_pct": 39.4,
+            "raw_ev_pct": 8.26,
+            "discounted_ev_pct": 7.17,
+            "min_ev_pct": 4.0,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_PASS",
+            "reason": "Pinnacle hold 6.8% > 6.0%: discounted fair by -0.40pp (39.80% -> 39.40%), discounted EV +7.17% >= +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 39.8,
+            "calibratedFairPct": 38.88,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 8.26,
+            "calibratedEvPct": 5.75,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +5.75% > 0% (R-CAL shrunk 35-45% bucket (n=30) by -0.92pp)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 38.88,
+            "calibratedEvPct": 5.75
+          }
         },
         {
           "rank": 18,
@@ -49205,7 +50498,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 16.3,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +520 -> +560"
               ]
@@ -49234,12 +50527,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 16.3,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +520 -> +560"
             ]
           },
-          "steamDir": "with_us"
+          "steamDir": "with_us",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 7.73,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 3_pts"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.8,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.8,
+            "discount_pp": 0.9,
+            "raw_fair_pct": 16.3,
+            "discounted_fair_pct": 15.4,
+            "raw_ev_pct": 7.58,
+            "discounted_ev_pct": 1.64,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.8% > 6.0%: discounted fair by -0.90pp (16.30% -> 15.40%), discounted EV +1.64% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 16.3,
+            "calibratedFairPct": 16.3,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 7.58,
+            "calibratedEvPct": 7.58,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +7.58% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 16.3,
+            "calibratedEvPct": 7.58
+          }
         },
         {
           "rank": 19,
@@ -49386,7 +50741,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 22.3,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -49412,10 +50767,62 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 22.3,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 6.83,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": 7.0,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 22.3,
+            "calibratedFairPct": 22.3,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 7.04,
+            "calibratedEvPct": 7.04,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +7.04% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 22.3,
+            "calibratedEvPct": 7.04
+          }
         },
         {
           "rank": 20,
@@ -49565,7 +50972,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 37.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +176 -> +182"
               ]
@@ -49594,12 +51001,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 37.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +176 -> +182"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 6.66,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 1_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 37.8,
+            "discounted_fair_pct": 37.3,
+            "raw_ev_pct": 6.6,
+            "discounted_ev_pct": 5.19,
+            "min_ev_pct": 4.0,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_PASS",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (37.80% -> 37.30%), discounted EV +5.19% >= +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 37.8,
+            "calibratedFairPct": 36.88,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 6.6,
+            "calibratedEvPct": 4.0,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +4.00% > 0% (R-CAL shrunk 35-45% bucket (n=30) by -0.92pp)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 36.88,
+            "calibratedEvPct": 4.0
+          }
         },
         {
           "rank": 21,
@@ -49749,7 +51216,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 66.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -49776,10 +51243,70 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 66.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 6.33,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL under_2_5_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.5,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.5,
+            "discount_pp": 0.75,
+            "raw_fair_pct": 66.7,
+            "discounted_fair_pct": 65.95,
+            "raw_ev_pct": 6.4,
+            "discounted_ev_pct": 5.21,
+            "min_ev_pct": 4.0,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_PASS",
+            "reason": "Pinnacle hold 7.5% > 6.0%: discounted fair by -0.75pp (66.70% -> 65.95%), discounted EV +5.21% >= +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 66.7,
+            "calibratedFairPct": 66.7,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 6.4,
+            "calibratedEvPct": 6.4,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +6.40% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 66.7,
+            "calibratedEvPct": 6.4
+          }
         },
         {
           "rank": 22,
@@ -50042,7 +51569,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 25.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -50068,10 +51595,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 25.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.45,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 12_reb"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.9,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.9,
+            "discount_pp": 0.45,
+            "raw_fair_pct": 24.5,
+            "discounted_fair_pct": 24.05,
+            "raw_ev_pct": 0.45,
+            "discounted_ev_pct": -1.4,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.9% > 6.0%: discounted fair by -0.45pp (24.50% -> 24.05%), discounted EV -1.40% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": 3.93,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 25.8,
+            "calibratedFairPct": 25.8,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 5.78,
+            "calibratedEvPct": 5.78,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +5.78% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 25.8,
+            "calibratedEvPct": 5.78
+          }
         },
         {
           "rank": 23,
@@ -50221,7 +51812,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 40.4,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +152 -> +158"
               ]
@@ -50250,12 +51841,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 40.4,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +152 -> +158"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 4.09,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 2_pts"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.8,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.8,
+            "discount_pp": 0.9,
+            "raw_fair_pct": 40.4,
+            "discounted_fair_pct": 39.5,
+            "raw_ev_pct": 4.23,
+            "discounted_ev_pct": 1.91,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.8% > 6.0%: discounted fair by -0.90pp (40.40% -> 39.50%), discounted EV +1.91% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 40.4,
+            "calibratedFairPct": 39.48,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 4.23,
+            "calibratedEvPct": 1.86,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +1.86% > 0% (R-CAL shrunk 35-45% bucket (n=30) by -0.92pp)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 39.48,
+            "calibratedEvPct": 1.86
+          }
         },
         {
           "rank": 24,
@@ -50515,7 +52168,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 65.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel -168 -> -174"
               ]
@@ -50543,12 +52196,76 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 65.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel -168 -> -174"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -11.03,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 5_pts"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.5,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.5,
+            "discount_pp": 0.25,
+            "raw_fair_pct": 56.5,
+            "discounted_fair_pct": 56.25,
+            "raw_ev_pct": -11.03,
+            "discounted_ev_pct": -11.42,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.5% > 6.0%: discounted fair by -0.25pp (56.50% -> 56.25%), discounted EV -11.42% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": 3.22,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 65.8,
+            "calibratedFairPct": 65.8,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 3.62,
+            "calibratedEvPct": 3.62,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +3.62% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 65.8,
+            "calibratedEvPct": 3.62
+          }
         },
         {
           "rank": 25,
@@ -50698,7 +52415,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 67.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -50725,10 +52442,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 67.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 3.65,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL under_2_5_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.1,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.1,
+            "discount_pp": 0.55,
+            "raw_fair_pct": 67.7,
+            "discounted_fair_pct": 67.15,
+            "raw_ev_pct": 3.71,
+            "discounted_ev_pct": 2.87,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.1% > 6.0%: discounted fair by -0.55pp (67.70% -> 67.15%), discounted EV +2.87% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 67.7,
+            "calibratedFairPct": 67.7,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 3.71,
+            "calibratedEvPct": 3.71,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +3.71% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 67.7,
+            "calibratedEvPct": 3.71
+          }
         },
         {
           "rank": 26,
@@ -50878,7 +52657,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 4.9,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -50905,10 +52684,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 4.9,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 3.24,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 2_goals"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 4.9,
+            "discounted_fair_pct": 4.4,
+            "raw_ev_pct": 2.9,
+            "discounted_ev_pct": -7.6,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (4.90% -> 4.40%), discounted EV -7.60% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 4.9,
+            "calibratedFairPct": 4.9,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 2.9,
+            "calibratedEvPct": 2.9,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.90% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 4.9,
+            "calibratedEvPct": 2.9
+          }
         },
         {
           "rank": 27,
@@ -51058,7 +52899,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 66.4,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel -192 -> -182"
               ]
@@ -51087,12 +52928,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 66.4,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel -192 -> -182"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 2.91,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL over_1_5_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.8,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.8,
+            "discount_pp": 0.4,
+            "raw_fair_pct": 66.4,
+            "discounted_fair_pct": 66.0,
+            "raw_ev_pct": 2.88,
+            "discounted_ev_pct": 2.26,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.8% > 6.0%: discounted fair by -0.40pp (66.40% -> 66.00%), discounted EV +2.26% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 66.4,
+            "calibratedFairPct": 66.4,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 2.88,
+            "calibratedEvPct": 2.88,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.88% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 66.4,
+            "calibratedEvPct": 2.88
+          }
         },
         {
           "rank": 28,
@@ -51242,7 +53145,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 66.4,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel -192 -> -182"
               ]
@@ -51271,12 +53174,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 66.4,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel -192 -> -182"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 2.91,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 2_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.8,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.8,
+            "discount_pp": 0.4,
+            "raw_fair_pct": 66.4,
+            "discounted_fair_pct": 66.0,
+            "raw_ev_pct": 2.88,
+            "discounted_ev_pct": 2.26,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.8% > 6.0%: discounted fair by -0.40pp (66.40% -> 66.00%), discounted EV +2.26% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 66.4,
+            "calibratedFairPct": 66.4,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 2.88,
+            "calibratedEvPct": 2.88,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.88% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 66.4,
+            "calibratedEvPct": 2.88
+          }
         },
         {
           "rank": 29,
@@ -51426,7 +53391,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 42.5,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +144 -> +142"
               ]
@@ -51455,12 +53420,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 42.5,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +144 -> +142"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 2.81,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 1_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 42.5,
+            "discounted_fair_pct": 42.0,
+            "raw_ev_pct": 2.85,
+            "discounted_ev_pct": 1.64,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (42.50% -> 42.00%), discounted EV +1.64% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 42.5,
+            "calibratedFairPct": 41.58,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 2.85,
+            "calibratedEvPct": 0.62,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.62% > 0% (R-CAL shrunk 35-45% bucket (n=30) by -0.92pp)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 41.58,
+            "calibratedEvPct": 0.62
+          }
         },
         {
           "rank": 30,
@@ -51721,7 +53748,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 18.0,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +460 -> +470"
               ]
@@ -51749,12 +53776,76 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 18.0,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +460 -> +470"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -0.25,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 6_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.9,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.9,
+            "discount_pp": 0.45,
+            "raw_fair_pct": 17.5,
+            "discounted_fair_pct": 17.05,
+            "raw_ev_pct": -0.25,
+            "discounted_ev_pct": -2.82,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.9% > 6.0%: discounted fair by -0.45pp (17.50% -> 17.05%), discounted EV -2.82% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": 0.04,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 18.0,
+            "calibratedFairPct": 18.0,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 2.6,
+            "calibratedEvPct": 2.6,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.60% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 18.0,
+            "calibratedEvPct": 2.6
+          }
         },
         {
           "rank": 31,
@@ -52105,7 +54196,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 60.0,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel -138 -> -142"
               ]
@@ -52133,12 +54224,76 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 60.0,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel -138 -> -142"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -6.27,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 10_pts"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 55.0,
+            "discounted_fair_pct": 54.5,
+            "raw_ev_pct": -6.27,
+            "discounted_ev_pct": -7.12,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (55.00% -> 54.50%), discounted EV -7.12% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": 1.4,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 60.0,
+            "calibratedFairPct": 60.0,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 2.25,
+            "calibratedEvPct": 2.25,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.25% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 60.0,
+            "calibratedEvPct": 2.25
+          }
         },
         {
           "rank": 32,
@@ -52657,7 +54812,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 17.9,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -52684,10 +54839,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 17.9,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 2.03,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 8_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.9,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.9,
+            "discount_pp": 0.45,
+            "raw_fair_pct": 17.9,
+            "discounted_fair_pct": 17.45,
+            "raw_ev_pct": 2.03,
+            "discounted_ev_pct": -0.54,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.9% > 6.0%: discounted fair by -0.45pp (17.90% -> 17.45%), discounted EV -0.54% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 17.9,
+            "calibratedFairPct": 17.9,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 2.03,
+            "calibratedEvPct": 2.03,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.03% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 17.9,
+            "calibratedEvPct": 2.03
+          }
         },
         {
           "rank": 33,
@@ -52837,7 +55054,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 5.1,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -52864,10 +55081,72 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 5.1,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 1.7,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 2_goals"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 5.1,
+            "discounted_fair_pct": 4.6,
+            "raw_ev_pct": 2.0,
+            "discounted_ev_pct": -8.0,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (5.10% -> 4.60%), discounted EV -8.00% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 5.1,
+            "calibratedFairPct": 5.1,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 2.0,
+            "calibratedEvPct": 2.0,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +2.00% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 5.1,
+            "calibratedEvPct": 2.0
+          }
         },
         {
           "rank": 34,
@@ -53017,7 +55296,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 38.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -53044,10 +55323,73 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 38.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 1.59,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 3_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 38.8,
+            "discounted_fair_pct": 38.3,
+            "raw_ev_pct": 1.66,
+            "discounted_ev_pct": 0.35,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (38.80% -> 38.30%), discounted EV +0.35% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 38.8,
+            "calibratedFairPct": 37.88,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 1.66,
+            "calibratedEvPct": -0.75,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -0.75% <= 0% after -0.92pp shrink in 35-45% bucket (raw EV +1.66%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 37.88,
+            "calibratedEvPct": -0.75
+          }
         },
         {
           "rank": 35,
@@ -53334,7 +55676,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 20.7,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -53360,10 +55702,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 20.7,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.45,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 8_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 20.5,
+            "discounted_fair_pct": 20.0,
+            "raw_ev_pct": 0.45,
+            "discounted_ev_pct": -2.0,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (20.50% -> 20.00%), discounted EV -2.00% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": -1.02,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 20.7,
+            "calibratedFairPct": 20.7,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 1.43,
+            "calibratedEvPct": 1.43,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +1.43% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 20.7,
+            "calibratedEvPct": 1.43
+          }
         },
         {
           "rank": 36,
@@ -53513,7 +55919,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 43.3,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -53540,10 +55946,73 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 43.3,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 1.32,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 1_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.9,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.9,
+            "discount_pp": 0.45,
+            "raw_fair_pct": 43.3,
+            "discounted_fair_pct": 42.85,
+            "raw_ev_pct": 1.32,
+            "discounted_ev_pct": 0.27,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.9% > 6.0%: discounted fair by -0.45pp (43.30% -> 42.85%), discounted EV +0.27% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 43.3,
+            "calibratedFairPct": 42.38,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 1.32,
+            "calibratedEvPct": -0.83,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -0.83% <= 0% after -0.92pp shrink in 35-45% bucket (raw EV +1.32%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 42.38,
+            "calibratedEvPct": -0.83
+          }
         },
         {
           "rank": 37,
@@ -54057,7 +56526,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 64.3,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel -172 -> -174"
               ]
@@ -54086,12 +56555,76 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 64.3,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel -172 -> -174"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -9.45,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 10_pts"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 57.5,
+            "discounted_fair_pct": 57.0,
+            "raw_ev_pct": -9.45,
+            "discounted_ev_pct": -10.24,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (57.50% -> 57.00%), discounted EV -10.24% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": 0.47,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 64.3,
+            "calibratedFairPct": 64.3,
+            "adjPp": 0.0,
+            "bucket": "60-70%",
+            "bucketN": 23,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 60-70% bucket (n=23)",
+            "rawEvPct": 1.25,
+            "calibratedEvPct": 1.25,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +1.25% > 0% (R-CAL no shrink in 60-70% bucket (n=23))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 64.3,
+            "calibratedEvPct": 1.25
+          }
         },
         {
           "rank": 38,
@@ -54458,7 +56991,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 40.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -54484,10 +57017,75 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 40.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -2.04,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 6_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 39.5,
+            "discounted_fair_pct": 39.0,
+            "raw_ev_pct": -2.04,
+            "discounted_ev_pct": -3.28,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (39.50% -> 39.00%), discounted EV -3.28% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": -0.06,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 40.8,
+            "calibratedFairPct": 39.88,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 1.18,
+            "calibratedEvPct": -1.1,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -1.10% <= 0% after -0.92pp shrink in 35-45% bucket (raw EV +1.18%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 39.88,
+            "calibratedEvPct": -1.1
+          }
         },
         {
           "rank": 39,
@@ -54637,7 +57235,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 19.6,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +410 -> +415"
               ]
@@ -54666,12 +57264,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 19.6,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +410 -> +415"
             ]
           },
-          "steamDir": "with_us_minor"
+          "steamDir": "with_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 1.11,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 4_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 6.8,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 0.8,
+            "discount_pp": 0.4,
+            "raw_fair_pct": 19.6,
+            "discounted_fair_pct": 19.2,
+            "raw_ev_pct": 0.94,
+            "discounted_ev_pct": -1.12,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 6.8% > 6.0%: discounted fair by -0.40pp (19.60% -> 19.20%), discounted EV -1.12% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 19.6,
+            "calibratedFairPct": 19.6,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 0.94,
+            "calibratedEvPct": 0.94,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.94% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 19.6,
+            "calibratedEvPct": 0.94
+          }
         },
         {
           "rank": 40,
@@ -54936,7 +57596,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 42.8,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -54962,10 +57622,75 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 42.8,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -6.78,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 8_reb"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.1,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.1,
+            "discount_pp": 0.55,
+            "raw_fair_pct": 39.5,
+            "discounted_fair_pct": 38.95,
+            "raw_ev_pct": -6.78,
+            "discounted_ev_pct": -8.08,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.1% > 6.0%: discounted fair by -0.55pp (39.50% -> 38.95%), discounted EV -8.08% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": -0.29,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 42.8,
+            "calibratedFairPct": 41.88,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 1.01,
+            "calibratedEvPct": -1.16,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -1.16% <= 0% after -0.92pp shrink in 35-45% bucket (raw EV +1.01%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 41.88,
+            "calibratedEvPct": -1.16
+          }
         },
         {
           "rank": 41,
@@ -55112,7 +57837,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 31.5,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +230 -> +220"
               ]
@@ -55140,12 +57865,64 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 31.5,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +230 -> +220"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.83,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL total"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": false,
+            "pinn_hold_pct": 7.6,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U6_NA",
+            "reason": "Not a high-hold (>6.0%) player prop"
+          },
+          "rcal": {
+            "rawFairPct": 31.5,
+            "calibratedFairPct": 31.5,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 0.8,
+            "calibratedEvPct": 0.8,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.80% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 31.5,
+            "calibratedEvPct": 0.8
+          }
         },
         {
           "rank": 42,
@@ -55411,7 +58188,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 32.5,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -55437,10 +58214,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 32.5,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -3.9,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 6_reb"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.1,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.1,
+            "discount_pp": 0.55,
+            "raw_fair_pct": 31.0,
+            "discounted_fair_pct": 30.45,
+            "raw_ev_pct": -3.9,
+            "discounted_ev_pct": -5.61,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.1% > 6.0%: discounted fair by -0.55pp (31.00% -> 30.45%), discounted EV -5.61% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": -0.95,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 32.5,
+            "calibratedFairPct": 32.5,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 0.75,
+            "calibratedEvPct": 0.75,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.75% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 32.5,
+            "calibratedEvPct": 0.75
+          }
         },
         {
           "rank": 43,
@@ -55591,7 +58432,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 5.6,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +1800 -> +1700"
               ]
@@ -55620,12 +58461,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 5.6,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +1800 -> +1700"
             ]
           },
-          "steamDir": "against_us"
+          "steamDir": "against_us",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.57,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 2_goals"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.6,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.6,
+            "discount_pp": 0.8,
+            "raw_fair_pct": 5.6,
+            "discounted_fair_pct": 4.8,
+            "raw_ev_pct": 0.8,
+            "discounted_ev_pct": -13.6,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.6% > 6.0%: discounted fair by -0.80pp (5.60% -> 4.80%), discounted EV -13.60% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 5.6,
+            "calibratedFairPct": 5.6,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 0.8,
+            "calibratedEvPct": 0.8,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.80% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 5.6,
+            "calibratedEvPct": 0.8
+          }
         },
         {
           "rank": 44,
@@ -55775,7 +58678,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 28.3,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +265 -> +255"
               ]
@@ -55804,12 +58707,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 28.3,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +265 -> +255"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.54,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 1_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 28.3,
+            "discounted_fair_pct": 27.8,
+            "raw_ev_pct": 0.47,
+            "discounted_ev_pct": -1.31,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (28.30% -> 27.80%), discounted EV -1.31% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 28.3,
+            "calibratedFairPct": 28.3,
+            "adjPp": 0.0,
+            "bucket": "<35%",
+            "bucketN": 26,
+            "shrunk": false,
+            "note": "R-CAL no shrink in <35% bucket (n=26)",
+            "rawEvPct": 0.47,
+            "calibratedEvPct": 0.47,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.47% > 0% (R-CAL no shrink in <35% bucket (n=26))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 28.3,
+            "calibratedEvPct": 0.47
+          }
         },
         {
           "rank": 45,
@@ -56151,7 +59116,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 59.6,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -56177,10 +59142,74 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 59.6,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -3.96,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA 10_pts"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 57.0,
+            "discounted_fair_pct": 56.5,
+            "raw_ev_pct": -3.96,
+            "discounted_ev_pct": -4.8,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (57.00% -> 56.50%), discounted EV -4.80% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": -0.42,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 59.6,
+            "calibratedFairPct": 59.6,
+            "adjPp": 0.0,
+            "bucket": "55-60%",
+            "bucketN": 41,
+            "shrunk": false,
+            "note": "R-CAL no shrink in 55-60% bucket (n=41)",
+            "rawEvPct": 0.42,
+            "calibratedEvPct": 0.42,
+            "passed": true,
+            "tag": "R-CAL_PASS",
+            "reason": "Calibrated EV +0.42% > 0% (R-CAL no shrink in 55-60% bucket (n=41))"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 59.6,
+            "calibratedEvPct": 0.42
+          }
         },
         {
           "rank": 46,
@@ -56330,7 +59359,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 42.5,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -56357,10 +59386,73 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 42.5,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.26,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 3_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 42.5,
+            "discounted_fair_pct": 42.0,
+            "raw_ev_pct": 0.3,
+            "discounted_ev_pct": -0.88,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (42.50% -> 42.00%), discounted EV -0.88% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 42.5,
+            "calibratedFairPct": 41.58,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 0.3,
+            "calibratedEvPct": -1.87,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -1.87% <= 0% after -0.92pp shrink in 35-45% bucket (raw EV +0.30%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 41.58,
+            "calibratedEvPct": -1.87
+          }
         },
         {
           "rank": 47,
@@ -56510,7 +59602,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 42.5,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -56537,10 +59629,73 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 42.5,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.26,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL over_2_5_sog"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 42.5,
+            "discounted_fair_pct": 42.0,
+            "raw_ev_pct": 0.3,
+            "discounted_ev_pct": -0.88,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (42.50% -> 42.00%), discounted EV -0.88% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 42.5,
+            "calibratedFairPct": 41.58,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 0.3,
+            "calibratedEvPct": -1.87,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -1.87% <= 0% after -0.92pp shrink in 35-45% bucket (raw EV +0.30%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 41.58,
+            "calibratedEvPct": -1.87
+          }
         },
         {
           "rank": 48,
@@ -56875,7 +60030,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 50.6,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": [
                 "FanDuel +102 -> -102"
               ]
@@ -56903,12 +60058,77 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 50.6,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": [
               "FanDuel +102 -> -102"
             ]
           },
-          "steamDir": "against_us_minor"
+          "steamDir": "against_us_minor",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": -3.95,
+            "passed": false,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA over_7_5_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 48.5,
+            "discounted_fair_pct": 48.0,
+            "raw_ev_pct": -3.95,
+            "discounted_ev_pct": -4.94,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (48.50% -> 48.00%), discounted EV -4.94% < +4.0% floor",
+            "pinnacleOnlyDiscountedEvPct": -0.78,
+            "pinnacleOnlyPassed": false
+          },
+          "rcal": {
+            "rawFairPct": 50.6,
+            "calibratedFairPct": 48.1,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.21,
+            "calibratedEvPct": -4.74,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -4.74% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.21%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 48.1,
+            "calibratedEvPct": -4.74
+          }
         },
         {
           "rank": 49,
@@ -57058,7 +60278,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 37.4,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -57085,10 +60305,73 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 37.4,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.19,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 1_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 37.4,
+            "discounted_fair_pct": 36.9,
+            "raw_ev_pct": 0.23,
+            "discounted_ev_pct": -1.11,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (37.40% -> 36.90%), discounted EV -1.11% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 37.4,
+            "calibratedFairPct": 36.48,
+            "adjPp": -0.92,
+            "bucket": "35-45%",
+            "bucketN": 30,
+            "shrunk": true,
+            "note": "R-CAL shrunk 35-45% bucket (n=30) by -0.92pp",
+            "rawEvPct": 0.23,
+            "calibratedEvPct": -2.23,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -2.23% <= 0% after -0.92pp shrink in 35-45% bucket (raw EV +0.23%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 36.48,
+            "calibratedEvPct": -2.23
+          }
         },
         {
           "rank": 50,
@@ -57393,7 +60676,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 53.3,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -57419,10 +60702,73 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 53.3,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.07,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NBA over_24_5_pra"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.0,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.0,
+            "discount_pp": 0.5,
+            "raw_fair_pct": 53.3,
+            "discounted_fair_pct": 52.8,
+            "raw_ev_pct": 0.05,
+            "discounted_ev_pct": -0.88,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.0% > 6.0%: discounted fair by -0.50pp (53.30% -> 52.80%), discounted EV -0.88% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 53.3,
+            "calibratedFairPct": 50.8,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": 0.05,
+            "calibratedEvPct": -4.64,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -4.64% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV +0.05%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 50.8,
+            "calibratedEvPct": -4.64
+          }
         },
         {
           "rank": 51,
@@ -57572,7 +60918,7 @@ window.BET_BOARD_DATA = {
               "currentFairPct": 52.6,
               "fairDeltaPp": 0.0,
               "openSeenAt": "2026-12-30T10:03:15-06:00",
-              "currentSeenAt": "2026-12-30T10:18:35-06:00",
+              "currentSeenAt": "2026-12-30T13:54:21-06:00",
               "reasons": []
             },
             "pinnacleTag": null,
@@ -57599,10 +60945,73 @@ window.BET_BOARD_DATA = {
             "currentFairPct": 52.6,
             "fairDeltaPp": 0.0,
             "openSeenAt": "2026-12-30T10:03:15-06:00",
-            "currentSeenAt": "2026-12-30T10:18:35-06:00",
+            "currentSeenAt": "2026-12-30T13:54:21-06:00",
             "reasons": []
           },
-          "steamDir": "flat"
+          "steamDir": "flat",
+          "u5": {
+            "rule": "U5_losing_market_ev_floor",
+            "supersedes": "U3_nfl_prop_ev_floor (for Price A/B)",
+            "applies": false,
+            "is_moneyline": false,
+            "is_nfl_prop": false,
+            "floor_pct": 0.0,
+            "conservative_ev_pct": 0.01,
+            "passed": true,
+            "cap_price_grade": null,
+            "tag": "U5_NA",
+            "reason": "U5 does not apply to NHL 1_ast"
+          },
+          "u6": {
+            "rule": "U6_high_hold_prop_discount",
+            "applies": true,
+            "pinn_hold_pct": 7.1,
+            "hold_threshold_pct": 6.0,
+            "excess_hold_pct": 1.1,
+            "discount_pp": 0.55,
+            "raw_fair_pct": 52.6,
+            "discounted_fair_pct": 52.05,
+            "raw_ev_pct": -0.01,
+            "discounted_ev_pct": -1.06,
+            "min_ev_pct": 4.0,
+            "passed": false,
+            "cap_price_grade": "C",
+            "tag": "U6_FAIL",
+            "reason": "Pinnacle hold 7.1% > 6.0%: discounted fair by -0.55pp (52.60% -> 52.05%), discounted EV -1.06% < +4.0% floor"
+          },
+          "rcal": {
+            "rawFairPct": 52.6,
+            "calibratedFairPct": 50.1,
+            "adjPp": -2.5,
+            "bucket": "50-55%",
+            "bucketN": 163,
+            "shrunk": true,
+            "note": "R-CAL shrunk 50-55% bucket (n=163) by -2.50pp",
+            "rawEvPct": -0.01,
+            "calibratedEvPct": -4.76,
+            "passed": false,
+            "tag": "R-CAL_FAIL",
+            "reason": "Calibrated EV -4.76% <= 0% after -2.50pp shrink in 50-55% bucket (raw EV -0.01%)"
+          },
+          "bettable": false,
+          "bettableLabel": "NOT A BET · INFO ONLY",
+          "dec30Gates": {
+            "version": "2026-12-30",
+            "failed": [
+              "U6",
+              "R-CAL"
+            ],
+            "priceCapped": false,
+            "tierDowngraded": false,
+            "tierBeforeDec30": "WATCH · info only",
+            "tierAfterDec30": "WATCH · info only",
+            "priceGradeBeforeDec30": "D",
+            "priceGradeAfterDec30": "D",
+            "dualGradeBeforeDec30": "D/-",
+            "dualGradeAfterDec30": "D/-",
+            "calibratedFairPct": 50.1,
+            "calibratedEvPct": -4.76
+          }
         }
       ]
     },
@@ -255121,10 +258530,16 @@ window.BET_BOARD_DATA = {
     "rowsChecked": 57,
     "downgraded": 0,
     "needsData": 23,
-    "rules": "U1 usage floor, U2 alt-line model cap (+3.0 pp), U3 NFL prop EV floor (+3.0%). Additive; FanDuel-vs-Pinnacle EV gate unchanged. + U4 lineup context (Dec 29) + R-SC sharp consensus for high-hold props (Dec 29, record/waiver only).",
-    "updatedAt": "2026-12-30T10:18:34-06:00",
+    "rules": "U1 usage floor, U2 alt-line model cap (+3.0 pp), U3 NFL prop EV floor (+3.0%). Additive; FanDuel-vs-Pinnacle EV gate unchanged. + U4 lineup context (Dec 29) + R-SC sharp consensus for high-hold props (Dec 29, record/waiver only). + U5 losing-market EV >= +4.5% (Dec 30, supersedes U3 for A/B) + U6 high-hold >6% prop discount (Dec 30) + R-CAL empirical calibration shrink (Dec 30).",
+    "updatedAt": "2026-12-30T13:54:20-06:00",
     "u4Downgraded": 0,
-    "rscWaived": 3
+    "rscWaived": 3,
+    "u5Failed": 5,
+    "u6Failed": 34,
+    "rcalFailed": 19,
+    "dec30PriceCapped": 1,
+    "dec30TierDowngraded": 1,
+    "bettablePolicy": "Only CLEARED (Price A/B + News A/B) picks are bettable; GAUGE is not a bet / info only."
   },
   "steamSummary": {
     "slateDate": "2026-12-30",
@@ -255135,7 +258550,7 @@ window.BET_BOARD_DATA = {
     "flat": 37,
     "noOpen": 0,
     "gradeDrops": 1,
-    "updatedAt": "2026-12-30T10:18:35-06:00",
+    "updatedAt": "2026-12-30T13:54:21-06:00",
     "note": "Open = first-seen FanDuel line/price on this slate. Movement is only shown when an earlier open exists."
   },
   "dec29DraftParlays": {
@@ -255255,4 +258670,4 @@ window.BET_BOARD_DATA = {
     ]
   },
   "clvCaveat": "Dec 29 closing-line capture only ran at 5:55 PM CT; later slots (6:55, 7:55, 8:55, 9:25 PM CT) were skipped. Picks in >=7:00 PM CT games are labeled early_snapshot and excluded from headline CLV."
-};
+}
