@@ -1468,24 +1468,26 @@ window.PARLAY_LOG_DATA = {
           "fd": -110,
           "game": "Davidson @ Duquesne (6:00 PM CT)",
           "dual_grade": "C/B GAUGE runner-up",
-          "result": null,
+          "result": "win",
           "fair_pct": 52.73,
           "ev_pct": 0.67,
           "worst_acceptable_fd": -112,
           "explanation": "Davidson visits Duquesne with no injuries reported for either team; Sports Scout gave it a B news grade, and FanDuel -110 is still slightly better than Pinnacle's fair price.",
-          "startCT": "2026-12-30T18:00:00-06:00"
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "result_note": "DUQ/DAV 85-57 (ESPN final, event 401927334)"
         },
         {
           "leg": "George Mason -8.5",
           "fd": -110,
           "game": "Richmond @ George Mason (6:00 PM CT)",
           "dual_grade": "C/B GAUGE runner-up",
-          "result": null,
+          "result": "win",
           "fair_pct": 52.82,
           "ev_pct": 0.84,
           "worst_acceptable_fd": -112,
           "explanation": "George Mason is 10-0 at home and its only major absence has been known since Dec 19, so Sports Scout gave this news B.",
-          "startCT": "2026-12-30T18:00:00-06:00"
+          "startCT": "2026-12-30T18:00:00-06:00",
+          "result_note": "GMU/RICH 87-74 (ESPN final, event 401927338)"
         }
       ],
       "fd_parlay_price": 264,
@@ -1501,14 +1503,16 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
       "boost": null,
       "played": false,
-      "result": null,
+      "result": "win",
       "source": "slate-2026-12-30/final_parlays.json; slate-2026-12-30/scrape/veto_dec30.json",
       "correlation_rho": 0,
       "monteCarlo": {
         "trials": 50000,
         "jointWinPct": 27.57,
         "independentWinPct": 27.85
-      }
+      },
+      "graded_at": "2026-12-31T11:37:33-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
     },
     {
       "id": "P038",
@@ -1519,24 +1523,26 @@ window.PARLAY_LOG_DATA = {
           "fd": -105,
           "game": "Tulane @ UAB (6:30 PM CT)",
           "dual_grade": "C/C GAUGE runner-up",
-          "result": null,
+          "result": "loss",
           "fair_pct": 52.45,
           "ev_pct": 2.41,
           "worst_acceptable_fd": -110,
           "explanation": "Tulane at UAB Under 150.5 is still +EV against Pinnacle, but it is the weaker leg because UAB stayed at 150 or fewer in only 5 of 14 games.",
-          "startCT": "2026-12-30T18:30:00-06:00"
+          "startCT": "2026-12-30T18:30:00-06:00",
+          "result_note": "total 161 vs under 150.5 (ESPN final; matched from track-record row)"
         },
         {
           "leg": "Cam Thomas 10+ pts",
           "fd": -186,
           "game": "New York Knicks @ Utah Jazz (8:00 PM CT)",
           "dual_grade": "B/C GAUGE",
-          "result": null,
+          "result": "loss",
           "fair_pct": 68.1,
           "ev_pct": 4.72,
           "worst_acceptable_fd": -213,
           "explanation": "Cam Thomas scored 18 points in each of his last two games without Nurkic, Josh Green and Peterson, who are all out tonight, though his bench minutes vary.",
-          "startCT": "2026-12-30T20:00:00-06:00"
+          "startCT": "2026-12-30T20:00:00-06:00",
+          "result_note": "Cam Thomas pts 5 vs over 9.5 (ESPN box score, event 401910224)"
         }
       ],
       "fd_parlay_price": 200,
@@ -1552,13 +1558,119 @@ window.PARLAY_LOG_DATA = {
       "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
       "boost": null,
       "played": false,
-      "result": null,
+      "result": "loss",
       "source": "slate-2026-12-30/final_parlays.json; slate-2026-12-30/scrape/veto_dec30.json",
       "correlation_rho": 0,
       "monteCarlo": {
         "trials": 50000,
         "jointWinPct": 36.12,
         "independentWinPct": 35.72
+      },
+      "graded_at": "2026-12-31T11:37:33-06:00",
+      "grade_source": "ESPN final box scores via /workspace/bet-board/settle_results.py"
+    },
+    {
+      "id": "P039",
+      "title": "Minnesota Timberwolves +4.5 (alt) + Miami Heat @ Oklahoma City Thunder Under 225.5 (alt)",
+      "legs": [
+        {
+          "leg": "Minnesota Timberwolves +4.5 (alt)",
+          "fd": -146,
+          "game": "Denver Nuggets @ Minnesota Timberwolves (3:00 PM CT)",
+          "dual_grade": "B/C GAUGE",
+          "result": null,
+          "fair_pct": 60.04,
+          "ev_pct": 1.16,
+          "worst_acceptable_fd": -150,
+          "explanation": "Minnesota is missing six players, but the same six were out in Monday's win at Denver; Sports Scout gave this news C, so it is GAUGE, not a bet / info only.",
+          "startCT": "2026-12-31T15:00:00-06:00"
+        },
+        {
+          "leg": "Under 225.5 (alt game total)",
+          "fd": 110,
+          "game": "Miami Heat @ Oklahoma City Thunder (7:00 PM CT)",
+          "dual_grade": "C/- GAUGE runner-up",
+          "result": null,
+          "fair_pct": 47.74,
+          "ev_pct": 0.26,
+          "worst_acceptable_fd": 109,
+          "explanation": "Miami at Oklahoma City Under 225.5 is a direct Pinnacle line with a thin positive edge; this total has not had a Sports Scout news check.",
+          "startCT": "2026-12-31T19:00:00-06:00"
+        }
+      ],
+      "fd_parlay_price": 254,
+      "estimated_chance_pct": 28.66,
+      "ev_pct": 1.42,
+      "adjusted_ev_pct": 1.42,
+      "label": "LEAN, not cleared",
+      "notes": "LEAN only; tonight's default call is PASS. Fresh pull 11:48 AM CT. Different games, correlation 0 (B32: legs in different games do not share an outcome). Break-even 28.26%. Skip below +249. After calibration and high-hold discounts, EV +1.42%. Cleanest pair: both are direct, low-hold Pinnacle game lines. Minnesota is News C; the Miami/Oklahoma City total was not news-checked. The edge is thin.",
+      "date": "2026-12-31",
+      "time_ct": "11:50 AM CT",
+      "price_basis": "multiplied_legs",
+      "closing_price": null,
+      "idea_by": "bot, from Atlas request",
+      "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
+      "boost": null,
+      "played": false,
+      "result": null,
+      "source": "slate-2026-12-31/final_parlays.json; slate-2026-12-31/scrape/veto_dec31.json",
+      "correlation_rho": 0,
+      "monteCarlo": {
+        "trials": 50000,
+        "jointWinPct": 28.56,
+        "independentWinPct": 28.66
+      }
+    },
+    {
+      "id": "P040",
+      "title": "Clayton Keller Under 2.5 sog + Wyatt Johnston Over 0.5 goals",
+      "legs": [
+        {
+          "leg": "Clayton Keller Under 2.5 sog",
+          "fd": -165,
+          "game": "Colorado Avalanche @ Utah Mammoth (5:00 PM CT)",
+          "dual_grade": "D/- WATCH · info only",
+          "result": null,
+          "fair_pct": 66.15,
+          "ev_pct": 6.24,
+          "worst_acceptable_fd": -195,
+          "explanation": "Keller recorded 2 or fewer shots in 8 of his last 10 games (shots, oldest to newest: 0, 3, 2, 2, 1, 1, 2, 2, 1, 3) and 24 of 40 this season.",
+          "startCT": "2026-12-31T17:00:00-06:00"
+        },
+        {
+          "leg": "Wyatt Johnston Over 0.5 goals",
+          "fd": 110,
+          "game": "New York Rangers @ Dallas Stars (8:00 PM CT)",
+          "dual_grade": "D/- WATCH · info only",
+          "result": null,
+          "fair_pct": 47.88,
+          "ev_pct": 0.55,
+          "worst_acceptable_fd": 109,
+          "explanation": "Johnston scored a goal in 6 of his last 10 games (goals, oldest to newest: 0, 0, 2, 0, 0, 2, 1, 1, 2, 2) and 15 of 36 this season.",
+          "startCT": "2026-12-31T20:00:00-06:00"
+        }
+      ],
+      "fd_parlay_price": 237,
+      "estimated_chance_pct": 31.67,
+      "ev_pct": 6.82,
+      "adjusted_ev_pct": 4.95,
+      "label": "LEAN, not cleared (weaker: both legs price grade D)",
+      "notes": "LEAN only; tonight's default call is PASS. Fresh pull 11:48 AM CT. Different games, correlation 0 (B32: legs in different games do not share an outcome). Break-even 29.65%. Skip below +216. After calibration and high-hold discounts using conservative fair chances, EV +4.95%. Weaker watch-list pair: both legs are price grade D NHL props with about 7% Pinnacle hold, no model, and no Sports Scout news check. Keller's fair chance is fitted from Pinnacle's 1.5-shot line.",
+      "date": "2026-12-31",
+      "time_ct": "11:50 AM CT",
+      "price_basis": "multiplied_legs",
+      "closing_price": null,
+      "idea_by": "bot, from Atlas request",
+      "atlas_reason": "less is more: 2-leg parlays, different games, about +200 to +300",
+      "boost": null,
+      "played": false,
+      "result": null,
+      "source": "slate-2026-12-31/final_parlays.json; slate-2026-12-31/scrape/veto_dec31.json",
+      "correlation_rho": 0,
+      "monteCarlo": {
+        "trials": 50000,
+        "jointWinPct": 31.84,
+        "independentWinPct": 31.67
       }
     }
   ],
